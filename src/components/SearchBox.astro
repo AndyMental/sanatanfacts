@@ -18,12 +18,12 @@ const { placeholder = 'Search: karma, Gītā 2.47, who killed Rāvaṇa, कर�
 
 <script>
   type Doc = { i: string; t: string; d: string; a: string; s: string; g: string; c: string; x: string };
-  type Prep = Doc & { nt: string; na: string[]; ns: string; ng: string; words: string[] };
+  type Prep = Doc & { nt: string; na: string[]; ns: string; ng: string; tw: string[]; aw: string[] };
   const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
   let idx: Prep[] | null = null; let loading: Promise<Prep[]> | null = null;
   const load = () => (loading ??= fetch('/api/search-index.json').then((r) => r.json()).then((docs: Doc[]) => (idx = docs.map((d) => {
     const nt = norm(d.t); const na = d.a ? d.a.split('|').map(norm) : [];
-    return { ...d, nt, na, ns: norm(d.s), ng: norm(d.g), words: [...nt.split(' '), ...na.flatMap((x) => x.split(' '))] };
+    return { ...d, nt, na, ns: norm(d.s), ng: norm(d.g), tw: nt.split(' '), aw: na.flatMap((x) => x.split(' ')) };
   }))));
   // Damerau-Levenshtein distance ≤ 2 check (cheap, early exit)
   function close(a: string, b: string, max: number) {
@@ -49,8 +49,12 @@ const { placeholder = 'Search: karma, Gītā 2.47, who killed Rāvaṇa, कर�
       if (d.nt === q) s = 100; else if (d.na.includes(q)) s = 92; else if (d.nt.startsWith(q)) s = 85;
       else if (d.na.some((a) => a.startsWith(q))) s = 75;
       else if (qDeva && d.d && d.d.includes(qDeva)) s = 90;
-      else if (d.words.some((w) => w.startsWith(q))) s = 60;
-      else if (q.length >= 4 && d.words.some((w) => close(q, w, q.length > 7 ? 2 : 1))) s = 55;
+      else if (d.tw.some((w) => w.startsWith(q))) s = 66;
+      else if (q.length >= 4 && d.tw.some((w) => close(q, w, q.length > 7 ? 2 : 1))) s = 62;
+      else if (d.aw.some((w) => w.startsWith(q))) s = 54;
+      else if (q.length >= 4 && d.aw.some((w) => close(q, w, q.length > 7 ? 2 : 1))) s = 48;
+      // multi-word queries: every word found in the name or aliases
+      else if (qt.length > 1 && qt.every((t) => d.tw.concat(d.aw).some((w) => w.startsWith(t) || (t.length >= 4 && close(t, w, 1))))) s = 58;
       if (!s) { const hay = `${d.ns} ${d.ng}`; const hits = qt.filter((t) => t.length > 1 && hay.includes(t)).length; if (hits) s = 20 + (hits / qt.length) * 25; }
       if (!s && q.length >= 3 && norm(d.x).includes(q)) s = 15;
       if (s) out.push({ d, s: s + (d.i.startsWith('facts/') ? -2 : 0) });

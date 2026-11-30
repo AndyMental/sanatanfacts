@@ -15,22 +15,30 @@ const loadGsi = () => (gsi ??= new Promise<void>((res, rej) => {
   s.onload = () => res(); s.onerror = rej; document.head.appendChild(s);
 }));
 
-/** Render a Google button into `el`; resolves once the person has signed in. */
+/** Render ONE Google button into `el` (idempotent); resolves once the person has signed in. */
+let initDone = false;
+const waiters: ((c: Cred) => void)[] = [];
 export async function requireSignIn(el: HTMLElement): Promise<Cred> {
   const now = currentUser(); if (now) return now;
   const clientId = document.documentElement.dataset.gcid;
   if (!clientId) { el.innerHTML = '<p class="notice">Sign-in is being set up. Meanwhile please WhatsApp or email us.</p>'; throw new Error('no client id'); }
   await loadGsi();
-  return new Promise((resolve) => {
-    // @ts-ignore
-    const g = window.google.accounts.id;
-    g.initialize({ client_id: clientId, callback: (r: { credential: string }) => {
+  // @ts-ignore
+  const g = window.google.accounts.id;
+  if (!initDone) {
+    initDone = true;
+    g.initialize({ client_id: clientId, auto_select: false, cancel_on_tap_outside: true, callback: (r: { credential: string }) => {
       const p = decode(r.credential); const c: Cred = { token: r.credential, name: p.name, picture: p.picture, exp: p.exp };
-      sessionStorage.setItem(KEY, JSON.stringify(c)); el.innerHTML = ''; resolve(c);
+      sessionStorage.setItem(KEY, JSON.stringify(c));
+      document.querySelectorAll<HTMLElement>('[data-signin]').forEach((x) => { x.innerHTML = ''; delete x.dataset.rendered; });
+      waiters.splice(0).forEach((w) => w(c));
     } });
-    el.innerHTML = '';
-    g.renderButton(el, { theme: 'filled_blue', size: 'large', text: 'continue_with', shape: 'pill', width: 280 });
-  });
+  }
+  if (!el.dataset.rendered) {
+    el.dataset.rendered = '1'; el.innerHTML = '';
+    g.renderButton(el, { theme: 'filled_blue', size: 'large', text: 'continue_with', shape: 'pill', width: Math.min(300, Math.max(200, el.clientWidth || 280)) });
+  }
+  return new Promise((resolve) => waiters.push(resolve));
 }
 
 export async function post(path: string, body: unknown) {

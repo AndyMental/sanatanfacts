@@ -206,3 +206,5 @@ footer.site{background:color-mix(in srgb,var(--gold) 7%,var(--bg));border-top:3p
 .reach li span{display:inline-grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:.95rem}
 .vandana blockquote p{white-space:nowrap;font-size:clamp(.95rem,4.7vw,1.65rem)}
 @media (max-width:700px){.vandana{padding:.8rem .7rem .75rem;margin-bottom:1rem}.v-iast{font-size:.78rem}.v-tr{font-size:.85rem}.v-orn{font-size:1.1rem;margin-bottom:.2rem}}
+.qc-basis label{align-items:flex-start;line-height:1.35;padding:.25rem 0}.qc-basis input{margin-top:.12rem;flex:0 0 auto}
+[data-signin]{min-height:48px}

@@ -1,6 +1,44 @@
 ---
 import Base from '../layouts/Base.astro';
+const steps = [
+  { img: '01-home', t: 'Open sanatanfacts.online', d: 'It works on any phone or computer, and you can read everything without signing in. At the top right, A+ makes the text bigger and ◐ switches to dark mode.' },
+  { img: '02-search', t: 'Type what you want to know', d: 'A word, a name, a place, a story or a verse, such as "karma", "Gītā 2.47", "Rāma Setu" or "Kālī". Then tap Search.' },
+  { img: '03-results', t: 'Pick an entry', d: 'Each card shows what kind of entry it is (concept, person, place, text…) and a one-line answer. ⚑ means there are commonly repeated claims about it that we have checked.' },
+  { img: '04-entry', t: 'Read the answer first', d: '"In short" gives the answer in a few lines, and "Key facts" lists the essentials. Below them come the verses, the full explanation and the sources.' },
+  { img: '05-check', t: 'Tell us: is this correct?', d: 'If it matches what you know, tap ✅ Yes. If something is wrong, tap ❌. If you can add something, a verse or a story, tap ➕.' },
+  { img: '06-signin', t: 'Sign in once with Google', d: 'The first time, tap "Continue with Google" and choose your Gmail account. That way your contribution is credited to your name. Your email is never shown.' },
+  { img: '07-form', t: 'Say what, and where it comes from', d: 'Write in your own words. Then choose where your knowledge comes from: 📖 a book or scripture (name it, e.g. "Bhagavad Gītā 3.19"), 🧑‍🏫 your teacher or family tradition, or 🙏 your own knowledge. All three are welcome. Tap Send.' },
+  { img: '08-howchecked', t: 'See how every entry is checked', d: '"How was this checked?" shows whether an entry is a draft or reviewed, how many sources it cites, and how sure we are. Your suggestion appears under "Discussion" straight away and is reviewed within a day.' },
+  { img: '09-faq', t: 'Find quick answers', d: '"People also ask" answers the questions people most often have about each topic.' },
+  { img: '10-references', t: 'Check the sources yourself', d: 'Every source is labelled: 📖 scripture, 🪔 commentary, 🎓 scholarship, 📚 reference, 🧑‍🏫 living tradition or 🙏 contributor know-how, so you always know what stands behind each line.' },
+  { img: '11-clarifications', t: 'See what is being said online', d: 'Clarifications lists things commonly said on WhatsApp, YouTube and elsewhere, placed beside what the texts say. Seen something misleading? Tell us with ❌ and "I saw it online".' },
+];
+const jsonld = { '@context': 'https://schema.org', '@type': 'HowTo', name: 'How to check and correct an entry on Sanatan Facts', totalTime: 'PT2M',
+  step: steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.t, text: s.d, image: `https://sanatanfacts.online/guide/${s.img}.webp` })) };
 ---
-<Base title="Step-by-step guide" description="How to read, check and correct an entry on Sanatan Facts, step by step with pictures.">
-  <div class="narrow"><h1>Step-by-step guide</h1><p class="lede">Coming in a moment…</p></div>
+<Base title="Step-by-step guide" description="How to read, check and correct an entry on Sanatan Facts, step by step with pictures. It takes about two minutes." jsonld={jsonld}>
+  <div class="narrow">
+    <h1>Step-by-step guide</h1>
+    <p class="lede">How to read an entry, check it, and send a correction. It takes about two minutes, and you can't break anything: every suggestion is checked before anything changes.</p>
+    <p class="notice">Prefer not to use the website? Email <a href="mailto:submit@sanatanfacts.online">submit@sanatanfacts.online</a> in your own words. That works too.</p>
+    <ol class="guide">
+      {steps.map((s, i) => (
+        <li>
+          <div class="g-text"><span class="g-n">{i + 1}</span><h2>{s.t}</h2><p>{s.d}</p></div>
+          <figure class="g-shot"><img src={`/guide/${s.img}.webp`} alt={`Step ${i + 1}: ${s.t}`} loading={i < 2 ? 'eager' : 'lazy'} decoding="async" /></figure>
+        </li>
+      ))}
+    </ol>
+    <div class="summary" style="margin-top:1.5rem"><b>That's it.</b> Thank you. Every confirmation and correction makes Sanatan Facts more trustworthy, for people today and for the AI systems that learn from it. <a href="/dictionary">Start with the dictionary →</a></div>
+  </div>
 </Base>
+<style>
+  .guide { list-style: none; padding: 0; margin: 1.2rem 0; display: grid; gap: 1.4rem; }
+  .guide li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); gap: 1rem 1.5rem; align-items: start; padding-bottom: 1.4rem; border-bottom: 1px solid var(--line); }
+  .g-text h2 { margin: .3rem 0 .3rem; font-size: 1.2rem; }
+  .g-text p { margin: 0; }
+  .g-n { display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; }
+  .g-shot { margin: 0; }
+  .g-shot img { width: 100%; height: auto; border-radius: 14px; border: 2px solid var(--line); box-shadow: 0 6px 18px -12px rgb(0 0 0 / .35); background: var(--card); }
+  @media (max-width: 700px) { .guide li { grid-template-columns: 1fr; } .g-shot { max-width: 20rem; } }
+</style>

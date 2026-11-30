@@ -69,7 +69,7 @@ const jsonld = [
       <h2 id="history">Review history</h2>
       {talk.length === 0 ? <p class="notice">Created {d.updated.toISOString().slice(0, 10)} by {d.contributors.map((c) => people.get(c)?.name ?? c).join(', ')}. No changes since.</p> : <ul class="timeline">{talk.map((c) => <li class={`dec-${c.decision}`}><span class="meta">{c.ts.slice(0, 10)} · {c.decision} · {c.kind} · {people.get(c.contributor)?.name ?? c.contributor}</span><br />{c.note}</li>)}</ul>}
     </article>
-    <aside>
+    <aside class="entry-aside">
       <div class="card"><h3>Status</h3><p class="notice" style="margin:0">{STATUSES[d.status]}{d.confidence !== undefined && <><br />Confidence: {Math.round(d.confidence * 100)}%</>}<br />Updated {d.updated.toISOString().slice(0, 10)}</p>
         <p class="notice">Credited: {d.contributors.map((c) => people.get(c)?.name ?? c).join(', ')}</p></div>
       <div class="card help"><h3>Help keep this right</h3><p class="notice" style="margin:0">Tap <b>✅ Yes</b> if it matches what you know, or <b>❌</b> to tell us what's wrong. It takes 10 seconds.</p><p style="margin:.6rem 0 0;display:grid;gap:.4rem"><a class="btn" href="mailto:submit@sanatanfacts.online">✉️ Email a correction</a><a class="btn" href="/contribute">How contributing works</a></p></div>

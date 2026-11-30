@@ -20,7 +20,7 @@ const { target } = Astro.props;
     const items = buttons.map((b) => b.dataset.voteItem!).filter((i) => i !== target);
     const paint = (tal: Record<string, { up: number; down: number }>, mine: Record<string, number> = {}) => buttons.forEach((b) => {
       const it = b.dataset.voteItem!; const t = tal[it] ?? { up: 0, down: 0 };
-      b.querySelector('[data-up] b')!.textContent = String(t.up); b.querySelector('[data-down] b')!.textContent = String(t.down);
+      b.querySelector('[data-up] b')!.textContent = t.up ? String(t.up) : ''; b.querySelector('[data-down] b')!.textContent = t.down ? String(t.down) : '';
       b.querySelector('[data-up]')!.setAttribute('aria-pressed', String(mine[it] === 1)); b.querySelector('[data-down]')!.setAttribute('aria-pressed', String(mine[it] === -1));
     });
     const list = box.querySelector('[data-talk]')!;

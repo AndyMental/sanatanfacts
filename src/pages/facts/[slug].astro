@@ -55,7 +55,7 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
           <li class={`dec-${c.decision}`}><span class="meta">{c.ts.slice(0, 10)} · <b>{c.decision}</b> · {c.kind} by <a href={`/contributors#${c.contributor}`}>{people.get(c.contributor)?.name ?? c.contributor}</a></span><br />{c.note}</li>))}</ul>}
     </article>
 
-    <aside>
+    <aside class="entry-aside">
       <div class="card">
         <h3>Entry status</h3>
         <p class="notice" style="margin:0">{STATUSES[d.status]}<br />Confidence: {Math.round(d.confidence * 100)}%<br />Updated {d.updated.toISOString().slice(0, 10)}</p>

@@ -7,11 +7,11 @@ const platforms = [...new Set(all.flatMap((m) => m.seen_on))].sort();
 const byPlatform = Object.fromEntries(platforms.map((p) => [p, all.filter((m) => m.seen_on.includes(p)).length]));
 const notAccurate = all.filter((m) => m.verdict !== 'accurate');
 ---
-<Base title="Misrepresentation Radar" description="Every misconception about Sanatana Dharma we have tracked across Reddit, YouTube, Instagram, WhatsApp, news and textbooks, each checked against the sources." jsonAlt="/api/misconceptions.json">
-  <h1>Misrepresentation Radar</h1>
-  <p class="lede">{notAccurate.length} claims about Sanatana Dharma, tracked from social media, news, film and textbooks, each checked against the primary sources. <a href="/dictionary/new?kind=sighting">Report one you've seen →</a></p>
+<Base title="Clarifications" description="What is commonly said about Sanatana Dharma, on social media, in the news, in films and in textbooks, placed beside what the original texts say." jsonAlt="/api/misconceptions.json">
+  <h1>Clarifications</h1>
+  <p class="lede">{notAccurate.length} things commonly said about Sanatana Dharma, on social media, in the news, in films and in textbooks, each placed beside what the original texts say. We clarify claims, never judge people. <a href="/dictionary/new?kind=sighting">Seen one that needs clarifying? Tell us →</a></p>
   <div class="stats">{platforms.map((p) => <div><b>{byPlatform[p]}</b><span>{p}</span></div>)}</div>
-  <input type="search" id="q" placeholder="Search claims…" aria-label="Search claims" style="max-width:32rem" />
+  <input type="search" id="q" placeholder="Search what people say…" aria-label="Search claims" style="max-width:32rem" />
   <div class="filters" role="group" aria-label="Filter by platform">
     <button class="pill" aria-pressed="true" data-p="">All platforms</button>
     {platforms.map((p) => <button class="pill" aria-pressed="false" data-p={p}>{p}</button>)}

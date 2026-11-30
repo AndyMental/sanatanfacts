@@ -11,4 +11,5 @@ export default defineConfig({
   trailingSlash: 'ignore',
   build: { format: 'directory' },
   compressHTML: true,
+  redirects: { '/radar': '/clarifications' },
 });

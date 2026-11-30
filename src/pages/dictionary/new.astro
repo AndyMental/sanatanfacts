@@ -7,7 +7,7 @@ import { CATEGORY_LABELS } from '../../lib/data';
   <div class="layout-2">
     <div class="narrow">
       <h1>Create a new entry</h1>
-      <p class="lede">Found a concept, person, place, text, story, śloka or popular statement that's missing, or being misrepresented? Start its entry here. The review agent researches it against primary sources, drafts the full entry, and credits you as its creator. After that, the community can confirm, dispute or extend it.</p>
+      <p class="lede">Found a concept, person, place, text, story, śloka or popular statement that's missing, or often misunderstood? Start its entry here. The review agent researches it against primary sources, drafts the full entry, and credits you as its creator. After that, the community can confirm, dispute or extend it.</p>
       <h2>What can be an entry?</h2>
       <div class="meta">{Object.values(CATEGORY_LABELS).map((l) => <span class="pill">{l}</span>)}</div>
       <h2>The life of an entry</h2>
@@ -18,7 +18,7 @@ import { CATEGORY_LABELS } from '../../lib/data';
         <li><b>Verified</b>: primary sources have been checked line by line by a reviewer.</li>
         <li><b>Disputed / corrected</b>: anyone can challenge it at any time with evidence. Every change is in the audit log.</li>
       </ol>
-      <p class="notice">Saw something wrong on Reddit, YouTube, Instagram or WhatsApp? Choose “Report a misrepresentation I saw online” so it goes on the <a href="/radar">Radar</a>.</p>
+      <p class="notice">Saw a misleading claim on Reddit, YouTube, Instagram or WhatsApp? Choose “I saw a misleading claim online” and it will be added to <a href="/clarifications">Clarifications</a>.</p>
     </div>
     <aside><Contribute target="new" heading="Start an entry" kinds={['new-term', 'sighting', 'new-fact']} structured={true} /></aside>
   </div>

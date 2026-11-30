@@ -23,11 +23,11 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
       <input type="search" name="q" placeholder="Try: Karma, Gītā 2.47, Rāma Setu, Kālī…" aria-label="Search the dictionary" />
       <button class="btn primary" type="submit">Search</button>
     </form>
-    <p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn" href="/dictionary">📖 Browse the dictionary</a><a class="btn" href="/radar">🔍 Myths checked</a><a class="btn" href="/how-it-works">❓ How it works</a></p>
+    <p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn" href="/dictionary">📖 Browse the dictionary</a><a class="btn" href="/clarifications">🔍 Clarifications</a><a class="btn" href="/how-it-works">❓ How it works</a></p>
     <div class="stats">
       <div><b>{dict.length}</b><span>dictionary entries</span></div>
-      <div><b>{corrected}</b><span>misconceptions corrected</span></div>
-      <div><b>{all.length}</b><span>in-depth fact checks</span></div>
+      <div><b>{corrected}</b><span>common claims clarified</span></div>
+      <div><b>{all.length}</b><span>in-depth explainers</span></div>
       <div><b>{people.length}</b><span>contributors</span></div>
     </div>
   </section>
@@ -36,9 +36,9 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
   <div class="grid">{Object.entries(CATEGORY_LABELS).filter(([c]) => catCounts[c]).map(([c, l]) => <a class="card" href={`/dictionary?c=${c}`}><h3>{l}</h3><p>{catCounts[c]} entries</p></a>)}</div>
 
   {sightings.length > 0 && <>
-    <h2>Seen online, checked at the source</h2>
+    <h2>What people are saying, and what the texts say</h2>
     <div class="grid">{sightings.map((m) => <a class="card" href={m.href}><div class="meta"><Verdict v={m.verdict as any} /><span>{m.seen_on.join(', ')}</span></div><h3>“{m.claim}”</h3><p>{m.correction.slice(0, 150)}…</p></a>)}</div>
-    <p><a href="/radar">See the full radar →</a></p>
+    <p><a href="/clarifications">See all clarifications →</a></p>
   </>}
 
   <h2>Fact of the day</h2>

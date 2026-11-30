@@ -32,10 +32,10 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
 <Base title={d.title} description={d.summary} markdownAlt={`/facts/${f.id}.md`} jsonAlt={`/api/facts/${f.id}.json`} jsonld={jsonld} type="article">
   <div class="layout-2">
     <article>
-      <div class="meta"><a href="/facts">Facts</a> › <span>{d.category}</span></div>
+      <div class="meta"><a href="/facts">Explainers</a> › <span>{d.category}</span></div>
       <h1>{d.title}</h1>
       <div class="meta"><Verdict v={d.verdict} /><span>{VERDICTS[d.verdict].note}</span></div>
-      <p class="claim">Popular claim: “{d.claim}”</p>
+      <p class="claim">Commonly said: “{d.claim}”</p>
       <div class="summary"><strong>In short:</strong> {d.summary}</div>
       <QuickCheck target={`facts/${f.id}`} title={d.title} />
       <HowChecked status={d.status} confidence={d.confidence} sources={d.sources.length} credited={d.contributors.map((c) => people.get(c)?.name ?? c)} updated={d.updated} />
@@ -45,7 +45,7 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
       <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.ref && <>, <em>{s.ref}</em></>} <span class="pill">{s.kind}</span></li>)}</ol>
       {d.wikipedia && <p>Cross-reference: <a href={d.wikipedia} rel="noopener">Wikipedia</a></p>}
 
-      <h2 id="share">Share the correction</h2>
+      <h2 id="share">Share this</h2>
       <ShareBar url={factUrl(f.id)} text={`${d.title} — ${VERDICTS[d.verdict].label}: ${d.summary.slice(0, 120)}…`} />
 
       <Engage target={`facts/${f.id}`} />

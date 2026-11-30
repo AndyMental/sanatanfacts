@@ -12,6 +12,9 @@ Schema: `src/content.config.ts` (`dictionary` collection). One file per entry:
 - Neutral and respectful. Separate *what the text says* from *how traditions interpret it*.
 - Where schools or scholars disagree, show each view and use verdict `disputed` or `nuanced`.
 - Correct in every direction, including flattering misquotes.
+- Respectful vocabulary: sacred narratives are stories, accounts or episodes, **never "myths"** (and not "mythology" or "mythical" in our voice). Consecrated images are **mūrtis**, not "idols". Use "tradition", not "cult".
+- Politically neutral: describe claims, not groups. No party names, ideological labels ("right-wing", "left-liberal", "Hindutva") or words like "propaganda" or "agenda" in our voice. If a public figure's statement is the claim, quote it neutrally without adjectives.
+- Verdict labels as readers see them: accurate = "Matches the texts", nuanced = "Needs context", misinterpreted = "Often misread", misquoted = "Misquoted", misattributed = "Wrong source", incorrect = "Not supported", disputed = "Views differ".
 
 ## Sourcing rules (non-negotiable)
 - Cite primary texts with book.chapter.verse references wherever possible (critical editions:

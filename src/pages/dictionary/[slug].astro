@@ -24,7 +24,7 @@ const jsonld = [
     author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, reviewRating: { '@type': 'Rating', alternateName: m.verdict, ratingValue: { accurate: 5, nuanced: 3, disputed: 3, incorrect: 1 }[m.verdict as string] ?? 2, bestRating: 5, worstRating: 1 } })),
 ];
 ---
-<Base title={`${d.term}${d.devanagari ? ` (${d.devanagari})` : ''}: meaning, sources & misconceptions`} description={d.short} markdownAlt={`/dictionary/${t.id}.md`} jsonAlt={`/api/dictionary/${t.id}.json`} jsonld={jsonld} type="article">
+<Base title={`${d.term}${d.devanagari ? ` (${d.devanagari})` : ''}: meaning, sources & common questions`} description={d.short} markdownAlt={`/dictionary/${t.id}.md`} jsonAlt={`/api/dictionary/${t.id}.json`} jsonld={jsonld} type="article">
   <div class="layout-2">
     <article>
       <div class="meta"><a href="/dictionary">Dictionary</a> › <a href={`/dictionary?c=${d.category}`}>{CATEGORY_LABELS[d.category]}</a></div>
@@ -46,7 +46,7 @@ const jsonld = [
       <div class="prose"><Content /></div>
 
       {d.misconceptions.length > 0 && <section>
-        <h2 id="misconceptions">Misconceptions in circulation</h2>
+        <h2 id="misconceptions">What people commonly say, and what the texts say</h2>
         {d.misconceptions.map((m, i) => <div class="card mis">
           <div class="meta"><Verdict v={m.verdict} />{m.seen_on.map((p) => <span class="pill">{p}</span>)}</div>
           <p class="claim" style="font-size:1rem;margin:.6rem 0">“{m.claim}”</p>
@@ -62,7 +62,7 @@ const jsonld = [
 
       {d.related.length > 0 && <><h2>Related entries</h2><div class="meta">{d.related.map((r) => byId.has(r) ? <a class="pill" href={`/dictionary/${r}`}>{byId.get(r)!.data.term}</a> : <a class="pill" href={`/dictionary/new?kind=new-term`} title="Not written yet. Create it!">{r} +</a>)}</div></>}
       {backlinks.length > 0 && <><h2>Referenced by</h2><div class="meta">{backlinks.map((b) => <a class="pill" href={`/dictionary/${b.id}`}>{b.data.term}</a>)}</div></>}
-      {mentions.length > 0 && <><h2>Fact checks involving {d.term}</h2><ul>{mentions.map((f) => <li><a href={`/facts/${f.id}`}>{f.data.title}</a></li>)}</ul></>}
+      {mentions.length > 0 && <><h2>In-depth explainers involving {d.term}</h2><ul>{mentions.map((f) => <li><a href={`/facts/${f.id}`}>{f.data.title}</a></li>)}</ul></>}
 
       <h2>Share</h2><ShareBar url={termUrl(t.id)} text={`${d.term}: ${d.short}`} />
       <Engage target={`dictionary/${t.id}`} />

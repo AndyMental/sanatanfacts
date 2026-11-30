@@ -6,9 +6,9 @@ import { VERDICTS } from '../../site.config';
 const all = await facts();
 const cats = [...new Set(all.map((f) => f.data.category))].sort();
 ---
-<Base title="All facts" description="Every claim about Sanatana Dharma we have examined, with a verdict and primary sources." markdownAlt="/llms-full.txt" jsonAlt="/api/facts.json">
-  <h1>Facts</h1>
-  <p class="lede">Each entry takes a popular claim, checks it against primary texts, and gives a verdict. Everything is open to correction.</p>
+<Base title="Explainers" description="In-depth explainers on commonly discussed questions about Sanatana Dharma, with primary sources." markdownAlt="/llms-full.txt" jsonAlt="/api/facts.json">
+  <h1>Explainers</h1>
+  <p class="lede">Each explainer takes something commonly said, places it beside the original texts, and explains what they say. Everything is open to correction.</p>
   <input type="search" id="q" placeholder="Search claims, verses, tags…" aria-label="Search facts" style="max-width:32rem" />
   <div class="filters" role="group" aria-label="Filter by verdict">
     <button class="pill" aria-pressed="true" data-v="">All</button>
@@ -27,7 +27,7 @@ const cats = [...new Set(all.map((f) => f.data.category))].sort();
       </a>
     ))}
   </div>
-  <p class="notice" id="empty" hidden>No matches. <a href="/contribute">Propose this as a new fact →</a></p>
+  <p class="notice" id="empty" hidden>No matches. <a href="/contribute">Suggest this topic →</a></p>
 </Base>
 <script>
   const q = document.getElementById('q') as HTMLInputElement; const cards = [...document.querySelectorAll<HTMLElement>('#list .card')];

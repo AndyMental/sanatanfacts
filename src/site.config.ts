@@ -19,13 +19,13 @@ export const SPONSOR = {
 };
 
 export const VERDICTS = {
-  accurate: { label: 'Accurate', color: '#2f7d4f', note: 'The claim matches the cited sources.' },
-  nuanced: { label: 'Needs context', color: '#8a6d1a', note: 'Partly right; meaning depends on context or school of thought.' },
-  misinterpreted: { label: 'Misinterpreted', color: '#b4561b', note: 'The source exists but is commonly read wrongly.' },
-  misquoted: { label: 'Misquoted', color: '#a33b2b', note: 'The wording circulating differs from the source.' },
-  misattributed: { label: 'Misattributed', color: '#8b2f5c', note: 'Attributed to a text or person that does not contain it.' },
-  incorrect: { label: 'Incorrect', color: '#7a1f1f', note: 'Not supported by any cited source.' },
-  disputed: { label: 'Disputed', color: '#5b5b7a', note: 'Credible sources disagree; both positions are shown.' },
+  accurate: { label: 'Matches the texts', color: '#2f7d4f', note: 'What is commonly said agrees with the cited sources.' },
+  nuanced: { label: 'Needs context', color: '#7a5d10', note: 'Partly right; the full picture depends on context or tradition.' },
+  misinterpreted: { label: 'Often misread', color: '#a04a12', note: 'The source exists, but its meaning is commonly taken differently from what it says.' },
+  misquoted: { label: 'Misquoted', color: '#933426', note: 'The words that circulate differ from the original text.' },
+  misattributed: { label: 'Wrong source', color: '#7d2a53', note: 'Attributed to a text or person that does not contain it.' },
+  incorrect: { label: 'Not supported', color: '#6e1d1d', note: 'The cited sources do not support this claim.' },
+  disputed: { label: 'Views differ', color: '#4f4f70', note: 'Respected traditions or scholars hold different views; each is shown.' },
 } as const;
 
 export const STATUSES = {

@@ -8,9 +8,9 @@ const labels: Record<string, string> = {
   insight: '➕ I know more about this',
   source: '🔗 I have a source or link',
   endorse: '✅ I checked: it is correct',
-  'new-fact': '💡 A common myth that needs checking',
+  'new-fact': '💡 A common claim that needs checking',
   'new-term': '📖 Something missing from the dictionary',
-  sighting: '👀 I saw something wrong online',
+  sighting: '👀 I saw a misleading claim online',
 };
 const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp', 'quora', 'news', 'textbook', 'film-tv', 'academia', 'other'];
 ---
@@ -32,7 +32,7 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
       <label>Category<select name="f_category">{Object.entries(CATEGORY_LABELS).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
       <label>What is it, in one line?<input name="f_short" maxlength="320" placeholder="Who or what it is, in one sentence" /></label>
       <label>Where is it mentioned? (optional)<input name="f_verse" maxlength="300" placeholder="e.g. Bṛhadāraṇyaka Upaniṣad 3.6" /></label>
-      <label>Something people get wrong about it (optional)<input name="f_misconception" maxlength="400" placeholder="What people wrongly claim" /></label>
+      <label>Something people often misunderstand about it (optional)<input name="f_misconception" maxlength="400" placeholder="What people wrongly claim" /></label>
     </fieldset>}
     <fieldset data-sighting hidden style="border:1px solid var(--line);border-radius:8px;display:grid;gap:.6rem;padding:.8rem">
       <legend class="notice">Where did you see it?</legend>

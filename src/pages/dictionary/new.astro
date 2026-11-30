@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import Contribute from '../../components/Contribute.astro';
+import { CATEGORY_LABELS } from '../../lib/data';
+---
+<Base title="Create a dictionary entry" description="Start a new entry in the Sanatan Dictionary: a concept, person, place, text, story, śloka or statement. It will be researched, verified and credited to you.">
+  <div class="layout-2">
+    <div class="narrow">
+      <h1>Create a new entry</h1>
+      <p class="lede">Found a concept, person, place, text, story, śloka or popular statement that's missing, or being misrepresented? Start its entry here. The review agent researches it against primary sources, drafts the full entry, and credits you as its creator. After that, the community can confirm, dispute or extend it.</p>
+      <h2>What can be an entry?</h2>
+      <div class="meta">{Object.values(CATEGORY_LABELS).map((l) => <span class="pill">{l}</span>)}</div>
+      <h2>The life of an entry</h2>
+      <ol>
+        <li><b>Proposed</b>: you submit the term, a one-line definition and ideally a source.</li>
+        <li><b>Draft</b>: the daily agent researches it and publishes a sourced draft with you credited.</li>
+        <li><b>Confirmed</b>: readers check it against the sources and endorse it. Three independent endorsements with no open disputes make it <em>Community reviewed</em>.</li>
+        <li><b>Verified</b>: primary sources have been checked line by line by a reviewer.</li>
+        <li><b>Disputed / corrected</b>: anyone can challenge it at any time with evidence. Every change is in the audit log.</li>
+      </ol>
+      <p class="notice">Saw something wrong on Reddit, YouTube, Instagram or WhatsApp? Choose “Report a misrepresentation I saw online” so it goes on the <a href="/radar">Radar</a>.</p>
+    </div>
+    <aside><Contribute target="new" heading="Start an entry" kinds={['new-term', 'sighting', 'new-fact']} structured={true} /></aside>
+  </div>
+</Base>

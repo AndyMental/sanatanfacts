@@ -1,19 +1,49 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { terms } from '../../lib/data';
+import { terms, CATEGORY_LABELS } from '../../lib/data';
 import { SITE } from '../../site.config';
 const all = await terms();
-const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '')[0].toUpperCase();
-const groups = Object.entries(all.reduce<Record<string, typeof all>>((a, t) => ((a[norm(t.data.term)] ??= []).push(t), a), {})).sort();
+const counts = all.reduce<Record<string, number>>((a, t) => ((a[t.data.category] = (a[t.data.category] ?? 0) + 1), a), {});
+const cats = Object.keys(CATEGORY_LABELS).filter((c) => counts[c]);
+const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
+const letter = (s: string) => norm(s)[0].toUpperCase();
+const letters = [...new Set(all.map((t) => letter(t.data.term)))].sort();
 const jsonld = { '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: `${SITE.name} Dictionary`, url: `${SITE.url}/dictionary`,
-  hasDefinedTerm: all.map((t) => ({ '@type': 'DefinedTerm', name: t.data.term, alternateName: t.data.devanagari, description: t.data.short, url: `${SITE.url}/dictionary/${t.id}` })) };
+  hasDefinedTerm: all.map((t) => ({ '@type': 'DefinedTerm', name: t.data.term, description: t.data.short, url: `${SITE.url}/dictionary/${t.id}` })) };
 ---
-<Base title="Dictionary of Sanatana Dharma" description="An open, crowd-verified dictionary of Sanatana Dharma terms, texts, practices and symbols." jsonAlt="/api/dictionary.json" jsonld={jsonld}>
-  <h1>Dictionary</h1>
-  <p class="lede">An open glossary of the concepts, texts, practices and symbols of Sanatana Dharma, with Devanāgarī and IAST spellings. <a href="/contribute?kind=new-term">Propose a term →</a></p>
-  <nav class="az">{groups.map(([l]) => <a class="pill" href={`#${l}`}>{l}</a>)}</nav>
-  {groups.map(([l, ts]) => <>
-    <h2 id={l}>{l}</h2>
-    <div class="grid">{ts.map((t) => <a class="card" href={`/dictionary/${t.id}`}><div class="meta"><span>{t.data.category}</span></div><h3>{t.data.term} <span style="font-weight:400;color:var(--muted)">{t.data.devanagari}</span></h3><p>{t.data.short}</p></a>)}</div>
-  </>)}
+<Base title="The Sanatan Dictionary" description={`An open, crowd-verified dictionary of ${all.length} entries covering everything Sanatan: concepts, deities, people, places, texts, stories, ślokas and statements.`} jsonAlt="/api/dictionary.json" jsonld={jsonld}>
+  <h1>The Sanatan Dictionary</h1>
+  <p class="lede">{all.length} entries covering concepts, deities, people, places, texts, stories, ślokas and statements. Each one is sourced, tracks the misconceptions around it, and is open for anyone to confirm, dispute or extend. <a href="/dictionary/new">Create a new entry →</a></p>
+  <input type="search" id="q" placeholder="Search terms, Sanskrit, aliases, tags…" aria-label="Search dictionary" style="max-width:32rem" />
+  <div class="filters" role="group" aria-label="Filter by category">
+    <button class="pill" aria-pressed="true" data-c="">All ({all.length})</button>
+    {cats.map((c) => <button class="pill" aria-pressed="false" data-c={c}>{CATEGORY_LABELS[c]} ({counts[c]})</button>)}
+  </div>
+  <nav class="az">{letters.map((l) => <a class="pill" href={`#L-${l}`}>{l}</a>)}</nav>
+  <div id="list">
+    {letters.map((l) => <section data-letter>
+      <h2 id={`L-${l}`}>{l}</h2>
+      <div class="grid">{all.filter((t) => letter(t.data.term) === l).map((t) => (
+        <a class="card" href={`/dictionary/${t.id}`} data-cat={t.data.category}
+           data-text={norm(`${t.data.term} ${t.data.devanagari ?? ''} ${t.data.iast ?? ''} ${t.data.aliases.join(' ')} ${t.data.tags.join(' ')} ${t.data.short}`).toLowerCase()}>
+          <div class="meta"><span>{CATEGORY_LABELS[t.data.category]}</span>{t.data.misconceptions.length > 0 && <span class="pill" title="Misconceptions documented">⚑ {t.data.misconceptions.length}</span>}</div>
+          <h3>{t.data.term} <span style="font-weight:400;color:var(--muted)">{t.data.devanagari}</span></h3><p>{t.data.short}</p>
+        </a>))}</div>
+    </section>)}
+  </div>
+  <p class="notice" id="empty" hidden>Not in the dictionary yet. <a href="/dictionary/new">Create this entry →</a></p>
 </Base>
+<script>
+  const q = document.getElementById('q') as HTMLInputElement;
+  const cards = [...document.querySelectorAll<HTMLElement>('#list .card')];
+  const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const p = new URLSearchParams(location.search); let c = p.get('c') ?? ''; if (p.get('q')) q.value = p.get('q')!;
+  const sync = () => document.querySelectorAll<HTMLButtonElement>('[data-c]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.c === c)));
+  const run = () => { const t = norm(q.value.trim()); let n = 0;
+    cards.forEach((el) => { const ok = (!c || el.dataset.cat === c) && (!t || el.dataset.text!.includes(t)); el.hidden = !ok; if (ok) n++; });
+    document.querySelectorAll<HTMLElement>('[data-letter]').forEach((s) => (s.hidden = !s.querySelector('.card:not([hidden])')));
+    document.getElementById('empty')!.hidden = n > 0; };
+  q.oninput = run;
+  document.querySelectorAll<HTMLButtonElement>('[data-c]').forEach((b) => (b.onclick = () => { c = b.dataset.c!; sync(); run(); }));
+  sync(); run();
+</script>

@@ -1,0 +1,45 @@
+---
+term: "Kubera"
+devanagari: "कुबेर"
+iast: "kubera"
+aliases: ["Kuvera", "Vaiśravaṇa", "Dhanapati", "Yakṣarāja"]
+short: "Lord of wealth and king of the yakṣas, guardian of the north, who rules from Alakā; in the Rāmāyaṇa he is Rāvaṇa's half-brother, from whom Rāvaṇa seizes Laṅkā and the Puṣpaka chariot."
+category: deity
+tags: [wealth, yaksha, dikpala, ramayana]
+related: [ravana, lakshmi, venkateshvara, pushpaka-vimana, shiva]
+verses:
+  - ref: "Bhagavad Gītā 10.23"
+    translation: "Of the Rudras I am Śaṅkara; of the yakṣas and rākṣasas, I am the lord of wealth (Kubera)."
+misconceptions:
+  - claim: "Kubera is the Sanatana Dharma 'god of money' to be prayed to for riches, in the same way as Lakṣmī."
+    correction: "Kubera is the treasurer and guardian of wealth, the king of the yakṣas; Lakṣmī is the goddess of prosperity and fortune itself. Tradition often worships them together (e.g. at Dhanteras and Dīpāvalī), with Kubera keeping and distributing what Lakṣmī grants."
+    verdict: nuanced
+    seen_on: [instagram]
+    examples: []
+sources:
+  - title: "Vālmīki Rāmāyaṇa"
+    ref: "Uttara Kāṇḍa (Kubera and Rāvaṇa)"
+    kind: primary
+  - title: "Mahābhārata"
+    ref: "Sabhā Parva (Kubera's assembly hall)"
+    kind: primary
+  - title: "Kālidāsa, Meghadūta (the exiled yakṣa of Alakā)"
+    kind: primary
+wikipedia: "https://en.wikipedia.org/wiki/Kubera"
+status: draft
+confidence: 0.8
+updated: 2026-11-30
+contributors: [seed-agent]
+---
+
+## Overview
+Kubera (Vaiśravaṇa, "son of Viśravas") is the lord of wealth, king of the yakṣas and guardian (*dikpāla*) of the north. He is often pot-bellied, carrying a money-bag or a mongoose that spits jewels, and lives in the city of Alakā near Kailāsa, where he is a friend of Śiva.
+
+## In the sources
+In the Rāmāyaṇa's Uttara Kāṇḍa, Kubera, son of the sage Viśravas, first rules Laṅkā; his half-brother Rāvaṇa drives him out and takes his flying chariot Puṣpaka. The Mahābhārata's Sabhā Parva describes his magnificent assembly hall. Kālidāsa's Meghadūta is the message of an exiled yakṣa in Kubera's service. In the Tirumala legend, Viṣṇu as Śrīnivāsa borrows money from Kubera for his wedding.
+
+## Interpretations
+Kubera is also important in Buddhism (as Vaiśravaṇa, one of the Four Heavenly Kings) and Jainism. In Sanatana Dharma he is worshipped as the keeper of wealth, often alongside Lakṣmī.
+
+## Bottom line
+Kubera is the yakṣa king and treasurer of the devas, guardian of the north and Rāvaṇa's half-brother; he guards wealth while Lakṣmī is prosperity itself.

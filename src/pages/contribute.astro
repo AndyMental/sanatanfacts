@@ -25,8 +25,8 @@ import Contribute from '../components/Contribute.astro';
       <table class="lb"><tr><th>Contribution</th><th>Points</th></tr>
         <tr><td>New fact accepted</td><td>25</td></tr><tr><td>Correction accepted</td><td>15</td></tr>
         <tr><td>New dictionary term accepted</td><td>10</td></tr><tr><td>Source / insight accepted</td><td>8</td></tr>
-        <tr><td>Partially accepted</td><td>half</td></tr><tr><td>Verified endorsement</td><td>2</td></tr></table>
+        <tr><td>Misrepresentation sighting documented</td><td>5</td></tr><tr><td>Partially accepted</td><td>half</td></tr><tr><td>Verified endorsement</td><td>2</td></tr></table>
     </div>
-    <aside><Contribute target="new" heading="Propose something new" kinds={['new-fact', 'new-term', 'correction', 'insight']} /></aside>
+    <aside><Contribute target="new" heading="Propose something new" kinds={['new-term', 'sighting', 'new-fact', 'correction', 'insight']} structured={true} /></aside>
   </div>
 </Base>

@@ -7,6 +7,7 @@ export const GET: APIRoute = () => new Response(
 User-agent: *
 Allow: /
 Disallow: /api/submit
+Disallow: /api/inbound
 
 ${bots.map((b) => `User-agent: ${b}\nAllow: /`).join('\n\n')}
 

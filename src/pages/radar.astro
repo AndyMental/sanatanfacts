@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import Verdict from '../components/Verdict.astro';
+import { allMisconceptions, CATEGORY_LABELS } from '../lib/data';
+const all = await allMisconceptions();
+const platforms = [...new Set(all.flatMap((m) => m.seen_on))].sort();
+const byPlatform = Object.fromEntries(platforms.map((p) => [p, all.filter((m) => m.seen_on.includes(p)).length]));
+const notAccurate = all.filter((m) => m.verdict !== 'accurate');
+---
+<Base title="Misrepresentation Radar" description="Every misconception about Sanatana Dharma we have tracked across Reddit, YouTube, Instagram, WhatsApp, news and textbooks, each checked against the sources." jsonAlt="/api/misconceptions.json">
+  <h1>Misrepresentation Radar</h1>
+  <p class="lede">{notAccurate.length} claims about Sanatana Dharma, tracked from social media, news, film and textbooks, each checked against the primary sources. <a href="/dictionary/new?kind=sighting">Report one you've seen →</a></p>
+  <div class="stats">{platforms.map((p) => <div><b>{byPlatform[p]}</b><span>{p}</span></div>)}</div>
+  <input type="search" id="q" placeholder="Search claims…" aria-label="Search claims" style="max-width:32rem" />
+  <div class="filters" role="group" aria-label="Filter by platform">
+    <button class="pill" aria-pressed="true" data-p="">All platforms</button>
+    {platforms.map((p) => <button class="pill" aria-pressed="false" data-p={p}>{p}</button>)}
+  </div>
+  <div class="grid" id="list">
+    {notAccurate.map((m) => (
+      <a class="card" href={m.href} data-p={m.seen_on.join(' ')} data-text={`${m.claim} ${m.correction} ${m.entry}`.toLowerCase()}>
+        <div class="meta"><Verdict v={m.verdict as any} /><span>{CATEGORY_LABELS[m.category] ?? m.category}</span></div>
+        <h3>“{m.claim}”</h3>
+        <p>{m.correction.slice(0, 200)}{m.correction.length > 200 ? '…' : ''}</p>
+        <p class="notice" style="margin-top:.5rem">→ {m.entry}{m.seen_on.length > 0 && <> · seen on {m.seen_on.join(', ')}</>}</p>
+      </a>))}
+  </div>
+</Base>
+<script>
+  const q = document.getElementById('q') as HTMLInputElement; const cards = [...document.querySelectorAll<HTMLElement>('#list .card')]; let p = '';
+  const run = () => { const t = q.value.toLowerCase().trim(); cards.forEach((el) => (el.hidden = !((!p || el.dataset.p!.split(' ').includes(p)) && (!t || el.dataset.text!.includes(t))))); };
+  q.oninput = run;
+  document.querySelectorAll<HTMLButtonElement>('[data-p]').forEach((b) => { if (b.tagName !== 'BUTTON') return; b.onclick = () => { p = b.dataset.p!; document.querySelectorAll('button[data-p]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); run(); }; });
+</script>

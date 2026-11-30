@@ -56,3 +56,6 @@ code{font-size:.88em;background:var(--card);border:1px solid var(--line);border-
 pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.9rem;overflow:auto;font-size:.85rem}pre code{border:0;padding:0}
 .lb{width:100%;border-collapse:collapse}.lb td,.lb th{padding:.55rem;border-bottom:1px solid var(--line);text-align:left}.lb img{width:28px;height:28px;border-radius:50%;vertical-align:middle;margin-right:.5rem}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem}
+blockquote.verse{margin:1rem 0;padding:.8rem 1.1rem;border-left:3px solid var(--gold);background:var(--card);border-radius:0 8px 8px 0}
+blockquote.verse p{margin:.2rem 0}blockquote.verse .dev{font-family:var(--serif);font-size:1.15rem}blockquote.verse footer{color:var(--muted);font-size:.85rem}
+.card.mis{margin:.7rem 0}fieldset[hidden]{display:none}

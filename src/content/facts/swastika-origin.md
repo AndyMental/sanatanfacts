@@ -2,7 +2,7 @@
 title: "Is the swastika a Nazi symbol?"
 claim: "The swastika is a symbol of hate that originated with the Nazis."
 verdict: misinterpreted
-summary: "The svastika is an ancient auspicious symbol in Hindu, Jain and Buddhist traditions. Its Sanskrit name means 'conducive to well-being'. The Nazi Party appropriated a version of it in 1920 and called it the Hakenkreuz ('hooked cross')."
+summary: "The svastika is an ancient auspicious symbol in Sanatan, Jain and Buddhist traditions. Its Sanskrit name means 'conducive to well-being'. The Nazi Party appropriated a version of it in 1920 and called it the Hakenkreuz ('hooked cross')."
 category: symbols
 tags: [swastika, symbols, history]
 terms: [svastika]
@@ -35,4 +35,4 @@ The Nazi Party adopted a black, tilted *Hakenkreuz* in 1920, influenced by 19th-
 
 ## Bottom line
 
-The symbol is thousands of years older than Nazism and still means good fortune to over a billion people. Context matters: Hindu, Jain and Buddhist use is not a reference to Nazism.
+The symbol is thousands of years older than Nazism and still means good fortune to over a billion people. Context matters: Sanatan, Jain and Buddhist use is not a reference to Nazism.

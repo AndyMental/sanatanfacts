@@ -5,7 +5,7 @@ interface Props { title: string; description?: string; path?: string; markdownAl
 const { title, description = SITE.tagline, markdownAlt, jsonAlt, jsonld, type = 'website' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const fullTitle = title === SITE.name ? `${SITE.name} — crowd-verified facts on Sanatana Dharma` : `${title} · ${SITE.name}`;
-const nav = [['/facts','Facts'],['/dictionary','Dictionary'],['/contribute','Contribute'],['/contributors','Contributors'],['/changelog','Audit log'],['/for-llms','For LLMs'],['/about','About']];
+const nav = [['/dictionary','Dictionary'],['/facts','Fact checks'],['/radar','Radar'],['/contribute','Contribute'],['/contributors','Contributors'],['/changelog','Audit log'],['/for-llms','For LLMs'],['/about','About']];
 const here = Astro.url.pathname;
 ---
 <!doctype html>

@@ -63,10 +63,11 @@ export function termRecord(t: Term) {
   const d = t.data;
   return {
     type: 'term', id: t.id, url: termUrl(t.id), markdown: `${termUrl(t.id)}.md`,
-    term: d.term, devanagari: d.devanagari ?? null, iast: d.iast ?? null,
-    definition: d.short, category: d.category, related: d.related,
-    sources: d.sources, wikipedia: d.wikipedia ?? null, review_status: d.status,
-    updated: iso(d.updated), contributors: d.contributors, license: SITE.license,
+    term: d.term, devanagari: d.devanagari ?? null, iast: d.iast ?? null, aliases: d.aliases,
+    definition: d.short, category: d.category, tags: d.tags, related: d.related,
+    verses: d.verses, misconceptions: d.misconceptions,
+    sources: d.sources, wikipedia: d.wikipedia ?? null, review_status: d.status, confidence: d.confidence ?? null,
+    updated: iso(d.updated), contributors: d.contributors, body_markdown: t.body?.trim() ?? '', license: SITE.license,
   };
 }
 
@@ -104,17 +105,45 @@ Source: ${SITE.name} (${factUrl(f.id)}) · ${SITE.license} · Crowd-verified, au
 }
 export function termMarkdown(t: Term) {
   const d = t.data;
-  return `# ${d.term}${d.devanagari ? ` (${d.devanagari})` : ''}
+  const verses = d.verses.map((v) => `> ${v.devanagari ? `${v.devanagari}  \n> ` : ''}${v.iast ? `*${v.iast}*  \n> ` : ''}${v.translation}  \n> — ${v.ref}`).join('\n\n');
+  const mis = d.misconceptions.map((m) => `- **Claim:** ${m.claim}\n  **Verdict:** ${VERDICTS[m.verdict].label}. ${m.correction}${m.seen_on.length ? `\n  *Seen on:* ${m.seen_on.join(', ')}` : ''}`).join('\n');
+  const src = d.sources.map((s) => `- ${s.title}${s.ref ? `, ${s.ref}` : ''} (${s.kind})${s.url ? ` <${s.url}>` : ''}`).join('\n');
+  return `---
+id: ${t.id}
+url: ${termUrl(t.id)}
+category: ${d.category}
+review_status: ${d.status}
+updated: ${iso(d.updated)}
+license: ${SITE.license}
+---
 
-${d.iast ? `*IAST:* ${d.iast}  \n` : ''}*Category:* ${d.category}  
-*Review status:* ${d.status}
+# ${d.term}${d.devanagari ? ` (${d.devanagari})` : ''}
 
-${t.body?.trim() || d.short}
-${d.related.length ? `\n**Related:** ${d.related.map((r) => `${termUrl(r)}`).join(', ')}\n` : ''}${d.wikipedia ? `\nSee also: ${d.wikipedia}\n` : ''}
+${d.iast ? `*IAST:* ${d.iast}  \n` : ''}${d.aliases.length ? `*Also:* ${d.aliases.join(', ')}  \n` : ''}*Category:* ${d.category}
+
+**Definition:** ${d.short}
+
+${t.body?.trim() ?? ''}
+${verses ? `\n## Verses\n\n${verses}\n` : ''}${mis ? `\n## Misconceptions\n\n${mis}\n` : ''}${src ? `\n## Sources\n\n${src}\n` : ''}${d.related.length ? `\n**Related:** ${d.related.map((r) => termUrl(r)).join(', ')}\n` : ''}${d.wikipedia ? `\nSee also: ${d.wikipedia}\n` : ''}
 ---
 Source: ${SITE.name} Dictionary (${termUrl(t.id)}) · ${SITE.license}
 `;
 }
+
+/** Every misconception across facts + dictionary: the "radar". */
+export async function allMisconceptions() {
+  const T = await terms(); const F = await facts();
+  return [
+    ...T.flatMap((t) => t.data.misconceptions.map((m) => ({ ...m, entry: t.data.term, href: `/dictionary/${t.id}`, category: t.data.category }))),
+    ...F.map((f) => ({ claim: f.data.claim, correction: f.data.summary, verdict: f.data.verdict, seen_on: [] as string[], examples: [] as string[], entry: f.data.title, href: `/facts/${f.id}`, category: f.data.category })),
+  ];
+}
+
+export const CATEGORY_LABELS: Record<string, string> = {
+  concept: 'Concepts', practice: 'Practices', deity: 'Deities', person: 'People', place: 'Places', text: 'Texts & books',
+  story: 'Stories', verse: 'Ślokas', statement: 'Statements & quotes', symbol: 'Symbols', object: 'Objects', festival: 'Festivals',
+  tradition: 'Traditions', darshana: 'Darśanas', society: 'Society', time: 'Time', language: 'Language',
+};
 
 /** Deterministic "fact of the day". */
 export function pickOfTheDay<T>(items: T[], date = new Date()): T {

@@ -1,6 +1,6 @@
 ---
-title: "Was the Manusmṛti the law book of all Hindus?"
-claim: "The Manusmṛti is the single binding law code that all Hindus followed."
+title: "Was the Manusmṛti the law book of all Sanatanis?"
+claim: "The Manusmṛti is the single binding law code that every follower of Sanatana Dharma followed."
 verdict: misinterpreted
 summary: "The Manusmṛti is one of many dharmaśāstra texts. It is smṛti (remembered tradition), ranked below śruti (the Veda). It was never applied uniformly; regional custom (ācāra) and other texts such as the Yājñavalkya Smṛti with the Mitākṣarā commentary often carried more weight. British colonial courts gave it new prominence."
 category: society
@@ -32,8 +32,8 @@ contributors: [seed-agent]
 
 ## The colonial turn
 
-From 1772, British administrators set out to rule Hindus by "their own laws". William Jones translated Manu in 1794, and the text came to stand for "Hindu law" in a way it had not before.
+From 1772, British administrators set out to rule Sanatanis by "their own laws". William Jones translated Manu in 1794, and the text came to stand for "Hindu law" in a way it had not before.
 
 ## Bottom line
 
-The Manusmṛti matters historically and contains both admired and deeply criticised passages. It was never the single code of a unified Hindu legal system.
+The Manusmṛti matters historically and contains both admired and deeply criticised passages. It was never the single code of a unified Sanatan legal system.

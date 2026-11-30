@@ -1,8 +1,8 @@
 ---
 title: "Is Sanatana Dharma simply polytheistic?"
-claim: "Hindus believe in many separate, independent gods, so Hinduism is polytheism."
+claim: "Sanatanis believe in many separate, independent gods, so Sanatana Dharma is polytheism."
 verdict: nuanced
-summary: "Ṛgveda 1.164.46 says 'Truth is one; the wise call it by many names'. The Upaniṣads identify one ultimate reality, Brahman. Hindu traditions span monism, theism, devotional monotheism and worship of many deities, so a single label like 'polytheism' leaves most of this out."
+summary: "Ṛgveda 1.164.46 says 'Truth is one; the wise call it by many names'. The Upaniṣads identify one ultimate reality, Brahman. Sanatan traditions span monism, theism, devotional monotheism and worship of many deities, so a single label like 'polytheism' leaves most of this out."
 category: philosophy
 tags: [god, monism, vedanta, rigveda]
 terms: [brahman, deva, ishvara, vedanta]

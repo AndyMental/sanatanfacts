@@ -10,11 +10,14 @@ LOG="agent/logs/$(date +%F).log"
   git pull --rebase --quiet
   OPEN=$(gh issue list --label submission --state open --json number --jq 'length')
   echo "open submissions: $OPEN"
-  if [ "$OPEN" = "0" ]; then echo "nothing to do"; exit 0; fi
   npm ci --silent
+  TOOLS="Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(gh issue list:*),Bash(gh issue view:*),Bash(gh issue comment:*),Bash(gh issue edit:*),Bash(gh issue close:*),Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(git status:*),Bash(git diff:*),Bash(git log:*),Bash(npm run build:*),Bash(node scripts/validate-dictionary.mjs:*),Bash(curl -s -A sanatanfacts-radar/1.0:*)"
+  if [ "$OPEN" != "0" ]; then
   claude -p "$(cat agent/VALIDATOR.md)" \
     --permission-mode acceptEdits \
-    --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(gh issue list:*),Bash(gh issue view:*),Bash(gh issue comment:*),Bash(gh issue edit:*),Bash(gh issue close:*),Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(git status:*),Bash(git diff:*),Bash(git log:*),Bash(npm run build:*)" \
-    --max-turns 200
+    --allowedTools "$TOOLS" --max-turns 200
+  fi
+  echo "--- social radar ---"
+  claude -p "$(cat agent/RADAR.md)" --permission-mode acceptEdits --allowedTools "$TOOLS" --max-turns 250
   echo "=== $(date -u +%FT%TZ) done ==="
 } >>"$LOG" 2>&1

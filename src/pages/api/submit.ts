@@ -15,7 +15,8 @@ const GOOGLE_JWKS = createRemoteJWKSet(new URL('https://www.googleapis.com/oauth
 const Body = z.object({
   credential: z.string().min(100).max(4096),
   target: z.string().regex(/^(new|(facts|dictionary)\/[a-z0-9-]{1,80})$/),
-  kind: z.enum(['correction', 'insight', 'source', 'endorse', 'new-fact', 'new-term']),
+  kind: z.enum(['correction', 'insight', 'source', 'endorse', 'new-fact', 'new-term', 'sighting']),
+  fields: z.record(z.string().regex(/^[a-z_]{1,20}$/), z.string().max(500)).refine((o) => Object.keys(o).length <= 12).default({}),
   text: z.string().trim().min(20).max(5000),
   links: z.array(z.string().url().max(500)).max(5).default([]),
   website: z.string().max(0).optional().or(z.literal('')).nullable(), // honeypot
@@ -62,14 +63,14 @@ export const POST: APIRoute = async ({ request }) => {
   const name = (claims.name ?? 'Anonymous seeker').slice(0, 80);
   const record = {
     v: 1, contributor, name, avatar: claims.picture ?? '', target: b.target, kind: b.kind,
-    text: b.text, links: b.links, submitted: new Date().toISOString(),
+    text: b.text, links: b.links, fields: b.fields, submitted: new Date().toISOString(),
   };
   // The JSON block is the machine-readable payload the daily agent consumes.
   const body = `**${b.kind}** on \`${b.target}\` by **${name}** (\`${contributor}\`)
 
 ${b.text.replace(/@/g, '@​')}
 
-${b.links.length ? `**Links:**\n${b.links.map((l) => `- ${l}`).join('\n')}\n` : ''}
+${Object.keys(b.fields).length ? `**Details:**\n${Object.entries(b.fields).map(([k, v]) => `- ${k}: ${v.replace(/@/g, '@\u200b')}`).join('\n')}\n\n` : ''}${b.links.length ? `**Links:**\n${b.links.map((l) => `- ${l}`).join('\n')}\n` : ''}
 <details><summary>Machine payload (do not edit)</summary>
 
 \`\`\`json

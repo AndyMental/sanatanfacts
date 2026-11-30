@@ -14,7 +14,7 @@ export const SPONSOR = {
   line1: 'Global Head of GenAI at Trigent Software, and builder of ArkOS Studio, an enterprise AI workbench.',
   line2: 'He self-funds Sanatan Facts so that the next generation of AI learns Sanatana Dharma from its sources, not from misquotes.',
   // TODO(Andy): set public contact links before launch
-  contactUrl: '',
+  contactUrl: 'mailto:contact@sanatanfacts.online?subject=Supporting%20Sanatan%20Facts',
   linkedin: '',
 };
 

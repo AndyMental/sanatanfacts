@@ -37,7 +37,7 @@ Verse 7 asks the women to come forward (*agre*) to the home (*yoni*). Pro-sati r
 
 ## Historical note
 
-Sati did happen in some regions and periods, and some later smṛti and Purāṇic passages praise it. Reformers such as **Raja Ram Mohan Roy** argued *from Hindu scripture* that it had no Vedic basis. The practice was banned in Bengal in 1829.
+Sati did happen in some regions and periods, and some later smṛti and Purāṇic passages praise it. Reformers such as **Raja Ram Mohan Roy** argued *from Sanatan scripture* that it had no Vedic basis. The practice was banned in Bengal in 1829.
 
 ## Bottom line
 

@@ -1,5 +1,5 @@
 ---
-title: "Do Hindus worship 33 crore (330 million) gods?"
+title: "Does Sanatana Dharma have 33 crore (330 million) gods?"
 claim: "Sanatana Dharma has 33 crore (330 million) gods."
 verdict: misinterpreted
 summary: "The Vedic texts speak of 33 (trayastriṃśat) devas — 8 Vasus, 11 Rudras, 12 Ādityas, Indra and Prajāpati — not 330 million. The 'crore' reading comes from treating 'koṭi' (which can mean 'type/category' as well as 'ten million') as a number."

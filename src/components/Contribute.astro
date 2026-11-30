@@ -1,15 +1,18 @@
 ---
 import { SITE } from '../site.config';
-interface Props { target: string; heading?: string; kinds?: string[] }
-const { target, heading = 'Improve this entry', kinds = ['correction', 'insight', 'source', 'endorse'] } = Astro.props;
+import { CATEGORY_LABELS } from '../lib/data';
+interface Props { target: string; heading?: string; kinds?: string[]; structured?: boolean }
+const { target, heading = 'Improve this entry', kinds = ['correction', 'insight', 'source', 'endorse'], structured = false } = Astro.props;
 const labels: Record<string, string> = {
   correction: 'This is wrong — here is the correction',
   insight: 'Add context or insight',
   source: 'Add a source / reference link',
   endorse: 'I verified this against the source ✓',
   'new-fact': 'Propose a new fact / misconception',
-  'new-term': 'Propose a new dictionary term',
+  'new-term': 'Create a new dictionary entry',
+  sighting: 'Report a misrepresentation I saw online',
 };
+const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp', 'quora', 'news', 'textbook', 'film-tv', 'academia', 'other'];
 ---
 <section class="card" id="contribute" data-contribute data-client-id={SITE.googleClientId} data-target={target}>
   <h3 style="margin-top:0">{heading}</h3>
@@ -22,6 +25,21 @@ const labels: Record<string, string> = {
     <label>What kind of contribution?
       <select name="kind">{kinds.map((k) => <option value={k}>{labels[k] ?? k}</option>)}</select>
     </label>
+    {structured && <fieldset data-structured style="border:1px solid var(--line);border-radius:8px;display:grid;gap:.6rem;padding:.8rem">
+      <legend class="notice">New entry details</legend>
+      <label>Term (with diacritics if you know them)<input name="f_term" maxlength="120" placeholder="e.g. Yājñavalkya" /></label>
+      <label>Devanāgarī (optional)<input name="f_devanagari" maxlength="120" placeholder="याज्ञवल्क्य" /></label>
+      <label>Category<select name="f_category">{Object.entries(CATEGORY_LABELS).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+      <label>One-line definition<input name="f_short" maxlength="320" placeholder="Who or what it is, in one sentence" /></label>
+      <label>Key verse or reference (optional)<input name="f_verse" maxlength="300" placeholder="e.g. Bṛhadāraṇyaka Upaniṣad 3.6" /></label>
+      <label>A misconception you've seen about it (optional)<input name="f_misconception" maxlength="400" placeholder="What people wrongly claim" /></label>
+    </fieldset>}
+    <fieldset data-sighting hidden style="border:1px solid var(--line);border-radius:8px;display:grid;gap:.6rem;padding:.8rem">
+      <legend class="notice">Where did you see it?</legend>
+      <label>Platform<select name="f_platform">{platforms.map((p) => <option value={p}>{p}</option>)}</select></label>
+      <label>Link to the post / video / article<input name="f_url" type="url" maxlength="500" placeholder="https://www.reddit.com/r/…" /></label>
+      <label>What exactly was claimed?<input name="f_claim" maxlength="400" placeholder="Quote or paraphrase the claim" /></label>
+    </fieldset>
     <label>Your explanation (cite verse numbers and editions where you can)
       <textarea name="text" required minlength="20" maxlength="5000" placeholder="e.g. The verse is BU 3.9.2, not 3.9.1 — see the Olivelle edition, p. 85…"></textarea>
     </label>
@@ -68,14 +86,24 @@ const labels: Record<string, string> = {
       g.renderButton(box.querySelector('[data-gbtn]'), { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill' });
     }).observe(box);
 
+    const kindSel = form.querySelector<HTMLSelectElement>('select[name=kind]')!;
+    const sight = form.querySelector<HTMLElement>('[data-sighting]')!;
+    const struct = form.querySelector<HTMLElement>('[data-structured]');
+    const want = new URLSearchParams(location.search).get('kind'); if (want && [...kindSel.options].some((o) => o.value === want)) kindSel.value = want;
+    const toggle = () => { sight.hidden = kindSel.value !== 'sighting'; if (struct) struct.hidden = kindSel.value !== 'new-term'; };
+    kindSel.onchange = toggle; toggle();
     box.querySelector<HTMLButtonElement>('[data-signout]')!.onclick = () => { sessionStorage.removeItem(KEY); location.reload(); };
     form.onsubmit = async (e) => {
       e.preventDefault(); const c = load(); if (!c) { sessionStorage.removeItem(KEY); location.reload(); return; }
       const fd = new FormData(form);
       const links = String(fd.get('links') || '').split(/\s+/).filter(Boolean).slice(0, 5);
+      const fields: Record<string, string> = {};
+      for (const [k, v] of fd.entries()) if (k.startsWith('f_') && String(v).trim()) fields[k.slice(2)] = String(v).trim();
+      if (kindSel.value !== 'sighting') { delete fields.platform; delete fields.url; delete fields.claim; }
+      if (kindSel.value !== 'new-term') for (const k of ['term', 'devanagari', 'category', 'short', 'verse', 'misconception']) delete fields[k];
       status.textContent = 'Submitting…';
       const r = await fetch('/api/submit', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
-        credential: c.token, target: box.dataset.target, kind: fd.get('kind'), text: fd.get('text'), links, website: fd.get('website'),
+        credential: c.token, target: box.dataset.target, kind: fd.get('kind'), text: fd.get('text'), links, fields, website: fd.get('website'),
       }) });
       const j = await r.json().catch(() => ({}));
       if (r.ok) { form.reset(); status.innerHTML = `Thank you! Queued for review as <a href="${j.url}" target="_blank" rel="noopener">#${j.number}</a>. The daily review agent will credit you if it is accepted.`; }

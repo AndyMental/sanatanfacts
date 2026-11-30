@@ -31,18 +31,23 @@ For each submission:
 3. Decide: `accepted`, `partial` (some of it is valid), or `rejected`.
    - `endorse`: accept if the contributor has made no previous endorsement of this entry. Endorsements
      count toward promoting `status: draft` → `reviewed` (3 distinct endorsers plus no open corrections).
+   - `new-term` (payload `fields`: term, devanagari, category, short, verse, misconception): research it
+     and write a full entry following `docs/ENTRY_GUIDE.md`. The proposer is the entry's first contributor.
+   - `sighting` (fields: platform, url, claim): verify the claim and add it to the matching entry's
+     `misconceptions` with `seen_on: [platform]` and `examples: [url]`. Create the entry if it is missing.
+     Points: 5 when the claim was real and is now documented.
    - Duplicate, spam, off-topic, sectarian attack, uncited opinion → reject with a kind reason.
 
 ## Step 3: Apply accepted changes
 - Edit the Markdown with minimal, well-cited changes. Keep the frontmatter schema valid
-  (see `src/content.config.ts`). Update `updated:` to today. Add the contributor id to `contributors:`.
+  (see `src/content.config.ts`); run `node scripts/validate-dictionary.mjs` on dictionary edits. Update `updated:` to today. Add the contributor id to `contributors:`.
 - New facts: create `src/content/facts/<kebab-slug>.md` following an existing file's structure
   (sections: What the sources say / context / Bottom line). New terms: `src/content/dictionary/<slug>.md`.
 - Adjust `verdict`, `confidence` or `status` only when the evidence justifies it.
 
 ## Step 4: Credit and log (for every submission, including rejected ones)
 - `src/data/contributors.json`: upsert `{id, name, avatar, points, accepted, rejected, joined}`.
-  Points: new-fact 25, correction 15, new-term 10, source/insight 8, endorse 2; partial = half (rounded down); rejected = 0.
+  Points: new-fact 25, correction 15, new-term 10, source/insight 8, sighting 5, endorse 2; partial = half (rounded down); rejected = 0.
 - Append ONE line to `src/data/changelog.jsonl`:
   `{"ts":"<ISO now>","target":"<target>","kind":"<kind>","decision":"<decision>","contributor":"<id>","issue":<n>,"note":"<one or two neutral sentences explaining what changed and why>"}`
 

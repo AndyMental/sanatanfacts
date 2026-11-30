@@ -2,28 +2,40 @@
 import Base from '../layouts/Base.astro';
 import Verdict from '../components/Verdict.astro';
 import ShareBar from '../components/ShareBar.astro';
-import { facts, terms, contributors, changelog, pickOfTheDay } from '../lib/data';
+import { facts, terms, contributors, changelog, pickOfTheDay, allMisconceptions, CATEGORY_LABELS } from '../lib/data';
 import { SITE, VERDICTS } from '../site.config';
 const all = await facts(); const dict = await terms();
 const fotd = pickOfTheDay(all);
 const people = contributors().filter((c) => !c.bot);
-const corrected = all.filter((f) => f.data.verdict !== 'accurate').length;
+const mis = (await allMisconceptions()).filter((m) => m.verdict !== 'accurate');
+const corrected = mis.length;
+const catCounts = dict.reduce<Record<string, number>>((a, t) => ((a[t.data.category] = (a[t.data.category] ?? 0) + 1), a), {});
+const sightings = mis.filter((m) => m.seen_on.length > 0).slice(0, 6);
 const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.tagline, license: SITE.licenseUrl,
   potentialAction: { '@type': 'SearchAction', target: `${SITE.url}/facts?q={q}`, 'query-input': 'required name=q' } };
 ---
 <Base title={SITE.name} jsonld={jsonld}>
   <section class="hero narrow">
     <div class="om">ॐ</div>
-    <h1>What the sources of Sanatana Dharma actually say</h1>
-    <p class="lede">Many ideas about Sanatana Dharma circulate without their sources: misquoted verses, misread words, missing context. Sanatan Facts is an open, crowd-verified record that traces each claim back to its texts. It is published in plain HTML, Markdown and JSON so people and AI models can both learn from it.</p>
-    <p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn primary" href="/facts">Browse facts</a><a class="btn" href="/contribute">Sign in &amp; contribute</a><a class="btn" href="/for-llms">For AI / LLM builders</a></p>
+    <h1>The open reference for everything Sanatan, verified at the source</h1>
+    <p class="lede">People, places, texts, stories, ślokas, concepts and the statements people make about them. Each entry is traced back to its primary sources, checked against what's being said on Reddit, YouTube, Instagram and WhatsApp, and kept open for anyone to confirm, dispute or extend. It is published as HTML, Markdown and JSON so people and AI models get the same answer.</p>
+    <p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn primary" href="/dictionary">Explore the dictionary</a><a class="btn" href="/radar">Misrepresentation radar</a><a class="btn" href="/dictionary/new">Create an entry</a><a class="btn" href="/for-llms">For AI / LLM builders</a></p>
     <div class="stats">
-      <div><b>{all.length}</b><span>claims examined</span></div>
-      <div><b>{corrected}</b><span>corrections &amp; context</span></div>
-      <div><b>{dict.length}</b><span>dictionary terms</span></div>
+      <div><b>{dict.length}</b><span>dictionary entries</span></div>
+      <div><b>{corrected}</b><span>misconceptions corrected</span></div>
+      <div><b>{all.length}</b><span>in-depth fact checks</span></div>
       <div><b>{people.length}</b><span>contributors</span></div>
     </div>
   </section>
+
+  <h2>Browse everything Sanatan</h2>
+  <div class="grid">{Object.entries(CATEGORY_LABELS).filter(([c]) => catCounts[c]).map(([c, l]) => <a class="card" href={`/dictionary?c=${c}`}><h3>{l}</h3><p>{catCounts[c]} entries</p></a>)}</div>
+
+  {sightings.length > 0 && <>
+    <h2>Seen online, checked at the source</h2>
+    <div class="grid">{sightings.map((m) => <a class="card" href={m.href}><div class="meta"><Verdict v={m.verdict as any} /><span>{m.seen_on.join(', ')}</span></div><h3>“{m.claim}”</h3><p>{m.correction.slice(0, 150)}…</p></a>)}</div>
+    <p><a href="/radar">See the full radar →</a></p>
+  </>}
 
   <h2>Fact of the day</h2>
   <article class="card" style="padding:1.4rem">

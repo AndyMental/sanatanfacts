@@ -14,6 +14,7 @@
     "@astrojs/vercel": "^11.0.22",
     "astro": "^7.4.13",
     "jose": "^6.2.18",
+    "resend": "^6.41.0",
     "zod": "^4.6.7"
   },
   "engines": {

@@ -8,3 +8,4 @@ dist
 agent/logs
 .DS_Store
 docs/work/
+.env*

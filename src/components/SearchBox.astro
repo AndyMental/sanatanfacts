@@ -1,0 +1,124 @@
+---
+/**
+ * Instant + semantic search.
+ *  1. As you type: local index (typo-tolerant, diacritic-insensitive, aliases, Devanāgarī, search terms) → results in <10 ms.
+ *  2. After a short pause: /api/search (embeddings, kNN cosine) adds "related by meaning" results.
+ * Without JavaScript it falls back to a normal form submit to /dictionary?q=.
+ */
+interface Props { placeholder?: string; autofocus?: boolean; id?: string }
+const { placeholder = 'Search: karma, Gītā 2.47, who killed Rāvaṇa, कर्म…', autofocus = false, id = 'sb' } = Astro.props;
+---
+<form class="sbox" action="/dictionary" method="get" role="search" data-sbox>
+  <div class="sbox-row">
+    <input id={id} type="search" name="q" autocomplete="off" spellcheck="false" placeholder={placeholder} aria-label="Search Sanatan Facts" aria-autocomplete="list" aria-controls={`${id}-list`} autofocus={autofocus} />
+    <button class="btn primary" type="submit">Search</button>
+  </div>
+  <div class="sbox-pop" id={`${id}-list`} role="listbox" hidden></div>
+</form>
+
+<script>
+  type Doc = { i: string; t: string; d: string; a: string; s: string; g: string; c: string; x: string };
+  type Prep = Doc & { nt: string; na: string[]; ns: string; ng: string; words: string[] };
+  const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
+  let idx: Prep[] | null = null; let loading: Promise<Prep[]> | null = null;
+  const load = () => (loading ??= fetch('/api/search-index.json').then((r) => r.json()).then((docs: Doc[]) => (idx = docs.map((d) => {
+    const nt = norm(d.t); const na = d.a ? d.a.split('|').map(norm) : [];
+    return { ...d, nt, na, ns: norm(d.s), ng: norm(d.g), words: [...nt.split(' '), ...na.flatMap((x) => x.split(' '))] };
+  }))));
+  // Damerau-Levenshtein distance ≤ 2 check (cheap, early exit)
+  function close(a: string, b: string, max: number) {
+    if (Math.abs(a.length - b.length) > max) return false;
+    const d: number[][] = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) { let best = 99;
+      for (let j = 1; j <= b.length; j++) {
+        const c = a[i - 1] === b[j - 1] ? 0 : 1;
+        d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+        best = Math.min(best, d[i][j]);
+      }
+      if (best > max) return false; }
+    return d[a.length][b.length] <= max;
+  }
+  function lexical(qRaw: string, docs: Prep[]) {
+    const q = norm(qRaw); if (!q) return [];
+    const qDeva = qRaw.trim(); const qt = q.split(' ');
+    const out: { d: Prep; s: number }[] = [];
+    for (const d of docs) {
+      let s = 0;
+      if (d.nt === q) s = 100; else if (d.na.includes(q)) s = 92; else if (d.nt.startsWith(q)) s = 85;
+      else if (d.na.some((a) => a.startsWith(q))) s = 75;
+      else if (qDeva && d.d && d.d.includes(qDeva)) s = 90;
+      else if (d.words.some((w) => w.startsWith(q))) s = 60;
+      else if (q.length >= 4 && d.words.some((w) => close(q, w, q.length > 7 ? 2 : 1))) s = 55;
+      if (!s) { const hay = `${d.ns} ${d.ng}`; const hits = qt.filter((t) => t.length > 1 && hay.includes(t)).length; if (hits) s = 20 + (hits / qt.length) * 25; }
+      if (!s && q.length >= 3 && norm(d.x).includes(q)) s = 15;
+      if (s) out.push({ d, s: s + (d.i.startsWith('facts/') ? -2 : 0) });
+    }
+    return out.sort((a, b) => b.s - a.s || a.d.t.length - b.d.t.length).slice(0, 8);
+  }
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const row = (d: Doc, tag = '') => `<a class="sbox-item" role="option" href="/${d.i}"><span class="sbox-t">${esc(d.t)}${d.d ? ` <span class="sbox-d">${esc(d.d)}</span>` : ''}</span><span class="sbox-c">${esc(d.c)}${tag}</span><span class="sbox-x">${esc(d.x)}</span></a>`;
+
+  document.querySelectorAll<HTMLFormElement>('[data-sbox]').forEach((form) => {
+    const input = form.querySelector('input')!; const pop = form.querySelector<HTMLElement>('.sbox-pop')!;
+    let timer = 0; let seq = 0; let active = -1;
+    const items = () => [...pop.querySelectorAll<HTMLAnchorElement>('.sbox-item')];
+    const setActive = (i: number) => { const it = items(); active = Math.max(-1, Math.min(it.length - 1, i)); it.forEach((a, j) => a.classList.toggle('on', j === active)); it[active]?.scrollIntoView({ block: 'nearest' }); };
+    async function run() {
+      const q = input.value.trim(); const my = ++seq;
+      if (q.length < 1) { pop.hidden = true; return; }
+      const docs = idx ?? (await load()); if (my !== seq) return;
+      const lex = lexical(q, docs);
+      const render = (sem: Doc[] | null) => {
+        const shown = new Set(lex.map((x) => x.d.i));
+        const extra = (sem ?? []).filter((d) => !shown.has(d.i)).slice(0, 6);
+        pop.innerHTML = (lex.length ? lex.map((x) => row(x.d)).join('') : (sem === null ? '' : '')) +
+          (sem === null && q.length >= 3 ? '<div class="sbox-note">Finding entries related by meaning…</div>' : '') +
+          (extra.length ? `<div class="sbox-head">Related by meaning</div>${extra.map((d) => row(d)).join('')}` : '') +
+          (!lex.length && sem !== null && !extra.length ? `<div class="sbox-note">Nothing found yet. <a href="/dictionary/new?kind=new-term">Suggest “${esc(q)}” as a new entry →</a></div>` : '') +
+          `<a class="sbox-all" href="/dictionary?q=${encodeURIComponent(q)}">See all results for “${esc(q)}” →</a>`;
+        pop.hidden = false; active = -1;
+      };
+      render(q.length >= 3 ? null : []);
+      if (q.length < 3) return;
+      clearTimeout(timer);
+      timer = window.setTimeout(async () => {
+        try {
+          const r = await fetch(`/api/search?q=${encodeURIComponent(q)}&k=10`).then((x) => x.json());
+          if (my !== seq) return;
+          const byId = new Map(docs.map((d) => [d.i, d]));
+          render((r.results ?? []).filter((x: { score: number }) => x.score > 0.45).map((x: { id: string }) => byId.get(x.id)).filter(Boolean));
+          (window as any).gtag?.('event', 'search', { search_term: q, semantic_results: (r.results ?? []).length });
+        } catch { if (my === seq) render([]); }
+      }, 280);
+    }
+    input.addEventListener('focus', () => { load(); if (input.value.trim()) run(); }, { once: false });
+    input.addEventListener('input', run);
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown') { e.preventDefault(); setActive(active + 1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active - 1); }
+      else if (e.key === 'Escape') { pop.hidden = true; }
+      else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); items()[active].click(); }
+    });
+    form.addEventListener('submit', (e) => { const first = items()[0]; if (first && lexical(input.value, idx ?? [])[0]?.s >= 85) { e.preventDefault(); first.click(); } });
+    document.addEventListener('click', (e) => { if (!form.contains(e.target as Node)) pop.hidden = true; });
+  });
+</script>
+
+<style>
+  .sbox { position: relative; max-width: 44rem; margin: .8rem 0; }
+  .sbox-row { display: flex; gap: .5rem; }
+  .sbox input { flex: 1; font-size: 1.1rem; min-height: 54px; border-radius: 999px; padding: 0 1.25rem; }
+  .sbox button { min-height: 54px; padding: 0 1.4rem; font-size: 1.05rem; }
+  .sbox-pop { position: absolute; z-index: 30; left: 0; right: 0; top: calc(100% + 6px); background: var(--card); border: 2px solid var(--line); border-radius: 16px; box-shadow: 0 18px 40px -18px rgb(0 0 0 / .35); max-height: min(70vh, 34rem); overflow: auto; padding: .35rem; text-align: left; }
+  .sbox-item { display: grid; grid-template-columns: 1fr auto; gap: .1rem .6rem; padding: .6rem .75rem; border-radius: 10px; text-decoration: none; color: var(--fg); }
+  .sbox-item:hover, .sbox-item.on { background: color-mix(in srgb, var(--accent) 9%, var(--card)); }
+  .sbox-t { font-weight: 700; } .sbox-d { font-weight: 400; color: var(--muted); font-family: var(--deva); }
+  .sbox-c { font-size: .8rem; color: var(--muted); align-self: center; white-space: nowrap; }
+  .sbox-x { grid-column: 1 / -1; font-size: .88rem; color: var(--muted); line-height: 1.4; }
+  .sbox-head { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--accent); padding: .55rem .75rem .2rem; border-top: 1px solid var(--line); margin-top: .25rem; }
+  .sbox-note { padding: .55rem .75rem; font-size: .9rem; color: var(--muted); }
+  .sbox-all { display: block; padding: .6rem .75rem; font-weight: 600; border-top: 1px solid var(--line); margin-top: .25rem; text-decoration: none; }
+  @media (max-width: 700px) { .sbox-row { flex-direction: column; } .sbox button { width: 100%; } .sbox-pop { position: static; margin-top: .4rem; max-height: none; } }
+</style>

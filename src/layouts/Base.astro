@@ -41,10 +41,10 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
 <link rel="license" href={SITE.licenseUrl} />
 {SITE.gaId && <>
 <link rel="preconnect" href="https://www.googletagmanager.com" />
-<script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.gaId}`}></script>
 <script is:inline define:vars={{ gaId: SITE.gaId }}>
   window.dataLayer = window.dataLayer || []; function gtag(){ dataLayer.push(arguments); } window.gtag = gtag;
   gtag('js', new Date()); gtag('config', gaId, { anonymize_ip: true });
+  (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(function () { var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId; document.head.appendChild(s); });
   /* Usage events: what people do on the platform */
   document.addEventListener('click', function (e) {
     var t = e.target.closest && e.target.closest('[data-act],.sh,[data-size],[data-theme-toggle],a[href^="mailto:submit"]'); if (!t) return;

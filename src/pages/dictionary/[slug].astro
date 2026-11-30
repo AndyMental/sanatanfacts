@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
 import Verdict from '../../components/Verdict.astro';
 import QuickCheck from '../../components/QuickCheck.astro';
+import Icon from '../../components/Icon.astro';
 import HowChecked from '../../components/HowChecked.astro';
 import Curation from '../../components/Curation.astro';
 import Engage from '../../components/Engage.astro';
@@ -52,7 +53,7 @@ const jsonld = [
       {d.misconceptions.length > 0 && <section>
         <h2 id="misconceptions">What people commonly say, and what the texts say</h2>
         {d.misconceptions.map((m, i) => <div class="card mis">
-          <div class="meta"><Verdict v={m.verdict} />{m.seen_on.map((p) => <span class="pill">{p}</span>)}</div>
+          <div class="meta"><Verdict v={m.verdict} />{m.seen_on.map((p) => <span class="pill pill-ic"><Icon name={p} size={14} />{p === 'x' ? 'X' : p === 'film-tv' ? 'film & TV' : p}</span>)}</div>
           <p class="claim" style="font-size:1rem;margin:.6rem 0">“{m.claim}”</p>
           <p style="margin:0">{m.correction}</p>
           <QuickCheck target={`dictionary/${t.id}#m${i}`} title={m.claim} compact />
@@ -63,8 +64,8 @@ const jsonld = [
       {d.faq.length > 0 && <section class="paa"><h2 id="faq">People also ask</h2>{d.faq.map((x, i) => <details open={i === 0}><summary>{x.q}</summary><p>{x.a}</p></details>)}</section>}
 
       {d.sources.length > 0 && <><h2 id="sources">References: where each part comes from</h2>
-        <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.ref && <>, <em>{s.ref}</em></>} <span class="basis-chip" title={BASIS[s.kind].note}>{BASIS[s.kind].icon} {BASIS[s.kind].label}</span>{(s.kind === 'tradition' || s.kind === 'knowhow') && <span class="notice"> · not from a written source{s.contributor ? `, shared by ${s.contributor}` : ''}</span>}</li>)}</ol>
-        <p class="notice">📖 Scripture · 🪔 Commentary · 🎓 Scholarship · 📚 Reference · 🧑‍🏫 Living tradition · 🙏 Contributor know-how. <a href="/purpose#track-and-trace">What these mean</a></p></>}
+        <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.ref && <>, <em>{s.ref}</em></>} <span class="basis-chip" title={BASIS[s.kind].note}><Icon name={s.kind} size={14} /> {BASIS[s.kind].label}</span>{(s.kind === 'tradition' || s.kind === 'knowhow') && <span class="notice"> · not from a written source{s.contributor ? `, shared by ${s.contributor}` : ''}</span>}</li>)}</ol>
+        <p class="notice basis-legend"><Icon name="scripture" size={14} /> Scripture · <Icon name="commentary" size={14} /> Commentary · <Icon name="scholarship" size={14} /> Scholarship · <Icon name="reference" size={14} /> Reference · <Icon name="tradition" size={14} /> Living tradition · <Icon name="knowhow" size={14} /> Contributor know-how. <a href="/purpose#track-and-trace">What these mean</a></p></>}
       {d.wikipedia && <p>Cross-reference: <a href={d.wikipedia} rel="noopener">Wikipedia</a></p>}
 
       {d.related.length > 0 && <><h2>Related entries</h2><div class="related-grid">{d.related.map((r) => byId.has(r) ? <a href={`/dictionary/${r}`}><b>{byId.get(r)!.data.term}</b><span>{byId.get(r)!.data.short.slice(0, 80)}…</span></a> : factIds.has(r) ? <a href={`/facts/${r}`}><b>{factTitles.get(r)}</b><span>Explainer</span></a> : <a href={`/dictionary/new?kind=new-term`}><b>{r} +</b><span>Not written yet. Help create it</span></a>)}</div></>}
@@ -80,7 +81,7 @@ const jsonld = [
     <aside class="entry-aside">
       <div class="card"><h3>Status</h3><p class="notice" style="margin:0">{STATUSES[d.status]}{d.confidence !== undefined && <><br />Confidence: {Math.round(d.confidence * 100)}%</>}<br />Updated {d.updated.toISOString().slice(0, 10)}</p>
         <p class="notice">Credited: {d.contributors.map((c) => people.get(c)?.name ?? c).join(', ')}</p></div>
-      <div class="card help"><h3>Help keep this right</h3><p class="notice" style="margin:0">Tap <b>✅ Yes</b> if it matches what you know, or <b>❌</b> to tell us what's wrong. It takes 10 seconds.</p><p style="margin:.6rem 0 0;display:grid;gap:.4rem"><a class="btn" href="mailto:submit@sanatanfacts.online">✉️ Email a correction</a><a class="btn" href="/contribute">How contributing works</a></p></div>
+      <div class="card help"><h3>Help keep this right</h3><p class="notice" style="margin:0">Tap <b>Yes</b> if it matches what you know, or <b>Something's wrong</b> to tell us. It takes 10 seconds.</p><p style="margin:.6rem 0 0;display:grid;gap:.4rem"><a class="btn" href="mailto:submit@sanatanfacts.online"><Icon name="mail" /> Email a correction</a><a class="btn" href="/contribute">How contributing works</a></p></div>
       <div class="card"><h3>Machine-readable</h3><p class="notice" style="margin:0"><a href={`/dictionary/${t.id}.md`}>Markdown</a> · <a href={`/api/dictionary/${t.id}.json`}>JSON</a></p></div>
       {d.tags.length > 0 && <div class="card"><h3>Tags</h3><div class="meta">{d.tags.map((x) => <a class="pill" href={`/dictionary?q=${x}`}>{x}</a>)}</div></div>}
     </aside>

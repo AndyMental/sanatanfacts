@@ -221,3 +221,15 @@ footer.site{background:color-mix(in srgb,var(--gold) 7%,var(--bg));border-top:3p
 .wrap{margin-left:auto;margin-right:auto}
 .narrow{margin-left:auto;margin-right:auto}
 @media (min-width:1600px){.wrap{max-width:80rem}}
+
+/* Long lists: let the browser skip off-screen cards (big win on phones) */
+#list .card, .grid > .card { content-visibility: auto; contain-intrinsic-size: auto 150px; }
+
+/* Icons */
+.ic{display:inline-flex;vertical-align:-.18em;line-height:0}.ic svg{stroke-width:2.25}
+.qc-b .ic-yes{color:#2f7d4f}.qc-b .ic-no{color:#b3261e}.qc-b .ic-more{color:var(--gold)}
+.qc-b .ic svg{stroke-width:2.75}
+.pill-ic{display:inline-flex;align-items:center;gap:.3rem;text-transform:capitalize}
+.basis-chip .ic{color:var(--accent)}
+.basis-legend .ic{color:var(--accent)}
+.qc-basis .ic{color:var(--accent);margin-top:.1rem}

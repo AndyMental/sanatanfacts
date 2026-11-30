@@ -12,4 +12,5 @@ export default defineConfig({
   build: { format: 'directory' },
   compressHTML: true,
   redirects: { '/radar': '/clarifications' },
+  prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
 });

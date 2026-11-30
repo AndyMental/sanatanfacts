@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Verdict from '../components/Verdict.astro';
 import ShareBar from '../components/ShareBar.astro';
 import Walkthrough from '../components/Walkthrough.astro';
+import SearchBox from '../components/SearchBox.astro';
 import { facts, terms, contributors, changelog, pickOfTheDay, allMisconceptions, CATEGORY_LABELS } from '../lib/data';
 import { SITE, VERDICTS } from '../site.config';
 const all = await facts(); const dict = await terms();
@@ -32,10 +33,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
     </figure>
     <h1>What do our scriptures really say?</h1>
     <p class="lede">Look up any word, person, place, story or verse from Sanatana Dharma. See what the original texts say, what people commonly get wrong, and help keep it right.</p>
-    <form class="bigsearch" action="/dictionary" method="get" role="search">
-      <input type="search" name="q" placeholder="Try: Karma, Gītā 2.47, Rāma Setu, Kālī…" aria-label="Search the dictionary" />
-      <button class="btn primary" type="submit">Search</button>
-    </form>
+    <SearchBox id="home-q" />
     <p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn primary" href="#tour">▶ Watch the 2-minute tour</a><a class="btn" href="/dictionary">📖 Browse the dictionary</a><a class="btn" href="/clarifications">🔍 Clarifications</a><a class="btn" href="/purpose">🙏 Our purpose</a><a class="btn" href="/how-it-works">❓ How it works</a></p>
     <div class="stats">
       <div><b>{dict.length}</b><span>dictionary entries</span></div>

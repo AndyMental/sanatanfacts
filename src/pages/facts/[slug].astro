@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Verdict from '../../components/Verdict.astro';
 import ShareBar from '../../components/ShareBar.astro';
 import QuickCheck from '../../components/QuickCheck.astro';
+import Icon from '../../components/Icon.astro';
 import HowChecked from '../../components/HowChecked.astro';
 import Curation from '../../components/Curation.astro';
 import Engage from '../../components/Engage.astro';
@@ -43,8 +44,8 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
       <div class="prose"><Content /></div>
 
       <h2 id="sources">References: where each part comes from</h2>
-        <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.ref && <>, <em>{s.ref}</em></>} <span class="basis-chip" title={BASIS[s.kind].note}>{BASIS[s.kind].icon} {BASIS[s.kind].label}</span>{(s.kind === 'tradition' || s.kind === 'knowhow') && <span class="notice"> · not from a written source{s.contributor ? `, shared by ${s.contributor}` : ''}</span>}</li>)}</ol>
-        <p class="notice">📖 Scripture · 🪔 Commentary · 🎓 Scholarship · 📚 Reference · 🧑‍🏫 Living tradition · 🙏 Contributor know-how. <a href="/purpose#track-and-trace">What these mean</a></p>
+        <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.ref && <>, <em>{s.ref}</em></>} <span class="basis-chip" title={BASIS[s.kind].note}><Icon name={s.kind} size={14} /> {BASIS[s.kind].label}</span>{(s.kind === 'tradition' || s.kind === 'knowhow') && <span class="notice"> · not from a written source{s.contributor ? `, shared by ${s.contributor}` : ''}</span>}</li>)}</ol>
+        <p class="notice basis-legend"><Icon name="scripture" size={14} /> Scripture · <Icon name="commentary" size={14} /> Commentary · <Icon name="scholarship" size={14} /> Scholarship · <Icon name="reference" size={14} /> Reference · <Icon name="tradition" size={14} /> Living tradition · <Icon name="knowhow" size={14} /> Contributor know-how. <a href="/purpose#track-and-trace">What these mean</a></p>
       {d.wikipedia && <p>Cross-reference: <a href={d.wikipedia} rel="noopener">Wikipedia</a></p>}
 
       <h2 id="share">Share this</h2>
@@ -64,7 +65,7 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
         <p class="notice" style="margin:0">{STATUSES[d.status]}<br />Confidence: {Math.round(d.confidence * 100)}%<br />Updated {d.updated.toISOString().slice(0, 10)}</p>
         <p class="notice">Credited: {d.contributors.map((c) => people.get(c)?.name ?? c).join(', ')}</p>
       </div>
-      <div class="card help"><h3>Help keep this right</h3><p class="notice" style="margin:0">Tap <b>✅ Yes</b> if it matches what you know, or <b>❌</b> to tell us what's wrong. It takes 10 seconds.</p><p style="margin:.6rem 0 0;display:grid;gap:.4rem"><a class="btn" href="mailto:submit@sanatanfacts.online">✉️ Email a correction</a><a class="btn" href="/contribute">How contributing works</a></p></div>
+      <div class="card help"><h3>Help keep this right</h3><p class="notice" style="margin:0">Tap <b>Yes</b> if it matches what you know, or <b>Something's wrong</b> to tell us. It takes 10 seconds.</p><p style="margin:.6rem 0 0;display:grid;gap:.4rem"><a class="btn" href="mailto:submit@sanatanfacts.online"><Icon name="mail" /> Email a correction</a><a class="btn" href="/contribute">How contributing works</a></p></div>
       <div class="card">
         <h3>Machine-readable</h3>
         <p class="notice" style="margin:0"><a href={`/facts/${f.id}.md`}>Markdown</a> · <a href={`/api/facts/${f.id}.json`}>JSON</a> · <a href={`/embed/${f.id}`}>Embed card</a></p>

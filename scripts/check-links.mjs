@@ -11,7 +11,7 @@ const exists = (p) => { const clean = decodeURI(p.split('#')[0].split('?')[0]).r
 const broken = new Map();
 for (const file of walk(ROOT).filter((f) => f.endsWith('.html'))) {
   for (const m of fs.readFileSync(file, 'utf8').matchAll(/href="(\/[^"]*)"/g)) {
-    const href = m[1].replace(/&amp;/g, '&'); if (href.startsWith('//')) continue;
+    const href = m[1].replace(/&amp;/g, "&"); if (href.startsWith("//") || href.includes("${")) continue;
     if (!exists(href)) (broken.get(href) ?? broken.set(href, new Set()).get(href)).add(file.replace(ROOT, ''));
   }
 }

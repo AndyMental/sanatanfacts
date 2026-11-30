@@ -6,6 +6,34 @@ aliases: ["Surya", "Savitṛ", "Āditya", "Ravi", "Bhāskara"]
 short: "The Sun as a deva, praised in the Ṛgveda as the eye of Mitra and Varuṇa and worshipped across Sanatana Dharma in daily prayer, the Saura tradition and temples such as Konark."
 category: deity
 tags: [vedic, sun, navagraha, saura, aditya]
+keyfacts:
+  - label: "Also known as"
+    value: "Savitṛ, Āditya, Ravi, Bhāskara"
+  - label: "Vāhana (mount)"
+    value: "Chariot drawn by seven horses"
+  - label: "Associated texts"
+    value: "Ṛgveda 1.50, 1.115, 3.62.10; Āditya Hṛdaya (Rāmāyaṇa); Sāmba and Bhaviṣya Purāṇas"
+  - label: "Key mantra"
+    value: "Gāyatrī mantra (Ṛgveda 3.62.10), addressed to Savitṛ"
+  - label: "Main festivals"
+    value: "Chhaṭh Pūjā, Makara Saṅkrānti"
+  - label: "Children"
+    value: "Karṇa, Yama, Yamunā, Śani"
+  - label: "Temples"
+    value: "Konark (13th century, Odisha), Modhera (11th century, Gujarat)"
+faq:
+  - q: "Is the Gāyatrī mantra a prayer to the goddess Gāyatrī?"
+    a: "Ṛgveda 3.62.10 is addressed to Savitṛ, the solar deva as impeller. Gāyatrī is the name of its meter; the personified goddess is a later development."
+  - q: "What is the Āditya Hṛdaya?"
+    a: "A hymn to the Sun that Agastya teaches Rāma before his battle with Rāvaṇa in the Yuddha Kāṇḍa of the Rāmāyaṇa. Many scholars consider it a later addition."
+  - q: "Who are Sūrya's children?"
+    a: "Sūrya is the father of Karṇa, Yama, Yamunā and Śani."
+search_terms:
+  - "Surya sun god"
+  - "Hindu sun god Surya"
+  - "Surya Savitr Gayatri"
+  - "Konark sun temple Surya"
+  - "Aditya Hridayam"
 related: [savitr, gayatri-mantra, navagraha, aditya, ushas, mitra]
 verses:
   - ref: "Ṛgveda 3.62.10 (Gāyatrī mantra)"

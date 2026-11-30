@@ -6,6 +6,29 @@ aliases: ["Vidur", "Kshatta"]
 short: "Son of Vyāsa and a maidservant (dāsī), half-brother of Dhṛtarāṣṭra and Pāṇḍu. He is the Kuru court's voice of dharma, an incarnation of the god Dharma, and the speaker of the 'Vidura Nīti' in the Udyoga Parva."
 category: person
 tags: [mahabharata, dharma, niti, kuru]
+keyfacts:
+  - label: "Era"
+    value: "Epic period (Mahābhārata)"
+  - label: "Parents"
+    value: "Vyāsa and Ambikā's maidservant (dāsī)"
+  - label: "Known for"
+    value: "Voice of dharma at the Kuru court; incarnation of the god Dharma"
+  - label: "Key works"
+    value: "Vidura Nīti: his counsel in Udyoga Parva 5.33–5.40 (Prajāgara sub-parvan)"
+  - label: "Appears in"
+    value: "Mahābhārata: Ādi, Sabhā, Udyoga and Āśramavāsika Parvas"
+  - label: "Relations"
+    value: "Half-brother of Dhṛtarāṣṭra and Pāṇḍu"
+faq:
+  - q: "Who was Vidura?"
+    a: "The son of Vyāsa and a maidservant, half-brother of Dhṛtarāṣṭra and Pāṇḍu, and the Kuru court's voice of dharma; the epic explains him as an incarnation of the god Dharma."
+  - q: "Is Vidura Niti a separate book?"
+    a: "No. It is the name later given to Vidura's long counsel to the sleepless Dhṛtarāṣṭra in the Udyoga Parva of the Mahābhārata, often printed separately."
+  - q: "Why was Vidura not made king?"
+    a: "His birth from a dāsī is given as the reason he was not considered for kingship; Dhṛtarāṣṭra was passed over for blindness and Pāṇḍu crowned, so several succession rules were involved."
+  - q: "Why was Dharma born as Vidura?"
+    a: "The sage Māṇḍavya, impaled for a crime he did not commit, cursed Dharma to be born as a human for punishing too harshly a sin committed in childhood."
+search_terms: ["Vidura Mahabharata", "Vidura Niti", "Vidura incarnation of Dharma", "Vidura Mandavya curse", "why Vidura was not king"]
 related: [vyasa, dhritarashtra, yudhishthira, kunti, bhishma]
 misconceptions:
   - claim: "Vidura was denied the throne only because his mother was a low-caste woman."

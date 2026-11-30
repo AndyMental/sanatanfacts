@@ -6,6 +6,33 @@ aliases: ["Mahavakyas", "Great sayings", "Four mahavakyas"]
 short: "The 'great sayings' of the Upaniṣads that Vedānta treats as stating the unity of self and Brahman. Four are classically listed, one per Veda: Prajñānaṃ brahma, Ahaṃ brahmāsmi, Tat tvam asi and Ayam ātmā brahma."
 category: concept
 tags: [vedanta, advaita, upanishad, mahavakya]
+keyfacts:
+  - label: "Root / etymology"
+    value: "mahā-vākya, 'great saying'"
+  - label: "Key texts"
+    value: "Aitareya Up. 3.3; Bṛhadāraṇyaka Up. 1.4.10; Chāndogya Up. 6.8.7; Māṇḍūkya Up. 2"
+  - label: "The four sayings"
+    value: "Prajñānaṃ brahma, Ahaṃ brahmāsmi, Tat tvam asi, Ayam ātmā brahma (one per Veda)"
+  - label: "Schools that emphasise it"
+    value: "Advaita Vedānta, which treats them as the pramāṇa for the identity of self and Brahman"
+  - label: "Other readings"
+    value: "Viśiṣṭādvaita and Dvaita accept the sentences but deny they teach strict identity"
+  - label: "Source of the fourfold list"
+    value: "Later Advaita systematisation, e.g. Pañcadaśī and the four Śaṅkara maṭhas"
+faq:
+  - q: "What are the four mahavakyas?"
+    a: "Prajñānaṃ brahma (Aitareya 3.3), Ahaṃ brahmāsmi (Bṛhadāraṇyaka 1.4.10), Tat tvam asi (Chāndogya 6.8.7) and Ayam ātmā brahma (Māṇḍūkya 2), one from each Veda."
+  - q: "Do the Vedas name exactly four mahavakyas?"
+    a: "No. The fourfold list is a later Advaita teaching scheme found, for example, in the Pañcadaśī; Śaṅkara uses the term for identity statements generally."
+  - q: "How do other Vedanta schools read the mahavakyas?"
+    a: "Viśiṣṭādvaita and Dvaita accept the sentences as scripture but read them in terms of the inner controller, inseparability or similarity rather than strict identity."
+search_terms:
+  - "four mahavakyas"
+  - "mahavakya meaning"
+  - "great sayings of Upanishads"
+  - "tat tvam asi aham brahmasmi"
+  - "mahavakyas Advaita Vedanta"
+  - "Hindu great sayings Upanishads"
 related: [prajnanam-brahma, aham-brahmasmi, tat-tvam-asi, ayam-atma-brahma, vedanta, brahman, atman]
 misconceptions:
   - claim: "The Vedas themselves name exactly four mahāvākyas."

@@ -6,6 +6,29 @@ aliases: ["Status of women in Vedic times", "rishikas", "brahmavadini"]
 short: "Vedic sources show women as ritual partners, composers of some Ṛgvedic hymns (ṛṣikās) and, in the Upaniṣads, philosophers such as Gārgī and Maitreyī. Their position was nonetheless unequal and later Dharmaśāstra restricted it further; neither a 'golden age' nor total oppression is accurate."
 category: society
 tags: [women, vedic, gargi, maitreyi, rishika, history]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Women as ṛṣikās (hymn composers), patnī (ritual partner) and brahmavādinīs"
+  - label: "Key texts"
+    value: "Ṛgveda 1.179, 8.91, 10.39–40, 10.125; Bṛhadāraṇyaka Upaniṣad 2.4, 3.6, 3.8, 4.5"
+  - label: "Notable figures"
+    value: "Gārgī Vācaknavī, Maitreyī, Ghoṣā, Apālā, Lopāmudrā, Vāk"
+  - label: "Limits"
+    value: "Mainly male inheritance and ritual authority (e.g. Taittirīya Saṃhitā 6.5.8.2)"
+  - label: "Later restrictions"
+    value: "Dharmaśāstra, e.g. Manusmṛti 2.66–67, 9.18"
+  - label: "Scholarly debate"
+    value: "Altekar's 'golden age' (1938) vs. critiques by Uma Chakravarti and Stephanie Jamison"
+faq:
+  - q: "Did women have equality in the Vedic period?"
+    a: "Not complete equality. Women were ritual partners, some hymns are attributed to women and Gārgī and Maitreyī appear in philosophical debate, but inheritance and ritual authority were mainly male."
+  - q: "Were women allowed to study the Vedas?"
+    a: "The Upaniṣads record women questioning and teaching on Brahman, and later tradition names brahmavādinīs; restrictions on women's Vedic study grow mainly in the later Dharmaśāstras."
+  - q: "Who were the women rishis of the Rigveda?"
+    a: "Hymns are attributed to women such as Ghoṣā (10.39–40), Apālā (8.91), Lopāmudrā (1.179) and Vāk (10.125), though they are few among hundreds of male seers."
+  - q: "Who was Gargi?"
+    a: "Gārgī Vācaknavī twice challenges Yājñavalkya in a public debate on Brahman in the Bṛhadāraṇyaka Upaniṣad (3.6, 3.8)."
+search_terms: ["women in Vedic period", "status of women in Vedic age", "women rishis Rigveda", "Gargi Maitreyi", "Vedic golden age women myth", "women Vedic education"]
 related: [gargi, maitreyi, upanayana, widow-remarriage, sati, dowry]
 verses:
   - ref: "Bṛhadāraṇyaka Upaniṣad 3.8.1"

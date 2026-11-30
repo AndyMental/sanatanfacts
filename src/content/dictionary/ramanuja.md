@@ -6,6 +6,32 @@ aliases: ["Ramanuja", "Ramanujacharya", "Udayavar", "Emperumanar"]
 short: "Śrīvaiṣṇava ācārya (traditionally 1017–1137) who taught Viśiṣṭādvaita, qualified non-dualism, in the Śrībhāṣya: the world and souls are real and form the 'body' of Viṣṇu–Nārāyaṇa."
 category: person
 tags: [acharya, vishishtadvaita, vedanta, srivaishnava, bhakti]
+keyfacts:
+  - label: "Era"
+    value: "11th–12th centuries; traditionally 1017–1137"
+  - label: "Region"
+    value: "Born at Śrīperumbudūr, Tamil Nadu; head at Śrīraṅgam; years in Melkote, Karnataka"
+  - label: "Tradition / school"
+    value: "Śrīvaiṣṇava; Viśiṣṭādvaita (qualified non-dualism)"
+  - label: "Teacher(s)"
+    value: "Studied Advaita under Yādavaprakāśa; succeeded Yāmuna's line at Śrīraṅgam"
+  - label: "Key works"
+    value: "Śrībhāṣya, Vedārthasaṅgraha, Gītā Bhāṣya"
+  - label: "Known for"
+    value: "Teaching that souls and matter are real and form the body of Nārāyaṇa; uniting Āḻvār devotion with Sanskrit Vedānta"
+faq:
+  - q: "What is Rāmānuja's philosophy?"
+    a: "Viśiṣṭādvaita: Brahman is the personal God Nārāyaṇa, and souls and matter are real, standing to him as body to soul."
+  - q: "Did Rāmānuja live for 120 years?"
+    a: "The 1017–1137 span comes from Śrīvaiṣṇava hagiography; historians accept that he lived in the 11th–12th centuries but treat the exact span with caution."
+  - q: "Did Rāmānuja abolish caste?"
+    a: "No. Hagiographies show him widening access to devotion and temple service, but his Sanskrit works follow classical varṇa rules for Vedic study."
+search_terms:
+  - "Ramanujacharya philosophy"
+  - "Vishishtadvaita Ramanuja"
+  - "Ramanuja Statue of Equality"
+  - "Ramanuja Sri Bhashya"
+  - "Ramanuja caste reform"
 related: [vishishtadvaita, alvars, adi-shankara, madhva, srirangam, bhakti]
 misconceptions:
   - claim: "Rāmānuja lived 120 years, exactly 1017–1137, as historical fact."

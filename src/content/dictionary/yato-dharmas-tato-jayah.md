@@ -6,6 +6,32 @@ aliases: ["Yato Dharmastato Jayah", "Where there is dharma, there is victory", "
 short: "A recurring half-line of the Mahābhārata, 'where dharma is, there is victory', most famously Gāndhārī's reply when Duryodhana asks for her blessing. It is the motto of the Supreme Court of India."
 category: verse
 tags: [mahabharata, gandhari, motto, supreme-court]
+keyfacts:
+  - label: "Source"
+    value: "Mahābhārata, a recurring half-line (eleven to thirteen occurrences depending on edition and count)"
+  - label: "Speaker"
+    value: "Best known from Gāndhārī; also Bhīṣma, Droṇa, Vyāsa and others"
+  - label: "Context"
+    value: "Gāndhārī's reply when Duryodhana asks her blessing for victory during the war"
+  - label: "Commonly misquoted as"
+    value: "The last verse of the Bhagavad Gītā (18.78 is a different verse)"
+  - label: "Modern use"
+    value: "Motto of the Supreme Court of India"
+faq:
+  - q: "What does 'yato dharmas tato jayaḥ' mean?"
+    a: "It means 'where there is dharma, there is victory'."
+  - q: "Who said 'yato dharmas tato jayaḥ'?"
+    a: "It is a recurring Mahābhārata formula. The best-known instance is Gāndhārī's refusal to bless Duryodhana with anything but these words; Bhīṣma, Droṇa and Vyāsa use it too."
+  - q: "Is it the last verse of the Bhagavad Gītā?"
+    a: "No. Gītā 18.78 is 'yatra yogeśvaraḥ kṛṣṇaḥ…', a different verse that also ends with victory."
+  - q: "What is the Supreme Court of India's motto?"
+    a: "'Yato dharmas tato jayaḥ', which appears on the Court's emblem."
+search_terms:
+  - "yato dharmastato jayah meaning"
+  - "Supreme Court of India motto"
+  - "where there is dharma there is victory"
+  - "Gandhari Duryodhana blessing"
+  - "yato dharma tato jaya source"
 related: [dharma, mahabharata, gandhari, satyameva-jayate, dharmo-rakshati-rakshitah]
 verses:
   - ref: "Mahābhārata (recurring formula; several occurrences in the critical edition)"

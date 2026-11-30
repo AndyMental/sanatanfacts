@@ -6,6 +6,31 @@ aliases: ["Arthashastra", "Kautilya's Arthashastra", "Kauṭilīya Arthaśāstra
 short: "Treatise on statecraft, economy, law and war attributed to Kauṭilya (Cāṇakya): 15 books, 150 chapters. Rediscovered in 1905. Scholars date its composition c. 50 BCE–300 CE in layers; tradition places it in the Maurya period (4th c. BCE)."
 category: text
 tags: [shastra, artha, politics, chanakya]
+keyfacts:
+  - label: "Type"
+    value: "Śāstra (treatise on statecraft, economy, law and war)"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 50 BCE–300 CE, in layers"
+  - label: "Traditional view"
+    value: "Work of Cāṇakya, Maurya period (4th c. BCE)"
+  - label: "Structure"
+    value: "15 books (adhikaraṇas), 150 chapters, 180 topics"
+  - label: "Attributed to"
+    value: "Kauṭilya, identified with Cāṇakya (Viṣṇugupta)"
+  - label: "Rediscovered"
+    value: "Manuscript identified by R. Shamasastry in Mysore, 1905"
+faq:
+  - q: "Who wrote the Arthashastra?"
+    a: "It is attributed to Kauṭilya, whom tradition identifies with Cāṇakya, minister of Candragupta Maurya. Scholars such as Olivelle and Trautmann see a layered text, composed c. 50 BCE–300 CE, with several authors."
+  - q: "Is the Arthashastra like Machiavelli's The Prince?"
+    a: "It is ruthlessly practical about spies, deception and war, but it is also a vast administrative manual whose stated aim is the welfare of subjects. 'Realist' fits it; 'amoral' oversimplifies."
+  - q: "Are 'Chanakya Niti' quotes from the Arthashastra?"
+    a: "No. The Cāṇakya Nīti is a separate, later collection of aphorisms attributed to Cāṇakya, and many viral 'Chanakya quotes' appear in neither text."
+  - q: "When was the Arthashastra discovered?"
+    a: "It was known only through quotations until R. Shamasastry identified a manuscript in Mysore in 1905; he published it in 1909 and translated it in 1915."
+search_terms: ["Arthashastra Kautilya", "Chanakya Arthashastra summary", "who wrote Arthashastra", "Arthashastra date", "Arthashastra vs Machiavelli", "ancient Indian statecraft text"]
 related: [chanakya, purushartha, manusmriti, panchatantra, hitopadesha]
 verses:
   - ref: "Arthaśāstra 1.19"

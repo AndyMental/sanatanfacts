@@ -6,6 +6,37 @@ aliases: ["Brihadaranyaka Upanishad", "Brhadaranyaka Upanishad"]
 short: "The 'great forest' Upaniṣad, 6 adhyāyas forming the final book of the Śatapatha Brāhmaṇa (Śukla Yajurveda). Oldest and longest Upaniṣad, centred on Yājñavalkya's debates, including with Gārgī and Maitreyī."
 category: text
 tags: [upanishad, shruti, vedanta, yajurveda, mahavakya]
+keyfacts:
+  - label: "Type"
+    value: "Śruti; both an Āraṇyaka and an Upaniṣad"
+  - label: "Language"
+    value: "Vedic Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 7th–6th c. BCE; generally considered the oldest Upaniṣad, pre-Buddhist, from Videha"
+  - label: "Traditional view"
+    value: "Śruti"
+  - label: "Structure"
+    value: "6 adhyāyas: Madhu Kāṇḍa (1–2), Yājñavalkya Kāṇḍa (3–4), Khila Kāṇḍa (5–6); final book of the Śatapatha Brāhmaṇa"
+  - label: "Veda"
+    value: "Śukla Yajurveda (Kāṇva and Mādhyandina recensions)"
+  - label: "Main commentators"
+    value: "Śaṅkara (Bṛhadāraṇyakopaniṣad-bhāṣya)"
+  - label: "Key passages"
+    value: "Asato mā sad gamaya (1.3.28); ahaṃ brahmāsmi (1.4.10); neti neti (2.3.6); Gārgī (3.6, 3.8); Maitreyī (2.4, 4.5)"
+faq:
+  - q: "Which is the oldest Upanishad?"
+    a: "The Bṛhadāraṇyaka is generally considered the oldest Upaniṣad, dated by scholars to c. 7th–6th c. BCE."
+  - q: "Where does 'asato ma sad gamaya' come from?"
+    a: "From Bṛhadāraṇyaka Upaniṣad 1.3.28: 'Lead me from the unreal to the real; lead me from darkness to light; lead me from death to immortality.'"
+  - q: "Who are Gargi and Maitreyi in the Brihadaranyaka?"
+    a: "Gārgī Vācaknavī questions Yājñavalkya at King Janaka's court (3.6, 3.8), and Maitreyī, his wife, asks for knowledge of immortality instead of wealth (2.4, 4.5)."
+search_terms:
+  - "Brihadaranyaka Upanishad"
+  - "oldest Upanishad"
+  - "Yajnavalkya Gargi debate"
+  - "neti neti Upanishad"
+  - "asato ma sadgamaya source"
+  - "Brihadaranyaka Upanishad summary"
 related: [upanishad, shatapatha-brahmana, shukla-yajurveda, yajnavalkya, gargi, maitreyi, atman, brahman]
 verses:
   - ref: "Bṛhadāraṇyaka Upaniṣad 1.3.28"

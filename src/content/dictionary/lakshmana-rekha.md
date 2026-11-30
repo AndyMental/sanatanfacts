@@ -6,7 +6,26 @@ aliases: ["Laxman Rekha", "Lakshman Rekha", "Lakshmanrekha"]
 short: "The protective line Lakṣmaṇa is said to have drawn round Sītā's hut before going after Rāma. It is not in Vālmīki's Rāmāyaṇa. It appears in later vernacular retellings and became famous through Hindi idiom and TV serials."
 category: story
 tags: [ramayana, aranya-kanda, lakshmana, sita, interpolation, retellings]
-related: [sita-harana, ramacharitamanasa, krittivasi-ramayana, ramayana]
+keyfacts:
+  - label: "Source text and location"
+    value: "Not in Vālmīki; often traced to Mandodarī's remark in Rāmacaritamānasa, Laṅkā Kāṇḍa"
+  - label: "Main figures"
+    value: "Lakṣmaṇa, Sītā, Rāvaṇa"
+  - label: "Theme"
+    value: "A protective line that must not be crossed"
+  - label: "Also told in"
+    value: "Regional Rāmāyaṇas; Ramanand Sagar's 1987 TV serial"
+  - label: "Where popular retellings differ"
+    value: "In Vālmīki's Araṇya Kāṇḍa Lakṣmaṇa entrusts Sītā to the forest deities; there is no line"
+faq:
+  - q: "Is Lakshman Rekha in the Valmiki Ramayana?"
+    a: "No. In Vālmīki's Araṇya Kāṇḍa Lakṣmaṇa leaves after Sītā's harsh accusation, commending her to the forest deities, and Rāvaṇa seizes her from the hermitage; there is no line."
+  - q: "Where does the Lakshman Rekha story come from?"
+    a: "It appears in later vernacular retellings, usually traced to a remark by Mandodarī in Tulsīdās's Rāmacaritamānasa and to regional Rāmāyaṇas, and was made vivid by the 1987 TV serial."
+  - q: "Was Sita kidnapped because she crossed the line?"
+    a: "That moral comes from the later image. In Vālmīki, Sītā is deceived by a disguised ascetic claiming hospitality, and the text blames Rāvaṇa's treachery."
+search_terms: ["Lakshman Rekha Valmiki Ramayana", "is Lakshman Rekha real", "Lakshman Rekha story origin", "Lakshman Rekha meaning", "Sita crossed Lakshman Rekha"]
+related: [sita-harana, ramcharitmanas, krittivasi-ramayana, valmiki-ramayana]
 verses: []
 misconceptions:
   - claim: "The Lakṣmaṇa Rekhā is in Vālmīki's Rāmāyaṇa: Sītā was kidnapped because she crossed the line."

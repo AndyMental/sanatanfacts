@@ -6,6 +6,27 @@ aliases: ["Yudhishthira", "Dharmaraja", "Ajatashatru", "Dharmaputra"]
 short: "Eldest Pāṇḍava, son of Kuntī by Dharma, famed for truthfulness. He gambles away his kingdom, brothers and Draupadī, answers the Yakṣa's questions, and tells the half-truth that leads to Droṇa's death."
 category: person
 tags: [mahabharata, pandava, dharma, kingship]
+keyfacts:
+  - label: "Appears in"
+    value: "Mahābhārata (Sabhā, Āraṇyaka, Droṇa, Mahāprasthānika and Svargārohaṇa Parvas)"
+  - label: "Parents"
+    value: "Son of Kuntī by the god Dharma; eldest Pāṇḍava"
+  - label: "Known for"
+    value: "Truthfulness; the dice game; the Yakṣa-praśna; the half-truth about Aśvatthāman"
+  - label: "Role"
+    value: "Emperor after the rājasūya; crowned again after the war"
+  - label: "Also known as"
+    value: "Dharmarāja, Ajātaśatru, Dharmaputra"
+faq:
+  - q: "Did Yudhishthira ever lie?"
+    a: "Yes, once. In the Droṇa Parva he tells Droṇa that 'Aśvatthāman is dead', meaning an elephant of that name, and his chariot, which had always moved above the ground, then touches the earth. The epic treats this as a real moral fall."
+  - q: "Why did Yudhishthira gamble in the dice game?"
+    a: "He admits a fondness for dice, but he also explains that a kṣatriya cannot refuse a challenge, and the summons came from his uncle Dhṛtarāṣṭra."
+  - q: "What is the Yaksha Prashna?"
+    a: "In the Āraṇyaka Parva Yudhiṣṭhira revives his brothers by answering a Yakṣa's riddles, such as 'What is the greatest wonder?'. The Yakṣa turns out to be his father Dharma."
+  - q: "Why did Yudhishthira refuse to enter heaven without his dog?"
+    a: "On the final journey he would not abandon the dog that had followed him; the dog turns out to be Dharma, testing him."
+search_terms: ["Yudhishthira Mahabharata", "Yudhishthira lie Ashwatthama", "Yaksha Prashna questions", "Yudhishthira dog heaven", "Dharmaraja Yudhishthira"]
 related: [draupadi, drona, vidura, bhishma, kunti, shakuni]
 misconceptions:
   - claim: "Yudhiṣṭhira never told a lie."

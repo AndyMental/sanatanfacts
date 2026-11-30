@@ -6,6 +6,31 @@ aliases: ["Na Tasya Pratima Asti", "There is no image of Him", "Yajurveda 32.3",
 short: "A line in the Śukla Yajurveda (VS 32.3) and the Śvetāśvatara Upaniṣad (4.19): 'There is no pratimā of him whose name is great glory.' It is often quoted to claim the Vedas ban mūrti worship, but pratimā here most naturally means 'likeness, equal, measure'."
 category: verse
 tags: [yajurveda, upanishad, murti, polemics, misquote]
+keyfacts:
+  - label: "Source"
+    value: "Śvetāśvatara Upaniṣad 4.19; cf. Vājasaneyi Saṃhitā (Śukla Yajurveda) 32.3"
+  - label: "Context"
+    value: "A hymn praising the one Lord who cannot be grasped above, across or in the middle; Śvet. 4.21–22 then address him as Rudra"
+  - label: "Key word"
+    value: "Pratimā: 'image, likeness, symbol' and also 'counterpart, equal, measure' (Monier-Williams)"
+  - label: "Most natural reading"
+    value: "There is no equal or likeness of him whose name is Great Glory"
+  - label: "Commonly misquoted as"
+    value: "A Vedic command forbidding mūrti worship"
+faq:
+  - q: "Does 'na tasya pratima asti' ban idol worship?"
+    a: "Read in context, the line says nothing can equal or capture the supreme; pratimā most naturally means 'likeness' or 'equal' here. It is not a Vedic command against mūrtis, though the Ārya Samāj cites it in rejecting mūrti-pūjā."
+  - q: "Where is 'na tasya pratima asti' found?"
+    a: "It appears in the Śvetāśvatara Upaniṣad 4.19 and in the Vājasaneyi Saṃhitā (Śukla Yajurveda) 32.3."
+  - q: "What does pratima mean in Sanskrit?"
+    a: "Monier-Williams gives 'image, likeness, symbol' as well as 'counterpart, equal, measure'. In a verse about what cannot be grasped, 'equal' or 'likeness' fits best."
+search_terms:
+  - "na tasya pratima asti meaning"
+  - "Yajurveda 32.3"
+  - "Shvetashvatara Upanishad 4.19"
+  - "Vedas ban idol worship"
+  - "there is no image of him Veda"
+  - "Hindu idol worship Vedas"
 related: [murti, puja, brahman, ishvara]
 verses:
   - ref: "Śvetāśvatara Upaniṣad 4.19 (cf. Vājasaneyi Saṃhitā 32.3)"

@@ -6,6 +6,34 @@ aliases: ["Ayurveda", "Ayurvedic medicine"]
 short: "The classical Indian system of medicine, 'knowledge of life', based on the Caraka and Suśruta Saṃhitās and the theory of three doṣas. It is a major historical medical tradition, but many modern claims made for it lack clinical evidence."
 category: practice
 tags: [medicine, health, upaveda, dosha, charaka, sushruta]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Āyus (life) + veda (knowledge): 'knowledge of life'"
+  - label: "Textual basis"
+    value: "Caraka Saṃhitā, Suśruta Saṃhitā; later Vāgbhaṭa's Aṣṭāṅgahṛdaya (c. 7th century)"
+  - label: "Approx. date (scholarly)"
+    value: "Core texts composed and revised roughly 2nd century BCE to 5th century CE"
+  - label: "Key concepts"
+    value: "Three doṣas (vāta, pitta, kapha), seven dhātus, digestive fire (agni)"
+  - label: "Traditional founder"
+    value: "Dhanvantari"
+  - label: "Traditional status"
+    value: "An upaveda linked to the Atharvaveda"
+  - label: "Today"
+    value: "Officially recognised in India under the Ministry of AYUSH"
+faq:
+  - q: "Is Āyurveda in the Vedas?"
+    a: "It is traditionally an upaveda linked to the Atharvaveda, which has healing hymns, but its systematic texts were composed roughly between the 2nd century BCE and the 5th century CE."
+  - q: "Is Āyurveda safe because it is natural?"
+    a: "Not necessarily. Studies have found heavy metals in some preparations, especially mineral rasaśāstra formulations, and evidence for many treatments is limited."
+  - q: "What are the three doṣas?"
+    a: "Vāta, pitta and kapha, through which Āyurveda explains the body together with the dhātus and agni."
+search_terms:
+  - "Ayurveda history"
+  - "Charaka Samhita Sushruta Samhita"
+  - "three doshas vata pitta kapha"
+  - "is Ayurveda scientific"
+  - "Ayurveda heavy metals"
 related: [go-seva, yoga, prana, samkhya]
 verses: []
 misconceptions:

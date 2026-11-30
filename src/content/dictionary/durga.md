@@ -6,6 +6,32 @@ aliases: ["Durga", "Mahiṣāsuramardinī", "Ambikā", "Caṇḍikā"]
 short: "Warrior form of the Devī who slays the buffalo-demon Mahiṣa, celebrated in the Devī Māhātmya and at Navarātri and Durgā Pūjā as the protective power of the divine."
 category: deity
 tags: [devi, shakta, navaratri, devi-mahatmya]
+keyfacts:
+  - label: "Also known as"
+    value: "Mahiṣāsuramardinī, Ambikā, Caṇḍikā"
+  - label: "Vāhana (mount)"
+    value: "Lion"
+  - label: "Weapon / emblem"
+    value: "The weapons of all the devas"
+  - label: "Associated texts"
+    value: "Devī Māhātmya (Mārkaṇḍeya Purāṇa, c. 5th–6th century CE), chapters 2–5; Durgā hymns in some Mahābhārata recensions"
+  - label: "Main festivals"
+    value: "Navarātri; Durgā Pūjā in Bengal"
+  - label: "Key episode"
+    value: "Formed from the devas' combined energies, she slays the buffalo-demon Mahiṣa"
+faq:
+  - q: "Who is Goddess Durgā?"
+    a: "The warrior form of the Devī who slays the buffalo-demon Mahiṣa in the Devī Māhātmya, worshipped at Navarātri and Durgā Pūjā as the protective power of the divine."
+  - q: "Is Durgā a goddess of war and bloodlust?"
+    a: "No. Her violence is directed at those who overturn the cosmic order, and the Devī Māhātmya praises her as the mother present in all beings as compassion, peace and intelligence."
+  - q: "Was Mahiṣāsura a real king?"
+    a: "The Devī Māhātmya presents Mahiṣa as a cosmic demon, and there is no historical evidence for a real king; some Adivasi and Bahujan groups honour him as an ancestor in a modern reading."
+search_terms:
+  - "Goddess Durga story"
+  - "Durga Mahishasura story"
+  - "Devi Mahatmya Durga"
+  - "Durga Puja meaning"
+  - "Hindu goddess Durga"
 related: [devi-mahatmya, kali, parvati, saptamatrika, navaratri, mahishasura]
 verses:
   - ref: "Devī Māhātmya 5 (Mārkaṇḍeya Purāṇa)"

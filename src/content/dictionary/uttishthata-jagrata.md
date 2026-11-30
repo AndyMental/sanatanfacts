@@ -6,6 +6,30 @@ aliases: ["Uttishthata Jagrata", "Arise, awake", "Arise, awake and stop not till
 short: "Kaṭha Upaniṣad 1.3.14: 'Arise! Awake! Having obtained the great ones, learn. Sharp as a razor's edge, hard to cross, is that path, say the sages.' Vivekananda's famous 'Arise, awake, and stop not till the goal is reached' is a free adaptation of it."
 category: verse
 tags: [upanishad, katha, vivekananda, motto]
+keyfacts:
+  - label: "Source"
+    value: "Kaṭha Upaniṣad 1.3.14"
+  - label: "Speaker"
+    value: "Yama, teaching Naciketas"
+  - label: "Context"
+    value: "End of Yama's teaching on senses, mind, intellect and Self (1.3.10–13)"
+  - label: "Key words"
+    value: "Uttiṣṭhata jāgrata (arise, awake, plural); prāpya varān nibodhata (approach the excellent ones and learn); kṣurasya dhārā (razor's edge)"
+  - label: "Commonly misquoted as"
+    value: "'Arise, awake, and stop not till the goal is reached', Swami Vivekananda's free adaptation"
+faq:
+  - q: "Where does 'arise, awake' come from?"
+    a: "From Kaṭha Upaniṣad 1.3.14, in Yama's teaching to Naciketas."
+  - q: "Is 'stop not till the goal is reached' in the Upaniṣad?"
+    a: "No. That is Swami Vivekananda's addition; the Upaniṣad says to approach the great teachers and learn, for the path is razor-sharp."
+  - q: "What is the razor's edge in the Kaṭha Upaniṣad?"
+    a: "The verse says the path is like the sharp edge of a razor, hard to cross; it gave Somerset Maugham the title of The Razor's Edge."
+search_terms:
+  - "arise awake and stop not till the goal is reached source"
+  - "uttishthata jagrata meaning"
+  - "Katha Upanishad 1.3.14"
+  - "Vivekananda arise awake quote"
+  - "razor's edge Upanishad"
 related: [katha-upanishad, vivekananda-fake-quotes, atman, guru]
 verses:
   - ref: "Kaṭha Upaniṣad 1.3.14"

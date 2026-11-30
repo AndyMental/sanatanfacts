@@ -6,6 +6,33 @@ aliases: ["Shatapatha Brahmana", "Satapatha Brahmana"]
 short: "'Brāhmaṇa of a hundred paths': the prose companion of the Śukla Yajurveda, 100 adhyāyas in 14 kāṇḍas (Mādhyandina). Associated with Yājñavalkya; contains the earliest Indian flood story and ends in the Bṛhadāraṇyaka Upaniṣad. c. 800–600 BCE."
 category: text
 tags: [veda, shruti, brahmana, yajurveda]
+keyfacts:
+  - label: "Type"
+    value: "Śruti: Brāhmaṇa of the Śukla Yajurveda"
+  - label: "Language"
+    value: "Vedic Sanskrit prose"
+  - label: "Approx. date (scholarly)"
+    value: "c. 800–600 BCE, compiled in the Videha/Kosala region"
+  - label: "Traditional view"
+    value: "Śruti, revealed through Yājñavalkya"
+  - label: "Structure"
+    value: "Mādhyandina: 14 kāṇḍas, 100 adhyāyas; Kāṇva: 17 kāṇḍas"
+  - label: "Attributed to"
+    value: "Yājñavalkya (early books); Śāṇḍilya (Agnicayana books)"
+  - label: "Notable contents"
+    value: "Flood story (1.8.1); Videgha Māthava (1.4.1); Agnicayana; Bṛhadāraṇyaka Upaniṣad (kāṇḍa 14)"
+faq:
+  - q: "Why is it called the Śatapatha Brāhmaṇa?"
+    a: "'Brāhmaṇa of a hundred paths': the Mādhyandina recension has 100 adhyāyas in 14 kāṇḍas."
+  - q: "Does the Śatapatha Brāhmaṇa show Vedic sages ate beef?"
+    a: "ŚB 3.1.2 forbids the consecrated sacrificer from eating cow or ox, then records Yājñavalkya's remark that he eats it if tender; it is a ritual-context statement and its interpretation is contested."
+  - q: "What is the earliest Indian flood story?"
+    a: "The story of Manu and the fish in Śatapatha Brāhmaṇa 1.8.1."
+search_terms:
+  - "Shatapatha Brahmana"
+  - "Satapatha Brahmana Yajnavalkya"
+  - "Shatapatha Brahmana flood story"
+  - "Shatapatha Brahmana beef passage"
 related: [shukla-yajurveda, brahmana-texts, brihadaranyaka-upanishad, yajnavalkya, matsya]
 misconceptions:
   - claim: "The Śatapatha Brāhmaṇa proves Vedic sages ate beef as a normal diet."

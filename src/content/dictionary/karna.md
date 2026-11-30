@@ -6,6 +6,37 @@ aliases: ["Karna", "Radheya", "Vasusena", "Angaraja", "Suta-putra"]
 short: "Kuntī's first son by the Sun god, abandoned at birth and raised by the charioteer Adhiratha and Rādhā. He becomes king of Aṅga, Duryodhana's loyal friend, and Arjuna's great rival in the Mahābhārata."
 category: person
 tags: [mahabharata, kshatriya, suta, caste, warrior]
+keyfacts:
+  - label: "Era"
+    value: "Epic period of the Mahābhārata"
+  - label: "Region"
+    value: "King of Aṅga"
+  - label: "Known for"
+    value: "Generosity (giving his armour and earrings to Indra), loyalty to Duryodhana, rivalry with Arjuna"
+  - label: "Parents"
+    value: "Born to Kuntī by Sūrya; raised by the sūta Adhiratha and Rādhā"
+  - label: "Teacher(s)"
+    value: "Droṇa, then Paraśurāma, who cursed him for claiming to be a brāhmaṇa"
+  - label: "Appears in"
+    value: "Mahābhārata: Ādi, Sabhā, Udyoga and Karṇa Parvas"
+  - label: "Death"
+    value: "Killed by Arjuna when his chariot wheel sank (Karṇa Parva)"
+faq:
+  - q: "Did Draupadi reject Karna at her svayamvara?"
+    a: "The famous rejection scene comes from the northern vulgate. Readers of the BORI Critical Edition disagree on whether it survives there, so the rejection is not secure in the reconstructed oldest text."
+  - q: "Was Karna denied everything because of his caste?"
+    a: "He is mocked as a sūta's son, but Duryodhana immediately makes him king of Aṅga and he is trained by Droṇa and Paraśurāma. Caste prejudice is real in his story; so are royal status, wealth and his own choices."
+  - q: "Was Karna a good person in the Mahabharata?"
+    a: "The epic shows his great generosity and tragic loyalty, and also his insulting Draupadī in the Sabhā and his part in the killing of Abhimanyu. It presents him as tragic and complex."
+  - q: "Who were Karna's real parents?"
+    a: "Kuntī and the Sun god Sūrya; he was raised by the charioteer Adhiratha and his wife Rādhā, hence the name Rādheya."
+search_terms:
+  - "Karna Mahabharata"
+  - "Karna caste sutaputra"
+  - "Draupadi rejected Karna svayamvara"
+  - "was Karna good or bad"
+  - "Karna Kunti son of Surya"
+  - "Karna and Duryodhana friendship"
 related: [kunti, arjuna, duryodhana, draupadi, drona, ekalavya, parashurama]
 misconceptions:
   - claim: "Draupadī rejected Karṇa at her svayaṃvara because he was a sūta, as the critical text records."

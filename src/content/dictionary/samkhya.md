@@ -6,6 +6,33 @@ aliases: ["Samkhya", "Sankhya"]
 short: "One of the six āstika darśanas: a dualist school that distinguishes conscious spirit (puruṣa) from matter (prakṛti), which evolves into mind and world through the three guṇas. Its classical text is the Sāṃkhya Kārikā of Īśvarakṛṣṇa."
 category: darshana
 tags: [darshana, astika, dualism, prakriti, purusha, guna]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Sāṃkhya: 'enumeration'"
+  - label: "Founder"
+    value: "Traditionally the sage Kapila"
+  - label: "Key texts"
+    value: "Īśvarakṛṣṇa's Sāṃkhya Kārikā (c. 4th–5th century CE); Bhagavad Gītā 13.19–23"
+  - label: "Opposite or paired concept"
+    value: "Puruṣa (consciousness) and prakṛti (matter of three guṇas)"
+  - label: "Principles"
+    value: "Twenty-five tattvas; liberation is kaivalya, puruṣa's isolation from prakṛti"
+  - label: "Schools that emphasise it"
+    value: "Yoga-darśana adopts its metaphysics and adds Īśvara; criticised in Brahma Sūtra 2.1–2.2"
+faq:
+  - q: "What is Samkhya philosophy?"
+    a: "Sāṃkhya is a dualist darśana that distinguishes conscious puruṣa from unconscious prakṛti, which evolves into mind and world through the three guṇas. Suffering ends when puruṣa realises it is distinct from prakṛti."
+  - q: "Is Samkhya atheist?"
+    a: "Classical Sāṃkhya is non-theistic, but it remained an āstika darśana that accepts Vedic testimony."
+  - q: "How many tattvas are there in Samkhya?"
+    a: "Twenty-five, including puruṣa, prakṛti, mahat, ahaṃkāra, mind, the ten senses, and the subtle and gross elements."
+search_terms:
+  - "Samkhya philosophy"
+  - "Sankhya darshana"
+  - "purusha and prakriti"
+  - "25 tattvas Samkhya"
+  - "Samkhya Karika"
+  - "is Samkhya atheistic"
 related: [prakriti, purusha, guna, yoga, ahamkara]
 verses:
   - ref: "Sāṃkhya Kārikā 3"

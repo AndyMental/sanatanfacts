@@ -6,6 +6,33 @@ aliases: ["Saptamatrikas", "Seven Mothers", "Mātṛkās", "Aṣṭamātṛkā"]
 short: "The Seven Mothers, Śaktis of male devas (Brāhmī, Māheśvarī, Kaumārī, Vaiṣṇavī, Vārāhī, Indrāṇī, Cāmuṇḍā), who fight beside the Devī in the Devī Māhātmya and are carved as a group in many temples."
 category: deity
 tags: [devi, shakta, devi-mahatmya, iconography]
+keyfacts:
+  - label: "Also known as"
+    value: "Seven Mothers, Mātṛkās; Aṣṭamātṛkā when an eighth is added"
+  - label: "Members"
+    value: "Brāhmī, Māheśvarī, Kaumārī, Vaiṣṇavī, Vārāhī, Indrāṇī, Cāmuṇḍā"
+  - label: "Vāhana (mount)"
+    value: "Swan, bull, peacock, Garuḍa, boar, elephant, respectively (Cāmuṇḍā fierce and emaciated)"
+  - label: "Associated texts"
+    value: "Devī Māhātmya chapters 8 and 10; Mahābhārata (Skanda's mothers)"
+  - label: "Iconography"
+    value: "Carved as a row, often flanked by Gaṇeśa and Vīrabhadra, e.g. at Ellora and Elephanta"
+  - label: "Eighth mother"
+    value: "Nārasiṃhī or Mahālakṣmī, especially in Nepal and Odisha"
+faq:
+  - q: "Who are the Saptamatrikas?"
+    a: "The Seven Mothers are Brāhmī, Māheśvarī, Kaumārī, Vaiṣṇavī, Vārāhī, Indrāṇī and Cāmuṇḍā, the Śaktis of male devas who fight beside the Devī."
+  - q: "Are the Matrikas wives of the gods?"
+    a: "No. In the Devī Māhātmya they are the Śaktis of the gods who help the Devī fight Raktabīja and then merge back into her; they are expressions of her power, not simply wives."
+  - q: "Where are the Saptamatrikas carved?"
+    a: "They are carved as a group at sites such as Ellora and Elephanta and in many South Indian temples."
+search_terms:
+  - "Saptamatrika"
+  - "seven mothers Hindu goddesses"
+  - "Saptamatrikas names"
+  - "Ashtamatrika"
+  - "Matrikas Devi Mahatmya"
+  - "Saptamatrika temple sculpture"
 related: [durga, kali, devi-mahatmya, varahi, chamunda]
 misconceptions:
   - claim: "The Mātṛkās are simply the wives of the male gods."

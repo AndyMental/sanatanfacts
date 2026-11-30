@@ -6,6 +6,33 @@ aliases: ["Natya Shastra", "Natyashastra", "Nāṭyaveda"]
 short: "Bharata's treatise on drama, dance and music: 36–37 chapters, about 6,000 verses, source of the theory of rasa (aesthetic emotion). It calls itself a 'fifth Veda' for all. c. 200 BCE–200 CE. A śāstra, not śruti."
 category: text
 tags: [shastra, arts, dance, music, rasa]
+keyfacts:
+  - label: "Type"
+    value: "Śāstra (treatise on drama, dance and music; not śruti)"
+  - label: "Language"
+    value: "Sanskrit, mostly verse"
+  - label: "Approx. date (scholarly)"
+    value: "c. 200 BCE–200 CE, compiled from earlier material"
+  - label: "Traditional view"
+    value: "Created by Brahmā as a fifth Veda (Nāṭyaveda) open to all"
+  - label: "Structure"
+    value: "36–37 chapters, about 6,000 verses"
+  - label: "Attributed to"
+    value: "Sage Bharata"
+  - label: "Main commentators"
+    value: "Abhinavagupta (Abhinavabhāratī)"
+  - label: "Key teaching"
+    value: "Rasa from vibhāva, anubhāva and vyabhicāri-bhāva (ch. 6); eight rasas"
+faq:
+  - q: "What is the Natya Shastra?"
+    a: "Bharata's treatise on drama, dance and music, of 36–37 chapters and about 6,000 verses, which founded Indian aesthetics with the theory of rasa."
+  - q: "Why is the Natya Shastra called the fifth Veda?"
+    a: "Chapter 1 says Brahmā created it as a fifth Veda open to all classes, taking recitation from the Ṛgveda, song from the Sāmaveda, acting from the Yajurveda and rasa from the Atharvaveda."
+  - q: "How many rasas are in the Natya Shastra?"
+    a: "Bharata lists eight rasas; a ninth, śānta (peace), was argued for by later theorists such as Abhinavagupta."
+  - q: "Does the Natya Shastra describe Bharatanatyam?"
+    a: "Not as performed today. It describes ancient theatre, including the 108 karaṇas; modern Bharatanāṭyam was codified in the 19th–20th centuries and draws on it and later texts."
+search_terms: ["Natya Shastra Bharata Muni", "rasa theory Natya Shastra", "fifth Veda Natyaveda", "navarasa origin", "Natya Shastra date"]
 related: [rasa, bharatanatyam, samaveda, mahabharata]
 misconceptions:
   - claim: "The Nāṭya Śāstra describes Bharatanāṭyam as performed today."

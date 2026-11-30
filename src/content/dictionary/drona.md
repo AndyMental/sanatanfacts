@@ -6,6 +6,32 @@ aliases: ["Drona", "Dronacharya", "Bharadvaja's son"]
 short: "Brāhmaṇa master of arms who teaches the Kuru and Pāṇḍava princes. He demands Ekalavya's thumb, leads the Kaurava army after Bhīṣma, and is killed after a half-truth about his son Aśvatthāman's death."
 category: person
 tags: [mahabharata, guru, brahmana, warrior]
+keyfacts:
+  - label: "Also known as"
+    value: "Droṇācārya; son of Bharadvāja"
+  - label: "Appears in"
+    value: "Mahābhārata: Ādi Parva 1.121–128 (teacher of the princes); Droṇa Parva (command and death)"
+  - label: "Teacher(s)"
+    value: "Paraśurāma (weapons)"
+  - label: "Known for"
+    value: "Teaching the Kuru and Pāṇḍava princes; demanding Ekalavya's thumb; commanding the Kaurava army after Bhīṣma"
+  - label: "Death"
+    value: "Lays down arms after Yudhiṣṭhira's half-truth 'Aśvatthāman is dead' and is beheaded by Dhṛṣṭadyumna"
+  - label: "Family"
+    value: "Son Aśvatthāman; rival of his boyhood friend Drupada of Pāñcāla"
+faq:
+  - q: "How did Drona die?"
+    a: "Bhīma killed an elephant named Aśvatthāman, and Yudhiṣṭhira confirmed 'Aśvatthāman is dead', saying 'the elephant' too softly to be heard. Droṇa laid down his arms and was beheaded by Dhṛṣṭadyumna."
+  - q: "Did Drona refuse to teach Karna?"
+    a: "Not in the Critical Edition, where Karṇa is among Droṇa's pupils alongside the princes. The refusal story belongs to Ekalavya."
+  - q: "Why did Drona ask for Ekalavya's thumb?"
+    a: "To keep his promise to Arjuna that no pupil would equal him, after Arjuna was dismayed at Ekalavya's skill."
+search_terms:
+  - "Dronacharya Mahabharata"
+  - "how did Drona die"
+  - "Ashwatthama hato naro va kunjaro va"
+  - "Drona Ekalavya"
+  - "Drona Drupada rivalry"
 related: [ekalavya, arjuna, drupada, ashvatthama, yudhishthira, karna]
 misconceptions:
   - claim: "Droṇa was a typical brāhmaṇa, and the epic presents a brāhmaṇa warrior as normal."

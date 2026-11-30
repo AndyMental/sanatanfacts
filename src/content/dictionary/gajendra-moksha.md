@@ -6,6 +6,32 @@ aliases: ["Gajendra Moksham", "Liberation of the elephant king", "Gajendra stuti
 short: "The elephant king Gajendra, seized by a crocodile in a lake on Mount Trikūṭa and too exhausted to free himself, calls on the Supreme with a hymn. Viṣṇu comes on Garuḍa and frees him. Bhāgavata Purāṇa 8.2–4."
 category: story
 tags: [purana, bhagavata, vishnu, bhakti, surrender, stotra]
+keyfacts:
+  - label: "Source text and location"
+    value: "Bhāgavata Purāṇa 8.2–8.4"
+  - label: "Main figures"
+    value: "Gajendra (once King Indradyumna), the crocodile (once the gandharva Hūhū), Viṣṇu on Garuḍa"
+  - label: "Setting"
+    value: "A lake on Mount Trikūṭa"
+  - label: "Theme"
+    value: "Helpless surrender (śaraṇāgati) answered by grace"
+  - label: "Hymn"
+    value: "Gajendra Stuti (Bhāgavata 8.3), addressed to the Supreme beyond name and form"
+  - label: "Where popular retellings differ"
+    value: "Pictures show Gajendra calling Viṣṇu by name; the text's hymn names no particular god"
+faq:
+  - q: "What is the story of Gajendra Moksha?"
+    a: "The elephant king Gajendra is seized by a crocodile and, exhausted, offers a hymn to the Supreme. Viṣṇu comes on Garuḍa, cuts open the crocodile's jaws with his discus and frees him (Bhāgavata Purāṇa 8.2–4)."
+  - q: "Who were Gajendra and the crocodile in their past lives?"
+    a: "Gajendra was King Indradyumna, cursed by Agastya, and the crocodile was the gandharva Hūhū, cursed by the sage Devala. Both are liberated."
+  - q: "Why is the Gajendra Stuti recited?"
+    a: "It is recited as a prayer in times of distress, as the classic expression of surrender to the Supreme."
+search_terms:
+  - "Gajendra Moksha story"
+  - "Gajendra stuti meaning"
+  - "elephant and crocodile Vishnu story"
+  - "Gajendra Moksham Bhagavatam"
+  - "Gajendra Moksha benefits"
 related: [bhakti, sharanagati, garuda, vishnu]
 verses: []
 misconceptions:

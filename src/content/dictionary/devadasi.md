@@ -6,7 +6,33 @@ aliases: ["Devadasi", "Devaradiyar", "Basavi", "Jogini", "temple dancer"]
 short: "Women dedicated to a temple deity, who in medieval South India were often respected ritual performers, dancers and property holders. Under colonial rule and social change the institution became associated with sexual exploitation, and it was outlawed by laws from 1934 to 1988."
 category: society
 tags: [women, temple, dance, reform, colonial, bharatanatyam]
-related: [women-in-vedic-period, untouchability, murti]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Devadāsī, 'servant of the god'"
+  - label: "Regional names"
+    value: "Devaraṭiyār or tevaraṭiyāḷ (Tamil Nadu); Basavi and Jogini (Karnataka, Andhra)"
+  - label: "Textual basis"
+    value: "No Veda prescribes it; rests on Āgamic temple practice and custom"
+  - label: "Historical evidence"
+    value: "Chola inscriptions, e.g. Rājarāja I's Bṛhadīśvara record at Thanjavur listing about 400 temple women"
+  - label: "Cultural legacy"
+    value: "Their sadir dance is the main ancestor of modern Bharatanāṭyam"
+  - label: "Legal status"
+    value: "Dedication banned in Bombay (1934), Madras (1947), Karnataka (1982) and Andhra Pradesh (1988)"
+faq:
+  - q: "Were devadāsīs temple prostitutes?"
+    a: "Medieval inscriptions show them as salaried ritual specialists, musicians and dancers who could own property; the 'prostitute' label reflects colonial and reformist framing, though later exploitation was real."
+  - q: "Is the devadāsī system in the Vedas?"
+    a: "No. No Veda prescribes devadāsī dedication; it rests on Āgamic temple practice and custom."
+  - q: "Is the devadāsī system still practised?"
+    a: "Dedication is illegal, but Indian rights bodies report that it persists illegally in some areas."
+search_terms:
+  - "devadasi system history"
+  - "devadasi meaning"
+  - "devadasi and Bharatanatyam"
+  - "devadasi abolition act"
+  - "Hindu temple dancers devadasi"
+related: [women-in-vedic-period, untouchability, murti, natya-shastra, agama]
 verses: []
 misconceptions:
   - claim: "Devadāsīs were simply temple prostitutes sanctioned by scripture."

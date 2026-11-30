@@ -6,6 +6,34 @@ aliases: ["Savitri", "Savitri and Satyavan"]
 short: "Princess of the Mahābhārata's Āraṇyaka Parva who chooses the doomed Satyavān as her husband, follows Yama when he takes Satyavān's life, and wins him back through argument and boons."
 category: person
 tags: [mahabharata, women, yama, vrata, pativrata]
+keyfacts:
+  - label: "Era"
+    value: "Figure of the Mahābhārata's epic narrative"
+  - label: "Region"
+    value: "Madra, daughter of King Aśvapati"
+  - label: "Known for"
+    value: "Following Yama and winning back her husband Satyavān's life through argument and boons"
+  - label: "Appears in"
+    value: "Mahābhārata, Āraṇyaka Parva 3.277–3.283 (Pativratā-māhātmya)"
+  - label: "Narrated by"
+    value: "The sage Mārkaṇḍeya, to Yudhiṣṭhira"
+  - label: "Observance"
+    value: "Vaṭa Sāvitrī vrata, kept by married women in western and northern India"
+  - label: "Later retelling"
+    value: "Sri Aurobindo's epic Savitri"
+faq:
+  - q: "What is the story of Savitri and Satyavan?"
+    a: "Sāvitrī chooses Satyavān though Nārada warns he will die within a year. When Yama takes his soul, she follows and, pleasing Yama with her words on dharma, wins boons including a hundred sons by Satyavān, so Yama releases him."
+  - q: "Where is the Savitri story told?"
+    a: "In the Mahābhārata's Āraṇyaka Parva (3.277–3.283), told by Mārkaṇḍeya to Yudhiṣṭhira during the forest exile."
+  - q: "Is Savitri a model of passive obedience?"
+    a: "No. In the text she chooses her own husband against advice, keeps a vow and out-argues Yama; she is devoted but also bold and articulate."
+search_terms:
+  - "Savitri Satyavan story"
+  - "Savitri and Yama"
+  - "Vat Savitri vrat story"
+  - "Savitri Mahabharata"
+  - "Satyavan Savitri"
 related: [yama, sri-aurobindo, draupadi, yudhishthira]
 misconceptions:
   - claim: "Sāvitrī is a model of passive, obedient wifehood."

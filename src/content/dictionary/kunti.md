@@ -6,6 +6,30 @@ aliases: ["Kunti", "Pritha"]
 short: "Mother of Karṇa and the three elder Pāṇḍavas. With a mantra from the sage Durvāsas she bears sons by the gods Sūrya, Dharma, Vāyu and Indra, and she abandons Karṇa at birth."
 category: person
 tags: [mahabharata, women, mother, pandava]
+keyfacts:
+  - label: "Era"
+    value: "Epic period of the Mahābhārata"
+  - label: "Known for"
+    value: "Mother of Karṇa, Yudhiṣṭhira, Bhīma and Arjuna through a mantra given by Durvāsas"
+  - label: "Family"
+    value: "Born Pṛthā, daughter of the Yādava Śūra, sister of Vasudeva (Kṛṣṇa's aunt); adopted by Kuntibhoja; wife of Pāṇḍu"
+  - label: "Appears in"
+    value: "Mahābhārata: Ādi, Udyoga, post-war and Āśramavāsika Parvas; Bhāgavata (Kuntī-stuti)"
+  - label: "Death"
+    value: "In a forest fire, after retiring with Dhṛtarāṣṭra and Gāndhārī"
+faq:
+  - q: "Did Kunti curse women that they cannot keep secrets?"
+    a: "No. In the Critical Edition it is Yudhiṣṭhira, grieving after learning Karṇa was his elder brother, who makes that declaration; it is often misattributed to Kuntī."
+  - q: "How did Kunti have sons by the gods?"
+    a: "The sage Durvāsas gave her a mantra to summon any god for a child. She bore Karṇa by Sūrya before marriage, and later Yudhiṣṭhira (Dharma), Bhīma (Vāyu) and Arjuna (Indra)."
+  - q: "Why did Kunti tell her sons to share Draupadi?"
+    a: "When the brothers said they had brought alms, Kuntī, without looking, told them to share it all equally, and was dismayed on seeing Draupadī. The epic gives divine reasons for the marriage."
+search_terms:
+  - "Kunti Mahabharata"
+  - "Kunti curse on women"
+  - "Kunti and Karna"
+  - "Kunti sons gods"
+  - "Pritha Kunti Durvasa mantra"
 related: [karna, yudhishthira, arjuna, draupadi, pandu, madri, vidura]
 misconceptions:
   - claim: "Kuntī cursed all women never to be able to keep a secret."

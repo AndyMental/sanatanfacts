@@ -6,7 +6,30 @@ aliases: ["Khajuraho", "Khajuraho temples", "Kandariya Mahadeva", "Kharjuravahak
 short: "Khajuraho in Madhya Pradesh is a group of 10th–12th-century Chandela temples, Śaiva, Vaiṣṇava and Jain. They are famous for erotic sculpture, which makes up under a tenth of the carving. They are not 'sex temples'."
 category: place
 tags: [temple, chandela, madhya-pradesh, unesco, art, jain]
-related: [konark, ellora-kailasa, kama]
+keyfacts:
+  - label: "Region / state"
+    value: "Madhya Pradesh"
+  - label: "Associated deity"
+    value: "Śiva, Viṣṇu, Sūrya and Jain tīrthaṅkaras"
+  - label: "Built by"
+    value: "Chandela kings, c. 950–1050 CE (about 85 temples, some 25 survive)"
+  - label: "Main temples"
+    value: "Lakṣmaṇa (954 CE), Kandāriyā Mahādeva (c. 1030), Citragupta, Pārśvanātha"
+  - label: "Best known for"
+    value: "Sculpture, including erotic (maithuna) panels that make up under a tenth of the carving"
+  - label: "Status"
+    value: "UNESCO World Heritage Site since 1986"
+faq:
+  - q: "Are Khajuraho temples sex temples?"
+    a: "No. Erotic sculpture makes up under about 10% of the carving, mostly on outer walls and junction panels and never in the sanctum; the rest shows deities, apsarās, warriors, musicians and daily life."
+  - q: "Why are there erotic sculptures at Khajuraho?"
+    a: "Explanations include auspiciousness and fertility, protection against evil, Tantric symbolism of cosmic union, and depicting kāma as one of the four puruṣārthas. Devangana Desai stresses their deliberate placement at architectural junctions."
+  - q: "Who built the Khajuraho temples?"
+    a: "The Chandela kings, between about 950 and 1050 CE; they include Śaiva, Vaiṣṇava and Jain temples."
+  - q: "Do the Khajuraho carvings show gods having sex?"
+    a: "No. Nearly all the erotic figures are human or semi-divine couples; the principal deities are shown in iconic, non-sexual forms."
+search_terms: ["Khajuraho temples", "Khajuraho erotic sculptures meaning", "why erotic sculptures in Hindu temples", "Khajuraho Chandela", "Kandariya Mahadeva temple"]
+related: [konark, ellora-kailasa, kama, kamasutra]
 misconceptions:
   - claim: "Khajuraho is a 'temple of sex', a Kāma Sūtra in stone."
     correction: "Erotic (maithuna) sculpture forms under about 10% of the carving, mostly on outer walls and junction panels, never in the sanctum. The rest shows deities, apsarās, warriors, musicians and daily life. Scholars such as Devangana Desai read the maithuna figures as auspicious, protective or Tantric-symbolic within a cosmological programme, not as a sex manual."

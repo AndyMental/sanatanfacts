@@ -6,6 +6,32 @@ aliases: ["Holi", "Holika Dahan", "Dhulandi", "Phagwah", "Dol Jatra", "Basant Ut
 short: "The spring festival held on the full moon of Phālguna, beginning with the bonfire of Holikā Dahan and followed by throwing coloured powder and water. It is linked to Prahlāda and Holikā, Kṛṣṇa and Rādhā, and Kāma's burning by Śiva."
 category: festival
 tags: [festival, spring, colour, prahlada, krishna, phalguna]
+keyfacts:
+  - label: "When"
+    value: "Full moon (pūrṇimā) of Phālguna, February–March"
+  - label: "Where"
+    value: "Across India; weeks-long celebrations in Braj (Mathurā, Vṛndāvana, Barsānā)"
+  - label: "Key rites"
+    value: "Holikā Dahan bonfire the night before; throwing coloured powder (gulāl) and water"
+  - label: "Textual basis"
+    value: "Prahlāda story (Bhāgavata Purāṇa 7.4–10); Holākā in Śabara's Mīmāṃsā commentary; Harṣa's Ratnāvalī (7th century)"
+  - label: "Regional names"
+    value: "Holikā Dahan, Dhulandi, Phagwah, Dol Jatra, Basant Utsav; Kāma Dahanam (south)"
+  - label: "Associated stories"
+    value: "Prahlāda and Holikā; Kṛṣṇa and Rādhā; Kāma's burning by Śiva"
+faq:
+  - q: "Why is Holī celebrated?"
+    a: "The bonfire commemorates Prahlāda's protection by Viṣṇu and Holikā's burning, Braj re-enacts Kṛṣṇa's play with Rādhā and the gopīs, and in the south the day is linked to Kāma's burning by Śiva."
+  - q: "Is the Holikā story in the Bhāgavata Purāṇa?"
+    a: "The Bhāgavata (7.4–10) tells Prahlāda's story, but the specific Holikā episode comes from later Purāṇic and regional retellings."
+  - q: "How old is Holī?"
+    a: "At least 1,500 years in some form: a spring festival called Holākā is discussed by Śabara and spring revelry is described in Harṣa's 7th-century Ratnāvalī."
+search_terms:
+  - "Holi festival meaning"
+  - "why is Holi celebrated"
+  - "Holika Dahan story"
+  - "Holi Prahlad Holika"
+  - "Hindu festival of colours"
 related: [krishna, prahlada, panchanga, vaishnavism]
 verses: []
 misconceptions:

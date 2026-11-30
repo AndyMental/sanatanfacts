@@ -6,6 +6,33 @@ aliases: ["Vishnu Purana"]
 short: "One of the oldest and most 'classical' Mahāpurāṇas: 6 aṃśas (books), about 7,000 verses extant (tradition says 23,000), narrated by Parāśara to Maitreya. Vaiṣṇava; c. 300–500 CE in its core. Smṛti."
 category: text
 tags: [purana, smriti, vaishnava]
+keyfacts:
+  - label: "Type"
+    value: "Purāṇa (smṛti); a Vaiṣṇava Mahāpurāṇa"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Core c. 300–500 CE (estimates range from the 1st century BCE to the 10th century CE)"
+  - label: "Traditional view"
+    value: "Taught by Parāśara, transmitted by Vyāsa"
+  - label: "Structure"
+    value: "6 aṃśas, about 7,000 verses extant (tradition says 23,000)"
+  - label: "Narrator"
+    value: "Parāśara, father of Vyāsa, to Maitreya"
+  - label: "Main commentators"
+    value: "Cited heavily by Rāmānuja and other Śrīvaiṣṇava teachers; translated by H. H. Wilson (1840)"
+faq:
+  - q: "How many verses are in the Viṣṇu Purāṇa?"
+    a: "About 7,000 in its extant form, far fewer than the 23,000 that traditional lists give."
+  - q: "What does the Viṣṇu Purāṇa contain?"
+    a: "Six books: creation, Prahlāda and Dhruva; cosmography; manvantaras and the division of the Vedas; royal dynasties; the life of Kṛṣṇa; and dissolution and liberation."
+  - q: "Can the Viṣṇu Purāṇa dynasties be used to date Indian history?"
+    a: "They are valuable and partly match inscriptions, but their reign lengths and sequences are inconsistent across Purāṇas and cannot be used as precise chronology on their own."
+search_terms:
+  - "Vishnu Purana"
+  - "Vishnu Purana summary"
+  - "Vishnu Purana date"
+  - "Parashara Maitreya"
 related: [mahapurana, vishnu, bhagavata-purana, harivamsha, krishna]
 misconceptions:
   - claim: "The royal genealogies in the Viṣṇu Purāṇa give exact, reliable dates for ancient Indian history."

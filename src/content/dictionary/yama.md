@@ -6,7 +6,35 @@ aliases: ["Yamarāja", "Dharmarāja", "Kāla", "Antaka", "Mṛtyu"]
 short: "Lord of death and of the departed, in the Ṛgveda the first mortal to die and find the path to the ancestors; later the just judge of souls and teacher of Naciketas in the Kaṭha Upaniṣad."
 category: deity
 tags: [vedic, death, dharma, dikpala, upanishad]
-related: [naciketas, katha-upanishad, yudhishthira, chitragupta, surya, dharma]
+keyfacts:
+  - label: "Also known as"
+    value: "Yamarāja, Dharmarāja, Kāla, Antaka, Mṛtyu"
+  - label: "Vāhana (mount)"
+    value: "Buffalo"
+  - label: "Weapon / emblem"
+    value: "Noose and staff"
+  - label: "Abode"
+    value: "Ruler of the realm of the departed; guardian of the south"
+  - label: "Family"
+    value: "Son of Vivasvat (the sun); twin of Yamī (later the river Yamunā)"
+  - label: "Associated texts"
+    value: "Ṛgveda 10.10 and 10.14; Kaṭha Upaniṣad 1.1–1.2; Mahābhārata, Āraṇyaka Parva"
+  - label: "Attendant"
+    value: "Citragupta, his scribe, who keeps the record of deeds"
+faq:
+  - q: "Is Yama the same as Satan or the devil?"
+    a: "No. Yama is a deva, not an evil being. He is Dharmarāja, the impartial judge who gives each soul the fruit of its karma, and a teacher of the highest knowledge in the Kaṭha Upaniṣad."
+  - q: "Who was the first to die in the Ṛgveda?"
+    a: "The Ṛgveda presents Yama as the first mortal who died and found the path for the dead to the realm of the ancestors (RV 10.14)."
+  - q: "What did Yama teach Naciketas?"
+    a: "In the Kaṭha Upaniṣad, after Naciketas waits three days at his door and asks what happens after death, Yama tests him and then teaches the immortal self."
+search_terms:
+  - "Yamraj god of death"
+  - "Yama Dharmaraja"
+  - "Yama and Nachiketa"
+  - "Hindu god of death"
+  - "Yama Rigveda first mortal"
+related: [nachiketa, katha-upanishad, yudhishthira, chitragupta, surya, dharma]
 verses:
   - ref: "Bhagavad Gītā 10.29"
     translation: "Of the nāgas I am Ananta, of water-beings Varuṇa; of the ancestors I am Aryaman, and of those who restrain, I am Yama."

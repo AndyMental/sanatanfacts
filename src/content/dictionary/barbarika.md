@@ -6,7 +6,33 @@ aliases: ["Barbarik", "Khatu Shyam", "Shyam Baba", "Sheesh ke daani"]
 short: "Barbarīka, Ghaṭotkaca's son, is a warrior who could end the Kurukṣetra war with three arrows. He gives his head to Kṛṣṇa and watches the war from a hilltop, and is worshipped as Khāṭu Śyām in Rajasthan. He is not in Vyāsa's Mahābhārata; his story is in the Skanda Purāṇa and folk traditions."
 category: story
 tags: [mahabharata, skanda-purana, folk, khatu-shyam, rajasthan, krishna]
-related: [krishna, ghatotkacha, bhima]
+keyfacts:
+  - label: "Source text and location"
+    value: "Skanda Purāṇa, Māheśvara Khaṇḍa, Kaumārikā Khaṇḍa"
+  - label: "Main figures"
+    value: "Barbarīka, Kṛṣṇa, Ghaṭotkaca"
+  - label: "Theme"
+    value: "Self-sacrifice: Barbarīka gives his head to Kṛṣṇa"
+  - label: "Also told in"
+    value: "Folk traditions of Rajasthan, Gujarat and Nepal"
+  - label: "Where popular retellings differ"
+    value: "Often presented as part of the Mahābhārata, but he is absent from both its critical edition and its vulgate"
+  - label: "Worshipped as"
+    value: "Khāṭu Śyām, at the Khāṭu Śyām temple in Sikar district, Rajasthan"
+faq:
+  - q: "Is Barbarīka in the Mahābhārata?"
+    a: "No. Neither the critical edition nor the vulgate mentions him; his story comes from the Skanda Purāṇa and folk tradition."
+  - q: "Who is Khāṭu Śyām?"
+    a: "Khāṭu Śyām is Barbarīka, Ghaṭotkaca's son, worshipped in Rajasthan after Kṛṣṇa blessed him to be honoured as Śyām in the Kali age."
+  - q: "Why did Barbarīka give his head to Kṛṣṇa?"
+    a: "His vow to always fight for the losing side would have made the war endless or destroyed everyone, so Kṛṣṇa, disguised as a brāhmaṇa, asked for his head and he gave it."
+search_terms:
+  - "Barbarik story"
+  - "Khatu Shyam Baba story"
+  - "is Barbarik in Mahabharata"
+  - "Barbarika three arrows"
+  - "Sheesh ke daani"
+related: [krishna, ghatotkacha, bhima, mahabharata, kurukshetra]
 verses: []
 misconceptions:
   - claim: "Barbarīka's story is part of the Mahābhārata."

@@ -6,7 +6,38 @@ aliases: ["Kumbh Mela", "Maha Kumbh", "Ardh Kumbh", "Simhastha", "Kumbh"]
 short: "The Kumbha Melā is a mass bathing festival rotating among Prayāga, Haridvāra, Ujjayinī and Nāsik on a roughly twelve-year cycle set by Jupiter's position. The 2025 Prayagraj Mahā Kumbh is described as the largest human gathering on record, and it was photographed from orbit."
 category: place
 tags: [festival, tirtha, prayaga, haridvara, ujjayini, nashik, unesco]
-related: [prayaga, haridvara, ujjayini, godavari, ganga-river, samudra-manthan]
+keyfacts:
+  - label: "Region / state"
+    value: "Four sites: Prayāga (Gaṅgā–Yamunā), Haridvāra (Gaṅgā), Ujjayinī (Kṣiprā) and Nāsik–Tryambak (Godāvarī)"
+  - label: "When"
+    value: "A roughly twelve-year cycle at each site set by Jupiter's position, with an Ardha Kumbha midway at Prayāga and Haridvāra"
+  - label: "Key rites"
+    value: "Ritual bathing, led by the śāhī snāna processions of the akhāṛās, including the Nāgā sādhus"
+  - label: "Name"
+    value: "Kumbha, 'pot' (of amṛta), also the sign Aquarius"
+  - label: "Textual basis"
+    value: "No Purāṇa names a 'Kumbha Melā'; the twelve-year fair is attested at Haridvāra in the 17th century and at Prayāga from the 19th"
+  - label: "Best known for"
+    value: "The 2025 Prayagraj Mahā Kumbh (13 Jan–26 Feb 2025), described as the largest human gathering on record"
+  - label: "Recognition"
+    value: "UNESCO Intangible Cultural Heritage list, inscribed 2017"
+faq:
+  - q: "Is the Kumbh Mela mentioned in the Vedas or Puranas?"
+    a: "No Purāṇa names a 'Kumbha Melā', and the churning-of-the-ocean accounts do not describe amṛta drops falling at four sites. Bathing fairs at Prayāga and Haridvāra are old, but the twelve-year 'Kumbh' label is documented from the 17th to 19th centuries."
+  - q: "Is the Kumbh Mela visible from space?"
+    a: "Satellite and ISS imagery do show the vast tent city, pontoon bridges and lights, for example ESA's images and Don Pettit's ISS photo of 2025. The viral images credited to Sunita Williams were not taken by her."
+  - q: "Where is the Kumbh Mela held?"
+    a: "It rotates among Prayāga (Prayagraj), Haridvāra, Ujjayinī and Nāsik–Tryambak."
+  - q: "How often is the Kumbh Mela held?"
+    a: "On a roughly twelve-year cycle at each site, set by Jupiter's position, with an Ardha (half) Kumbha midway at Prayāga and Haridvāra."
+search_terms:
+  - "Kumbh Mela history"
+  - "Maha Kumbh 2025 Prayagraj"
+  - "Kumbh Mela visible from space"
+  - "Kumbh Mela four places"
+  - "Kumbh Mela every 12 years why"
+  - "Hindu festival largest gathering"
+related: [prayaga, haridvara, ujjayini, godavari, ganga-river, samudra-manthana]
 misconceptions:
   - claim: "Sunita Williams photographed the 2025 Mahā Kumbh from space (viral images)."
     correction: "The viral images were not taken from the ISS by her. Fact-checkers traced them to ISRO satellite imagery and unrelated aerial photos. Genuine orbital views do exist: NASA astronaut Don Pettit posted a night photo from the ISS, and ESA and ISRO published satellite images."

@@ -6,6 +6,32 @@ aliases: ["Haridwar", "Hardwar", "Gangadvara", "Mayapuri", "Har ki Pauri"]
 short: "Haridvāra (ancient Gaṅgādvāra, 'gate of the Gaṅgā') is where the Gaṅgā leaves the Himalaya for the plains. It is one of the four Kumbha Melā sites and is identified with Māyā, one of the Sapta Purī."
 category: place
 tags: [tirtha, ganga, kumbha-mela, sapta-puri, uttarakhand]
+keyfacts:
+  - label: "Region / state"
+    value: "Uttarakhand, where the Gaṅgā enters the plains"
+  - label: "Associated deity"
+    value: "Gaṅgā; sacred to Śaivas, Vaiṣṇavas and Śāktas (Māyā Devī, Caṇḍī and Manasā temples)"
+  - label: "Mentioned in"
+    value: "Mahābhārata, Āraṇyakaparvan (as Gaṅgādvāra); Purāṇas"
+  - label: "Pilgrimage group"
+    value: "One of the four Kumbha Melā sites; identified with Māyā of the Sapta Purī"
+  - label: "Best known for"
+    value: "Har kī Pauṛī ghāṭ and the evening Gaṅgā ārati"
+  - label: "Other names"
+    value: "Gaṅgādvāra, Māyāpurī, Hardwar"
+faq:
+  - q: "What does Haridvāra mean?"
+    a: "It is read both as Hari-dvāra, gate to Viṣṇu's Badrīnāth, and Hara-dvāra, gate to Śiva's Kedārnāth; the older epic name is Gaṅgādvāra, 'gate of the Gaṅgā'."
+  - q: "When is the Kumbha Melā held at Haridvāra?"
+    a: "When Jupiter is in Aquarius (Kumbha) and the Sun in Aries."
+  - q: "Where was Dakṣa's sacrifice held?"
+    a: "Tradition places it at Kankhal, now part of Haridvāra."
+search_terms:
+  - "Haridwar significance"
+  - "Har ki Pauri Haridwar"
+  - "Haridwar Kumbh Mela"
+  - "Hari dwar or Har dwar meaning"
+  - "Gangadwara"
 related: [ganga-river, kumbha-mela, sapta-puri, kedarnath, badrinath, char-dham]
 misconceptions:
   - claim: "The name means only 'gate of Hari (Viṣṇu)', so it is purely a Vaiṣṇava site."

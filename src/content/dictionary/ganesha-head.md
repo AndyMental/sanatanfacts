@@ -6,7 +6,26 @@ aliases: ["Ganesha's head", "Ganesh beheading", "Gajanana origin", "Shani and Ga
 short: "Purāṇic accounts differ. In the Śiva Purāṇa, Pārvatī's son guards her door, Śiva's host beheads him, and Śiva revives him with an elephant's head. In the Brahmavaivarta Purāṇa, the head falls off when Śani looks at the infant, and Viṣṇu brings an elephant's head."
 category: story
 tags: [purana, ganesha, shiva, parvati, shani, versions]
-related: [ganesha, shiva, parvati, ganesha-kartikeya-race, ganesh-chaturthi]
+keyfacts:
+  - label: "Source text and location"
+    value: "Śiva Purāṇa, Rudra Saṃhitā, Kumāra Khaṇḍa; Brahmavaivarta Purāṇa, Gaṇapati Khaṇḍa"
+  - label: "Main figures"
+    value: "Gaṇeśa, Pārvatī, Śiva, Śani, Viṣṇu"
+  - label: "Theme"
+    value: "Beheading, restoration and Gaṇeśa's right to be worshipped first"
+  - label: "Also told in"
+    value: "Other Purāṇas, including versions where he is born with the elephant head"
+  - label: "Where popular retellings differ"
+    value: "Cause of beheading: battle with Śiva's gaṇas vs. Śani's gaze"
+faq:
+  - q: "How did Ganesha get his elephant head?"
+    a: "In the Śiva Purāṇa, Pārvatī's son guards her door, is beheaded in battle with Śiva's host, and Śiva revives him with the head of an elephant. In the Brahmavaivarta Purāṇa the head falls off when Śani looks at the infant and Viṣṇu brings an elephant's head."
+  - q: "Is there one true version of the Ganesha head story?"
+    a: "No. The Śiva Purāṇa itself says the story is told differently in different kalpas, and other Purāṇas give further variants."
+  - q: "Does Ganesha's head prove ancient plastic surgery?"
+    a: "No. The Purāṇas describe a divine act of restoration, not surgery; for real early surgery historians point to the Suśruta Saṃhitā's rhinoplasty."
+search_terms: ["how did Ganesha get his elephant head", "why does Ganesha have an elephant head", "Ganesha head story Shiva", "Shani Ganesha head", "Ganesha plastic surgery claim", "Hindu god elephant head story"]
+related: [ganesha, shiva, parvati, ganesha-kartikeya-race, ganesha-chaturthi]
 verses: []
 misconceptions:
   - claim: "The elephant head proves that ancient India practised plastic surgery or head transplants."

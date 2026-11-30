@@ -6,6 +6,34 @@ aliases: ["Vedanga", "Six limbs of the Veda"]
 short: "The six 'limbs' of Vedic study: Śikṣā (phonetics), Kalpa (ritual), Vyākaraṇa (grammar), Nirukta (etymology), Chandas (metre) and Jyotiṣa (astronomy/calendar). Auxiliary sciences in sūtra form, c. 800–200 BCE. Smṛti, not śruti."
 category: text
 tags: [vedanga, smriti, veda, grammar]
+keyfacts:
+  - label: "Type"
+    value: "Smṛti; six auxiliary sciences of the Veda"
+  - label: "Language"
+    value: "Sanskrit, mostly in sūtra form"
+  - label: "Approx. date (scholarly)"
+    value: "c. 800–200 BCE for most core texts"
+  - label: "Traditional view"
+    value: "Composed by sages to serve the eternal Veda"
+  - label: "Structure"
+    value: "Śikṣā (phonetics), Kalpa (ritual), Vyākaraṇa (grammar), Nirukta (etymology), Chandas (metre), Jyotiṣa (calendar and astronomy)"
+  - label: "Attributed to"
+    value: "Pāṇini, Yāska, Piṅgala, Lagadha and the authors of the Kalpa Sūtras"
+  - label: "Earliest list"
+    value: "Muṇḍaka Upaniṣad 1.1.5"
+faq:
+  - q: "What are the six Vedāṅgas?"
+    a: "Śikṣā (phonetics), Kalpa (ritual), Vyākaraṇa (grammar), Nirukta (etymology), Chandas (metre) and Jyotiṣa (calendar and astronomy)."
+  - q: "Are the Vedāṅgas part of the Vedas?"
+    a: "No. They are auxiliary disciplines for preserving, understanding and using the Veda, and tradition classes them as smṛti composed by human teachers, not śruti."
+  - q: "Which Upaniṣad lists the Vedāṅgas?"
+    a: "The Muṇḍaka Upaniṣad (1.1.5) lists all six as part of the 'lower knowledge', together with the four Vedas."
+search_terms:
+  - "Vedanga meaning"
+  - "six Vedangas list"
+  - "limbs of the Veda"
+  - "Shiksha Kalpa Vyakarana Nirukta Chandas Jyotisha"
+  - "Vedangas smriti"
 related: [veda, jyotisha, ashtadhyayi, mundaka-upanishad, dharmashastra]
 verses:
   - ref: "Muṇḍaka Upaniṣad 1.1.5"

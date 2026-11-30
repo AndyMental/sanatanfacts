@@ -6,6 +6,36 @@ aliases: ["Bhagavata Purana", "Śrīmad Bhāgavatam", "Srimad Bhagavatam"]
 short: "The most influential Purāṇa of Kṛṣṇa-bhakti: 12 skandhas, traditionally 18,000 verses. Its tenth book tells Kṛṣṇa's life, including the rāsa-līlā. Smṛti; scholars date it c. 800–1000 CE, likely in south India."
 category: text
 tags: [purana, smriti, vaishnava, krishna, bhakti]
+keyfacts:
+  - label: "Type"
+    value: "Purāṇa (smṛti); a Mahāpurāṇa treated by Vaiṣṇavas as the supreme Purāṇa"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 800–1000 CE, probably from the Tamil region (some argue c. 500–600 CE)"
+  - label: "Traditional view"
+    value: "Vyāsa's last and greatest work, composed after the Mahābhārata"
+  - label: "Structure"
+    value: "12 skandhas, about 335 chapters, traditionally 18,000 ślokas"
+  - label: "Narrator"
+    value: "Śuka, son of Vyāsa, to King Parīkṣit"
+  - label: "Best-known section"
+    value: "Book 10, the life of Kṛṣṇa, including the rāsa-pañcādhyāyī (10.29–33)"
+faq:
+  - q: "How old is the Bhāgavata Purāṇa?"
+    a: "Tradition holds that Vyāsa composed it after the Mahābhārata. Scholars, noting its links with Āḻvār poetry and the Viṣṇu Purāṇa, date it c. 800–1000 CE, with some arguing for c. 500–600 CE."
+  - q: "How many chapters and verses are in the Śrīmad Bhāgavatam?"
+    a: "It has 12 skandhas and about 335 chapters, with traditionally 18,000 verses."
+  - q: "Where is the list of 28 hells found?"
+    a: "The best-known list of 28 named hells is in Bhāgavata Purāṇa 5.26, not the Garuḍa Purāṇa."
+  - q: "Which traditions are based on the Bhāgavata?"
+    a: "It is the scriptural foundation of the Gauḍīya (Caitanya), Vallabha (Puṣṭimārga) and Nimbārka traditions."
+search_terms:
+  - "Srimad Bhagavatam"
+  - "Bhagavata Purana date"
+  - "Bhagavatam 12 cantos"
+  - "Bhagavata Purana tenth canto Krishna"
+  - "28 hells Bhagavatam"
 related: [mahapurana, krishna, bhakti, harivamsha, vishnu-purana, gita-govinda, divya-prabandham, garuda-purana]
 misconceptions:
   - claim: "The Bhāgavata Purāṇa is 5,000 years old because it was composed by Vyāsa just after Kṛṣṇa's departure."

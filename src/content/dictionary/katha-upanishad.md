@@ -6,6 +6,35 @@ aliases: ["Katha Upanishad", "Kathopanishad", "Kāṭhaka Upaniṣad"]
 short: "Upaniṣad of the Kṛṣṇa Yajurveda (Kaṭha school): 2 chapters of 3 vallīs each. The boy Naciketas questions Yama, god of death, about what survives death. Source of the chariot image and verses echoed in the Bhagavad Gītā."
 category: text
 tags: [upanishad, shruti, vedanta, yajurveda, death]
+keyfacts:
+  - label: "Type"
+    value: "Śruti; Upaniṣad of the Kṛṣṇa Yajurveda (Kaṭha school)"
+  - label: "Language"
+    value: "Vedic Sanskrit, in verse"
+  - label: "Approx. date (scholarly)"
+    value: "c. 5th–1st century BCE; Olivelle places it among the later verse Upaniṣads"
+  - label: "Traditional view"
+    value: "Śruti"
+  - label: "Structure"
+    value: "2 adhyāyas of 3 vallīs each, about 119 verses"
+  - label: "Main figures"
+    value: "Naciketas and Yama"
+  - label: "Key teachings"
+    value: "Śreyas and preyas (1.2.1–2), the deathless Self (1.2.18–19), the chariot image (1.3.3–9), 'arise, awake' (1.3.14)"
+faq:
+  - q: "What is the Katha Upanishad about?"
+    a: "The boy Naciketas, sent to Death by his father, receives three boons from Yama and asks what survives death. Yama teaches the deathless Self, the choice between the good and the pleasant, and the chariot image of the mind."
+  - q: "Is 'Arise, awake and stop not till the goal is reached' from the Upanishads?"
+    a: "Vivekananda's popular line is a free rendering of Kaṭha Upaniṣad 1.3.14, which says 'arise, awake, approach the great ones and learn'. The words 'stop not till the goal is reached' are his addition."
+  - q: "What is the chariot analogy in the Katha Upanishad?"
+    a: "Kaṭha 1.3.3–9 compares the body to a chariot, the senses to horses, the mind to the reins and the intellect to the charioteer, with the Self as the rider."
+search_terms:
+  - "Katha Upanishad summary"
+  - "Kathopanishad Nachiketa Yama"
+  - "chariot analogy Upanishad"
+  - "arise awake Katha Upanishad"
+  - "uttishthata jagrata meaning"
+  - "Hindu text on death Katha Upanishad"
 related: [upanishad, krishna-yajurveda, atman, bhagavad-gita, yama, nachiketa]
 verses:
   - ref: "Kaṭha Upaniṣad 1.3.14"

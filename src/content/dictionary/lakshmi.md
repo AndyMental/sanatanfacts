@@ -6,7 +6,35 @@ aliases: ["Lakshmi", "Śrī", "Padmā", "Kamalā", "Mahālakṣmī"]
 short: "Goddess of prosperity, good fortune, beauty and auspiciousness, consort of Viṣṇu, who rises from the churning of the ocean; for Śrī Vaiṣṇavas she is the compassionate mediator of grace."
 category: deity
 tags: [devi, vaishnava, prosperity, diwali]
-related: [vishnu, samudra-manthan, diwali, sita, radha, mahavidya]
+keyfacts:
+  - label: "Also known as"
+    value: "Śrī, Padmā, Kamalā, Mahālakṣmī"
+  - label: "Consort"
+    value: "Viṣṇu"
+  - label: "Weapon / emblem"
+    value: "Lotus; gold coins flowing from her hand; bathed by two elephants (Gaja-Lakṣmī)"
+  - label: "Associated texts"
+    value: "Śrī Sūkta (Ṛgveda khila); Viṣṇu Purāṇa 1.9; Bhāgavata Purāṇa 8.8"
+  - label: "Main festivals"
+    value: "Dīpāvalī (Lakṣmī Pūjā); Fridays"
+  - label: "Avatāra forms"
+    value: "Sītā with Rāma; Rukmiṇī (and in some traditions Rādhā) with Kṛṣṇa"
+  - label: "Theology"
+    value: "In Śrī Vaiṣṇavism the compassionate mediator of Viṣṇu's grace (puruṣakāra)"
+faq:
+  - q: "Is Lakṣmī only the goddess of money?"
+    a: "No. She stands for prosperity in a wide sense: fertility, health, beauty, sovereignty, auspiciousness and spiritual welfare."
+  - q: "How was Lakṣmī born?"
+    a: "In the Purāṇic churning of the ocean (Viṣṇu Purāṇa 1.9; Bhāgavata 8.8) she rises from the milk ocean and chooses Viṣṇu."
+  - q: "What are the Aṣṭalakṣmī?"
+    a: "A group of eight forms of Lakṣmī, ranging from wealth and grain to courage and knowledge."
+search_terms:
+  - "Goddess Lakshmi"
+  - "Lakshmi samudra manthan"
+  - "Sri Suktam Lakshmi"
+  - "Ashtalakshmi eight forms"
+  - "Hindu goddess of wealth Lakshmi"
+related: [vishnu, samudra-manthana, dipavali, sita, radha, mahavidya]
 misconceptions:
   - claim: "Lakṣmī is only the goddess of money."
     correction: "Śrī/Lakṣmī stands for prosperity in a wide sense: fertility, health, beauty, royal sovereignty, auspiciousness and spiritual welfare. The Śrī Sūkta asks her to drive away misfortune (alakṣmī) and bring cattle, grain and fame, and Śrī Vaiṣṇava theology sees her as the mediator of Viṣṇu's grace (puruṣakāra). Reducing her to cash misses most of her meaning."

@@ -6,6 +6,29 @@ aliases: ["Devi Mahatmya", "Durgā Saptaśatī", "Durga Saptashati", "Caṇḍī
 short: "'Glory of the Goddess': 13 chapters of the Mārkaṇḍeya Purāṇa, traditionally 700 verses (Saptaśatī), in which the Goddess slays Madhu-Kaiṭabha, Mahiṣāsura and Śumbha-Niśumbha. The core text of Śākta worship, recited at Navarātri. c. 400–600 CE."
 category: text
 tags: [purana, smriti, shakta, durga, navaratri]
+keyfacts:
+  - label: "Type"
+    value: "Smṛti (part of a Purāṇa); functions as scripture of the highest rank for Śāktas"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 400–600 CE"
+  - label: "Traditional view"
+    value: "Part of the Mārkaṇḍeya Purāṇa, narrated by Mārkaṇḍeya (sage Medhas to Suratha and Samādhi)"
+  - label: "Structure"
+    value: "13 chapters (Mārkaṇḍeya Purāṇa 81–93); traditionally 700 verses, about 580 ślokas by plain count"
+  - label: "Episodes"
+    value: "Madhu-Kaiṭabha (ch. 1); Mahiṣāsura (2–4); Śumbha-Niśumbha (5–10)"
+  - label: "Use"
+    value: "Recited in full at Navarātri and Durgā Pūjā"
+faq:
+  - q: "What is the Durga Saptashati?"
+    a: "It is the Devī Māhātmya, 13 chapters of the Mārkaṇḍeya Purāṇa in which the Goddess slays Madhu-Kaiṭabha, Mahiṣāsura and Śumbha-Niśumbha. It is the core text of Śākta worship."
+  - q: "Does the Durga Saptashati have 700 verses?"
+    a: "The 700 is a ritual count that includes half-verses, speaker lines and mantras. By plain verse count the text has about 580 ślokas."
+  - q: "When is the Devi Mahatmya recited?"
+    a: "It is recited in full at Navarātri and Durgā Pūjā, with added limbs such as the kavaca, argalā and kīlaka."
+search_terms: ["Durga Saptashati", "Devi Mahatmyam meaning", "Chandi Path", "Devi Mahatmya chapters", "Durga Saptashati 700 verses"]
 related: [markandeya-purana, durga, mahishasura, navaratri, kali, agama]
 misconceptions:
   - claim: "Mahiṣāsura was a historical tribal or Dalit king whom the text demonised."

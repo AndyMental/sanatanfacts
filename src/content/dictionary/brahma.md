@@ -6,6 +6,37 @@ aliases: ["Brahma", "Pitāmaha", "Svayambhū", "Caturmukha", "Prajāpati"]
 short: "Four-faced creator deva of the Purāṇas, born from the lotus of Viṣṇu's navel, member of the Trimūrti; he is rarely worshipped in temples, and several conflicting Purāṇic curse stories explain why."
 category: deity
 tags: [puranic, creation, trimurti, pushkar]
+keyfacts:
+  - label: "Also known as"
+    value: "Pitāmaha, Svayambhū, Caturmukha, Prajāpati"
+  - label: "Consort"
+    value: "Sarasvatī"
+  - label: "Vāhana (mount)"
+    value: "Haṃsa (swan)"
+  - label: "Form"
+    value: "Four faces, from which the four Vedas came"
+  - label: "Origin"
+    value: "Born on a lotus from the navel of Viṣṇu (Bhāgavata Purāṇa 3.8)"
+  - label: "Role"
+    value: "Creator in the Trimūrti; inherits much of the Vedic Prajāpati's role"
+  - label: "Associated texts"
+    value: "Śiva Purāṇa (Vidyeśvara Saṃhitā), Padma Purāṇa (Sṛṣṭi Khaṇḍa), Bhāgavata Purāṇa"
+  - label: "Best-known temple"
+    value: "Puṣkar, Rajasthan (not the only one)"
+faq:
+  - q: "Why is Brahmā not worshipped much?"
+    a: "The Purāṇas give several conflicting curse stories, by Śiva, by Sāvitrī or by Bhṛgu, and historians add that Purāṇic devotion focused on Viṣṇu, Śiva and the Devī. No single curse explains it."
+  - q: "Is Pushkar the only Brahmā temple?"
+    a: "No. It is the most famous, but there are others, such as Khedbrahma in Gujarat and Asotra in Rajasthan, and Brahmā is also worshipped in Southeast Asia."
+  - q: "Is Brahmā the same as Brahman?"
+    a: "No. Brahmā is a personal creator deva with a cosmic lifespan; Brahman is the impersonal ultimate reality of the Upaniṣads."
+search_terms:
+  - "Brahma god of creation"
+  - "why Brahma is not worshipped"
+  - "Brahma temple Pushkar"
+  - "Brahma four heads"
+  - "Brahma vs Brahman"
+  - "Hindu creator god Brahma"
 related: [trimurti, prajapati, sarasvati, vishnu, shiva, brahman]
 misconceptions:
   - claim: "Brahmā is not worshipped because of a single curse."

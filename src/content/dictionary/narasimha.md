@@ -6,6 +6,35 @@ aliases: ["Narasimha", "Nṛsiṃha", "Man-lion avatar"]
 short: "The man-lion avatāra of Viṣṇu, fourth of the Daśāvatāra, who bursts from a pillar at twilight to kill the tyrant Hiraṇyakaśipu and protect his devotee Prahlāda."
 category: deity
 tags: [vaishnava, avatara, dashavatara, prahlada, holi]
+keyfacts:
+  - label: "Also known as"
+    value: "Nṛsiṃha; the man-lion avatāra; Lakṣmī-Narasiṃha in peaceful form"
+  - label: "Avatāra of"
+    value: "Viṣṇu, the fourth of the Daśāvatāra"
+  - label: "Consort"
+    value: "Lakṣmī (in the Lakṣmī-Narasiṃha form)"
+  - label: "Associated texts"
+    value: "Bhāgavata Purāṇa 7.2–7.10; Viṣṇu Purāṇa 1.16–1.20"
+  - label: "Main festivals"
+    value: "Holī (linked with Prahlāda and the burning of Holikā)"
+  - label: "Major temples"
+    value: "Ahobilam, Simhachalam, Melkote"
+  - label: "Devotee"
+    value: "Prahlāda, son of Hiraṇyakaśipu"
+faq:
+  - q: "Why did Vishnu take the Narasimha form?"
+    a: "Hiraṇyakaśipu had a boon that he could be killed by neither man nor animal, neither indoors nor outdoors, neither by day nor by night. Narasiṃha, a man-lion, emerged from a pillar and killed him at twilight on the threshold, fulfilling every condition, to protect Prahlāda."
+  - q: "Is Narasimha a god of anger?"
+    a: "His fury in the Bhāgavata Purāṇa is aimed only at the tyrant who tortured his child for devotion. He is calmed by Prahlāda and worshipped as the protector of devotees."
+  - q: "How is Narasimha connected to Holi?"
+    a: "The burning of Holikā, Prahlāda's aunt, who tried to burn him, is linked with the festival of Holī."
+search_terms:
+  - "Narasimha avatar story"
+  - "Narasimha and Prahlada"
+  - "Hiranyakashipu boon"
+  - "Lakshmi Narasimha"
+  - "fourth avatar of Vishnu"
+  - "Hindu god half man half lion"
 related: [dashavatara, vishnu, prahlada, hiranyakashipu, varaha, holi]
 misconceptions:
   - claim: "Narasiṃha is a god of rage and violence."

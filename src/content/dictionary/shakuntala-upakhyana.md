@@ -6,7 +6,31 @@ aliases: ["Shakuntala", "Shakuntalopakhyana", "Abhijnanashakuntalam", "Dushyanta
 short: "In the Mahābhārata's Ādi Parva, King Duṣyanta marries Śakuntalā, Kaṇva's foster-daughter, by gāndharva rite, then denies her in court until a voice from heaven confirms that their son Bharata is his. The ring, Durvāsas's curse and the memory loss come from Kālidāsa's play."
 category: story
 tags: [mahabharata, adi-parva, shakuntala, dushyanta, bharata, kalidasa]
-related: [bharata-chakravartin, kalidasa, kanva]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Ādi Parva, Śakuntalopākhyāna (1.62–69)"
+  - label: "Main figures"
+    value: "Śakuntalā, Duṣyanta, Kaṇva, Bharata; Śakuntalā is daughter of Viśvāmitra and Menakā"
+  - label: "Theme"
+    value: "Truth and the dignity of the wife; Śakuntalā confronts the king who denies her"
+  - label: "Also told in"
+    value: "Kālidāsa's Abhijñānaśākuntalam (c. 4th–5th century CE)"
+  - label: "Where popular retellings differ"
+    value: "Durvāsas's curse, the lost ring and the fisherman come from Kālidāsa, not the epic"
+faq:
+  - q: "Is the ring story in the Mahabharata?"
+    a: "No. In the Mahābhārata Duṣyanta knowingly denies Śakuntalā. Durvāsas's curse, the lost ring and the fisherman were added by Kālidāsa."
+  - q: "Who were Shakuntala's parents?"
+    a: "She was the daughter of Viśvāmitra and the apsaras Menakā, raised as the foster-daughter of the sage Kaṇva."
+  - q: "Who was the son of Shakuntala and Dushyanta?"
+    a: "Bharata. A heavenly voice declared the child Duṣyanta's son in court."
+search_terms:
+  - "Shakuntala Dushyanta story"
+  - "Shakuntala Mahabharata"
+  - "Abhijnanashakuntalam vs Mahabharata"
+  - "Shakuntala ring story"
+  - "Bharata son of Dushyanta"
+related: [bharata-chakravartin, kalidasa, kanva, mahabharata]
 verses: []
 misconceptions:
   - claim: "In the Mahābhārata, Duṣyanta forgot Śakuntalā because of Durvāsas's curse and remembered her when he saw the ring."

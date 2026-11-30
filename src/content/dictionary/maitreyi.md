@@ -6,6 +6,31 @@ aliases: ["Maitreyi"]
 short: "Wife of Yājñavalkya in the Bṛhadāraṇyaka Upaniṣad (2.4, 4.5) who refuses a share of his wealth and asks instead for the knowledge that leads to immortality."
 category: person
 tags: [upanishad, women, vedanta]
+keyfacts:
+  - label: "Era"
+    value: "Upaniṣadic period"
+  - label: "Tradition / school"
+    value: "Upaniṣadic teaching on the Self; described as a brahmavādinī"
+  - label: "Known for"
+    value: "Refusing a share of Yājñavalkya's wealth and asking for the knowledge that leads to immortality"
+  - label: "Teacher(s)"
+    value: "Her husband, the sage Yājñavalkya"
+  - label: "Appears in"
+    value: "Bṛhadāraṇyaka Upaniṣad 2.4 and 4.5"
+  - label: "Famous line"
+    value: "'What would I do with something that will not make me immortal?' (BU 2.4.3)"
+faq:
+  - q: "Who was Maitreyī?"
+    a: "One of the two wives of the sage Yājñavalkya in the Bṛhadāraṇyaka Upaniṣad, who asked him for the knowledge of immortality instead of wealth."
+  - q: "Was Maitreyī Yājñavalkya's only wife?"
+    a: "No. BU 2.4.1 and 4.5.1 say he had two wives, Maitreyī and Kātyāyanī."
+  - q: "Did Maitreyī compose Ṛgvedic hymns?"
+    a: "No Ṛgvedic hymn is attributed to her in the Anukramaṇī lists; her fame rests on the Bṛhadāraṇyaka dialogue."
+search_terms:
+  - "Maitreyi Yajnavalkya dialogue"
+  - "who was Maitreyi"
+  - "Maitreyi Brihadaranyaka Upanishad"
+  - "women in Upanishads Maitreyi"
 related: [yajnavalkya, gargi, brihadaranyaka-upanishad, atman, moksha]
 verses:
   - ref: "Bṛhadāraṇyaka Upaniṣad 2.4.3"

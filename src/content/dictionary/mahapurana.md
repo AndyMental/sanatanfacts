@@ -6,6 +6,33 @@ aliases: ["Mahapuranas", "18 Puranas", "Aṣṭādaśa Purāṇa"]
 short: "The 18 'great' Purāṇas: encyclopaedic Sanskrit texts on cosmology, genealogy, deities, pilgrimage and dharma, compiled c. 300–1500 CE in many layers. Smṛti. Lists of the 18 vary slightly; traditionally they total 400,000 verses."
 category: text
 tags: [purana, smriti]
+keyfacts:
+  - label: "Type"
+    value: "Purāṇa (smṛti)"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Layers from c. 300 to 1500 CE and later"
+  - label: "Traditional view"
+    value: "Compiled by Vyāsa and narrated by the sūta Lomaharṣaṇa or Ugraśravas; traditionally 400,000 verses in all"
+  - label: "Structure"
+    value: "18 texts; classically defined by five topics (pañcalakṣaṇa): sarga, pratisarga, vaṃśa, manvantara, vaṃśānucarita"
+  - label: "The 18"
+    value: "Brahma, Padma, Viṣṇu, Śiva (or Vāyu), Bhāgavata, Nārada, Mārkaṇḍeya, Agni, Bhaviṣya, Brahmavaivarta, Liṅga, Varāha, Skanda, Vāmana, Kūrma, Matsya, Garuḍa, Brahmāṇḍa"
+faq:
+  - q: "What are the 18 Mahapuranas?"
+    a: "The usual list is Brahma, Padma, Viṣṇu, Śiva (some lists give Vāyu), Bhāgavata, Nārada, Mārkaṇḍeya, Agni, Bhaviṣya, Brahmavaivarta, Liṅga, Varāha, Skanda, Vāmana, Kūrma, Matsya, Garuḍa and Brahmāṇḍa."
+  - q: "Are the Puranas fiction or history?"
+    a: "Neither simply. They mix sacred narrative, genealogy, cosmology, ritual, law and devotional theology; some royal genealogies partly match historical records, and tradition counts them as smṛti."
+  - q: "What is the difference between a Mahapurana and an Upapurana?"
+    a: "The 18 Mahāpurāṇas are the 'great' Purāṇas; there are also 18 or more Upapurāṇas ('lesser Purāṇas') and many local Sthala Purāṇas."
+search_terms:
+  - "18 Puranas list"
+  - "Mahapuranas names"
+  - "what are the Puranas"
+  - "Puranas history or fiction"
+  - "Hindu Puranas"
+  - "pancha lakshana Purana"
 related: [purana, bhagavata-purana, vishnu-purana, shiva-purana, markandeya-purana, garuda-purana, bhavishya-purana, itihasa]
 misconceptions:
   - claim: "The Purāṇas are just fiction, made-up stories."

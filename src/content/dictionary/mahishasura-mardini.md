@@ -6,7 +6,32 @@ aliases: ["Mahishasura Mardini", "Slaying of Mahishasura", "Durga and Mahishasur
 short: "In the Devī Māhātmya (Mārkaṇḍeya Purāṇa, chapters 2–4), the gods' combined radiance forms the Goddess, who kills the buffalo-demon Mahiṣa after he has driven them from heaven. Durgā Pūjā and Navarātri celebrate this victory."
 category: story
 tags: [devi-mahatmya, durga, mahishasura, shakta, navaratri, markandeya-purana]
-related: [durga, devi-mahatmya, raktabija-vadha, navaratri, durga-puja]
+keyfacts:
+  - label: "Source text and location"
+    value: "Devī Māhātmya (Mārkaṇḍeya Purāṇa), Madhyama Carita, chapters 2–4"
+  - label: "Main figures"
+    value: "The Goddess (Durgā), Mahiṣāsura, Indra and the gods"
+  - label: "Theme"
+    value: "The gods' combined power (tejas) becomes the Goddess, who defeats Mahiṣa in open battle"
+  - label: "Also told in"
+    value: "Celebrated in Durgā Pūjā and Navarātri; the Śakrādi Stuti (chapter 4)"
+  - label: "Where popular retellings differ"
+    value: "A 'seduction' counter-story not found in the text; 'Ayi giri nandini' is a later hymn, not part of the Devī Māhātmya"
+faq:
+  - q: "Who killed Mahishasura?"
+    a: "The Goddess, formed from the combined radiance of the gods and armed with their weapons, killed the buffalo-demon Mahiṣa in battle, as told in Devī Māhātmya chapters 2–4."
+  - q: "Is Ayi Giri Nandini part of the Devi Mahatmya?"
+    a: "No. 'Ayi giri nandini' is a later devotional hymn traditionally attributed to Śaṅkarācārya, though the attribution is doubtful; it is not among the Devī Māhātmya's 700 verses."
+  - q: "Was Mahishasura a tribal king killed by deceit?"
+    a: "That reading was promoted at events in the 2010s, but in the Devī Māhātmya Mahiṣa is an asura conqueror whom the Goddess meets in open battle. Some Asur communities revere a Mahiṣa-like ancestor as a separate living tradition."
+search_terms:
+  - "Mahishasura Mardini story"
+  - "Durga kills Mahishasura"
+  - "Mahishasura Devi Mahatmya"
+  - "Ayi giri nandini origin"
+  - "Durga Puja story"
+  - "Mahishasura martyrdom claim"
+related: [durga, devi-mahatmya, raktabija-vadha, navaratri]
 verses: []
 misconceptions:
   - claim: "Mahiṣāsura was a benevolent tribal or Bahujan king, killed by deceit by a woman sent to seduce him."

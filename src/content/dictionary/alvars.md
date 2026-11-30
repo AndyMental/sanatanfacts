@@ -6,6 +6,31 @@ aliases: ["Alvars", "Azhwars", "Alwars"]
 short: "Twelve Tamil Vaiṣṇava poet-saints (c. 6th–9th century) whose hymns, collected in the Nālāyira Divya Prabandham (the 'Tamil Veda'), shaped Śrīvaiṣṇava bhakti and Rāmānuja's tradition."
 category: person
 tags: [bhakti, tamil, vaishnava, srivaishnava, saints]
+keyfacts:
+  - label: "Era"
+    value: "c. 6th–9th century CE"
+  - label: "Region"
+    value: "Tamil country"
+  - label: "Tradition / school"
+    value: "Śrīvaiṣṇava bhakti"
+  - label: "Number"
+    value: "Twelve poet-saints"
+  - label: "Key works"
+    value: "Nālāyira Divya Prabandham (about 4,000 hymns); Nammāḻvār's Tiruvāymoḻi"
+  - label: "Known for"
+    value: "Hymns to Viṣṇu that define the 108 divya-deśams"
+  - label: "Compiled by"
+    value: "Nāthamuni (10th century)"
+faq:
+  - q: "Who are the 12 Alvars?"
+    a: "Poykai, Pūtam, Pēy, Tirumaḻicai, Nammāḻvār, Madhurakavi, Kulacēkarar, Periyāḻvār, Āṇḍāḷ, Toṇṭaraṭippoṭi, Tiruppāṇ and Tirumaṅkai. They were Tamil poet-saints devoted to Viṣṇu."
+  - q: "What does Alvar mean?"
+    a: "'Āḻvār' means 'one immersed' in God."
+  - q: "Were all the Alvars brahmins?"
+    a: "No. They came from many backgrounds: Nammāḻvār was from a cultivator family, Tirumaṅkai was a chieftain, Tiruppāṇ Āḻvār was a bard of a caste then treated as untouchable, and Āṇḍāḷ was a woman."
+  - q: "Why is the Divya Prabandham called the Tamil Veda?"
+    a: "Śrīvaiṣṇavas treat the Āḻvārs' 4,000 hymns, especially Nammāḻvār's Tiruvāymoḻi, as equal to the Vedas, and Rāmānuja's tradition built its 'dual Vedānta' on them."
+search_terms: ["12 Alvars names", "Alvars Tamil saints", "who were the Alvars", "Alvar saints Vishnu", "Nalayira Divya Prabandham Alvars", "Hindu Tamil Vaishnava saints"]
 related: [andal, nayanars, ramanuja, divya-prabandham, nammalvar, srirangam]
 misconceptions:
   - claim: "Bhakti saints were all brāhmaṇas."

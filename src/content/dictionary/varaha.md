@@ -6,6 +6,32 @@ aliases: ["Varaha avatar", "Boar avatar", "Ādi Varāha"]
 short: "The boar avatāra of Viṣṇu, third of the Daśāvatāra, who dives into the cosmic ocean, kills the demon Hiraṇyākṣa and lifts the earth goddess Bhūdevī on his tusks."
 category: deity
 tags: [vaishnava, avatara, dashavatara, bhudevi]
+keyfacts:
+  - label: "Also known as"
+    value: "Varāha avatāra, the boar avatāra, Ādi Varāha"
+  - label: "Consort"
+    value: "Bhūdevī, the earth goddess"
+  - label: "Place in the list"
+    value: "Third of the Daśāvatāra"
+  - label: "Key episode"
+    value: "Dives into the cosmic ocean, kills Hiraṇyākṣa and lifts Bhūdevī on his tusks"
+  - label: "Associated texts"
+    value: "Taittirīya Saṃhitā and Śatapatha Brāhmaṇa (boar linked with Prajāpati); Viṣṇu Purāṇa 1.4; Bhāgavata 3.13, 3.18–19; Varāha Purāṇa"
+  - label: "In art"
+    value: "Gupta-period Udayagiri relief (early 5th century) and the colossal boar at Eran"
+faq:
+  - q: "What is the Varāha avatāra?"
+    a: "The boar avatāra of Viṣṇu, third of the Daśāvatāra, who kills the demon Hiraṇyākṣa and lifts the earth goddess Bhūdevī from the cosmic waters on his tusks."
+  - q: "Does the Varāha story show a flat or round earth?"
+    a: "Neither. The earth in the story is Bhūdevī rescued from the waters of dissolution; it is a creation and rescue narrative, not an astronomical statement."
+  - q: "Where does the Varāha story first appear?"
+    a: "In the Taittirīya Saṃhitā and the Brāhmaṇas a boar raises the earth from the waters, linked with Prajāpati; the Purāṇas make the boar Viṣṇu."
+search_terms:
+  - "Varaha avatar story"
+  - "Vishnu boar avatar"
+  - "Varaha Hiranyaksha"
+  - "Varaha flat earth claim"
+  - "Udayagiri Varaha"
 related: [dashavatara, vishnu, bhudevi, hiranyaksha, prajapati, narasimha]
 misconceptions:
   - claim: "Varāha lifting the earth from the ocean proves the texts thought the earth was flat, or that it 'proves' the texts knew the earth is round."

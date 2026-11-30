@@ -4,6 +4,27 @@ aliases: ["Schopenhauer Upanishads", "Solace of my life", "Oupnek'hat"]
 short: "A genuine statement by Arthur Schopenhauer about the Upaniṣads, in Parerga and Paralipomena (1851). He read them in Anquetil-Duperron's Latin 'Oupnek'hat' (1801–02), which was translated from Dārā Shikōh's Persian 'Sirr-i Akbar' (1657)."
 category: statement
 tags: [schopenhauer, upanishad, reception, quotes, authentic]
+keyfacts:
+  - label: "Source"
+    value: "Schopenhauer, Parerga und Paralipomena (1851), vol. 2, §185"
+  - label: "Speaker"
+    value: "Arthur Schopenhauer"
+  - label: "Context"
+    value: "Praise of the Upaniṣads as the solace of his life and death"
+  - label: "Text he read"
+    value: "Anquetil-Duperron's Latin Oupnek'hat (1801–02)"
+  - label: "Translated from"
+    value: "Dārā Shikōh's Persian Sirr-i Akbar (1657)"
+  - label: "Verdict"
+    value: "Genuine"
+faq:
+  - q: "Did Schopenhauer really say the Upanishads were the solace of his life?"
+    a: "Yes. In Parerga and Paralipomena (1851, vol. 2, §185) he wrote that it had been the solace of his life and would be the solace of his death."
+  - q: "Did Schopenhauer read the Upanishads in Sanskrit?"
+    a: "No. He read Anquetil-Duperron's Latin Oupnek'hat, translated from the Persian Sirr-i Akbar made under Dārā Shikōh in 1657."
+  - q: "How did the Upanishads influence Schopenhauer?"
+    a: "In the preface to The World as Will and Representation (1818) he named the Upaniṣads, alongside Plato and Kant, as one of his three main influences."
+search_terms: ["Schopenhauer Upanishads solace of my life", "Schopenhauer on Upanishads quote", "Oupnekhat Schopenhauer", "Western philosophers on Upanishads", "Schopenhauer Hindu philosophy"]
 related: [upanishad, einstein-gita-quote, gandhi-gita-quote, vedanta]
 misconceptions:
   - claim: "Schopenhauer read the Upaniṣads in Sanskrit."

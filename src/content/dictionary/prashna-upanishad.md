@@ -6,6 +6,32 @@ aliases: ["Prashna Upanishad", "Prasna Upanishad"]
 short: "Atharvaveda Upaniṣad (Paippalāda school) of six questions put by six students to the sage Pippalāda, on the origin of beings, prāṇa (life-breath), sleep and dream, the syllable Om and the sixteen-part person."
 category: text
 tags: [upanishad, shruti, vedanta, atharvaveda]
+keyfacts:
+  - label: "Type"
+    value: "Śruti (Upaniṣad)"
+  - label: "Veda"
+    value: "Atharvaveda, probably the Paippalāda school"
+  - label: "Language"
+    value: "Sanskrit, mostly prose"
+  - label: "Approx. date (scholarly)"
+    value: "Among the latest early Upaniṣads, around the turn of the Common Era (Olivelle)"
+  - label: "Structure"
+    value: "Six praśnas (questions) put by six students to the sage Pippalāda"
+  - label: "Main topics"
+    value: "Origin of beings, prāṇa, sleep and dream, the syllable Om, the sixteen-part person"
+faq:
+  - q: "What is the Prashna Upanishad about?"
+    a: "It records six questions put by six students to the sage Pippalāda, on the origin of creatures, the powers of the body, prāṇa, sleep and dream, meditation on Om, and the person of sixteen parts."
+  - q: "Which Veda does the Prashna Upanishad belong to?"
+    a: "The Atharvaveda, probably its Paippalāda school."
+  - q: "What does the Prashna Upanishad say about Om?"
+    a: "The fifth question asks what meditation on Om until death leads to; the answer is that its three measures lead to different worlds."
+search_terms:
+  - "Prashna Upanishad"
+  - "Prasna Upanishad six questions"
+  - "Pippalada Upanishad"
+  - "Prashna Upanishad prana"
+  - "Atharvaveda Upanishads"
 related: [upanishad, atharvaveda, om, mundaka-upanishad, mandukya-upanishad]
 misconceptions: []
 sources:

@@ -6,6 +6,30 @@ aliases: ["Amba", "Shikhandi", "Ambopakhyana", "Fall of Bhishma"]
 short: "Ambā, abducted by Bhīṣma and then rejected by Śālva, does penance to destroy him and is reborn as Drupada's daughter Śikhaṇḍinī, who becomes male, Śikhaṇḍī, through a yakṣa. Bhīṣma will not fight Śikhaṇḍī and falls to Arjuna's arrows. Mahābhārata, Udyoga and Bhīṣma Parvas."
 category: story
 tags: [mahabharata, udyoga-parva, bhishma-parva, amba, shikhandi, bhishma, gender]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Udyoga Parva (Ambopākhyāna) and Bhīṣma Parva (Bhīṣmavadha)"
+  - label: "Narrator"
+    value: "Bhīṣma himself tells the Ambopākhyāna"
+  - label: "Main figures"
+    value: "Ambā, Bhīṣma, Śālva, Paraśurāma, Śikhaṇḍī, the yakṣa Sthūṇākarṇa, Arjuna"
+  - label: "Theme"
+    value: "A vow, revenge carried across rebirth, and a change of sex"
+  - label: "Where popular retellings differ"
+    value: "Śikhaṇḍī is often called a eunuch; in the text Śikhaṇḍinī is born female and receives male sex from a yakṣa"
+faq:
+  - q: "Who was Śikhaṇḍī in the Mahābhārata?"
+    a: "Drupada's child, Ambā reborn, born female as Śikhaṇḍinī and later made male through an exchange of sex with the yakṣa Sthūṇākarṇa."
+  - q: "Why did Bhīṣma not fight Śikhaṇḍī?"
+    a: "Bhīṣma regarded Śikhaṇḍī as born a woman and as Ambā reborn, and he refused to strike a woman."
+  - q: "Did Śikhaṇḍī kill Bhīṣma?"
+    a: "No. Most of the arrows that bring Bhīṣma down are Arjuna's, shot from behind Śikhaṇḍī, and Bhīṣma then chooses to lie on a bed of arrows until the winter solstice."
+search_terms:
+  - "Amba and Bhishma story"
+  - "Shikhandi Mahabharata"
+  - "was Shikhandi a eunuch"
+  - "how Bhishma died"
+  - "Amba rebirth Shikhandi"
 related: [bhishma-pratijna, bhishma, drupada, arjuna]
 verses: []
 misconceptions:

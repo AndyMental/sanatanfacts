@@ -6,6 +6,29 @@ aliases: ["Mahamrityunjaya Mantra", "Tryambakam Yajamahe", "Rudra Mantra", "RV 7
 short: "Ṛgveda 7.59.12, addressed to Tryambaka (Rudra): 'Like a cucumber from its stalk, may I be freed from death, not from immortality.' It is a Vedic verse, not a Purāṇic one, and it asks for liberation, not physical immortality."
 category: verse
 tags: [rigveda, mantra, rudra, shiva, yajurveda]
+keyfacts:
+  - label: "Source"
+    value: "Ṛgveda 7.59.12 (also Vājasaneyi Saṃhitā 3.60; Taittirīya Saṃhitā 1.8.6)"
+  - label: "Addressed to"
+    value: "Tryambaka, 'the three-eyed', an epithet of Rudra"
+  - label: "Context"
+    value: "Closing verse of RV 7.59, in Vasiṣṭha's maṇḍala; used in the Yajurvedic tryambaka-homa"
+  - label: "Opening words"
+    value: "Tryambakaṃ yajāmahe"
+  - label: "Central image"
+    value: "Release from death like a ripe cucumber (urvāruka) from its stalk"
+  - label: "Commonly misquoted as"
+    value: "A Śiva Purāṇa mantra, or a guarantee against death"
+faq:
+  - q: "What is the meaning of the Mahamrityunjaya mantra?"
+    a: "'We worship Tryambaka, the fragrant one who increases prosperity. Like a cucumber from its stalk, may I be released from death, not from immortality.'"
+  - q: "Where does the Mahamrityunjaya mantra come from?"
+    a: "It is Ṛgveda 7.59.12, repeated in the Yajurveda (Vājasaneyi Saṃhitā 3.60, Taittirīya Saṃhitā 1.8.6). Purāṇas later praise it, but they did not compose it."
+  - q: "Does the Mahamrityunjaya mantra prevent death?"
+    a: "The text asks for a natural release from death and to be held fast to the deathless ('not from immortality'). Tradition uses it for healing and protection, but it is not a promise of physical immortality."
+  - q: "Who is Tryambaka?"
+    a: "Tryambaka, 'the three-eyed' (or 'he of the three mothers'), is an epithet of Rudra; later Śaiva tradition identifies him with Śiva."
+search_terms: ["Mahamrityunjaya mantra meaning", "om tryambakam yajamahe meaning", "Mahamrityunjaya mantra source Rigveda", "death conquering mantra", "Rigveda 7.59.12", "Shiva mantra for health"]
 related: [mantra, shiva, rudra, veda, moksha]
 verses:
   - ref: "Ṛgveda 7.59.12 (also Vājasaneyi Saṃhitā 3.60; Taittirīya Saṃhitā 1.8.6)"

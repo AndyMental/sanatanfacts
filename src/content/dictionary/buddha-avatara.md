@@ -6,6 +6,32 @@ aliases: ["Buddha avatar", "Buddha as ninth avatar of Vishnu"]
 short: "The Buddha listed as the ninth avatāra of Viṣṇu in many Purāṇas and in Jayadeva's Gītagovinda; whether, how and why he belongs in the list is disputed both inside Sanatana Dharma and by Buddhists."
 category: deity
 tags: [vaishnava, avatara, dashavatara, buddhism, controversy]
+keyfacts:
+  - label: "Also known as"
+    value: "Ninth avatāra of Viṣṇu (in many lists)"
+  - label: "Associated texts"
+    value: "Bhāgavata Purāṇa 1.3.24; Viṣṇu Purāṇa 3.17–18 (Māyāmoha); Jayadeva's Gītagovinda"
+  - label: "Place in the list"
+    value: "Usually ninth of the Daśāvatāra; some lists put Balarāma, Viṭṭhala or Jagannātha there instead"
+  - label: "Appears from"
+    value: "Purāṇic lists from about the Gupta period onward"
+  - label: "Character of accounts"
+    value: "Early accounts ambivalent ('to bewilder the enemies of the devas'); Gītagovinda praises his compassion"
+  - label: "Buddhist view"
+    value: "Buddhists generally reject the identification"
+faq:
+  - q: "Is the Buddha an avatāra of Viṣṇu?"
+    a: "Many Purāṇas and Jayadeva's Gītagovinda list him as the ninth avatāra, but not all lists do, and Buddhists reject the identification, so the matter is disputed."
+  - q: "What does the Bhāgavata Purāṇa say about the Buddha?"
+    a: "Bhāgavata 1.3.24 says that in the Kali age Viṣṇu will be born as Buddha, son of Añjana, among the Kīkaṭas, to bewilder the enemies of the devas."
+  - q: "Is the Purāṇic Buddha the same as Gautama Buddha?"
+    a: "Some traditional commentators argue he is a different person, but most scholars think the texts intend Gautama; the question remains disputed."
+search_terms:
+  - "Buddha avatar of Vishnu"
+  - "is Buddha the ninth avatar"
+  - "Buddha in Bhagavata Purana"
+  - "Hindu view of Buddha"
+  - "Dashavatara Buddha or Balarama"
 related: [dashavatara, vishnu, avatara, vitthala, jagannatha]
 verses:
   - ref: "Bhāgavata Purāṇa 1.3.24"

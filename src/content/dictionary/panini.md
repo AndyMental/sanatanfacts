@@ -6,6 +6,27 @@ aliases: ["Panini"]
 short: "Grammarian from Śalātura in the north-west (c. 5th–4th century BCE) whose Aṣṭādhyāyī, about 4,000 sūtras, is the foundational grammar of Sanskrit and a landmark of formal linguistics."
 category: person
 tags: [grammar, sanskrit, vyakarana, author]
+keyfacts:
+  - label: "Era"
+    value: "c. 5th–4th century BCE"
+  - label: "Region"
+    value: "Śalātura in Gandhāra, near modern Attock (Pakistan)"
+  - label: "Tradition / school"
+    value: "Vyākaraṇa (grammar), one of the six Vedāṅgas"
+  - label: "Known for"
+    value: "Foundational grammar of Sanskrit; a landmark of formal linguistics"
+  - label: "Key works"
+    value: "Aṣṭādhyāyī (about 3,959 sūtras), with Śiva Sūtras, Dhātupāṭha and Gaṇapāṭha"
+  - label: "Commentators"
+    value: "Kātyāyana (Vārttikas); Patañjali (Mahābhāṣya)"
+faq:
+  - q: "Who was Panini?"
+    a: "A grammarian from Śalātura in Gandhāra (c. 5th–4th century BCE) whose Aṣṭādhyāyī, about 4,000 sūtras, is the foundational grammar of Sanskrit."
+  - q: "Did NASA say Sanskrit is best for computers?"
+    a: "No. The claim traces to a 1985 AI Magazine paper by Rick Briggs, a NASA Ames researcher, comparing Sanskrit grammarians' semantic analysis with AI knowledge representation."
+  - q: "Did Panini invent Sanskrit?"
+    a: "No. He described a language already in use and cited earlier grammarians such as Śākaṭāyana, Āpiśali and Gārgya; his grammar fixed the norm of classical Sanskrit."
+search_terms: ["Panini grammarian", "Ashtadhyayi Panini", "Sanskrit NASA computer claim", "Panini Backus Naur form", "father of Sanskrit grammar"]
 related: [ashtadhyayi, patanjali, vyakarana, sanskrit, bhartrihari]
 misconceptions:
   - claim: "NASA declared Sanskrit the best language for computers because of Pāṇini's grammar."

@@ -6,6 +6,36 @@ aliases: ["Yoga Sutras of Patanjali", "Pātañjala Yogaśāstra", "Yoga Sutra"]
 short: "Patañjali's 195–196 aphorisms in 4 pādas defining yoga as the stilling of the mind's fluctuations and setting out the eight limbs (aṣṭāṅga). Root text of the Yoga darśana; c. 325–425 CE per recent scholarship. Only 3 sūtras deal with posture."
 category: text
 tags: [yoga, darshana, sutra]
+keyfacts:
+  - label: "Type"
+    value: "Darśana sūtra, root text of the Yoga school; not śruti"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 2nd c. BCE–5th c. CE; Maas argues c. 325–425 CE for the combined sūtra-and-bhāṣya work"
+  - label: "Traditional view"
+    value: "By the sage Patañjali, often identified with the grammarian and seen as an incarnation of Śeṣa"
+  - label: "Structure"
+    value: "4 pādas: Samādhi (51), Sādhana (55), Vibhūti (55 or 56), Kaivalya (34); 195 or 196 sūtras"
+  - label: "Attributed to"
+    value: "Patañjali"
+  - label: "Main commentators"
+    value: "The Bhāṣya attributed to Vyāsa"
+faq:
+  - q: "What is the definition of yoga in the Yoga Sūtra?"
+    a: "Yoga Sūtra 1.2 defines yoga as 'citta-vṛtti-nirodhaḥ', the stilling of the fluctuations of the mind."
+  - q: "What are the eight limbs of yoga?"
+    a: "Yoga Sūtra 2.29 lists yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna and samādhi."
+  - q: "Does the Yoga Sūtra teach yoga postures?"
+    a: "Hardly. Āsana gets three sūtras (2.46–48), which describe a steady, comfortable seat for meditation without naming any posture. Modern posture-based yoga draws mostly on later haṭha texts."
+  - q: "How many sūtras are in the Yoga Sūtra?"
+    a: "There are 195 or 196 sūtras in four pādas, depending on how the Vibhūti Pāda is counted."
+search_terms:
+  - "Patanjali Yoga Sutras"
+  - "eight limbs of yoga"
+  - "yoga chitta vritti nirodha meaning"
+  - "how many Yoga Sutras"
+  - "Yoga Sutra date"
 related: [yoga, ashtanga, asana, maitri-upanishad, shvetashvatara-upanishad, yoga-vasishtha]
 verses:
   - ref: "Yoga Sūtra 1.2"

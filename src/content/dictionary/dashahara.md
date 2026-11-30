@@ -6,6 +6,33 @@ aliases: ["Dussehra", "Dasara", "Vijayadashami", "Vijaya Dashami"]
 short: "The tenth day after Navarātri, Vijayadaśamī, celebrating both Durgā's victory over Mahiṣāsura and, especially in north India, Rāma's victory over Rāvaṇa, often marked by burning Rāvaṇa effigies after Rāmlīlā performances."
 category: festival
 tags: [festival, rama, ravana, durga, victory, ramlila]
+keyfacts:
+  - label: "When"
+    value: "Vijayadaśamī, the tenth of the bright half of Āśvina, after Navarātri"
+  - label: "Where"
+    value: "Across India, with regional forms in north India, Bengal, Mysuru, Kerala, Tamil Nadu, Maharashtra and Karnataka"
+  - label: "Key rites"
+    value: "End of Rāmlīlā and burning of effigies of Rāvaṇa, Kumbhakarṇa and Meghanāda; Durgā image immersion; śamī worship; Vidyārambham"
+  - label: "Textual basis"
+    value: "Devī Māhātmya (Durgā's victory over Mahiṣa); Tulsīdās's Rāmcaritmānas and the Rāmlīlā tradition; Mahābhārata śamī-tree tradition"
+  - label: "Regional names"
+    value: "Dussehra, Dasara (Mysuru), Vijayadashami"
+  - label: "Meaning"
+    value: "'Removing ten', often explained as Rāma's defeat of ten-headed Rāvaṇa"
+faq:
+  - q: "Why is Dussehra celebrated?"
+    a: "Daśaharā celebrates victory over evil: Durgā's defeat of Mahiṣāsura and, especially in north India, Rāma's victory over Rāvaṇa. It falls on the tenth day after Navarātri."
+  - q: "Did Rama kill Ravana on Dussehra according to Valmiki?"
+    a: "Vālmīki does not date Rāvaṇa's death to the tenth of Āśvina. The link between Daśaharā and Rāma's victory comes from later tradition, especially Tulsīdās and the Rāmlīlā performances."
+  - q: "Does everyone burn Ravana effigies on Dussehra?"
+    a: "No. Some communities honour Rāvaṇa as a learned devotee of Śiva and do not burn effigies, for example at Bisrakh in Uttar Pradesh and in Mandsaur, Madhya Pradesh."
+search_terms:
+  - "Dussehra meaning"
+  - "why is Dussehra celebrated"
+  - "Vijayadashami significance"
+  - "Dasara festival"
+  - "Ravan dahan Ramlila"
+  - "Hindu festival Dussehra"
 related: [navaratri, rama, ravana, durga, dipavali]
 verses: []
 misconceptions:

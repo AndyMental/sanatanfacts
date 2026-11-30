@@ -6,6 +6,29 @@ aliases: ["Partha", "Dhananjaya", "Gudakesha", "Savyasachi", "Kaunteya"]
 short: "Third Pāṇḍava, son of Kuntī by Indra, the Mahābhārata's supreme archer and Kṛṣṇa's friend. His despair before battle at Kurukṣetra is the occasion of the Bhagavad Gītā."
 category: person
 tags: [mahabharata, pandava, gita, warrior]
+keyfacts:
+  - label: "Appears in"
+    value: "Mahābhārata; Bhagavad Gītā"
+  - label: "Parents"
+    value: "Son of Kuntī by Indra; third Pāṇḍava"
+  - label: "Known for"
+    value: "Supreme archer; Kṛṣṇa's friend and disciple; his despair at Kurukṣetra prompts the Gītā"
+  - label: "Teacher(s)"
+    value: "Droṇa"
+  - label: "Spouses"
+    value: "Draupadī, Subhadrā, Ulūpī, Citrāṅgadā"
+  - label: "Weapons"
+    value: "Bow Gāṇḍīva; Pāśupata weapon from Śiva"
+  - label: "Also known as"
+    value: "Pārtha, Dhanañjaya, Guḍākeśa, Savyasācī"
+faq:
+  - q: "Who was Arjuna in the Mahabharata?"
+    a: "Arjuna is the third Pāṇḍava, son of Kuntī by Indra, the epic's greatest archer and Kṛṣṇa's friend. His despair before the battle at Kurukṣetra is the occasion of the Bhagavad Gītā."
+  - q: "Did Arjuna ask for Ekalavya's thumb?"
+    a: "No. Arjuna reminded Droṇa of his promise that no pupil would surpass him, but it was Droṇa who went to Ekalavya and asked for the thumb."
+  - q: "Why did Arjuna refuse to fight at Kurukshetra?"
+    a: "In Gītā 1 he objects to killing kin and teachers and fears the ruin of families. Kṛṣṇa answers over seventeen chapters with teachings on the Self, desireless action and devotion."
+search_terms: ["Arjuna Mahabharata", "Arjuna and Krishna", "Arjuna Bhagavad Gita", "Arjuna wives", "Arjuna Ekalavya thumb"]
 related: [bhagavad-gita, krishna, draupadi, karna, ekalavya, drona, kunti]
 misconceptions:
   - claim: "Arjuna demanded Ekalavya's thumb."

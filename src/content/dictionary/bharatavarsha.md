@@ -6,7 +6,33 @@ aliases: ["Bharatavarsha", "Bharat", "Bharata", "Bharatvarsh", "Bharatkhand"]
 short: "Bhāratavarṣa, the 'land of Bharata', is the Purāṇic name for the subcontinent, the southern region (varṣa) of Jambudvīpa. The Viṣṇu Purāṇa places it north of the ocean and south of the Himālaya. India's Constitution says 'India, that is Bharat'."
 category: place
 tags: [geography, purana, cosmography, names-of-india]
-related: [jambudvipa, aryavarta, sindhu]
+keyfacts:
+  - label: "Region / state"
+    value: "The Indian subcontinent; the southernmost of the nine varṣas of Jambudvīpa"
+  - label: "Meaning"
+    value: "'Land of Bharata'"
+  - label: "Mentioned in"
+    value: "Viṣṇu Purāṇa 2.3; Bhāgavata Purāṇa Book 5; Mahābhārata Ādi Parva; Hāthīgumphā inscription (Bharadhavasa)"
+  - label: "Boundaries"
+    value: "North of the ocean and south of the Himālaya (Viṣṇu Purāṇa 2.3.1)"
+  - label: "Best known for"
+    value: "The karma-bhūmi where actions bear fruit; named in every ritual saṅkalpa"
+  - label: "Modern use"
+    value: "Constitution of India, Article 1: 'India, that is Bharat'"
+faq:
+  - q: "Which Bharata is India named after?"
+    a: "Traditions differ. The Mahābhārata links the lineage to Bharata son of Duṣyanta; the Viṣṇu and Bhāgavata Purāṇas name Bharata son of Ṛṣabha; some scholars also link it to the Ṛgvedic Bharata tribe."
+  - q: "Is Bharat a modern name for India?"
+    a: "No. Bhāratavarṣa appears in the Purāṇas and epics, the Hāthīgumphā inscription of Khāravela (about 1st century BCE) refers to Bharadhavasa, and Article 1 of the Constitution names 'India, that is Bharat'."
+  - q: "Where is Bharatavarsha in Puranic geography?"
+    a: "It is the southernmost of the nine varṣas of Jambudvīpa around Mount Meru, lying north of the ocean and south of the Himālaya."
+search_terms:
+  - "Bharatavarsha meaning"
+  - "why India is called Bharat"
+  - "Bharat name origin"
+  - "Bharatvarsh Vishnu Purana"
+  - "India that is Bharat"
+related: [jambudvipa, aryavarta, sindhu, vishnu-purana, shakuntala-upakhyana]
 verses:
   - ref: "Viṣṇu Purāṇa 2.3.1"
     iast: "uttaraṃ yat samudrasya himādreś caiva dakṣiṇam | varṣaṃ tad bhārataṃ nāma bhāratī yatra santatiḥ ||"

@@ -6,7 +6,28 @@ aliases: ["Samudra Manthan", "Churning of the Ocean of Milk", "Kshira Sagara Man
 short: "The churning of the Ocean of Milk by devas and asuras, using Mount Mandara as the rod and the serpent Vāsuki as the rope, to obtain amṛta. Told in the Mahābhārata (Ādi Parva), the Rāmāyaṇa (Bāla Kāṇḍa), the Viṣṇu Purāṇa and the Bhāgavata Purāṇa (Book 8)."
 category: story
 tags: [purana, mahabharata, vishnu, kurma, amrita, mohini, shiva]
-related: [halahala-pana, kurma, mohini, vasuki, kumbh-mela, rahu]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Ādi Parva 1.15–17; Viṣṇu Purāṇa 1.9; Bhāgavata Purāṇa 8.5–12; Rāmāyaṇa, Bāla Kāṇḍa"
+  - label: "Main figures"
+    value: "Devas, asuras, Viṣṇu (Kūrma, Mohinī), Śiva, Vāsuki, Lakṣmī, Rāhu"
+  - label: "Theme"
+    value: "Cooperation and conflict in the quest for amṛta"
+  - label: "Instruments"
+    value: "Mount Mandara as rod, serpent Vāsuki as rope, Kūrma as base"
+  - label: "Where popular retellings differ"
+    value: "Fixed list of fourteen ratnas; four drops of amṛta at the Kumbha sites (later additions)"
+faq:
+  - q: "What is the story of Samudra Manthan?"
+    a: "The devas and asuras churn the Ocean of Milk for amṛta, using Mount Mandara as the rod and the serpent Vāsuki as the rope; when the mountain sinks, Viṣṇu as the tortoise Kūrma holds it on his back."
+  - q: "What came out of the churning of the ocean?"
+    a: "The lists vary by text and include Lakṣmī, Kaustubha, Uccaiḥśravas, Airāvata, Pārijāta, Surabhi, Vāruṇī, the moon, Dhanvantari with amṛta, and the poison. The fixed number fourteen is a later convention."
+  - q: "Did drops of amrit from the churning fall at the Kumbh Mela sites?"
+    a: "The classical manthana narratives do not contain the four-drops story; it is a later founding legend attached to the Kumbha Melā."
+  - q: "Why did the devas need to churn the ocean?"
+    a: "In the Viṣṇu Purāṇa, Durvāsas cursed Indra for slighting a garland, and the devas lost their strength."
+search_terms: ["Samudra Manthan story", "churning of the ocean of milk", "14 ratnas Samudra Manthan", "Samudra Manthan Kumbh Mela drops", "Kurma avatar Mandara Vasuki"]
+related: [halahala-pana, kurma, mohini, vasuki, kumbha-mela, rahu]
 verses: []
 misconceptions:
   - claim: "Every text lists the same fourteen ‘jewels’ (ratnas) that came out of the ocean."

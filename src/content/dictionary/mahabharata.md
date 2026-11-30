@@ -6,6 +6,40 @@ aliases: ["Mahabharata", "Bhārata", "Jaya", "Fifth Veda"]
 short: "The great Sanskrit epic of the Bharata war, attributed to Vyāsa: 18 parvans, traditionally 100,000 ślokas with the Harivaṃśa. Contains the Bhagavad Gītā. Itihāsa and smṛti; scholarly dated c. 400 BCE–400 CE."
 category: text
 tags: [itihasa, smriti, epic, krishna]
+keyfacts:
+  - label: "Type"
+    value: "Itihāsa and smṛti; calls itself the 'fifth Veda'"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Composed over c. 400 BCE–400 CE (Hiltebeitel: main composition c. 150 BCE–1 CE)"
+  - label: "Traditional view"
+    value: "Composed by Vyāsa at the end of the Dvāpara Yuga, around the start of the Kali Yuga (3102 BCE)"
+  - label: "Structure"
+    value: "18 parvans; traditionally 100,000 ślokas including the Harivaṃśa"
+  - label: "Attributed to"
+    value: "Vyāsa (Kṛṣṇa Dvaipāyana)"
+  - label: "Critical edition"
+    value: "BORI, Pune, 1919–1966, keeping about three-quarters of the vulgate"
+  - label: "Contains"
+    value: "Bhagavad Gītā, Nala–Damayantī, Sāvitrī, Rāmopākhyāna, Viṣṇu Sahasranāma"
+faq:
+  - q: "Who wrote the Mahabharata?"
+    a: "Tradition attributes it to Vyāsa (Kṛṣṇa Dvaipāyana), who is also a character in it. Scholars see it as growing over centuries, c. 400 BCE–400 CE."
+  - q: "How many verses are in the Mahabharata?"
+    a: "It calls itself a 'collection of 100,000' verses, a figure that includes the Harivaṃśa. The BORI critical edition keeps roughly 75,000–89,000, depending on how they are counted."
+  - q: "Was the original Mahabharata only 8,800 verses called Jaya?"
+    a: "The epic mentions 8,800 'riddle' verses and a 24,000-verse Bhārata, but no 8,800-verse Jaya survives, and some scholars argue 'Jaya' was simply another name for the epic."
+  - q: "Is it bad to keep the Mahabharata at home?"
+    a: "This is a folk belief with no basis in the text; the epic's own phalaśruti praises hearing and keeping it."
+search_terms:
+  - "Mahabharata summary"
+  - "who wrote Mahabharata"
+  - "Mahabharata how many verses"
+  - "Mahabharata date"
+  - "Jaya original Mahabharata 8800 verses"
+  - "keeping Mahabharata at home"
+  - "Hindu epic Mahabharata"
 related: [itihasa, bhagavad-gita, bori-critical-edition, harivamsha, vyasa, krishna, valmiki-ramayana]
 misconceptions:
   - claim: "The original Mahābhārata, 'Jaya', had exactly 8,800 verses, and the rest is all later forgery."

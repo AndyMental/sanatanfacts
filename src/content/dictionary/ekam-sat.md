@@ -6,6 +6,25 @@ aliases: ["Ekam Sat", "Truth is one, the wise call it by many names", "Rigveda 1
 short: "Ṛgveda 1.164.46: 'They call it Indra, Mitra, Varuṇa, Agni… That which is one, the poets speak of in many ways.' It is the classic Vedic statement that the many divine names point to one reality."
 category: verse
 tags: [rigveda, monism, pluralism, deva]
+keyfacts:
+  - label: "Source"
+    value: "Ṛgveda 1.164.46 (the Asya Vāmasya hymn)"
+  - label: "Speaker"
+    value: "The seer Dīrghatamas (attributed)"
+  - label: "Context"
+    value: "A riddle hymn about the year, speech, the sun and the sacrifice"
+  - label: "Commonly misquoted as"
+    value: "'All religions are the same' or 'all paths lead to the same goal'"
+  - label: "Names listed"
+    value: "Indra, Mitra, Varuṇa, Agni, Garutmat, Yama, Mātariśvan"
+faq:
+  - q: "What does Ekam sat vipra bahudha vadanti mean?"
+    a: "It means 'that which is one, the inspired poets speak of in many ways'. Ṛgveda 1.164.46 says the many divine names point to one reality."
+  - q: "Does Ekam Sat mean all religions are the same?"
+    a: "Not in the hymn itself, which is about the names of Vedic deities. Applying it to world religions is a modern extension associated with Ramakrishna and Vivekananda."
+  - q: "Where is Ekam Sat in the Rigveda?"
+    a: "It is Ṛgveda 1.164.46, in the long riddle hymn attributed to Dīrghatamas."
+search_terms: ["Ekam sat vipra bahudha vadanti meaning", "truth is one the wise call it by many names", "Rigveda 1.164.46", "Ekam sat source", "Hindu verse truth is one"]
 related: [deva, brahman, ishvara, ekam-sat-polytheism, nasadiya-sukta]
 verses:
   - ref: "Ṛgveda 1.164.46"

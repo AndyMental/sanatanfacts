@@ -6,6 +6,29 @@ aliases: ["Ramakrishna", "Sri Ramakrishna", "Gadadhar Chattopadhyay"]
 short: "Bengali mystic (1836–1886), priest of the Kālī temple at Dakshineswar, whose ecstatic experiences and parables, recorded in the Kathāmṛta, inspired Vivekananda and the Ramakrishna movement."
 category: person
 tags: [modern, mystic, kali, shakta, vedanta]
+keyfacts:
+  - label: "Era"
+    value: "1836–1886"
+  - label: "Region"
+    value: "Born in Kamarpukur, Bengal; priest at Dakshineswar near Calcutta"
+  - label: "Tradition / school"
+    value: "Kālī worship, with Tantra, Vaiṣṇava devotion and Advaita"
+  - label: "Known for"
+    value: "Ecstatic samādhi and the teaching 'as many faiths, so many paths'"
+  - label: "Key works"
+    value: "Teachings recorded in M's Śrī Śrī Rāmakṛṣṇa Kathāmṛta"
+  - label: "Teacher(s)"
+    value: "Bhairavī Brāhmaṇī (Tantra); Totāpurī (Advaita)"
+  - label: "Disciples"
+    value: "Vivekananda; wife Śāradā Devī honoured as the Holy Mother"
+faq:
+  - q: "Who was Ramakrishna Paramahamsa?"
+    a: "A Bengali mystic (1836–1886), priest of the Kālī temple at Dakshineswar, whose ecstatic experiences and parables, recorded in the Kathāmṛta, inspired Vivekananda and the Ramakrishna movement."
+  - q: "Did Ramakrishna say all religions are the same?"
+    a: "He followed Islamic and Christian devotion for short periods and said 'as many faiths, so many paths', speaking of many paths to one God, but he did not claim all doctrines are identical."
+  - q: "What is the Gospel of Sri Ramakrishna?"
+    a: "Nikhilananda's English translation of the Kathāmṛta, M's diary-based record of Ramakrishna's conversations from 1882 to 1886."
+search_terms: ["Ramakrishna Paramahamsa", "Sri Ramakrishna teachings", "yata mat tata path", "Gospel of Sri Ramakrishna", "Ramakrishna Dakshineswar Kali"]
 related: [vivekananda, sarada-devi, kali, dakshineswar, tantra]
 misconceptions:
   - claim: "Ramakrishna proved that all religions are the same by practising Islam and Christianity."

@@ -6,7 +6,31 @@ aliases: ["Daksha yagya", "Sati's self-immolation", "Destruction of Daksha's sac
 short: "Dakṣa holds a great sacrifice and excludes his son-in-law Śiva. His daughter Satī, insulted, gives up her body through yogic fire, and Śiva's Vīrabhadra destroys the rite. Satī was not a widow, and the story is not the textual origin of the practice later called ‘sati’."
 category: story
 tags: [purana, shiva, sati, daksha, virabhadra, shakti-pitha, women]
-related: [sati, shiva, parvati, shakti-pitha, sati-practice]
+keyfacts:
+  - label: "Source text and location"
+    value: "Bhāgavata Purāṇa 4.2–4.7; Śiva Purāṇa, Rudra Saṃhitā, Satī Khaṇḍa; Mahābhārata, Śānti Parva"
+  - label: "Main figures"
+    value: "Dakṣa Prajāpati, Satī, Śiva, Vīrabhadra"
+  - label: "Theme"
+    value: "A father's insult to Śiva, Satī's protest, and the destruction and restoration of the sacrifice"
+  - label: "Also told in"
+    value: "Later Śākta and Tantric texts, where Satī's body becomes the Śakti Pīṭhas"
+  - label: "Where popular retellings differ"
+    value: "Often linked to widow-burning, but Satī dies while Śiva is alive and on no funeral pyre"
+faq:
+  - q: "Why did Satī give up her body?"
+    a: "In protest at her father Dakṣa's insult to her husband Śiva at his sacrifice; in the Bhāgavata her body is consumed by an inner yogic fire."
+  - q: "Is the practice of sati based on Goddess Satī?"
+    a: "No. Satī was not a widow and did not die on a husband's pyre; the later practice only borrowed her name."
+  - q: "What happened to Dakṣa?"
+    a: "Śiva's Vīrabhadra wrecked the sacrifice and beheaded Dakṣa, who was later revived with a goat's head, and the rite was completed."
+search_terms:
+  - "Daksha yagna story"
+  - "Sati self immolation story"
+  - "Virabhadra Daksha"
+  - "Shakti Peetha origin story"
+  - "is sati practice from Goddess Sati"
+related: [sati, shiva, parvati, shakti-pitha]
 verses: []
 misconceptions:
   - claim: "Widow-burning (sati) originates in, or is sanctioned by, the story of Goddess Satī."

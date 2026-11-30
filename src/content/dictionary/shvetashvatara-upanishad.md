@@ -6,6 +6,29 @@ aliases: ["Shvetashvatara Upanishad", "Svetasvatara Upanishad"]
 short: "Kṛṣṇa Yajurveda Upaniṣad of 6 adhyāyas (113 verses) that is the most theistic of the principal Upaniṣads, identifying Brahman with Rudra-Śiva as the personal Lord and naming Sāṃkhya and Yoga. Ends with the first use of 'bhakti' toward a guru."
 category: text
 tags: [upanishad, shruti, vedanta, yajurveda, shaiva, yoga]
+keyfacts:
+  - label: "Type"
+    value: "Śruti (principal Upaniṣad)"
+  - label: "Language"
+    value: "Vedic Sanskrit verse"
+  - label: "Approx. date (scholarly)"
+    value: "Last centuries BCE, later than the Kaṭha"
+  - label: "Traditional view"
+    value: "Śruti"
+  - label: "Structure"
+    value: "6 adhyāyas, 113 verses"
+  - label: "Veda"
+    value: "Kṛṣṇa Yajurveda"
+  - label: "Key teachings"
+    value: "One Lord (Rudra-Śiva); yoga practice (2.8–15); māyā and Maheśvara (4.10); bhakti (6.23)"
+faq:
+  - q: "What is the Shvetashvatara Upanishad about?"
+    a: "It asks what the cause of the world is and answers with one Lord, Rudra-Śiva, known through yoga and devotion; it also names Sāṃkhya and Yoga and calls prakṛti māyā."
+  - q: "Do the Upanishads teach a personal God?"
+    a: "Yes, notably the Śvetāśvatara, which speaks of one God (eko devaḥ, 6.11) hidden in all beings, the Lord and Rudra who rules the worlds, and calls for devotion."
+  - q: "Where is bhakti first mentioned in the Upanishads?"
+    a: "Śvetāśvatara 6.23 is the earliest Upaniṣadic use of 'bhakti': devotion to God and to the teacher as to God."
+search_terms: ["Shvetashvatara Upanishad", "Svetasvatara Upanishad Shiva", "eko devah sarvabhuteshu gudhah", "first mention of bhakti Upanishad", "theistic Upanishad"]
 related: [upanishad, krishna-yajurveda, shiva, ishvara, bhakti, yoga, guru]
 verses:
   - ref: "Śvetāśvatara Upaniṣad 6.23"

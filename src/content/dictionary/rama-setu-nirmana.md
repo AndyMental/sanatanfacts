@@ -6,7 +6,32 @@ aliases: ["Ram Setu", "Nala Setu", "Adam's Bridge story", "Squirrel and Rama"]
 short: "In the Yuddha Kāṇḍa, after the Ocean yields to Rāma's threat, the vānara Nala, son of Viśvakarman, leads the building of a causeway of rocks and trees to Laṅkā in five days. The helpful squirrel and the stones that floated because they bore Rāma's name come from later tradition."
 category: story
 tags: [ramayana, yuddha-kanda, rama-setu, nala, samudra, squirrel]
-related: [rama-setu, hanuman-samudra-langhana, rama, nala-vanara, rameshwaram]
+keyfacts:
+  - label: "Source text and location"
+    value: "Vālmīki Rāmāyaṇa, Yuddha Kāṇḍa (Rāma and the Ocean; the building of the bridge)"
+  - label: "Main figures"
+    value: "Rāma, Samudra (the Ocean), Nala son of Viśvakarman, the vānaras"
+  - label: "Theme"
+    value: "Rāma's resolve; the Ocean yields and supports a causeway of rocks and trees to Laṅkā"
+  - label: "Time to build"
+    value: "Five days"
+  - label: "Where popular retellings differ"
+    value: "The helpful squirrel, floating stones inscribed 'Śrī Rāma' and the Rāmeśvaram liṅga come from later Rāmāyaṇas and local traditions"
+faq:
+  - q: "Who built Rama Setu?"
+    a: "In Vālmīki's Yuddha Kāṇḍa the vānara Nala, son of Viśvakarman, leads the building, with the Ocean's promise to hold the bridge up."
+  - q: "Is the squirrel story in the Valmiki Ramayana?"
+    a: "No. The squirrel and the stones that floated because they bore Rāma's name are cherished later additions, not part of the oldest text."
+  - q: "How long did it take to build Ram Setu?"
+    a: "According to Vālmīki, the causeway was finished in five days."
+search_terms:
+  - "Ram Setu story"
+  - "who built Ram Setu"
+  - "Nala Nila bridge"
+  - "Ram Setu squirrel story"
+  - "floating stones Ram name"
+  - "Adam's Bridge Ramayana"
+related: [rama-setu, hanuman-samudra-langhana, rama, nala-vanara, rameshvaram]
 verses: []
 misconceptions:
   - claim: "Vālmīki tells of the squirrel that helped build the bridge and got stripes from Rāma's fingers."

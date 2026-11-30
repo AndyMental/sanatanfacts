@@ -6,6 +6,33 @@ aliases: ["Shesha", "Ādiśeṣa", "Ananta", "Śeṣanāga"]
 short: "The many-headed cosmic serpent on whom Viṣṇu rests in the ocean of milk, 'the remainder' that survives each dissolution; he bears the worlds on his hoods and incarnates as Lakṣmaṇa and Balarāma."
 category: deity
 tags: [vaishnava, naga, cosmology]
+keyfacts:
+  - label: "Also known as"
+    value: "Ananta, Ādiśeṣa, Śeṣanāga"
+  - label: "Abode"
+    value: "The ocean of milk, as Viṣṇu's couch; beneath the netherworlds, bearing the worlds on his hoods"
+  - label: "Associated texts"
+    value: "Mahābhārata, Ādi Parva; Viṣṇu Purāṇa 2.5; Bhāgavata Purāṇa 5.25; Bhagavad Gītā 10.29"
+  - label: "Incarnations"
+    value: "Lakṣmaṇa and Balarāma; tradition also counts Patañjali and Rāmānuja"
+  - label: "Meaning of name"
+    value: "'Remainder', what survives each cosmic dissolution"
+  - label: "Iconography"
+    value: "Many-headed (often thousand-hooded) serpent; Viṣṇu reclining on him as Anantaśayana"
+faq:
+  - q: "Are Śeṣa and Vāsuki the same serpent?"
+    a: "No. They are distinct nāga kings and brothers. Śeṣa (Ananta) is Viṣṇu's couch and bearer of the earth, while Vāsuki is Śiva's serpent and the rope in the churning of the ocean; Gītā 10.28–29 names them separately."
+  - q: "Who are the incarnations of Śeṣa?"
+    a: "In the epics Śeṣa is born as Lakṣmaṇa, Rāma's brother, and as Balarāma, Kṛṣṇa's brother. Tradition also regards Patañjali and Rāmānuja as his incarnations."
+  - q: "What does the name Śeṣa mean?"
+    a: "Śeṣa means 'remainder': what remains when all else dissolves. His other name Ananta means 'endless'."
+search_terms:
+  - "Sheshnag"
+  - "Adishesha serpent Vishnu"
+  - "Ananta Shesha meaning"
+  - "Vishnu sleeping on snake"
+  - "Shesha and Vasuki difference"
+  - "Hindu cosmic serpent"
 related: [vishnu, balarama, lakshmana, ramanuja, patanjali, vasuki]
 verses:
   - ref: "Bhagavad Gītā 10.29"

@@ -6,6 +6,34 @@ aliases: ["Tulsidas", "Goswami Tulsidas", "Tulasidasa"]
 short: "Rāma-bhakti poet of the 16th–17th centuries (d. 1623) who wrote the Rāmcaritmānas in Awadhi, the most widely recited Rāma story in north India, as well as the Vinaya Patrikā and Kavitāvalī."
 category: person
 tags: [bhakti, poet, ramayana, awadhi, author]
+keyfacts:
+  - label: "Era"
+    value: "16th–17th centuries; birth usually placed c. 1532, died 1623"
+  - label: "Region"
+    value: "Ayodhyā and Vārāṇasī, north India"
+  - label: "Tradition / school"
+    value: "Rāma-bhakti"
+  - label: "Known for"
+    value: "The Rāmcaritmānas in Awadhi, begun in Ayodhyā in 1574 (Saṃvat 1631)"
+  - label: "Key works"
+    value: "Rāmcaritmānas, Vinaya Patrikā, Kavitāvalī; Hanumān Cālīsā by tradition (authorship debated)"
+  - label: "Language"
+    value: "Awadhi"
+faq:
+  - q: "Is the Rāmcaritmānas a translation of Vālmīki's Rāmāyaṇa?"
+    a: "No. It is an independent devotional retelling drawing on the Adhyātma Rāmāyaṇa, the Purāṇas and other sources, with Śiva narrating to Pārvatī, and it differs from Vālmīki in many episodes."
+  - q: "Did Tulsīdās write the Hanumān Cālīsā?"
+    a: "Tradition credits him with it, though scholars debate the attribution."
+  - q: "Who speaks the 'ḍhol gãvār' verse in the Rāmcaritmānas?"
+    a: "It is spoken by the personified Ocean pleading with Rāma in the Sundarakāṇḍa. Whether it expresses the poet's view, and whether 'tāṛnā' means beating or watching and correcting, is contested."
+  - q: "When did Tulsīdās write the Rāmcaritmānas?"
+    a: "According to its own opening, he began it in Ayodhyā in 1574 (Saṃvat 1631)."
+search_terms:
+  - "Tulsidas biography"
+  - "Goswami Tulsidas Ramcharitmanas"
+  - "dhol ganwar shudra pashu nari meaning"
+  - "Tulsidas Hanuman Chalisa author"
+  - "Tulsidas works"
 related: [ramcharitmanas, valmiki, rama, hanuman-chalisa, ramlila]
 misconceptions:
   - claim: "The line 'ḍhol, gãvār, sūdr, pasu, nārī, sakal tāṛnā ke adhikārī' is Tulsīdās's own teaching that women and śūdras should be beaten."

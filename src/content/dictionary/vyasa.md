@@ -6,6 +6,32 @@ aliases: ["Veda Vyasa", "Vyasa", "Krishna Dvaipayana", "Badarayana"]
 short: "Kṛṣṇa Dvaipāyana Vyāsa, son of Parāśara and Satyavatī: by tradition the arranger of the Vedas, composer of the Mahābhārata and the Purāṇas, and grandfather of the Kauravas and Pāṇḍavas."
 category: person
 tags: [rishi, mahabharata, purana, author]
+keyfacts:
+  - label: "Era"
+    value: "Epic period by tradition; the works linked to him span roughly 400 BCE–1000 CE"
+  - label: "Parents"
+    value: "The sage Parāśara and Satyavatī; born on an island in the Yamunā"
+  - label: "Known for"
+    value: "Dividing the Veda into four; traditional author of the Mahābhārata and the Purāṇas"
+  - label: "Key works"
+    value: "Mahābhārata, Purāṇas; identified by Vedānta with Bādarāyaṇa of the Brahma Sūtra"
+  - label: "Disciples"
+    value: "Paila, Vaiśampāyana, Jaimini and Sumantu"
+  - label: "Appears in"
+    value: "Mahābhārata, Ādi Parva 1.1, 1.57, 1.99–100, and throughout as advisor"
+faq:
+  - q: "Who was Vyāsa?"
+    a: "Kṛṣṇa Dvaipāyana Vyāsa, son of Parāśara and Satyavatī: by tradition the arranger of the Vedas, composer of the Mahābhārata and Purāṇas, and grandfather of the Kauravas and Pāṇḍavas."
+  - q: "Did Gaṇeśa write the Mahābhārata for Vyāsa?"
+    a: "The episode appears in some manuscripts, but the BORI critical edition judged it a later addition and moved it to the apparatus."
+  - q: "Did one person write all the works attributed to Vyāsa?"
+    a: "Tradition says so; historians see them as composed over many centuries and treat 'Vyāsa', 'arranger', as partly a title for compilers."
+search_terms:
+  - "Ved Vyas"
+  - "who was Vyasa"
+  - "Vyasa Mahabharata author"
+  - "Vyasa divided Vedas"
+  - "Krishna Dvaipayana"
 related: [mahabharata, purana, veda, satyavati, vidura, brahma-sutra]
 misconceptions:
   - claim: "Gaṇeśa wrote down the Mahābhārata as Vyāsa dictated it, on the condition that Vyāsa never pause."

@@ -6,6 +6,27 @@ aliases: ["Ushas", "Usha", "Uṣā"]
 short: "Vedic goddess of the dawn, praised in some twenty Ṛgvedic hymns as a radiant young woman who wakes all beings, renews life and reminds mortals of passing time."
 category: deity
 tags: [vedic, rigveda, goddess, dawn]
+keyfacts:
+  - label: "Also known as"
+    value: "Dawn; Divo duhitā (daughter of the sky)"
+  - label: "Associated texts"
+    value: "Ṛgveda 1.48, 1.92, 1.113, 7.75–81 (about twenty hymns)"
+  - label: "Vāhana (mount)"
+    value: "Shining chariot drawn by red cows or horses"
+  - label: "Related deities"
+    value: "Sūrya, who follows her; the Aśvins"
+  - label: "Cognates"
+    value: "Greek Eos, Latin Aurora"
+  - label: "Later echoes"
+    value: "Morning sandhyā and brāhma muhūrta"
+faq:
+  - q: "Who is Ushas?"
+    a: "Uṣas is the Vedic goddess of the dawn, daughter of the sky, praised in about twenty Ṛgvedic hymns as a radiant young woman who wakes all beings."
+  - q: "Were there goddesses in the Rigveda?"
+    a: "Yes. Besides Uṣas, Vedic goddesses include Aditi, Sarasvatī, Vāc (RV 10.125), Rātrī and Pṛthivī; male devas dominate in hymn count, but goddesses are central to Vedic poetry."
+  - q: "Is Ushas related to Eos and Aurora?"
+    a: "Yes. Her name is related to Greek Eos and Latin Aurora, showing her Indo-European roots."
+search_terms: ["Ushas dawn goddess", "Vedic goddess Ushas", "Rigveda 1.113 dawn hymn", "Ushas Eos Aurora", "Vedic goddesses"]
 related: [surya, ashvins, agni, ratri, deva]
 verses:
   - ref: "Ṛgveda 1.113"

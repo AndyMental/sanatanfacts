@@ -6,6 +6,32 @@ aliases: ["Diwali", "Deepavali", "Divali", "festival of lights"]
 short: "The autumn festival of lights, held around the new moon of Kārttika (October–November). It has many stories: Rāma's return to Ayodhyā, Kṛṣṇa's victory over Narakāsura, Lakṣmī pūjā, Kālī pūjā in Bengal, Bali's return, and for Jains Mahāvīra's nirvāṇa."
 category: festival
 tags: [festival, lights, lakshmi, rama, krishna, kali, new-year]
+keyfacts:
+  - label: "When"
+    value: "Around the new moon (amāvāsyā) of Kārttika (pūrṇimānta) or Āśvina (amānta), October–November"
+  - label: "Where"
+    value: "Across India; shared with Jains and Sikhs"
+  - label: "Key rites"
+    value: "Lighting lamps, cleaning homes, Lakṣmī Pūjā, sharing sweets, opening new accounts"
+  - label: "Five days (north and west India)"
+    value: "Dhanteras, Naraka Caturdaśī, Lakṣmī Pūjā, Govardhan Pūjā / Bali Pratipadā, Bhāī Dūj"
+  - label: "Textual basis"
+    value: "No single founding scripture; Kārttika māhātmyas of the Skanda and Padma Purāṇas praise lamps; Bhāgavata 10.59 tells of Naraka's death"
+  - label: "Regional names"
+    value: "Diwali, Deepavali; Naraka Caturdaśī (south); Kālī Pūjā (Bengal, Assam, Odisha)"
+faq:
+  - q: "Is Diwali only about Rāma returning to Ayodhyā?"
+    a: "No. That is the main story in much of north India, but the south celebrates Kṛṣṇa's victory over Narakāsura, Bengal worships Kālī, Lakṣmī Pūjā is central almost everywhere and Kerala honours Bali's return."
+  - q: "Are firecrackers part of the original Diwali?"
+    a: "No. Lamps are the ancient core; gunpowder fireworks became common in India only from about the 15th–16th centuries, and no classical text requires them."
+  - q: "Why do Jains and Sikhs celebrate Diwali?"
+    a: "Jains mark Mahāvīra's nirvāṇa at Pāvāpurī, and Sikhs observe Bandi Chhor Divas."
+search_terms:
+  - "Diwali meaning and history"
+  - "why is Diwali celebrated"
+  - "Deepavali Narakasura story"
+  - "five days of Diwali"
+  - "Hindu festival of lights"
 related: [lakshmi, rama, krishna, kali, panchanga, nirvana]
 verses: []
 misconceptions:

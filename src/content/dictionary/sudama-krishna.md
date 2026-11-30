@@ -6,7 +6,32 @@ aliases: ["Sudama", "Kuchela", "Krishna and his poor friend", "Sudama charitra",
 short: "A poor brāhmaṇa schoolmate visits Kṛṣṇa in Dvārakā with a handful of flattened rice. Kṛṣṇa honours him and he returns to find his home transformed by divine wealth. Bhāgavata Purāṇa 10.80–81. The Bhāgavata does not name him; ‘Sudāmā’ and ‘Kucela’ are later names."
 category: story
 tags: [purana, bhagavata, krishna, friendship, bhakti, sudama]
-related: [krishna, bhakti, akshaya-tritiya]
+keyfacts:
+  - label: "Source text and location"
+    value: "Bhāgavata Purāṇa 10.80–10.81"
+  - label: "Main figures"
+    value: "Kṛṣṇa, his poor brāhmaṇa friend, the friend's wife, Rukmiṇī"
+  - label: "Theme"
+    value: "Friendship and devotion offered without asking"
+  - label: "The offering"
+    value: "A few handfuls of flattened rice (pṛthuka)"
+  - label: "Also told in"
+    value: "Narottamdās's Hindi Sudāmā Carit; South Indian Kucela tradition"
+  - label: "Where popular retellings differ"
+    value: "The Bhāgavata never names the friend; its Sudāmā is a garland-maker of Mathurā (10.41)"
+faq:
+  - q: "Is Kṛṣṇa's poor friend called Sudāmā in the Bhāgavata?"
+    a: "No. Bhāgavata 10.80–81 calls him only a brāhmaṇa friend; 'Sudāmā' comes from later Hindi works and 'Kucela' from South India."
+  - q: "What did Sudāmā bring Kṛṣṇa?"
+    a: "A few handfuls of flattened rice tied in a cloth, which Kṛṣṇa ate with delight until Rukmiṇī stopped him at the second handful."
+  - q: "How did Kṛṣṇa and his friend know each other?"
+    a: "They were childhood friends at the hermitage of Sāndīpani."
+search_terms:
+  - "Sudama Krishna story"
+  - "Sudama poha story"
+  - "Kuchela Krishna"
+  - "Krishna and Sudama friendship"
+related: [krishna, bhakti, akshaya-tritiya, bhagavata-purana, dvaraka]
 verses: []
 misconceptions:
   - claim: "The Bhāgavata Purāṇa calls Kṛṣṇa's poor friend Sudāmā."

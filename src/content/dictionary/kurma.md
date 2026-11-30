@@ -6,7 +6,32 @@ aliases: ["Kurma avatar", "Tortoise avatar"]
 short: "The tortoise avatāra of Viṣṇu, the second of the Daśāvatāra, who supports Mount Mandara on his back while the devas and asuras churn the ocean of milk for amṛta."
 category: deity
 tags: [vaishnava, avatara, dashavatara, samudra-manthan]
-related: [dashavatara, vishnu, samudra-manthan, lakshmi, mohini, prajapati]
+keyfacts:
+  - label: "Also known as"
+    value: "Kūrma avatāra, the tortoise avatāra"
+  - label: "Place in the list"
+    value: "Second of the Daśāvatāra"
+  - label: "Key episode"
+    value: "Supports Mount Mandara on his back during the churning of the ocean of milk"
+  - label: "Associated texts"
+    value: "Śatapatha Brāhmaṇa book 7 (Prajāpati as tortoise); Mahābhārata Ādi Parva; Viṣṇu Purāṇa 1.9; Bhāgavata 8.5–8.8; Kūrma Purāṇa"
+  - label: "Temple"
+    value: "Srikurmam, Andhra Pradesh"
+  - label: "In art"
+    value: "The churning relief at Angkor Wat"
+faq:
+  - q: "What is the Kūrma avatāra?"
+    a: "The tortoise avatāra of Viṣṇu, second of the Daśāvatāra, who holds up Mount Mandara while the devas and asuras churn the ocean of milk for amṛta."
+  - q: "Does Kūrma hold up the earth?"
+    a: "No. In the churning story he supports the mountain used as a churning rod, not the earth itself."
+  - q: "Is there a temple to Kūrma?"
+    a: "Kūrma temples are rare; a notable one is at Srikurmam in Andhra Pradesh."
+search_terms:
+  - "Kurma avatar story"
+  - "Vishnu tortoise avatar"
+  - "Kurma samudra manthan"
+  - "Srikurmam temple"
+related: [dashavatara, vishnu, samudra-manthana, lakshmi, mohini, prajapati]
 misconceptions:
   - claim: "Kūrma is a world-turtle holding up the flat earth."
     correction: "In the churning story Kūrma supports the mountain used as a churning rod, not the earth itself. Some cosmologies place a tortoise or other beings beneath the world, but the avatāra's purpose in the Purāṇas is to support the churning so that amṛta, Lakṣmī and other treasures can emerge."

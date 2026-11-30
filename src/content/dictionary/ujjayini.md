@@ -6,6 +6,32 @@ aliases: ["Ujjain", "Avantika", "Avanti", "Mahakaleshwar", "Mahakal"]
 short: "Ujjayinī (Avantikā) on the Kṣiprā is the seat of the Mahākāla jyotirliṅga, one of the Sapta Purī, a Kumbha (Siṃhastha) site, and the reference meridian of classical Indian astronomy."
 category: place
 tags: [tirtha, jyotirlinga, sapta-puri, kumbha-mela, astronomy, madhya-pradesh]
+keyfacts:
+  - label: "Region / state"
+    value: "Madhya Pradesh, on the Kṣiprā river; capital of ancient Avanti"
+  - label: "Associated deity"
+    value: "Śiva as Mahākāla, a south-facing jyotirliṅga"
+  - label: "Mentioned in"
+    value: "Kālidāsa's Meghadūta; Śiva Purāṇa, Koṭirudra Saṃhitā; Sūrya Siddhānta; early Buddhist texts (Avanti)"
+  - label: "Pilgrimage group"
+    value: "Twelve jyotirliṅgas; Sapta Purī; Siṃhastha Kumbha (when Jupiter is in Leo)"
+  - label: "Best known for"
+    value: "The reference meridian of classical Indian astronomy; Jai Singh II's 18th-century Jantar Mantar"
+  - label: "History"
+    value: "Sacked by Iltutmish in 1234–35; temple rebuilt under the Marathas in the 18th century"
+faq:
+  - q: "Is Ujjain the centre of the Earth?"
+    a: "No. Siddhānta astronomers used the meridian through Ujjayinī as their zero line, a convention for calculation like Greenwich, not a physically special place."
+  - q: "Does the Mahākāla bhasma-ārati use cremation ash?"
+    a: "Tradition links the ash to the cremation ground, but current temple practice, as publicly described, uses sacred ash prepared from cow-dung cakes and other materials."
+  - q: "Why is Mahākāla special among the jyotirliṅgas?"
+    a: "Its liṅga faces south (dakṣiṇāmūrti), which is said to be unique among the twelve."
+search_terms:
+  - "Ujjain Mahakaleshwar"
+  - "Ujjain prime meridian"
+  - "Mahakal bhasma aarti"
+  - "Simhastha Kumbh Ujjain"
+  - "Avantika Sapta Puri"
 related: [jyotirlinga, sapta-puri, kumbha-mela, lanka, kalidasa]
 misconceptions:
   - claim: "Ujjain is the 'centre of the Earth' or the true scientific prime meridian."

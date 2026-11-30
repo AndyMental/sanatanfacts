@@ -6,6 +6,29 @@ aliases: ["Vamana avatar", "Mahabali", "Three steps of Vishnu", "Onam legend", "
 short: "Viṣṇu, as the dwarf brahmacārin Vāmana, asks the generous asura king Bali for three paces of land, then grows into Trivikrama, covers the worlds in two strides and places the third on Bali's head. In the Bhāgavata (8.15–23) Bali is honoured and given Sutala, a realm finer than heaven, not sent to hell."
 category: story
 tags: [purana, bhagavata, vishnu, vamana, bali, onam, rigveda]
+keyfacts:
+  - label: "Source text and location"
+    value: "Bhāgavata Purāṇa 8.15–8.23"
+  - label: "Main figures"
+    value: "Vāmana (Trivikrama), Bali, Śukrācārya, Prahlāda, Vindhyāvalī"
+  - label: "Theme"
+    value: "Generosity, keeping one's word, humbling of pride and divine grace"
+  - label: "Vedic roots"
+    value: "Viṣṇu's three strides (Ṛgveda 1.154); dwarf Viṣṇu in the Śatapatha Brāhmaṇa"
+  - label: "Bali's fate"
+    value: "Given Sutala, finer than heaven, with Viṣṇu as doorkeeper; promised Indra's post"
+  - label: "Also told in"
+    value: "Kerala's Onam tradition of Mahābali's yearly return"
+faq:
+  - q: "Did Vamana send Bali to hell?"
+    a: "No. In Bhāgavata 8.22–23 Viṣṇu praises Bali's integrity and gives him Sutala, a lower realm more opulent than heaven, stands guard at his door, and promises him the post of Indra in a future age."
+  - q: "Why did Vamana ask Bali for three steps of land?"
+    a: "To restore Indra after Bali had conquered the three worlds. Bali kept his word despite Śukrācārya's warning, and Vāmana grew to cosmic size, covering earth and heaven in two strides."
+  - q: "Is the Vamana story in the Vedas?"
+    a: "Its roots are: Viṣṇu's three strides are celebrated in Ṛgveda 1.154, and the Śatapatha Brāhmaṇa has a dwarf Viṣṇu winning the earth from the asuras."
+  - q: "How is the Vamana story connected to Onam?"
+    a: "Kerala's Onam celebrates Mahābali's yearly return to his people."
+search_terms: ["Vamana Bali story", "Vamana avatar three steps", "Mahabali Onam story", "was Bali sent to patala", "Trivikrama Vishnu three strides"]
 related: [vamana, onam, avatara, prahlada-narasimha]
 verses: []
 misconceptions:

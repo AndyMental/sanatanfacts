@@ -6,6 +6,35 @@ aliases: ["Kabir", "Kabir Das", "Sant Kabir"]
 short: "15th-century weaver-poet of Vārāṇasī whose sharp dohās and songs, preserved in the Bījak, the Guru Granth Sāhib and Rajasthani collections, attack empty ritual in both Brahmanical and Islamic practice and praise the formless Rām within."
 category: person
 tags: [bhakti, sant, nirguna, poet, varanasi]
+keyfacts:
+  - label: "Era"
+    value: "15th century (traditional dates 1398–1518 are not possible)"
+  - label: "Region"
+    value: "Vārāṇasī; died at Magahar"
+  - label: "Tradition / school"
+    value: "Nirguṇa bhakti (sant tradition)"
+  - label: "Teacher(s)"
+    value: "By tradition, the Vaiṣṇava teacher Rāmānanda"
+  - label: "Known for"
+    value: "Dohās and songs mocking empty ritual of pandit and mullah alike and praising the formless Rām within"
+  - label: "Key works"
+    value: "Verses preserved in the Bījak, the Guru Granth Sāhib and the Kabīr Granthāvalī"
+  - label: "Background"
+    value: "Born into a family of Muslim weavers (julāhā)"
+faq:
+  - q: "Was Kabir Hindu or Muslim?"
+    a: "He was born into a family of Muslim weavers and tradition makes him a disciple of Rāmānanda. His verses mock both pandit and mullah, and scholars such as Linda Hess and Charlotte Vaudeville read him as standing outside both rather than merging them."
+  - q: "Are all Kabir ke dohe really by Kabir?"
+    a: "No. His verse was passed on orally and survives in three partly overlapping traditions; many popular dohās and online quotations cannot be traced to any early collection."
+  - q: "Why did Kabir die in Magahar?"
+    a: "He is said to have chosen Magahar to disprove the belief that dying in Kāśī guarantees liberation."
+search_terms:
+  - "Sant Kabir"
+  - "Kabir Das biography"
+  - "Kabir ke dohe authentic"
+  - "was Kabir Hindu or Muslim"
+  - "Kabir Bijak"
+  - "Kabir nirguna bhakti"
 related: [ramananda, raidas, nirguna-bhakti, guru-granth-sahib, mirabai]
 misconceptions:
   - claim: "Kabīr preached that Hindus and Muslims are one and should unite in a blended religion."

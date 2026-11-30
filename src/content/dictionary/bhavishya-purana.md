@@ -6,7 +6,30 @@ aliases: ["Bhavishya Purana", "Bhavishya Puran"]
 short: "Mahāpurāṇa of 'the future'. Its Pratisarga Parvan 'prophesies' Adam, Noah, Jesus, Muhammad, Queen Victoria and others, passages most scholars date to the 18th–19th c. Other parts include sun worship and vows. Highly fluid text."
 category: text
 tags: [purana, smriti, prophecy, interpolation]
-related: [mahapurana, purana, kalki]
+keyfacts:
+  - label: "Type"
+    value: "Purāṇa (Mahāpurāṇa)"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Some material c. 500 CE; Pratisarga Parvan prophecies 18th–19th c."
+  - label: "Traditional view"
+    value: "One of Vyāsa's 18 Mahāpurāṇas"
+  - label: "Structure"
+    value: "1910 Bombay edition: Brāhma, Madhyama, Pratisarga and Uttara Parvans"
+  - label: "Attributed to"
+    value: "Vyāsa"
+  - label: "Known for"
+    value: "'Prophecies' of Jesus, Muhammad and British rule (late additions)"
+faq:
+  - q: "Did the Bhavishya Purana predict Jesus and Muhammad?"
+    a: "The passages naming Īśā, Mahāmada and British rule are in the Pratisarga Parvan of the 1910 Veṅkaṭeśvara Press edition. Scholars from Hazra to Rocher regard them as late additions written with hindsight in the colonial period."
+  - q: "Is the Bhavishya Purana authentic?"
+    a: "It is a real Mahāpurāṇa with some early material quoted by medieval digests, but it survives in very different manuscripts and Rocher calls it one of the most fluid Purāṇas."
+  - q: "What does the Bhavishya Purana contain?"
+    a: "Rites, vows and festivals, a long section on sun worship tied to the Maga priests, and the Pratisarga Parvan's history and 'prophecy'."
+search_terms: ["Bhavishya Purana prophecy", "Bhavishya Purana Jesus Muhammad", "is Bhavishya Purana authentic", "Bhavishya Purana predictions", "Bhavishya Purana Queen Victoria"]
+related: [mahapurana, purana, kalki, bhavishya-purana-prophecy, vyasa]
 misconceptions:
   - claim: "The Bhaviṣya Purāṇa accurately predicted Jesus, Muhammad, Akbar and British rule thousands of years ago."
     correction: "These 'prophecies' are in the Pratisarga Parvan of the Veṅkaṭeśvara Press edition (Bombay, 1910). Scholars from Hazra to Rocher regard them as late additions, composed with hindsight in the colonial period (references to Calcutta and Victoria point to the 18th–19th c.). They are not found in older manuscripts or in early citations of the Purāṇa."

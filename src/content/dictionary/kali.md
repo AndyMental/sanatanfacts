@@ -6,6 +6,34 @@ aliases: ["Kali", "Kālikā", "Cāmuṇḍā", "Bhadrakālī", "Dakṣiṇakāl�
 short: "The fierce, dark form of the Devī, who destroys demons and ego and is time (kāla) itself; worshipped as a loving mother, especially in Bengal, Assam, Kerala and tantric traditions."
 category: deity
 tags: [devi, shakta, tantra, mahavidya, devi-mahatmya]
+keyfacts:
+  - label: "Also known as"
+    value: "Kālikā, Cāmuṇḍā, Bhadrakālī, Dakṣiṇakālī, Kali Ma"
+  - label: "Consort"
+    value: "Śiva"
+  - label: "Weapon / emblem"
+    value: "Sword and severed head; garland of heads, skirt of arms, tongue out"
+  - label: "Abode"
+    value: "Major shrines at Dakṣiṇeśvar and Kālīghāṭ (Bengal), and in Assam and Kerala"
+  - label: "Associated texts"
+    value: "Devī Māhātmya chapters 7–8; Muṇḍaka Upaniṣad 1.2.4 (a tongue of the sacrificial fire); Tantric texts"
+  - label: "Main festivals"
+    value: "Kālī Pūjā at Dīpāvalī in Bengal, Assam and Odisha"
+  - label: "Place among Mahāvidyās"
+    value: "First of the ten Mahāvidyās"
+faq:
+  - q: "Is Kālī a goddess of evil?"
+    a: "No. In the Devī Māhātmya she destroys the demons Caṇḍa, Muṇḍa and Raktabīja, and devotees such as Rāmprasād Sen and Rāmakṛṣṇa worship her as a loving mother."
+  - q: "Why does Kālī stand on Śiva?"
+    a: "This later, mostly Bengali iconography is not in the Devī Māhātmya. Popular accounts say she stops in embarrassment on recognising Śiva; tantric readings see Śiva as consciousness and Kālī as the energy that animates it."
+  - q: "Is human sacrifice part of Kālī worship?"
+    a: "No. Human sacrifice is not part of mainstream Kālī worship; film portrayals draw on exaggerated colonial 'Thuggee' accounts."
+search_terms:
+  - "Goddess Kali meaning"
+  - "why Kali stands on Shiva"
+  - "Kali Devi Mahatmya"
+  - "Kali Ma Bengal"
+  - "Hindu goddess Kali"
 related: [durga, parvati, mahavidya, shiva, ramakrishna, devi-mahatmya]
 misconceptions:
   - claim: "Kālī is a goddess of evil, death and destruction."

@@ -6,6 +6,33 @@ aliases: ["Advaita", "Kevala Advaita", "non-dualism"]
 short: "The non-dual school of Vedānta, systematised by Ādi Śaṅkara (c. 8th century CE), which holds that Brahman alone is ultimately real, the individual self (ātman) is identical with Brahman, and the world of multiplicity is māyā: real for practical purposes but not ultimately."
 category: darshana
 tags: [vedanta, darshana, non-dualism, shankara, maya]
+keyfacts:
+  - label: "Root / etymology"
+    value: "A-dvaita, 'not-two' (non-dual)"
+  - label: "Key texts"
+    value: "Upaniṣads, Bhagavad Gītā, Brahma Sūtra; Gauḍapāda's Māṇḍūkya Kārikā"
+  - label: "Systematised by"
+    value: "Ādi Śaṅkara (traditionally 788–820 CE)"
+  - label: "Core teaching"
+    value: "Brahman alone is ultimately real; the self (ātman) is Brahman"
+  - label: "Levels of reality"
+    value: "Pāramārthika, vyāvahārika, prātibhāsika"
+  - label: "Means of liberation"
+    value: "Knowledge (jñāna) removing ignorance (avidyā); jīvanmukti possible"
+  - label: "Opposing Vedānta schools"
+    value: "Viśiṣṭādvaita (Rāmānuja), Dvaita (Madhva)"
+  - label: "Sub-schools"
+    value: "Bhāmatī and Vivaraṇa"
+faq:
+  - q: "What is Advaita Vedanta in simple terms?"
+    a: "It is the non-dual school of Vedānta, which teaches that Brahman alone is ultimately real and that the individual self is identical with Brahman. Liberation comes from knowledge that removes ignorance."
+  - q: "Does Advaita say the world is an illusion?"
+    a: "Not in the sense of a hallucination. Śaṅkara treats the world as empirically real (vyāvahārika) but not ultimately real, and he argued against Buddhist idealists on exactly this point."
+  - q: "Who founded Advaita Vedanta?"
+    a: "Gauḍapāda's Māṇḍūkya Kārikā is its earliest surviving text, and Ādi Śaṅkara gave it classical form in his commentaries on the Upaniṣads, the Gītā and the Brahma Sūtra."
+  - q: "Is Advaita the official philosophy of Sanatana Dharma?"
+    a: "No. It is one of several Vedānta schools; Viśiṣṭādvaita, Dvaita and others reject its non-dualism, and many Vaiṣṇava, Śaiva and Śākta traditions are not Advaitin."
+search_terms: ["Advaita Vedanta meaning", "what is Advaita Vedanta", "Shankaracharya non-dualism", "Advaita philosophy explained", "is the world an illusion in Advaita", "Hindu non-dual philosophy"]
 related: [vedanta, brahman, atman, maya, vishishtadvaita, dvaita, moksha]
 verses:
   - ref: "Chāndogya Upaniṣad 6.8.7"

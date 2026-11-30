@@ -6,6 +6,27 @@ aliases: ["Ayam Atma Brahma", "This Self is Brahman", "Mandukya 2"]
 short: "The Atharvaveda's mahāvākya, from Māṇḍūkya Upaniṣad 2 (also found in Bṛhadāraṇyaka 2.5.19 and 4.4.5): 'All this is Brahman; this Self is Brahman; this Self has four quarters.'"
 category: verse
 tags: [upanishad, mahavakya, mandukya, om, turiya]
+keyfacts:
+  - label: "Source"
+    value: "Māṇḍūkya Upaniṣad 2"
+  - label: "Also found in"
+    value: "Bṛhadāraṇyaka Upaniṣad 2.5.19 and 4.4.5"
+  - label: "Veda"
+    value: "Atharvaveda (through the Māṇḍūkya)"
+  - label: "Meaning"
+    value: "'This Self is Brahman'"
+  - label: "Context"
+    value: "Explanation of Oṃ and the four states: waking, dream, deep sleep, turīya"
+  - label: "Advaita classification"
+    value: "Anusandhāna-vākya (saying for contemplation)"
+faq:
+  - q: "What does ayam atma brahma mean?"
+    a: "It means 'This Self is Brahman'. The demonstrative 'ayam' (this) points to the self that is immediately present in experience."
+  - q: "Which Upanishad contains ayam atma brahma?"
+    a: "It is the mahāvākya of the Atharvaveda, from Māṇḍūkya Upaniṣad 2, and it also occurs in the Bṛhadāraṇyaka Upaniṣad (2.5.19 and 4.4.5)."
+  - q: "What are the four mahavakyas?"
+    a: "Prajñānaṃ brahma, ahaṃ brahmāsmi, tat tvam asi and ayam ātmā brahma, traditionally assigned one to each Veda."
+search_terms: ["ayam atma brahma meaning", "Mandukya Upanishad mahavakya", "four mahavakyas", "this self is Brahman", "ayam atma brahma Atharva Veda"]
 related: [mahavakya, tat-tvam-asi, aham-brahmasmi, prajnanam-brahma, om, atman, brahman]
 verses:
   - ref: "Māṇḍūkya Upaniṣad 2"

@@ -6,6 +6,27 @@ aliases: ["Ram Mohan Roy", "Rammohun Roy", "Rammohan Ray"]
 short: "Bengali reformer and scholar (1772–1833) who founded the Brahmo Sabha (1828), argued for Upaniṣadic monotheism, and campaigned against satī before and after Governor-General Bentinck's ban of 1829."
 category: person
 tags: [modern, reformer, brahmo-samaj, sati, bengal]
+keyfacts:
+  - label: "Era"
+    value: "1772–1833"
+  - label: "Region"
+    value: "Born at Radhanagar, Bengal; active in Calcutta; died in Bristol"
+  - label: "Tradition / school"
+    value: "Founder of the Brahmo Sabha (1828), later the Brahmo Samāj"
+  - label: "Known for"
+    value: "Campaign against satī; Upaniṣadic monotheism; education and press-freedom reform"
+  - label: "Key works"
+    value: "Tracts on 'burning widows alive' (1818–1820); Bengali and English translations of Upaniṣads and the Vedānta Sūtra"
+  - label: "Title"
+    value: "'Raja', given by the Mughal emperor Akbar II"
+faq:
+  - q: "Did Ram Mohan Roy abolish sati?"
+    a: "Satī was banned by the Bengal Sati Regulation XVII of 1829, enacted by Lord William Bentinck. Roy had campaigned against it since about 1818 and defended the ban in London, where the Privy Council rejected an appeal in 1832."
+  - q: "Did Ram Mohan Roy reject the Vedic tradition?"
+    a: "No. He translated Upaniṣads and the Vedānta Sūtra and argued they teach worship of the one formless brahman, presenting his reform as a return to the Upaniṣads."
+  - q: "What is the Brahmo Samaj?"
+    a: "The reform movement that grew out of the Brahmo Sabha Roy founded in Calcutta in 1828, centred on worship of one formless God."
+search_terms: ["Raja Ram Mohan Roy", "Ram Mohan Roy sati abolition", "Brahmo Samaj founder", "father of Indian Renaissance", "Ram Mohan Roy Upanishads"]
 related: [brahmo-samaj, sati, upanishad, dayananda-saraswati, vivekananda]
 misconceptions:
   - claim: "Ram Mohan Roy abolished satī."

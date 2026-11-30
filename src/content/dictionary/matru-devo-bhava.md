@@ -6,6 +6,30 @@ aliases: ["Matru Devo Bhava", "Matri Devo Bhava", "Pitru Devo Bhava", "Acharya D
 short: "From the 'convocation address' of the Taittirīya Upaniṣad (1.11.2): 'Be one to whom the mother is a god; the father is a god; the teacher is a god; the guest is a god.' It is the teacher's parting advice to graduating students."
 category: verse
 tags: [upanishad, taittiriya, ethics, education, family]
+keyfacts:
+  - label: "Source"
+    value: "Taittirīya Upaniṣad 1.11.2 (Śīkṣāvallī)"
+  - label: "Speaker"
+    value: "The Vedic teacher, to graduating students"
+  - label: "Context"
+    value: "The 'convocation address', given to a student returning home to married life after Vedic study"
+  - label: "Full sequence"
+    value: "Mātṛdevo bhava, pitṛdevo bhava, ācāryadevo bhava, atithidevo bhava"
+  - label: "Commonly misquoted as"
+    value: "A command of unconditional obedience to parents and teachers"
+faq:
+  - q: "What is the meaning of Matru Devo Bhava?"
+    a: "It means 'be one to whom the mother is a god'. The passage continues with the father, the teacher and the guest."
+  - q: "Where does Matru Devo Bhava come from?"
+    a: "It comes from Taittirīya Upaniṣad 1.11.2, the teacher's parting advice to students who have completed their Vedic studies; Indian universities still read it at graduations."
+  - q: "Does Matru Devo Bhava mean blind obedience?"
+    a: "No. The same passage tells the student to follow only blameless deeds and good conduct, so reverence is paired with ethical discernment."
+search_terms:
+  - "Matru Devo Bhava meaning"
+  - "Matru Devo Bhava Pitru Devo Bhava"
+  - "Taittiriya Upanishad convocation address"
+  - "Acharya Devo Bhava"
+  - "satyam vada dharmam chara"
 related: [atithi-devo-bhava, taittiriya-upanishad, guru, dharma]
 verses:
   - ref: "Taittirīya Upaniṣad 1.11.1–2"

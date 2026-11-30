@@ -6,6 +6,27 @@ aliases: ["Lanka", "Ravana's Lanka", "Trikuta"]
 short: "Laṅkā is Rāvaṇa's island city in the Rāmāyaṇa, set on Mount Trikūṭa across the southern ocean. Tradition identifies it with Sri Lanka, while some scholars have argued for central India. Astronomers' Laṅkā is a separate, ideal point on the equator."
 category: place
 tags: [ramayana, geography, sri-lanka, debate, astronomy]
+keyfacts:
+  - label: "Region / state"
+    value: "Across the southern ocean; traditionally identified with Sri Lanka"
+  - label: "Associated figures"
+    value: "Rāvaṇa (earlier Kubera)"
+  - label: "Mentioned in"
+    value: "Vālmīki Rāmāyaṇa, Sundarakāṇḍa and Yuddhakāṇḍa; Sūrya Siddhānta"
+  - label: "Setting"
+    value: "Golden walled city on the three-peaked Mount Trikūṭa, 100 yojanas from Mahendra"
+  - label: "Alternative theories"
+    value: "Central India (Kibe, Sankalia), the Maldives and others"
+  - label: "Astronomical Laṅkā"
+    value: "Ideal point where the Ujjayinī meridian meets the equator"
+faq:
+  - q: "Is Ravana's Lanka the same as Sri Lanka?"
+    a: "Tradition identifies it with Sri Lanka, and the text's island across the southern ocean fits that, but the identification is not proven; scholars such as Kibe and Sankalia argued for central India."
+  - q: "Was Sigiriya Ravana's palace?"
+    a: "No. Sigiriya's rock fortress was built by the Sri Lankan king Kāśyapa I in the 5th century CE; the Rāvaṇa link is modern tourism lore."
+  - q: "What is Lanka in Indian astronomy?"
+    a: "In the Sūrya Siddhānta, Laṅkā is a conventional point where the Ujjayinī meridian meets the equator, not the island of Sri Lanka."
+search_terms: ["Ravana Lanka location", "is Lanka Sri Lanka", "Sigiriya Ravana palace", "Lanka Ramayana", "Lanka Surya Siddhanta equator"]
 related: [rama-setu, rameshvaram, kishkindha, ayodhya, ujjayini]
 misconceptions:
   - claim: "Sigiriya (Sri Lanka) was Rāvaṇa's palace."

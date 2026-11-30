@@ -6,6 +6,33 @@ aliases: ["Shakti Peetha", "Shakti Peeth", "Shakta Pitha", "51 Shakti Peethas", 
 short: "Śakti Pīṭhas are seats of the Goddess where, in later Purāṇic and Tantric tradition, parts of Satī's body fell. Lists vary from 4 to 108, with 51 (the Pīṭhanirṇaya) the most common, and they span India, Pakistan, Bangladesh, Nepal, Tibet and Sri Lanka."
 category: place
 tags: [shakta, tantra, tirtha, pilgrimage-circuit, devi]
+keyfacts:
+  - label: "Region / state"
+    value: "Across India, Pakistan, Bangladesh, Nepal, Tibet and Sri Lanka"
+  - label: "Associated deity"
+    value: "The Goddess (Satī/Devī), each with a Bhairava form of Śiva as guardian"
+  - label: "Mentioned in"
+    value: "Pīṭhanirṇaya (Mahāpīṭhanirūpaṇa); Devī Bhāgavata Purāṇa; Kālikā Purāṇa"
+  - label: "Pilgrimage group"
+    value: "Lists vary from 4 to 108; 51 is most common"
+  - label: "Best known for"
+    value: "Seats where parts of Satī's body fell, in later Purāṇic and Tantric tradition"
+  - label: "Well-known pīṭhas"
+    value: "Kāmākhyā, Kālīghāṭ, Hiṅglāj, Jessoreśvarī, Guhyeśvarī, Jvālāmukhī"
+faq:
+  - q: "What is a Shakti Peetha?"
+    a: "A Śakti Pīṭha is a seat of the Goddess where, in later Purāṇic and Tantric tradition, a part of Satī's body fell after Viṣṇu's discus cut it apart."
+  - q: "How many Shakti Peethas are there?"
+    a: "Counts vary by text: 4, 18, 51, 52, 64 or 108. The Pīṭhanirṇaya's 51, matched to the letters of the Sanskrit alphabet, is the most common."
+  - q: "Is the Sati dismemberment story in the Vedas or Mahabharata?"
+    a: "No. Dakṣa's sacrifice appears in the Mahābhārata and early Purāṇas, but the dismemberment of Satī's body creating pīṭhas is a later Purāṇic and Tantric development."
+search_terms:
+  - "51 Shakti Peethas"
+  - "Shakti Peeth list"
+  - "Sati body parts fell"
+  - "Shakti Peetha meaning"
+  - "Shakti Peethas in Pakistan Bangladesh"
+  - "Hindu goddess temples Sati"
 related: [kamakhya, vaishno-devi, kanchipuram, devi, shiva]
 misconceptions:
   - claim: "There are exactly 51 Śakti Pīṭhas, fixed by scripture."

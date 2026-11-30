@@ -6,7 +6,33 @@ aliases: ["Chidambaram", "Thillai", "Nataraja Temple", "Chidambara Rahasyam", "P
 short: "Chidambaram (Tillai) in Tamil Nadu is the temple of Śiva as Naṭarāja, the cosmic dancer, and the ākāśa (space) liṅga of the Pañca Bhūta Sthalas. It is administered by the hereditary Podhu Dīkṣitar priests."
 category: place
 tags: [tirtha, shaiva, pancha-bhuta-sthala, nataraja, chola, tamil-nadu]
-related: [pancha-bhuta-sthala, kanchipuram, madurai-meenakshi, nataraja]
+keyfacts:
+  - label: "Region / state"
+    value: "Chidambaram (Tillai), Tamil Nadu"
+  - label: "Associated deity"
+    value: "Śiva as Naṭarāja, dancing the ānanda-tāṇḍava; Viṣṇu as Govindarāja in the same complex"
+  - label: "Mentioned in"
+    value: "Tēvāram (Appar, Sambandar, Sundarar); Māṇikkavācakar's Tiruvācakam; Cidambara-māhātmya"
+  - label: "Pilgrimage group"
+    value: "Pañca Bhūta Sthalas (ākāśa / space liṅga); also a Divya Deśam"
+  - label: "Best known for"
+    value: "The Cit-sabhā with its gold-plated roof, the Cidambara rahasya, and the 108 karaṇa dance-poses on the gopurams"
+  - label: "Administered by"
+    value: "The hereditary Podhu Dīkṣitar priests (Supreme Court, 2014)"
+faq:
+  - q: "What is the Chidambara rahasya?"
+    a: "Beside the Naṭarāja image, a curtain hides an empty space hung with golden vilva leaves. It signifies that the deity is formless space (ākāśa)."
+  - q: "Is Chidambaram at the centre of the Earth's magnetic equator?"
+    a: "No. The magnetic dip equator crosses southern India far south of Chidambaram (about 11.4° N) and shifts over time; the claim has no geophysical basis."
+  - q: "Which element does Chidambaram represent?"
+    a: "Ākāśa, space, among the Pañca Bhūta Sthalas, the five element-shrines of Śiva."
+search_terms:
+  - "Chidambaram Nataraja temple"
+  - "Chidambara rahasyam"
+  - "Pancha Bhoota Sthalam akasha"
+  - "Thillai Nataraja"
+  - "Chidambaram temple magnetic equator"
+related: [pancha-bhuta-sthala, kanchipuram, madurai-meenakshi, nataraja, shiva, tevaram]
 misconceptions:
   - claim: "Chidambaram sits at the centre of the Earth's magnetic equator."
     correction: "The magnetic dip equator crosses southern India far south of Chidambaram (about 11.4° N), and it shifts over time. The claim has no geophysical basis."

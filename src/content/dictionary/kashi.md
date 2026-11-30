@@ -6,6 +6,34 @@ aliases: ["Kashi", "Varanasi", "Banaras", "Benares", "Avimukta", "Kashi Vishwana
 short: "Kāśī or Vārāṇasī, on the Gaṅgā between the Varaṇā and Asī streams, is the foremost Śaiva tīrtha, one of the Sapta Purī and home of the Viśveśvara jyotirliṅga. It is ancient, but the 'oldest living city in the world' claim is not supported by archaeology."
 category: place
 tags: [tirtha, sapta-puri, jyotirlinga, shaiva, ganga, uttar-pradesh]
+keyfacts:
+  - label: "Region / state"
+    value: "Uttar Pradesh, on the west bank of the Gaṅgā between the Varaṇā and Asī streams"
+  - label: "Associated deity"
+    value: "Śiva as Viśveśvara (Viśvanātha)"
+  - label: "Mentioned in"
+    value: "Jābāla Upaniṣad (Avimukta); Mahābhārata; Skanda Purāṇa, Kāśī Khaṇḍa; Buddhist Jātakas"
+  - label: "Pilgrimage group"
+    value: "Sapta Purī; one of the twelve jyotirliṅgas"
+  - label: "Best known for"
+    value: "The belief that dying here gives liberation, with Śiva whispering the tāraka mantra"
+  - label: "Present temple"
+    value: "Built 1780 with Ahilyābāī Holkar's patronage, after the 1669 destruction"
+  - label: "Archaeology"
+    value: "Rajghat excavations show settlement from the early first millennium BCE"
+faq:
+  - q: "Is Vārāṇasī the oldest city in the world?"
+    a: "Excavations date settlement to the early first millennium BCE, which makes it very old but younger than cities such as Jericho or Damascus."
+  - q: "Why do people go to Kāśī to die?"
+    a: "Śaiva tradition holds that Kāśī is Avimukta, 'never forsaken' by Śiva, and that dying here gives liberation as Śiva whispers the tāraka mantra."
+  - q: "Is the Kāśī Viśvanātha temple the original shrine?"
+    a: "No. The earlier temple was destroyed in 1669 on Aurangzeb's orders; the present temple was built in 1780 with Ahilyābāī Holkar's patronage."
+search_terms:
+  - "Kashi Vishwanath temple history"
+  - "Varanasi oldest city claim"
+  - "Kashi moksha belief"
+  - "Banaras significance"
+  - "Avimukta Kashi"
 related: [ganga-river, jyotirlinga, sapta-puri, tirtha, prayaga, gaya]
 misconceptions:
   - claim: "Vārāṇasī is scientifically proven to be the oldest continuously inhabited city in the world."

@@ -6,7 +6,34 @@ aliases: ["Mangalsutra", "Thali", "Tali", "Thaali", "Mangalya"]
 short: "The 'auspicious thread', a necklace tied by the groom around the bride's neck, especially central in South Indian and Maharashtrian weddings. It is a widespread custom but is not mentioned in the Vedic marriage rites of the Gṛhyasūtras."
 category: object
 tags: [object, marriage, women, custom, vivaha]
-related: [vivaha, sindura, samskara]
+keyfacts:
+  - label: "Meaning"
+    value: "'Auspicious thread', the symbol of marriage worn by married women"
+  - label: "Material / form"
+    value: "A turmeric-smeared yellow thread, or a gold chain with black beads and a pendant"
+  - label: "Used in"
+    value: "Weddings, especially in South India and Maharashtra; in Tamil Nadu the tāli, tied with three knots"
+  - label: "Textual basis"
+    value: "Not in the Vedic marriage mantras (ṚV 10.85) or the Gṛhyasūtras; added by later regional ritual manuals"
+  - label: "Rite that completes marriage"
+    value: "Saptapadī (Manusmṛti 8.227; recognised in the Hindu Marriage Act 1955, s. 7)"
+  - label: "Regional names"
+    value: "Tāli, Thali, Māṅgalya"
+faq:
+  - q: "Is the mangalsutra mentioned in the Vedas?"
+    a: "No. The Vedic marriage mantras (ṚV 10.85) and the Gṛhyasūtras do not describe it; later regional ritual manuals add it."
+  - q: "Is tying the mangalsutra required for a valid Hindu marriage?"
+    a: "The essential classical rites are pāṇigrahaṇa and saptapadī, and Manusmṛti 8.227 says marriage is complete at the seventh step. Indian law recognises saptapadī where customary, and courts have held that tying a tāli is not essential in itself."
+  - q: "What is a thali?"
+    a: "The Tamil form of the maṅgalasūtra, tied with three knots at the climactic moment of the wedding."
+search_terms:
+  - "mangalsutra significance"
+  - "is mangalsutra mentioned in Vedas"
+  - "mangalsutra mandatory Hindu marriage"
+  - "thali meaning wedding"
+  - "mangalsutra history"
+  - "Hindu marriage necklace"
+related: [vivaha, sindura, samskara, widow-remarriage]
 verses: []
 misconceptions:
   - claim: "Tying the maṅgalasūtra is the Vedic act that makes a marriage valid."

@@ -6,6 +6,27 @@ aliases: ["Agni Deva", "Vaiśvānara", "Jātavedas", "Pāvaka"]
 short: "Vedic deva of fire and the sacrificial flame, the priest and messenger who carries offerings to the devas; the first hymn of the Ṛgveda is addressed to him."
 category: deity
 tags: [vedic, rigveda, yajna, fire]
+keyfacts:
+  - label: "Also known as"
+    value: "Vaiśvānara, Jātavedas, Pāvaka"
+  - label: "Role"
+    value: "Hotṛ (invoker), purohita (household priest) and dūta (messenger) who carries offerings to the devas"
+  - label: "Associated texts"
+    value: "Ṛgveda (RV 1.1 opens the collection; Agni hymns lead the family books 2–7)"
+  - label: "Abode / forms"
+    value: "Fire on earth, lightning in the atmosphere, the sun in the sky"
+  - label: "Direction"
+    value: "Guardian (dikpāla) of the south-east in later tradition"
+  - label: "Key mantra"
+    value: "agním īḷe puróhitaṃ (Ṛgveda 1.1.1)"
+faq:
+  - q: "Who is Agni in the Vedas?"
+    a: "Agni is the Vedic deva of fire and the sacrificial flame, the priest and messenger who carries offerings to the devas. After Indra he receives the most hymns in the Ṛgveda, which opens with a hymn to him."
+  - q: "Did Vedic people simply worship fire?"
+    a: "Not simply. The Ṛgveda treats Agni as the priest and messenger of the yajña, the inner fire (Vaiśvānara), and one of the names of the One reality (RV 1.164.46)."
+  - q: "What is Agni's role in weddings and funerals?"
+    a: "In later tradition Agni is the witness of marriage vows, as the couple circles the fire, and the deva who receives the body at cremation."
+search_terms: ["Agni god of fire", "Hindu fire god Agni", "Agni in Rigveda", "Agni Deva meaning", "Vedic fire deity"]
 related: [indra, yajna, veda, deva, soma, surya]
 verses:
   - ref: "Ṛgveda 1.1.1"

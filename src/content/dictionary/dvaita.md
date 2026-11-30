@@ -6,6 +6,32 @@ aliases: ["Dvaita", "Tattvavada", "Madhva's Vedanta"]
 short: "The dualist school of Vedānta founded by Madhvācārya (13th century CE), which holds that God (Viṣṇu), individual souls and matter are eternally distinct, and that liberation comes by God's grace through devotion and knowledge."
 category: darshana
 tags: [vedanta, darshana, madhva, dualism, vaishnavism]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Dvaita, 'duality'; Madhva called it Tattvavāda, 'the doctrine of reality'"
+  - label: "Founder"
+    value: "Madhvācārya (Ānandatīrtha), traditionally 1238–1317 CE, of Udupi, Karnataka"
+  - label: "Key texts"
+    value: "Madhva's Brahma Sūtra Bhāṣya and Anuvyākhyāna; Jayatīrtha's Nyāyasudhā"
+  - label: "Core teaching"
+    value: "Pañcabheda: five eternal differences between God, souls and matter; Viṣṇu alone is independent (svatantra)"
+  - label: "Opposite or paired concept"
+    value: "Advaita (non-dualism); contrasts also with Viśiṣṭādvaita"
+  - label: "Major later thinkers"
+    value: "Jayatīrtha, Vyāsatīrtha; Haridāsa poet-saints such as Purandaradāsa and Kanakadāsa"
+faq:
+  - q: "What is Dvaita Vedanta?"
+    a: "The dualist school of Vedānta founded by Madhvācārya in the 13th century. It holds that God (Viṣṇu), individual souls and matter are eternally distinct, and that liberation comes by God's grace through devotion and knowledge."
+  - q: "How does Madhva read 'tat tvam asi'?"
+    a: "He divides 'sa ātmā tat tvam asi' (Chāndogya 6.8.7) as 'sa ātmā atat tvam asi', 'you are not that', and holds that statements of oneness express likeness or dependence, not identity."
+  - q: "Does Sanatana Dharma teach that everyone is God?"
+    a: "That is the Advaita position only. Dvaita teaches that the soul never becomes God, even in liberation."
+search_terms:
+  - "Dvaita Vedanta Madhvacharya"
+  - "Tattvavada"
+  - "Dvaita vs Advaita"
+  - "pancha bheda five differences"
+  - "Madhva philosophy"
 related: [vedanta, advaita-vedanta, vishishtadvaita, vaishnavism, bhakti]
 verses: []
 misconceptions:

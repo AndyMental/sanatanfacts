@@ -4,7 +4,31 @@ aliases: ["Tesla Vivekananda", "Tesla akasha prana", "Tesla Vedic science quote"
 short: "Tesla did meet Swami Vivekananda in New York (1896), and he later used the words 'Akasha' and 'Prana' in a 1907 essay. Claims that Tesla credited the Vedas for his inventions, or that Vivekananda taught him electricity, have no documentary support."
 category: statement
 tags: [tesla, vivekananda, pseudo-science, misattribution]
-related: [vivekananda-fake-quotes, einstein-gita-quote, vaimanika-shastra]
+keyfacts:
+  - label: "Source"
+    value: "Internet memes and retellings; no Tesla letter, interview or patent credits the Vedas"
+  - label: "Speaker"
+    value: "Attributed to Nikola Tesla"
+  - label: "Context"
+    value: "Tesla met Swami Vivekananda in New York in early 1896 (Vivekananda's letter of 13 Feb 1896)"
+  - label: "What is documented"
+    value: "Tesla used 'Akasha' and 'Prana' in his essay 'Man's Greatest Achievement' (written 1907, published 1930)"
+  - label: "Commonly misquoted as"
+    value: "'The Vedas contain the secrets of my inventions'"
+  - label: "Key date check"
+    value: "Tesla's major AC patents date from 1887–88, eight years before the meeting"
+faq:
+  - q: "Did Nikola Tesla meet Swami Vivekananda?"
+    a: "Yes. Vivekananda wrote in a February 1896 letter that Tesla was charmed by the Vedantic ideas of prāṇa, ākāśa and the kalpas, and hoped to show mathematically that matter reduces to potential energy."
+  - q: "Did Tesla say his inventions came from the Vedas?"
+    a: "No document supports it. His alternating-current patents predate the meeting, and his 1907 essay uses Akasha and Prana as names for the ether and creative force without crediting Indian texts for any invention."
+search_terms:
+  - "Tesla Vivekananda meeting"
+  - "Nikola Tesla Vedas quote"
+  - "Tesla Akasha Prana"
+  - "did Tesla learn from Vedas"
+  - "Tesla Hindu philosophy"
+related: [vivekananda-fake-quotes, einstein-gita-quote, vaimanika-shastra, vivekananda]
 misconceptions:
   - claim: "Tesla met Swami Vivekananda."
     correction: "True. In a letter of February 1896, Vivekananda wrote that Tesla was charmed to hear about the Vedantic prāṇa, ākāśa and the kalpas, and hoped to show mathematically that matter could be reduced to potential energy. No record shows that Tesla succeeded or that he wrote about the meeting."

@@ -6,6 +6,31 @@ aliases: ["Gita 9.32", "Papa-yonayah", "Women vaishyas and shudras verse"]
 short: "Bhagavad Gītā 9.32: 'Those who take refuge in me, even those of sinful birth (pāpa-yonayaḥ), women, vaiśyas and śūdras, also reach the highest goal.' Whether 'of sinful birth' describes women and others or names a separate group is debated."
 category: verse
 tags: [bhagavad-gita, women, varna, bhakti, disputed]
+keyfacts:
+  - label: "Source"
+    value: "Bhagavad Gītā 9.32"
+  - label: "Speaker"
+    value: "Kṛṣṇa, to Arjuna"
+  - label: "Context"
+    value: "Chapter 9's argument that devotion is open to all (9.29–33)"
+  - label: "Key phrase"
+    value: "pāpa-yonayaḥ, 'of sinful birth'"
+  - label: "Point of dispute"
+    value: "Whether pāpa-yonayaḥ describes women, vaiśyas and śūdras or names a separate group"
+  - label: "Commonly misquoted as"
+    value: "The Gītā flatly calling women, vaiśyas and śūdras 'born of sin'"
+faq:
+  - q: "Does the Gita call women born of sin?"
+    a: "The grammar of 9.32 allows two readings: pāpa-yonayaḥ may describe women, vaiśyas and śūdras, as Śaṅkara reads it, or name a separate group, as many modern translators read it. Either way the verse says all of them reach the supreme goal through devotion."
+  - q: "What is the main message of Gita 9.32?"
+    a: "That anyone who takes refuge in Kṛṣṇa, including groups excluded from Vedic study in the ritual order of the time, attains the highest goal."
+search_terms:
+  - "Gita 9.32 meaning"
+  - "papa yonayah meaning"
+  - "Bhagavad Gita women shudras verse"
+  - "does Gita insult women"
+  - "striyo vaishyas tatha shudras"
+  - "Hindu scripture women sinful birth"
 related: [bhagavad-gita, varna, bhakti, gita-4-13-varna]
 verses:
   - ref: "Bhagavad Gītā 9.32"

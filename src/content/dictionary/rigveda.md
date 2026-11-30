@@ -6,6 +6,39 @@ aliases: ["Rigveda", "Rig Veda", "Rgveda", "Ṛk Saṃhitā"]
 short: "The oldest of the four Vedas: 1,028 hymns (sūktas) in 10 maṇḍalas, roughly 10,500 verses, addressed mainly to Agni, Indra, Soma and other devas. Śruti; scholars date its core to c. 1500–1200 BCE."
 category: text
 tags: [veda, shruti, samhita, vedic]
+keyfacts:
+  - label: "Type"
+    value: "Śruti (Veda, saṃhitā)"
+  - label: "Language"
+    value: "Vedic Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Core hymns c. 1500–1200 BCE; maṇḍala 10 somewhat later"
+  - label: "Traditional view"
+    value: "Apauruṣeya (not of human authorship), eternal, 'seen' by ṛṣis"
+  - label: "Structure"
+    value: "10 maṇḍalas, 1,028 hymns (incl. 11 Vālakhilya), about 10,500 verses (Śākala recension)"
+  - label: "Main deities"
+    value: "Agni, Indra, Soma, Varuṇa, the Aśvins, Uṣas"
+  - label: "Brāhmaṇas"
+    value: "Aitareya and Kauṣītaki"
+  - label: "Family books"
+    value: "Maṇḍalas 2–7 (Gṛtsamada, Viśvāmitra, Vāmadeva, Atri, Bharadvāja, Vasiṣṭha)"
+faq:
+  - q: "How many hymns are in the Rigveda?"
+    a: "The surviving Śākala recension has 1,028 hymns (including 11 Vālakhilya hymns) in 10 maṇḍalas, with roughly 10,500 verses."
+  - q: "How old is the Rigveda?"
+    a: "Scholars date the core hymns to c. 1500–1200 BCE, with maṇḍala 10 later. Tradition regards the Veda as eternal śruti, which is a theological claim rather than a date; claims of 10,000 years rest on contested astronomy."
+  - q: "Does the Rigveda describe aeroplanes?"
+    a: "No. The hymns describe the gods' chariots in poetic, ritual language. 'Vedic aircraft' claims come from the 20th-century Vaimānika Śāstra."
+  - q: "Did women compose Rigveda hymns?"
+    a: "Yes. The Anukramaṇī tradition credits hymns to women seers such as Lopāmudrā (RV 1.179) and Ghoṣā (RV 10.39–40)."
+search_terms:
+  - "Rigveda"
+  - "Rig Veda age"
+  - "how many hymns in Rigveda"
+  - "Rigveda mandalas"
+  - "oldest Hindu scripture"
+  - "Rigveda women rishis"
 related: [veda, samhita, samaveda, yajurveda, atharvaveda, aitareya-upanishad, kaushitaki-upanishad, vaimanika-shastra]
 verses:
   - ref: "Ṛgveda 1.164.46"

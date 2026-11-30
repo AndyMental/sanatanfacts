@@ -6,6 +6,27 @@ aliases: ["Karmanye Vadhikaraste", "Gita 2.47", "You have a right to action alon
 short: "Bhagavad Gītā 2.47: 'Your right is to action alone, never to its fruits; let not the fruit be your motive, nor let yourself be attached to inaction.' It is the core verse of karma-yoga and is often quoted without its last line."
 category: verse
 tags: [bhagavad-gita, karma-yoga, nishkama-karma]
+keyfacts:
+  - label: "Source"
+    value: "Bhagavad Gītā 2.47"
+  - label: "Speaker"
+    value: "Kṛṣṇa, to Arjuna"
+  - label: "Context"
+    value: "Turn from Sāṃkhya (2.11–2.38) to the Yoga of action (2.39 onward)"
+  - label: "Opening words"
+    value: "Karmaṇy evādhikāras te"
+  - label: "Structure"
+    value: "Four clauses: right to action; never to fruits; fruit not the motive; no attachment to inaction"
+  - label: "Commonly misquoted as"
+    value: "'Work without caring about results', dropping the last line on inaction"
+faq:
+  - q: "What is the meaning of karmanye vadhikaraste?"
+    a: "'Your entitlement is to action alone, never to its fruits. Do not make the fruits of action your motive, and do not be attached to inaction.' It teaches non-attachment to outcomes, not indifference to them."
+  - q: "Does Gita 2.47 say do not expect results?"
+    a: "It says the fruit should not be your motive or master. Its last clause warns against inaction, and 2.48 defines yoga as evenness in success and failure."
+  - q: "Can Gita 2.47 justify unpaid work?"
+    a: "No. The verse addresses inner motivation (phala-hetu), not wages, and Dharmaśāstra in fact requires fair payment."
+search_terms: ["karmanye vadhikaraste meaning", "Bhagavad Gita 2.47", "do your duty without expecting results Gita", "karmanye vadhikaraste ma phaleshu kadachana", "Gita verse on action and fruits"]
 related: [karma-yoga, bhagavad-gita, karma, gita-2-50]
 verses:
   - ref: "Bhagavad Gītā 2.47"

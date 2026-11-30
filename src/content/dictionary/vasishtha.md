@@ -6,7 +6,33 @@ aliases: ["Vasishtha", "Vashistha", "Vasistha"]
 short: "Ṛgvedic seer of the seventh maṇḍala and priest of King Sudās in the Battle of the Ten Kings. In the epics he is the family priest (purohita) of Rāma's Ikṣvāku line and husband of Arundhatī."
 category: person
 tags: [rishi, rigveda, ramayana, ikshvaku]
-related: [vishvamitra, rigveda, ramayana, arundhati, yoga-vasistha]
+keyfacts:
+  - label: "Era"
+    value: "Ṛgvedic seer"
+  - label: "Known for"
+    value: "Seer of Ṛgveda Maṇḍala 7; priest of King Sudās in the Battle of the Ten Kings; one of the saptarṣi"
+  - label: "Appears in"
+    value: "Ṛgveda 7.18, 7.33, 7.83; Vālmīki Rāmāyaṇa (Bāla and Ayodhyā Kāṇḍas); the epics"
+  - label: "Role"
+    value: "Family priest (purohita) of the Ikṣvāku line of Rāma"
+  - label: "Consort"
+    value: "Arundhatī (the star Alcor); Vasiṣṭha is the star Mizar"
+  - label: "Rival"
+    value: "Viśvāmitra, over the wish-granting cow Nandinī or Śabalā"
+faq:
+  - q: "Who was Vasiṣṭha?"
+    a: "A Ṛgvedic seer credited with Maṇḍala 7 and one of the seven seers. In the Rāmāyaṇa he is the priest of the Ikṣvāku kings who advises Rāma and Bharata."
+  - q: "Did Vasiṣṭha write the Yoga Vāsiṣṭha?"
+    a: "No. It is a later philosophical poem framed as Vasiṣṭha teaching Rāma, usually dated to roughly the 6th–14th centuries CE; it is not Vedic."
+  - q: "Why are brides shown Arundhatī in weddings?"
+    a: "Vasiṣṭha's wife Arundhatī, the faint star Alcor beside Mizar, is shown to brides in the wedding rite as a model of marital fidelity."
+search_terms:
+  - "Vasishtha rishi"
+  - "Vashistha and Vishwamitra"
+  - "Vasistha Rigveda Mandala 7"
+  - "Vasishtha guru of Rama"
+  - "Arundhati Vasishtha star"
+related: [vishvamitra, rigveda, valmiki-ramayana, arundhati, yoga-vasishtha]
 misconceptions:
   - claim: "The Yoga Vāsiṣṭha is a Vedic text spoken by the Ṛgvedic Vasiṣṭha."
     correction: "The Yoga Vāsiṣṭha is a long philosophical poem framed as Vasiṣṭha teaching Rāma. Scholars usually date it to roughly the 6th–14th centuries CE, and it was probably composed in Kashmir in stages. It is attributed to Vālmīki within its own frame. It is not Vedic."

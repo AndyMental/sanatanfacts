@@ -4,7 +4,30 @@ aliases: ["NASA Om sun", "Sun sounds like Om", "NASA confirms Om"]
 short: "A viral video and forward claims NASA recorded the Sun producing the sound 'Oṃ'. NASA has published sonifications of solar data, but it has never said the Sun chants Oṃ. Fact-checkers found the clip had been edited or relabelled."
 category: statement
 tags: [om, nasa, viral, pseudo-science, whatsapp]
-related: [om, gayatri-mantra, hanuman-chalisa-sun-distance]
+keyfacts:
+  - label: "Source"
+    value: "Viral videos and WhatsApp forwards; no NASA statement"
+  - label: "Claim"
+    value: "NASA recorded the Sun producing the sound 'Oṃ'"
+  - label: "What is real"
+    value: "NASA and ESA sonifications that convert solar oscillation data (e.g. from SOHO) into audible frequencies"
+  - label: "Verdict"
+    value: "Not supported: the 'Om' label was added by others; sound does not travel through the vacuum of space"
+  - label: "Tradition's own view"
+    value: "Māṇḍūkya Upaniṣad explains Oṃ as A-U-M plus silence; Kaṭha 1.2.15 calls it the word all the Vedas proclaim"
+faq:
+  - q: "Did NASA record the Sun chanting Om?"
+    a: "No. NASA has published sonifications of solar data, which sound like a low hum, but it has never identified them with Oṃ."
+  - q: "Can the Sun's sound be recorded in space?"
+    a: "No. Sound does not travel through the vacuum of space; the audio is solar oscillation data sped up into audible frequencies."
+  - q: "Where does the importance of Oṃ come from?"
+    a: "From the Upaniṣads, such as the Māṇḍūkya and Kaṭha, not from astrophysics."
+search_terms:
+  - "NASA sun Om sound"
+  - "does the sun make Om sound"
+  - "NASA Om fact check"
+  - "sound of the sun NASA"
+related: [om, gayatri-mantra, hanuman-chalisa-sun-distance, mandukya-upanishad, katha-upanishad]
 misconceptions:
   - claim: "NASA confirmed that the Sun emits the sound of Oṃ."
     correction: "Sound does not travel through the vacuum of space. NASA and ESA have produced 'sonifications', which convert solar oscillation data into audible frequencies. They resemble a low hum. NASA has never identified this with Oṃ. Hoax-checkers traced the viral audio and found the 'Om' label added by others."

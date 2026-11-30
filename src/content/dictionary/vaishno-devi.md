@@ -6,7 +6,33 @@ aliases: ["Vaishno Devi", "Mata Vaishno Devi", "Trikuta", "Mata Rani"]
 short: "Vaiṣṇo Devī is a cave shrine of the Goddess on Trikūṭa hill near Katra, Jammu, where she is worshipped as three natural rock forms (piṇḍīs): Mahākālī, Mahālakṣmī and Mahāsarasvatī. It is one of north India's most visited pilgrimages."
 category: place
 tags: [tirtha, devi, shakta, jammu]
-related: [shakti-pitha, kamakhya, devi-mahatmya]
+keyfacts:
+  - label: "Region / state"
+    value: "Trikūṭa hill near Katra, Jammu, at about 1,580 m"
+  - label: "Associated deity"
+    value: "The Goddess as three natural rock piṇḍīs: Mahākālī, Mahālakṣmī and Mahāsarasvatī"
+  - label: "Mentioned in"
+    value: "No known Vedic or major-Purāṇic reference by name; some link it to Arjuna's Durgā-stava (Mahābhārata, Bhīṣmaparvan)"
+  - label: "Pilgrimage group"
+    value: "Counted by some devotees among the Śakti Pīṭhas, but absent from the classical Pīṭha lists"
+  - label: "Best known for"
+    value: "A 12–13 km trek from Katra; one of north India's most visited pilgrimages"
+  - label: "Administration"
+    value: "Shri Mata Vaishno Devi Shrine Board since 1986"
+faq:
+  - q: "Is Vaiṣṇo Devī mentioned in the Vedas or Purāṇas?"
+    a: "No Vedic or major-Purāṇic reference by name is known; most of the shrine's narrative comes from local tradition."
+  - q: "What are the three piṇḍīs at Vaiṣṇo Devī?"
+    a: "Natural rock forms worshipped as Mahākālī, Mahālakṣmī and Mahāsarasvatī, the three great forms of the Devī Māhātmya."
+  - q: "Why do pilgrims visit Bhairon Nāth after Vaiṣṇo Devī?"
+    a: "In the popular narrative the Goddess slew the yogī Bhairavanāth at the cave and granted that pilgrims would visit his shrine too."
+search_terms:
+  - "Vaishno Devi temple history"
+  - "Mata Vaishno Devi story"
+  - "Vaishno Devi three pindis"
+  - "Vaishno Devi Bhairon Nath"
+  - "Katra Vaishno Devi yatra"
+related: [shakti-pitha, kamakhya, devi-mahatmya, kali, lakshmi, sarasvati]
 misconceptions:
   - claim: "Vaiṣṇo Devī is named and described in the Vedas or the major Purāṇas."
     correction: "We know of no Vedic or major-Purāṇic reference to Vaiṣṇo Devī by name. Some devotees link the site to Arjuna's hymn to Durgā in the Bhīṣmaparvan of the Mahābhārata, which mentions a goddess dwelling on the Jambu slopes, but that identification is a later interpretation. Most of the shrine's narrative, including Śrīdhara and Bhairavanāth, comes from local tradition."

@@ -6,6 +6,32 @@ aliases: ["Trimurti", "Hindu triad"]
 short: "The Purāṇic grouping of Brahmā, Viṣṇu and Śiva as creator, preserver and dissolver of the universe, understood as three functions of one ultimate reality rather than three rival gods."
 category: deity
 tags: [puranic, theology, brahma, vishnu, shiva]
+keyfacts:
+  - label: "Also known as"
+    value: "Trimurti, 'three forms'"
+  - label: "Members"
+    value: "Brahmā (creation, sṛṣṭi), Viṣṇu (preservation, sthiti), Śiva (dissolution, saṃhāra)"
+  - label: "Associated texts"
+    value: "Viṣṇu Purāṇa 1.2, Kūrma Purāṇa, Kālidāsa's Kumārasambhava canto 7; an early hint in the Maitrī Upaniṣad"
+  - label: "Period"
+    value: "Purāṇas and classical literature, roughly from the Gupta period onward"
+  - label: "Iconography"
+    value: "Three-headed images; the Elephanta Maheśamūrti is now usually read as three faces of Śiva"
+  - label: "Worshipped as one person"
+    value: "Dattātreya"
+faq:
+  - q: "Is the Trimūrti the same as the Christian Trinity?"
+    a: "No. It is a Purāṇic schema of three cosmic functions, not a creed, and the resemblance is only structural. Each tradition places its own deity at the centre."
+  - q: "Are Brahmā, Viṣṇu and Śiva worshipped equally?"
+    a: "Not usually. Vaiṣṇavas regard Viṣṇu as supreme, Śaivas Śiva and Śāktas the Devī, and Brahmā receives very little worship; the Smārta tradition treats all forms as equal paths to Brahman."
+  - q: "Who is the Trimūrti in one person?"
+    a: "Dattātreya is worshipped as the three in one person."
+search_terms:
+  - "Trimurti meaning"
+  - "Brahma Vishnu Shiva trinity"
+  - "Hindu trinity Trimurti"
+  - "creator preserver destroyer gods"
+  - "Trimurti vs Trinity"
 related: [brahma, vishnu, shiva, brahman, ishvara, dattatreya]
 misconceptions:
   - claim: "The Trimūrti is the Sanatana Dharma equivalent of the Christian Trinity, and the three gods are worshipped equally."

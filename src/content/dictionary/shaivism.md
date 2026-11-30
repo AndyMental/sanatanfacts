@@ -6,6 +6,32 @@ aliases: ["Shaivism", "Shaiva", "Saivism"]
 short: "The family of traditions within Sanatana Dharma that worship Śiva as the supreme reality. It includes Pāśupata, Śaiva Siddhānta, Kashmir Śaivism, Vīraśaiva-Liṅgāyata and Nātha lineages, and Śiva is widely worshipped in the aniconic liṅga."
 category: tradition
 tags: [shaiva, shiva, linga, agama, sampradaya]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Śaiva, 'of Śiva'"
+  - label: "Key texts"
+    value: "Śvetāśvatara Upaniṣad; Śatarudrīya (Taittirīya Saṃhitā 4.5); Śaiva Āgamas (traditionally 28); Tamil Tirumurai"
+  - label: "Schools that emphasise it"
+    value: "Pāśupata, Śaiva Siddhānta, Kashmir Śaivism (Pratyabhijñā), Vīraśaiva-Liṅgāyata, Nātha lineages"
+  - label: "Paired concept"
+    value: "Closely linked to Śākta worship of the Goddess"
+  - label: "Main form of worship"
+    value: "The aniconic liṅga; Āgamic ritual, yoga and devotion"
+  - label: "Vedic roots"
+    value: "Rudra of the Ṛgveda (1.43, 1.114, 2.33)"
+faq:
+  - q: "What is the Śaiva tradition?"
+    a: "The family of traditions within Sanatana Dharma that worship Śiva as the supreme reality, from dualist Śaiva Siddhānta to non-dual Kashmir Śaivism."
+  - q: "Is the liṅga a phallic symbol?"
+    a: "Liṅga means 'mark' or 'sign'. Some scholars stress phallic symbolism, while Śaiva theology and accounts such as the pillar of fire present it as the formless, infinite Śiva; both readings exist."
+  - q: "Is Śiva a Vedic god?"
+    a: "Yes, through Rudra of the Ṛgveda and the Śatarudrīya, which calls him śiva; some scholars argue for additional non-Vedic sources."
+search_terms:
+  - "Shaivism"
+  - "Shaiva sects schools"
+  - "Shiva linga meaning"
+  - "Shaiva Siddhanta and Kashmir Shaivism"
+  - "Hindu Shaivism"
 related: [kashmir-shaivism, shaiva-siddhanta, vaishnavism, shaktism, tantra, aghori, mahashivaratri, rudraksha]
 verses:
   - ref: "Śvetāśvatara Upaniṣad 3.2"

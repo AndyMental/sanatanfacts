@@ -6,7 +6,35 @@ aliases: ["Abhinava Gupta"]
 short: "Kashmiri philosopher, Tantric master and aesthetician (c. 950–1020 CE), author of the Tantrāloka and of the Abhinavabhāratī on the Nāṭyaśāstra, the classic statement of rasa theory."
 category: person
 tags: [shaiva, tantra, aesthetics, kashmir, pratyabhijna]
-related: [kashmir-shaivism, rasa, natyashastra, trika, bhartrihari]
+keyfacts:
+  - label: "Era"
+    value: "c. 950–1020 CE"
+  - label: "Region"
+    value: "Kashmir"
+  - label: "Tradition / school"
+    value: "Trika and Pratyabhijñā (Kashmir Śaivism)"
+  - label: "Teacher(s)"
+    value: "Many teachers, including Lakṣmaṇagupta of Utpaladeva's Pratyabhijñā line"
+  - label: "Key works"
+    value: "Tantrāloka, Tantrasāra, Īśvarapratyabhijñā-vimarśinī, Abhinavabhāratī"
+  - label: "Known for"
+    value: "Systematising Kashmir Śaiva non-dualism and rasa aesthetics; adding śānta as a ninth rasa"
+faq:
+  - q: "Who was Abhinavagupta?"
+    a: "A Kashmiri philosopher, Tantric master and aesthetician (c. 950–1020 CE) who systematised the Trika school of Kashmir Śaivism and wrote the classic commentary on rasa theory."
+  - q: "Is Kashmir Śaivism the same as Advaita Vedānta?"
+    a: "No. Both are non-dual, but Abhinavagupta treats the world as the real self-expression of Śiva's free consciousness, not as māyā in the Advaitic sense, and he draws on the Tantric Āgamas."
+  - q: "What is the Tantrāloka?"
+    a: "Abhinavagupta's 37-chapter 'Light on the Tantras', which organises the Trika system: ritual, the 36 tattvas and the means to liberation (upāyas)."
+  - q: "What did Abhinavagupta say about rasa?"
+    a: "He argued that rasa is a universalised, impersonal savouring of emotion, close to the joy of the Self, and he added śānta (peace) as a ninth rasa."
+search_terms:
+  - "Abhinavagupta philosophy"
+  - "Abhinavagupta Tantraloka"
+  - "Kashmir Shaivism Abhinavagupta"
+  - "Abhinavabharati rasa theory"
+  - "Abhinavagupta shanta rasa"
+related: [kashmir-shaivism, rasa, natya-shastra, trika, bhartrihari]
 misconceptions:
   - claim: "Kashmir Śaivism is the same as Śaṅkara's Advaita Vedānta."
     correction: "Both are non-dual, but Abhinavagupta's Trika/Pratyabhijñā holds that the world is the real self-expression (ābhāsa) of Śiva's free consciousness (svātantrya), not an illusion (māyā) in the Advaitic sense. It also draws on Tantric scriptures (Āgamas), not only on the Upaniṣads."

@@ -6,7 +6,31 @@ aliases: ["Kishkindha", "Hampi", "Pampa", "Anegundi", "Vijayanagara", "Rishyamuk
 short: "Kiṣkindhā is the vānara kingdom of Vālin and Sugrīva in the Rāmāyaṇa. Tradition locates it around Hampi–Anegundi on the Tuṅgabhadrā, later the site of Vijayanagara, the 14th–16th-century imperial capital."
 category: place
 tags: [ramayana, vijayanagara, karnataka, hanuman, unesco]
-related: [lanka, rama-setu, hanuman, ramayana]
+keyfacts:
+  - label: "Region / state"
+    value: "Hampi–Anegundi on the Tuṅgabhadrā, Koppal and Vijayanagara districts, Karnataka (by tradition)"
+  - label: "Associated deity"
+    value: "Hanumān; Rāma; Śiva as Pampāpati at the Virūpākṣa temple"
+  - label: "Mentioned in"
+    value: "Vālmīki Rāmāyaṇa, Kiṣkindhākāṇḍa (and end of Araṇyakāṇḍa)"
+  - label: "Best known for"
+    value: "The vānara kingdom of Vālin and Sugrīva; Pampā lake, Ṛṣyamūka, Mālyavanta and Añjanādri"
+  - label: "Later history"
+    value: "Site of Vijayanagara, capital from the 1330s, sacked after Talikota (1565); UNESCO World Heritage Site since 1986"
+faq:
+  - q: "Where is Kishkindha today?"
+    a: "Tradition locates Kiṣkindhā around Hampi and Anegundi on the Tuṅgabhadrā in Karnataka, an identification based on regional tradition rather than proof."
+  - q: "What happens in Kishkindha in the Ramayana?"
+    a: "Rāma and Lakṣmaṇa meet Hanumān, ally with Sugrīva against his brother Vālin, wait out the rainy season and send search parties for Sītā."
+  - q: "Where was Hanuman born?"
+    a: "Rival traditions claim Añjanādri near Hampi, Añjaneri near Nashik, the Añjanādri hill at Tirumala and Gokarṇa, among others. The Rāmāyaṇa does not settle the matter."
+search_terms:
+  - "Kishkindha Hampi"
+  - "where is Kishkindha"
+  - "Kishkindha Ramayana"
+  - "Anjanadri Hanuman birthplace"
+  - "Rishyamuka Pampa sarovar"
+related: [lanka, rama-setu, hanuman, valmiki-ramayana]
 misconceptions:
   - claim: "Hanumān's birthplace has been definitively established at one site."
     correction: "Rival traditions claim Añjanādri near Hampi, Añjaneri near Nashik, the Añjanādri hill at Tirumala (declared by the TTD in 2021), and Gokarṇa, among others. The Rāmāyaṇa does not settle the matter, so each identification rests on regional tradition."

@@ -6,6 +6,27 @@ aliases: ["Dnyaneshwar", "Jnaneshwar", "Jnanadeva", "Mauli"]
 short: "13th-century Marathi saint and poet (c. 1275–1296) who wrote the Jñāneśvarī, a Marathi verse commentary on the Bhagavad Gītā (1290), and the Amṛtānubhava. He is the founding figure of the Vārkarī tradition."
 category: person
 tags: [bhakti, varkari, marathi, gita, nath]
+keyfacts:
+  - label: "Era"
+    value: "13th century (c. 1275–1296)"
+  - label: "Region"
+    value: "Maharashtra (Āḷandī, Nevāse)"
+  - label: "Tradition / school"
+    value: "Vārkarī; Nāth yoga lineage"
+  - label: "Known for"
+    value: "Bringing the Gītā into Marathi as devotional poetry; living samādhi at Āḷandī"
+  - label: "Key works"
+    value: "Jñāneśvarī (1290, about 9,000 ovīs); Amṛtānubhava; Pasāyadān"
+  - label: "Teacher(s)"
+    value: "His elder brother Nivṛttināth"
+faq:
+  - q: "Who was Sant Dnyaneshwar?"
+    a: "A 13th-century Marathi saint and poet (c. 1275–1296) who wrote the Jñāneśvarī, a verse commentary on the Bhagavad Gītā, and is the founding figure of the Vārkarī tradition."
+  - q: "Is the Dnyaneshwari a translation of the Gita?"
+    a: "No. It is an expansive poetic commentary of about 9,000 ovīs on the 700 Gītā verses, with original images and a non-dualist, devotional reading."
+  - q: "What is the Pasayadan?"
+    a: "The final prayer of the Jñāneśvarī, asking that the wicked lose their crookedness and that all beings befriend one another."
+search_terms: ["Sant Dnyaneshwar", "Dnyaneshwari Gita commentary", "Jnaneshwar Pasaydan", "Varkari saint Alandi", "Dnyaneshwar buffalo Vedas"]
 related: [bhagavad-gita, tukaram, vitthala, pandharpur, namdev]
 misconceptions:
   - claim: "The Jñāneśvarī is a simple translation of the Gītā into Marathi."

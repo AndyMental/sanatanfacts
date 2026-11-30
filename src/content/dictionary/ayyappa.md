@@ -6,6 +6,29 @@ aliases: ["Ayyappan", "Dharma Śāstā", "Hariharaputra", "Maṇikaṇṭha"]
 short: "Deity of Kerala's Sabarimala temple, son of Śiva and Viṣṇu (as Mohinī), worshipped as an eternal celibate (naiṣṭhika brahmacārī); his pilgrimage involves a 41-day vow and the famous age restriction on women."
 category: deity
 tags: [kerala, sabarimala, shasta, pilgrimage]
+keyfacts:
+  - label: "Also known as"
+    value: "Ayyappan, Dharma Śāstā, Hariharaputra, Maṇikaṇṭha"
+  - label: "Parents"
+    value: "Son of Śiva and Viṣṇu as Mohinī"
+  - label: "Abode"
+    value: "Sabarimala temple, Western Ghats, Kerala"
+  - label: "Associated texts"
+    value: "Bhūtanātha Upākhyāna (Kerala); folk songs"
+  - label: "Vow"
+    value: "Worshipped as an eternal celibate (naiṣṭhika brahmacārī)"
+  - label: "Key rites"
+    value: "41-day vratam; irumuṭi bundle; the eighteen sacred steps"
+faq:
+  - q: "Who is Lord Ayyappa?"
+    a: "Ayyappa is the deity of Kerala's Sabarimala temple, called Hariharaputra, son of Śiva and Viṣṇu as Mohinī. He is worshipped as an eternal celibate."
+  - q: "Why are women of a certain age not allowed at Sabarimala?"
+    a: "The temple's stated reason is the deity's vow of eternal celibacy at Sabarimala; the restriction applies to women aged about 10–50 at this temple only. Critics see menstrual-purity ideas in it, and the question is still before a nine-judge bench of the Supreme Court."
+  - q: "Is Ayyappa mentioned in the Puranas?"
+    a: "Not in the major Sanskrit Purāṇas. His story comes from Kerala sources such as the Bhūtanātha Upākhyāna and folk songs, merging the older Śāstā tradition with Pandalam legends."
+  - q: "What is the Sabarimala vratam?"
+    a: "Pilgrims keep a 41-day vow of celibacy, simple food, black clothing and barefoot walking, then carry the irumuṭi bundle up the eighteen sacred steps."
+search_terms: ["Lord Ayyappa story", "Sabarimala Ayyappa", "Ayyappa birth Shiva Mohini", "Sabarimala women entry", "Hariharaputra"]
 related: [shiva, vishnu, mohini, sabarimala, brahmacharya]
 misconceptions:
   - claim: "Sabarimala bars women because the tradition considers women impure."

@@ -4,6 +4,27 @@ aliases: ["Mahābhārata Critical Edition", "BORI CE", "Pune Critical Edition"]
 short: "The critical edition of the Mahābhārata prepared by the Bhandarkar Oriental Research Institute, Pune, 1919–1966, from over a thousand manuscripts. It reconstructs the oldest recoverable text and prints rejected passages in its apparatus and appendices."
 category: text
 tags: [mahabharata, textual-criticism, scholarship]
+keyfacts:
+  - label: "Type"
+    value: "Critical edition of the Mahābhārata (textual scholarship)"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Date"
+    value: "Begun 1919; 19 volumes completed 1966; Harivaṃśa 1969–71"
+  - label: "Attributed to"
+    value: "Bhandarkar Oriental Research Institute, Pune; general editors V. S. Sukthankar, S. K. Belvalkar, P. L. Vaidya"
+  - label: "Structure"
+    value: "Constituted text with variant readings in footnotes and additional passages in appendices"
+  - label: "Basis"
+    value: "Over a thousand manuscripts from northern and southern traditions"
+faq:
+  - q: "Did BORI delete verses from the Mahabharata?"
+    a: "No. Passages not found across the manuscript families are printed in footnotes or appendices with full details, so readers can see how the text grew."
+  - q: "Is the BORI critical edition the original Mahabharata of Vyasa?"
+    a: "No. Its editor V. S. Sukthankar said it is the oldest text recoverable from surviving manuscripts, not an 'original'."
+  - q: "Which famous passages are not in the BORI constituted text?"
+    a: "Examples include Gaṇeśa acting as Vyāsa's scribe and much of the elaboration in which Kṛṣṇa explicitly supplies Draupadī's garments. They are kept in the apparatus."
+search_terms: ["BORI critical edition Mahabharata", "Mahabharata critical edition Pune", "Bhandarkar Oriental Research Institute Mahabharata", "is BORI Mahabharata authentic", "Mahabharata interpolations"]
 related: [mahabharata, harivamsha, valmiki-ramayana, uttara-kanda]
 misconceptions:
   - claim: "BORI deleted inconvenient verses from the Mahābhārata to distort it."

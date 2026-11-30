@@ -6,7 +6,33 @@ aliases: ["Antyesti", "Antim sanskar", "cremation", "funeral rites"]
 short: "The last saṃskāra: the funeral rite, usually cremation, in which the body is offered to fire as a final sacrifice, followed by days of mourning and rites for the departed. Burial is customary for young children, some ascetics and some communities."
 category: practice
 tags: [samskara, funeral, cremation, death, shraddha]
-related: [samskara, shraddha, punarjanma, varanasi, aghori]
+keyfacts:
+  - label: "What"
+    value: "The last saṃskāra: the funeral rite, usually cremation, offering the body to fire as a final sacrifice"
+  - label: "Key rites"
+    value: "Washing and dressing the body, lighting the pyre by the chief mourner, kapāla-kriyā, immersion of ashes, āśauca, sapiṇḍīkaraṇa"
+  - label: "When"
+    value: "At death, followed by about ten to thirteen days of ritual impurity (āśauca)"
+  - label: "Textual basis"
+    value: "Ṛgveda 10.14–18; Īśa Upaniṣad 17; Gṛhyasūtras; Manusmṛti 5.68–70; Garuḍa Purāṇa recitation"
+  - label: "Exceptions to cremation"
+    value: "Burial for young children, many saṃnyāsins and some communities such as Liṅgāyats"
+  - label: "Regional names"
+    value: "Antim saṃskāra"
+faq:
+  - q: "Why do Hindus cremate the dead?"
+    a: "In Antyeṣṭi the body is offered to fire as a final sacrifice; Ṛgveda 10.16 asks Agni to carry the dead to the fathers. Cremation is the norm, though not universal."
+  - q: "Are any people buried instead of cremated?"
+    a: "Yes. Texts and custom prescribe burial for infants (Manusmṛti 5.68–69 for children under two), for many saṃnyāsins and among communities such as Liṅgāyats."
+  - q: "Can women perform last rites?"
+    a: "Classical texts prefer the son but list other heirs, including the wife and daughter, in his absence. Women performing last rites is increasingly common and accepted by many priests."
+search_terms:
+  - "Hindu funeral rites"
+  - "antim sanskar"
+  - "Hindu cremation ritual"
+  - "can women perform last rites Hindu"
+  - "antyeshti samskara meaning"
+related: [samskara, shraddha, punarjanma, kashi, aghori]
 verses:
   - ref: "Īśa Upaniṣad 17"
     translation: "Let my breath return to the immortal wind; then let this body end in ashes. Om, O mind, remember, remember what has been done."

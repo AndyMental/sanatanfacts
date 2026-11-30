@@ -6,7 +6,28 @@ aliases: ["Ahalya", "Ahilya", "Ahalya's curse", "Ahalya turned to stone"]
 short: "Indra seduces Ahalyā, wife of the sage Gautama, in her husband's form, and Gautama curses them. In Vālmīki's Bāla Kāṇḍa she knowingly consents and is cursed to live unseen until Rāma comes. The stone and the touch of Rāma's foot come from later Rāmāyaṇas."
 category: story
 tags: [ramayana, bala-kanda, ahalya, indra, gautama, versions, women]
-related: [indra, gautama-maharshi, rama, ramacharitamanasa]
+keyfacts:
+  - label: "Source text and location"
+    value: "Vālmīki Rāmāyaṇa, Bāla Kāṇḍa (Viśvāmitra's narration at Gautama's hermitage)"
+  - label: "Main figures"
+    value: "Ahalyā, Gautama, Indra, Rāma, Lakṣmaṇa, Viśvāmitra"
+  - label: "Theme"
+    value: "Transgression, curse, penance and restoration"
+  - label: "Curse in Vālmīki"
+    value: "To do penance unseen in the hermitage until Rāma comes"
+  - label: "Also told in"
+    value: "Uttara Kāṇḍa, Purāṇas, Adhyātma Rāmāyaṇa, Rāmacaritamānasa"
+  - label: "Where popular retellings differ"
+    value: "The stone (śilā) and the touch of Rāma's foot come from later Rāmāyaṇas"
+faq:
+  - q: "Was Ahalya turned into a stone in the Valmiki Ramayana?"
+    a: "No. In Vālmīki's Bāla Kāṇḍa she is cursed to live unseen in the hermitage, living on air and lying in ashes, until Rāma comes. The stone appears in later works such as the Adhyātma Rāmāyaṇa and the Rāmacaritamānasa."
+  - q: "Did Ahalya know it was Indra?"
+    a: "In Vālmīki's Bāla Kāṇḍa she recognises Indra in disguise and consents. In the Uttara Kāṇḍa and many Purāṇas she is deceived and blameless, so the tradition preserves both views."
+  - q: "How was Ahalya freed from the curse?"
+    a: "When Rāma enters the hermitage she regains her radiance; Rāma and Lakṣmaṇa honour her by touching her feet, and Gautama takes her back."
+search_terms: ["Ahalya story Ramayana", "Ahalya stone Rama foot", "Ahalya Indra Gautama curse", "was Ahalya turned to stone", "Ahalya uddhar", "Ahalya liberation by Rama"]
+related: [indra, gautama-maharshi, rama, ramcharitmanas]
 verses: []
 misconceptions:
   - claim: "In Vālmīki's Rāmāyaṇa, Ahalyā was turned into a stone and revived by the touch of Rāma's foot."

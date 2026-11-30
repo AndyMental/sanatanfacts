@@ -6,6 +6,25 @@ aliases: ["Game of dice", "Dyuta Parva", "Pasha game", "Anudyuta"]
 short: "In the Sabhā Parva of the Mahābhārata, Śakuni plays for Duryodhana and wins Yudhiṣṭhira's wealth, kingdom, brothers, himself and Draupadī. A second game (anudyūta) sends the Pāṇḍavas into twelve years of forest exile and a thirteenth year incognito."
 category: story
 tags: [mahabharata, sabha-parva, yudhishthira, shakuni, draupadi, duryodhana]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Sabhā Parva, Dyūta and Anudyūta sub-parvas"
+  - label: "Main figures"
+    value: "Yudhiṣṭhira, Śakuni, Duryodhana, Draupadī, Dhṛtarāṣṭra, Vidura, Vikarṇa"
+  - label: "Theme"
+    value: "Yudhiṣṭhira loses wealth, kingdom, brothers, himself and Draupadī; the second game brings exile"
+  - label: "Outcome"
+    value: "Twelve years of forest exile and a thirteenth year incognito"
+  - label: "Where popular retellings differ"
+    value: "Śakuni's dice made from his father's bones is later folklore, not in the critical edition"
+faq:
+  - q: "Were Shakuni's dice made from his father's bones?"
+    a: "Not in the Mahābhārata. The critical edition says only that Śakuni was a master of dice who played deceitfully; the bone-dice story comes from later regional retellings and TV serials."
+  - q: "Why did Yudhishthira agree to play dice?"
+    a: "The text shows him accepting a royal challenge he felt bound not to refuse. Scholars note that a dice game was part of the royal consecration."
+  - q: "Did anyone object to the dice game?"
+    a: "Yes. Vidura protests strongly before and during the game, and Vikarṇa objects in the assembly."
+search_terms: ["Mahabharata dice game", "Shakuni dice father bones", "Yudhishthira gambling", "Dyuta Parva summary", "Pandavas lost dice game"]
 related: [draupadi-vastraharana, duryodhana-maya-sabha, yudhishthira, shakuni]
 verses: []
 misconceptions:

@@ -6,6 +6,32 @@ aliases: ["Raksha Bandhan", "Rakhi", "Rakhi Purnima", "Avani Avittam (same day)"
 short: "A festival on the full moon of Śrāvaṇa (July–August) on which sisters tie a protective thread (rākhī) on their brothers' wrists. Its earlier form was a protective amulet tied by priests on patrons; the brother-sister focus became dominant in modern times."
 category: festival
 tags: [festival, family, shravana, purnima, amulet]
+keyfacts:
+  - label: "When"
+    value: "Full moon (pūrṇimā) of Śrāvaṇa, July–August"
+  - label: "Where"
+    value: "Mainly north and west India; the same day has other observances elsewhere"
+  - label: "Key rites"
+    value: "Sisters tie a rākhī on brothers' wrists, apply tilaka and offer sweets; brothers give gifts and promise protection"
+  - label: "Textual basis"
+    value: "Bhaviṣya Purāṇa (Uttara Parva, a late text): a protective amulet (rakṣā) tied on Śrāvaṇa Pūrṇimā, with the mantra of King Bali"
+  - label: "Regional names"
+    value: "Rakhi Purnima; Upākarma / Āvaṇi Aviṭṭam (south, sacred-thread renewal); Nārali Pūrṇimā (western coast)"
+  - label: "Earlier form"
+    value: "Priests tying a protective amulet on kings and patrons"
+faq:
+  - q: "What is the origin of Rakṣā Bandhan?"
+    a: "It grew from an older rite in which a protective amulet (rakṣā) was tied on Śrāvaṇa Pūrṇimā, often by priests on patrons; the brother-sister focus became dominant in recent centuries."
+  - q: "Did Rani Karnavati send a rākhī to Humāyūn?"
+    a: "The story is first told in James Tod's Annals (1829) and is not in contemporary sources; historians regard it as doubtful."
+  - q: "Is the Draupadī and Kṛṣṇa rākhī story in the Mahābhārata?"
+    a: "No. The story of Draupadī tying cloth on Kṛṣṇa's bleeding finger is not in the critical edition; it comes from later retellings."
+search_terms:
+  - "Raksha Bandhan history"
+  - "Rakhi origin story"
+  - "Raksha Bandhan Humayun Karnavati"
+  - "Draupadi Krishna rakhi story"
+  - "why is Raksha Bandhan celebrated"
 related: [yajnopavita, panchanga, krishna, draupadi]
 verses: []
 misconceptions:

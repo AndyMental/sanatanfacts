@@ -6,6 +6,30 @@ aliases: ["Dahej", "Dowry system", "stridhana", "kanyadana"]
 short: "The modern demand for cash and goods from the bride's family is not prescribed in Sanatani scripture. The Dharmaśāstras recognise strīdhana, gifts that are the woman's own property, and condemn taking payment for a bride. Dowry was criminalised in India in 1961."
 category: society
 tags: [women, marriage, stridhana, law, reform]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Hindi dahej; distinct from Sanskrit strīdhana (a woman's own property)"
+  - label: "Key texts"
+    value: "Manusmṛti 3.27, 3.51–54, 9.194–200; Yājñavalkya Smṛti 2.143–147"
+  - label: "Scriptural position"
+    value: "Strīdhana is protected as the woman's property; bride-price (śulka) is condemned; no text makes payment to the groom's family a duty"
+  - label: "Modern law"
+    value: "Dowry Prohibition Act, 1961; dowry death offence (IPC 304B, now in the Bharatiya Nyaya Sanhita)"
+  - label: "Scholarly view"
+    value: "A mix of older custom and new colonial-era and economic pressures (e.g. Veena Talwar Oldenburg)"
+faq:
+  - q: "Is dowry part of Hindu scripture?"
+    a: "No. The Dharmaśāstras recognise strīdhana, gifts that remain the woman's own property, and condemn taking payment for a bride. None makes payment by the bride's family to the groom's a religious duty."
+  - q: "What is stridhana?"
+    a: "Strīdhana is a woman's own property: gifts before the nuptial fire, at the bridal procession, from her parents and brothers, and from her husband (Manusmṛti 9.194). It passes to her daughters and cannot be taken by the husband's family."
+  - q: "Is dowry purely a colonial import?"
+    a: "Not purely. Marriage gifts and kanyādāna are traditional and medieval sources record large marriage payments among elites, while colonial land and inheritance law plausibly intensified dowry."
+search_terms:
+  - "dowry in Hindu scriptures"
+  - "stridhan meaning"
+  - "dahej pratha history"
+  - "does Manusmriti allow dowry"
+  - "dowry system India origin"
 related: [vivaha, widow-remarriage, women-in-vedic-period, dharmashastra]
 verses:
   - ref: "Manusmṛti 3.51"

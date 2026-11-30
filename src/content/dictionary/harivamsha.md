@@ -6,6 +6,35 @@ aliases: ["Harivamsha", "Harivamsa", "Harivaṃśa Purāṇa"]
 short: "The 'lineage of Hari': an appendix (khila) of the Mahābhārata telling Kṛṣṇa's ancestry, childhood in Vraja and life in Mathurā and Dvārakā. About 6,000 verses in the critical edition; c. 1st–3rd c. CE. Smṛti."
 category: text
 tags: [itihasa, smriti, krishna, mahabharata]
+keyfacts:
+  - label: "Type"
+    value: "Smṛti; an appendix (khila) of the Mahābhārata, sometimes counted among Purāṇas"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 1st–3rd century CE for the critical text, with later additions"
+  - label: "Traditional view"
+    value: "Part of Vyāsa's Mahābhārata, recited by Vaiśampāyana to Janamejaya"
+  - label: "Structure"
+    value: "Vulgate: 3 parvans, about 16,000 verses; critical edition: about 6,000 verses in 118 chapters"
+  - label: "Attributed to"
+    value: "Vyāsa"
+  - label: "Critical edition"
+    value: "P. L. Vaidya, BORI 1969–71"
+faq:
+  - q: "What is the Harivamsha about?"
+    a: "It tells the lineage of Hari (Kṛṣṇa): cosmogony, the solar and lunar dynasties, Kṛṣṇa's birth in Mathurā, childhood in Gokula and Vṛndāvana, the killing of Kaṃsa and the founding of Dvārakā."
+  - q: "Is the Harivamsha part of the Mahabharata?"
+    a: "Yes, it is the epic's appendix (khila), and the Mahābhārata's traditional count of 100,000 verses includes it."
+  - q: "What is the oldest source for Krishna's childhood?"
+    a: "The Harivaṃśa gives the earliest full account; the Viṣṇu Purāṇa and then the Bhāgavata Purāṇa expand it."
+search_terms:
+  - "Harivamsha"
+  - "Harivamsa Krishna lineage"
+  - "oldest source of Krishna childhood"
+  - "Mahabharata appendix khila"
+  - "Harivamsa Purana"
+  - "Hindu text Krishna life story"
 related: [mahabharata, krishna, bhagavata-purana, vishnu-purana, bori-critical-edition]
 misconceptions:
   - claim: "The Bhāgavata Purāṇa is the oldest source for Kṛṣṇa's childhood."

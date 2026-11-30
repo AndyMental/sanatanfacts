@@ -6,6 +6,32 @@ aliases: ["Taittiriya Upanishad"]
 short: "Kṛṣṇa Yajurveda Upaniṣad (Taittirīya Āraṇyaka 7–9) in 3 vallīs: Śīkṣā (phonetics and the graduating student's instruction), Brahmānanda (the five sheaths and bliss) and Bhṛgu. Source of 'mātṛ devo bhava… atithi devo bhava'."
 category: text
 tags: [upanishad, shruti, vedanta, yajurveda, education]
+keyfacts:
+  - label: "Type"
+    value: "Śruti; principal Upaniṣad of the Kṛṣṇa Yajurveda"
+  - label: "Language"
+    value: "Vedic Sanskrit (prose)"
+  - label: "Approx. date (scholarly)"
+    value: "c. 6th–5th century BCE (Olivelle)"
+  - label: "Traditional view"
+    value: "Śruti"
+  - label: "Structure"
+    value: "3 vallīs: Śīkṣā (12 anuvākas), Brahmānanda (9), Bhṛgu (10); chapters 7–9 of the Taittirīya Āraṇyaka"
+  - label: "Key teachings"
+    value: "Convocation address (1.11); 'satyaṃ jñānam anantaṃ brahma' (2.1); five layers of the person ending in bliss"
+faq:
+  - q: "Where does 'atithi devo bhava' come from?"
+    a: "It comes from Taittirīya Upaniṣad 1.11.2, the teacher's farewell instruction to graduating students: treat mother, father, teacher and guest as gods. The tourism campaign borrowed it from there."
+  - q: "What are the five sheaths in the Taittirīya Upaniṣad?"
+    a: "The Brahmānanda Vallī describes the person as made of five layers: food, breath, mind, understanding and bliss. This is the basis of the later pañcakośa doctrine."
+  - q: "What does the Bhṛgu Vallī teach?"
+    a: "Bhṛgu learns from his father Varuṇa by stages that Brahman is food, breath, mind, understanding and finally bliss."
+search_terms:
+  - "Taittiriya Upanishad"
+  - "Taittiriya Upanishad summary"
+  - "pancha kosha Upanishad"
+  - "satyam vada dharmam chara meaning"
+  - "Shiksha Valli Brahmananda Valli Bhrigu Valli"
 related: [upanishad, krishna-yajurveda, aranyaka, brahman, guru]
 verses:
   - ref: "Taittirīya Upaniṣad 1.11.1–2"

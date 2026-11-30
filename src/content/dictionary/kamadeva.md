@@ -6,6 +6,35 @@ aliases: ["Kama", "Kāma", "Manmatha", "Madana", "Kandarpa", "Ananga", "Pradyumn
 short: "The deva of desire and love, who shoots flower-arrows from a sugarcane bow; burned to ashes by Śiva's third eye, he continues to exist bodiless (Anaṅga) and is reborn as Pradyumna."
 category: deity
 tags: [love, desire, shiva, kama]
+keyfacts:
+  - label: "Also known as"
+    value: "Kāma, Manmatha, Madana, Kandarpa, Anaṅga, Pradyumna"
+  - label: "Consort"
+    value: "Rati"
+  - label: "Vāhana (mount)"
+    value: "Parrot"
+  - label: "Weapon / emblem"
+    value: "Sugarcane bow strung with bees and five flower-arrows"
+  - label: "Associated texts"
+    value: "Ṛgveda 10.129.4, Atharvaveda, Kālidāsa's Kumārasambhava, Śiva Purāṇa"
+  - label: "Main festivals"
+    value: "Honoured at Holī in some regions and at Vasanta Pañcamī"
+  - label: "Companion"
+    value: "Vasanta (spring)"
+faq:
+  - q: "Why did Shiva burn Kamadeva?"
+    a: "The devas needed a son of Śiva to defeat Tāraka, so Kāma shot Śiva to turn him toward Pārvatī; Śiva's third eye burned him to ashes. At Rati's plea he survives without a body as Anaṅga."
+  - q: "Is Kamadeva the Hindu Cupid?"
+    a: "He resembles Cupid in carrying a bow and arrows, but in the Ṛgveda desire is a cosmic force at the start of creation and kāma is one of the four aims of life, so he is more than a playful figure of romance."
+  - q: "Who is Kamadeva reborn as?"
+    a: "In Vaiṣṇava texts he is reborn as Pradyumna, son of Kṛṣṇa and Rukmiṇī."
+search_terms:
+  - "Kamadeva god of love"
+  - "Kamadeva Shiva burning story"
+  - "Kamadeva and Rati"
+  - "Manmatha"
+  - "Hindu god of love"
+  - "Ananga meaning"
 related: [shiva, parvati, kama, rati, lalita, purushartha]
 verses:
   - ref: "Ṛgveda 10.129.4"

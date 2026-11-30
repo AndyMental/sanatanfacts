@@ -6,6 +6,27 @@ aliases: ["Abduction of Sita", "Sita apaharan", "Golden deer episode"]
 short: "In the Araṇya Kāṇḍa of Vālmīki's Rāmāyaṇa, Rāvaṇa sends Mārīca as a golden deer to draw Rāma and Lakṣmaṇa away, comes to Sītā disguised as a mendicant, and carries her off by force to Laṅkā. Jaṭāyu fights him and is mortally wounded."
 category: story
 tags: [ramayana, aranya-kanda, sita, ravana, maricha, jatayu]
+keyfacts:
+  - label: "Source text and location"
+    value: "Vālmīki Rāmāyaṇa, Araṇya Kāṇḍa"
+  - label: "Main figures"
+    value: "Sītā, Rāvaṇa, Mārīca, Rāma, Lakṣmaṇa, Jaṭāyu"
+  - label: "Theme"
+    value: "Deceit, abduction and Sītā's defiance"
+  - label: "Also told in"
+    value: "Adhyātma Rāmāyaṇa; Rāmacaritamānasa; regional Rāmāyaṇas"
+  - label: "Where popular retellings differ"
+    value: "Māyā Sītā, lifting the ground beneath her, and the Lakṣmaṇa Rekhā are later additions"
+faq:
+  - q: "How was Sita kidnapped?"
+    a: "Rāvaṇa sent Mārīca as a golden deer to draw Rāma and Lakṣmaṇa away, came to Sītā disguised as a mendicant, revealed himself and carried her off by force in his aerial chariot to Laṅkā."
+  - q: "Did Ravana touch Sita?"
+    a: "In Vālmīki's Araṇya Kāṇḍa he seizes her by her hair and body. Lifting the earth around her, or carrying off a Māyā Sītā, belongs to later devotional Rāmāyaṇas."
+  - q: "Why did Ravana not force himself on Sita?"
+    a: "The Uttara Kāṇḍa says he held back because of a curse that he would die if he forced a woman, after his assault on Rambhā; he also threatened her and had her harassed."
+  - q: "Who tried to stop Ravana?"
+    a: "The old vulture Jaṭāyu fought him and fell with his wings cut."
+search_terms: ["Sita haran story", "Ravana abducts Sita", "golden deer Maricha", "did Ravana touch Sita", "Jatayu Ravana fight"]
 related: [lakshmana-rekha, surpanakha-mutilation, sita-agni-pariksha, vedavati-ravana, jatayu]
 verses: []
 misconceptions:

@@ -6,7 +6,26 @@ aliases: ["Sarve Bhavantu Sukhinah", "Sarve Santu Niramayah", "Lokaksema prayer"
 short: "A popular Sanskrit prayer for universal welfare: 'May all be happy, may all be free from illness…' It is widely labelled 'Vedic' or 'from the Bṛhadāraṇyaka Upaniṣad', but scholars have not traced it to any Veda or principal Upaniṣad."
 category: verse
 tags: [prayer, shanti-mantra, misattribution, subhashita]
-related: [shanti-mantras, vasudhaiva-kutumbakam, lokah-samastah-sukhino-bhavantu]
+keyfacts:
+  - label: "Source"
+    value: "Traditional prayer; original source untraced"
+  - label: "Context"
+    value: "Chanted at the end of pūjās, yoga classes and school assemblies"
+  - label: "Theme"
+    value: "Universal welfare: happiness, health, auspiciousness, freedom from sorrow"
+  - label: "Commonly misquoted as"
+    value: "Bṛhadāraṇyaka Upaniṣad 1.4.14 or a Ṛgveda verse"
+  - label: "Related Vedic sentiment"
+    value: "Yajurveda welfare prayers; Ṛgveda 1.89 bhadram verses"
+faq:
+  - q: "Where is 'sarve bhavantu sukhinah' from?"
+    a: "Its original source has not been traced. Specialists on the Indology list could not identify it, and suggest it is a 'floating' traditional verse."
+  - q: "Is 'sarve bhavantu sukhinah' in the Brihadaranyaka Upanishad?"
+    a: "No. It is not at BU 1.4.14, which is a passage about dharma, nor elsewhere in the principal Upaniṣads or the Ṛgveda."
+  - q: "What does 'sarve bhavantu sukhinah' mean?"
+    a: "'May all be happy. May all be free from illness. May all see what is auspicious. May no one have a share of sorrow.'"
+search_terms: ["sarve bhavantu sukhinah meaning", "sarve bhavantu sukhinah source", "sarve bhavantu sukhinah Upanishad", "may all be happy Sanskrit prayer", "sarve santu niramaya"]
+related: [shanti-mantras, vasudhaiva-kutumbakam, lokah-samastah-sukhino-bhavantu, bhadram-karnebhih, a-no-bhadrah-kratavo]
 verses:
   - ref: "Traditional prayer (source untraced)"
     devanagari: "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः । सर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत् ॥"

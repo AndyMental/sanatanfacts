@@ -6,6 +6,29 @@ aliases: ["Swami Dayananda", "Mool Shankar", "Maharishi Dayanand"]
 short: "Gujarati-born reformer (1824–1883) who founded the Ārya Samāj (Bombay, 1875). In the Satyārth Prakāś he called for a return to the Vedas, and he rejected image worship, the Purāṇas and caste by birth."
 category: person
 tags: [modern, reformer, arya-samaj, veda]
+keyfacts:
+  - label: "Era"
+    value: "1824–1883"
+  - label: "Region"
+    value: "Born in Tankara, Kathiawar (Gujarat); active across north India"
+  - label: "Tradition / school"
+    value: "Founder of the Ārya Samāj (Bombay, 1875)"
+  - label: "Known for"
+    value: "'Back to the Vedas'; rejecting image worship, the Purāṇas and caste by birth"
+  - label: "Key works"
+    value: "Satyārth Prakāś; Ṛgvedādibhāṣyabhūmikā"
+  - label: "Teacher(s)"
+    value: "Virajānanda of Mathurā"
+  - label: "Birth name"
+    value: "Mūl Śaṅkar"
+faq:
+  - q: "Who was Dayananda Saraswati?"
+    a: "A Gujarati-born reformer (1824–1883) who founded the Ārya Samāj in 1875 and called for a return to the Vedas, rejecting image worship, the Purāṇas and caste by birth."
+  - q: "What is the Satyarth Prakash?"
+    a: "His main work, 'Light of Truth', setting out one formless God, eternal souls and matter, karma and rebirth, and the Vedas as eternal knowledge, with later chapters criticising other faiths."
+  - q: "Did Dayananda accept only the Vedas?"
+    a: "He held the four Vedic Saṃhitās as fully authoritative and accepted texts such as the major Upaniṣads, the Darśana sūtras and parts of the Manusmṛti as secondary where they agree with the Vedas."
+search_terms: ["Dayananda Saraswati", "Arya Samaj founder", "Satyarth Prakash", "back to the Vedas", "Swami Dayanand biography"]
 related: [arya-samaj, veda, murti, varna, ram-mohan-roy, satyakama-jabala]
 misconceptions:
   - claim: "Dayananda rejected all of Sanatana Dharma's scriptures except the Vedas."

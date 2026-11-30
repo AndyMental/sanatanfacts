@@ -6,6 +6,30 @@ aliases: ["Karna archery contest", "Karna made king of Anga", "Karna sutaputra i
 short: "At the princes' tournament in the Ādi Parva, Karṇa matches Arjuna's feats. Kṛpa asks his lineage and Bhīma mocks him as a charioteer's son, and Duryodhana crowns him king of Aṅga. Draupadī's famous rejection of Karṇa at her svayaṃvara is not in the constituted text of the critical edition."
 category: story
 tags: [mahabharata, adi-parva, karna, arjuna, duryodhana, draupadi, critical-edition]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Ādi Parva 1.124–1.127 (critical edition); Svayaṃvara sub-parva"
+  - label: "Main figures"
+    value: "Karṇa, Arjuna, Droṇa, Kṛpa, Bhīma, Duryodhana, Adhiratha"
+  - label: "Theme"
+    value: "Status and birth versus skill; the start of the Karṇa–Duryodhana alliance"
+  - label: "Outcome"
+    value: "Duryodhana anoints Karṇa king of Aṅga on the spot"
+  - label: "Where popular retellings differ"
+    value: "Draupadī's 'I will not choose a sūta' is in the vulgate but not in the critical edition's constituted text"
+faq:
+  - q: "Why was Karṇa made king of Aṅga?"
+    a: "When Kṛpa asked Karṇa's lineage so that he could duel Arjuna as an equal, Duryodhana said kingship could be conferred and anointed him king of Aṅga there and then."
+  - q: "Did Draupadī reject Karṇa at her svayaṃvara?"
+    a: "The rejection line is in the vulgate but not in the critical edition's constituted text, and some manuscripts have Karṇa narrowly failing, so the scene is textually doubtful."
+  - q: "Was Karṇa refused entry to the tournament because of caste?"
+    a: "No. He entered and repeated Arjuna's feats; the challenge to his lineage came when he sought a duel, and Bhīma's sneer 'sūtaputra' followed."
+search_terms:
+  - "Karna Rangabhoomi story"
+  - "Karna king of Anga"
+  - "did Draupadi reject Karna"
+  - "Karna sutaputra insult"
+  - "Karna Duryodhana friendship origin"
 related: [karna, karna-janma, ekalavya-thumb, draupadi, duryodhana]
 verses: []
 misconceptions:

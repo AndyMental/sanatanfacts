@@ -6,7 +6,36 @@ aliases: ["Rama", "Ram", "Rāmacandra", "Dāśarathi", "Raghunātha", "Maryādā
 short: "Prince of Ayodhyā and hero of the Rāmāyaṇa, the seventh avatāra of Viṣṇu, revered as the ideal of dharma (maryādā puruṣottama); whether he was a historical person is a separate question from faith."
 category: deity
 tags: [vaishnava, ramayana, avatara, ayodhya, dashavatara]
-related: [ramayana, sita, lakshmana, hanuman, ravana, valmiki, dashavatara, ramcharitmanas]
+keyfacts:
+  - label: "Also known as"
+    value: "Rāmacandra, Dāśarathi, Raghunātha, Maryādā Puruṣottama"
+  - label: "Consort"
+    value: "Sītā"
+  - label: "Abode"
+    value: "Ayodhyā"
+  - label: "Avatāra of"
+    value: "Viṣṇu, the seventh of the ten avatāras"
+  - label: "Associated texts"
+    value: "Vālmīki Rāmāyaṇa; Rāmopākhyāna of the Mahābhārata; Tulsīdās's Rāmcaritmānas; Kamban's Irāmāvatāram"
+  - label: "Family"
+    value: "Eldest son of King Daśaratha; brother of Lakṣmaṇa"
+  - label: "Key mantra"
+    value: "Rām nām (the name of Rāma as mantra)"
+faq:
+  - q: "Who is Lord Rama?"
+    a: "Śrī Rāma is the prince of Ayodhyā and hero of Vālmīki's Rāmāyaṇa, the seventh avatāra of Viṣṇu, revered as maryādā puruṣottama, the ideal of dharma."
+  - q: "Was Rama a historical person?"
+    a: "As a matter of faith, hundreds of millions worship Rāma as God incarnate. As a matter of history, there is no independent archaeological or inscriptional proof, and scholars differ; faith and historicity are best discussed separately."
+  - q: "Did Rama abandon Sita in the Valmiki Ramayana?"
+    a: "Sītā's banishment is told in the Uttara Kāṇḍa, which many scholars consider a later addition. It is presented as a tragedy, and Tulsīdās's Rāmcaritmānas largely omits it."
+search_terms:
+  - "Lord Rama"
+  - "who is Rama Hindu god"
+  - "Rama avatar of Vishnu"
+  - "maryada purushottam Ram"
+  - "was Rama historical"
+  - "Ram Ramayana story"
+related: [valmiki-ramayana, sita, lakshmana, hanuman, ravana, valmiki, dashavatara, ramcharitmanas]
 verses:
   - ref: "Bhagavad Gītā 10.31"
     translation: "Of purifiers I am the wind; of wielders of weapons I am Rāma."

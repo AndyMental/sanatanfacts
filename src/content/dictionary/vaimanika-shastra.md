@@ -6,7 +6,33 @@ aliases: ["Vaimanika Shastra", "Vymanika Shastra", "Science of Aeronautics"]
 short: "Sanskrit text on 'vimānas' (flying machines) dictated by Pandit Subbaraya Shastry in 1918–1923, said to be psychically received from the sage Bharadvāja, and published in 1952/1973. A 1974 IISc study found its craft could not fly. It is not a Vedic or ancient text."
 category: text
 tags: [pseudoscience, modern, vimana]
-related: [rigveda, valmiki-ramayana, surya-siddhanta]
+keyfacts:
+  - label: "Type"
+    value: "Modern Sanskrit text on vimānas (flying machines); not śruti, smṛti or any ancient genre"
+  - label: "Language"
+    value: "Sanskrit (modern), with English translation"
+  - label: "Approx. date (scholarly)"
+    value: "Dictated 1918–1923; announced 1952; published 1973"
+  - label: "Traditional view"
+    value: "Claimed to be psychically received from the sage Bharadvāja, part of a lost Yantra Sarvasva"
+  - label: "Attributed to"
+    value: "Pandit Subbaraya Shastry (1866–1940), dictated to G. V. Venkatachala Sarma; edited by G. R. Josyer"
+  - label: "Scientific assessment"
+    value: "1974 IISc study (Mukunda et al.) found its craft could not fly"
+faq:
+  - q: "Is the Vaimānika Śāstra an ancient Vedic text?"
+    a: "No. It was dictated by Pandit Subbaraya Shastry in 1918–1923 and published by G. R. Josyer. Its Sanskrit is modern, no earlier manuscript is known, and no Vedic or classical text mentions it."
+  - q: "Do the Vedas describe aeroplanes?"
+    a: "Claims that the Vedas describe aircraft rest on the 20th-century Vaimānika Śāstra. The epics mention vimānas such as Rāvaṇa's Puṣpaka as divine or magical vehicles, which is a separate literary matter."
+  - q: "Could the vimānas in the Vaimānika Śāstra fly?"
+    a: "A 1974 study by Indian Institute of Science engineers concluded the designs were 'a decided impossibility' and that some descriptions contradict Newton's laws."
+search_terms:
+  - "Vaimanika Shastra"
+  - "ancient Indian aircraft"
+  - "Vedas aeroplanes claim"
+  - "Vymanika Shastra IISc study"
+  - "vimana Bharadvaja"
+related: [rigveda, valmiki-ramayana, surya-siddhanta, tesla-vedas]
 misconceptions:
   - claim: "The Vedas (or an ancient Vaimānika Śāstra by Maharṣi Bharadvāja) describe working aircraft that flew between planets 7,000 years ago."
     correction: "The Vaimānika Śāstra first appeared through G. R. Josyer in 1952, from notebooks of Subbaraya Shastry (1866–1940) dictated in 1918–1923. Its Sanskrit is modern, and no earlier manuscript is known. Engineers at the Indian Institute of Science (Mukunda et al., 1974) concluded its designs are 'a decided impossibility' and violate basic physics. The claim was nonetheless presented at the 2015 Indian Science Congress. The epics do mention vimānas (e.g. Rāvaṇa's Puṣpaka) as divine or magical vehicles, which is a separate literary matter."

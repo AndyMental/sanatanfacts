@@ -6,6 +6,31 @@ aliases: ["Suyodhana", "Kaurava"]
 short: "Eldest son of Dhṛtarāṣṭra and Gāndhārī, leader of the hundred Kauravas, Karṇa's patron and the Pāṇḍavas' chief rival. The epic condemns his deeds, yet it sends him to heaven as a kṣatriya who died fighting."
 category: person
 tags: [mahabharata, kaurava, kingship, antagonist]
+keyfacts:
+  - label: "Era"
+    value: "Epic period (Mahābhārata)"
+  - label: "Parents"
+    value: "Dhṛtarāṣṭra and Gāndhārī"
+  - label: "Known for"
+    value: "Leading the hundred Kauravas; rival of the Pāṇḍavas; patron of Karṇa"
+  - label: "Appears in"
+    value: "Mahābhārata (Ādi, Sabhā, Udyoga, Śalya, Svargārohaṇa Parvas); Bhāsa's Ūrubhaṅga"
+  - label: "Death"
+    value: "Thighs broken by Bhīma in the mace duel (Śalya Parva)"
+  - label: "Variant name"
+    value: "Suyodhana ('good fighter')"
+  - label: "Fate in the epic"
+    value: "Found in heaven for dying in battle as a kṣatriya"
+faq:
+  - q: "Was Duryodhana's real name Suyodhana?"
+    a: "Both names occur. 'Suyodhana' appears in the epic and later literature as an honorific variant, but no early text tells of a renaming; 'Duryodhana' is the standard name throughout."
+  - q: "Is Duryodhana the real hero of the Mahabharata?"
+    a: "The epic gives him dignity and sends him to heaven, but it clearly blames him for the poisoning and lac-house plots, Draupadī's humiliation and the refusal of peace. It is ambivalent, not secretly pro-Kaurava."
+  - q: "How did Duryodhana die?"
+    a: "Bhīma broke his thighs with a mace blow below the waist, which Balarāma condemned. Dying, he accused Kṛṣṇa of crooked tactics, and flowers rained from heaven on him."
+  - q: "Why did Duryodhana go to heaven?"
+    a: "In the Svargārohaṇa Parva he is found in heaven because he died fighting as a kṣatriya should."
+search_terms: ["Duryodhana Mahabharata", "Suyodhana real name", "Duryodhana in heaven", "Duryodhana death Bhima", "was Duryodhana good", "Duryodhana temple Kerala"]
 related: [karna, shakuni, draupadi, bhima, dhritarashtra, yudhishthira]
 misconceptions:
   - claim: "Duryodhana's 'real' name was Suyodhana, and the Pāṇḍava side renamed him to defame him."

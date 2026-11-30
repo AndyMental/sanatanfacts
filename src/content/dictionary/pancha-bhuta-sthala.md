@@ -6,6 +6,27 @@ aliases: ["Pancha Bhoota Sthalam", "Pancha Bhuta Sthalam", "Five element temples
 short: "The Pañca Bhūta Sthalas are five south Indian Śiva temples, each embodying one element: earth at Kāñcī (Ekāmbareśvara), water at Tiruvānaikkāval, fire at Tiruvaṇṇāmalai, air at Śrīkāḷahasti and space at Chidambaram."
 category: place
 tags: [shaiva, tirtha, pilgrimage-circuit, tamil-nadu, andhra-pradesh]
+keyfacts:
+  - label: "Region / state"
+    value: "Tamil Nadu and Andhra Pradesh"
+  - label: "Associated deity"
+    value: "Śiva"
+  - label: "Mentioned in"
+    value: "Tēvāram hymns; sthala-purāṇas (e.g. Aruṇācala-māhātmya)"
+  - label: "Pilgrimage group"
+    value: "Five-element (pañca bhūta) circuit"
+  - label: "The five"
+    value: "Earth: Kāñcī; water: Tiruvānaikkāval; fire: Tiruvaṇṇāmalai; air: Śrīkāḷahasti; space: Chidambaram"
+  - label: "Variant"
+    value: "Some traditions name Tiruvārūr as the earth shrine"
+faq:
+  - q: "What are the Pancha Bhoota Sthalam temples?"
+    a: "Five south Indian Śiva temples, each embodying one element: earth at Kāñcī (Ekāmbareśvara), water at Tiruvānaikkāval (Jambukeśvara), fire at Tiruvaṇṇāmalai (Aruṇācaleśvara), air at Śrīkāḷahasti and space at Chidambaram (Naṭarāja)."
+  - q: "Are the Pancha Bhoota temples on the same longitude?"
+    a: "No. Kāñcī, Kāḷahasti and Chidambaram lie near 79.4–79.7° E, but Tiruvānaikkāval (about 78.7° E) and Tiruvaṇṇāmalai (about 79.07° E) are well off any single line."
+  - q: "What is the Chidambaram secret?"
+    a: "At Chidambaram, the space (ākāśa) shrine, the 'secret' is empty space."
+search_terms: ["Pancha Bhoota Sthalam", "five element Shiva temples", "Pancha Bhuta temples same longitude", "Chidambaram akasha lingam", "Hindu temples five elements"]
 related: [chidambaram, kanchipuram, jyotirlinga, shiva]
 misconceptions:
   - claim: "The five temples were built on one exact longitude (about 79° E) as an ancient feat of geodesy."

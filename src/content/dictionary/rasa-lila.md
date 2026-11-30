@@ -6,6 +6,33 @@ aliases: ["Raas Leela", "Rasa Panchadhyayi", "Ras Lila", "Maharasa"]
 short: "The night dance of Kṛṣṇa with the gopīs of Vraja, described in Bhāgavata Purāṇa 10.29–33 (the Rāsa Pañcādhyāyī). The text itself frames it as a divine play that frees the listener from lust, warns that it must not be imitated, and is explained by commentators as the soul's love for God."
 category: story
 tags: [purana, bhagavata, krishna, gopis, bhakti, vraja, madhurya]
+keyfacts:
+  - label: "Source text and location"
+    value: "Bhāgavata Purāṇa 10.29–33 (the Rāsa Pañcādhyāyī)"
+  - label: "Main figures"
+    value: "Kṛṣṇa, the gopīs of Vraja; Parīkṣit and Śuka as narrator and listener"
+  - label: "Theme"
+    value: "Divine play of the soul's love for God (madhurya-bhakti)"
+  - label: "Setting"
+    value: "An autumn full-moon night in the forest of Vraja"
+  - label: "Embedded hymn"
+    value: "The Gopī Gīta, sung as the gopīs search for Kṛṣṇa"
+  - label: "Text's own framing"
+    value: "Parīkṣit raises the moral objection, Śuka answers it, imitation is forbidden, and the phalaśruti promises freedom from lust"
+faq:
+  - q: "Where is the Rasa Lila described?"
+    a: "In the five chapters 10.29–33 of the Bhāgavata Purāṇa, known as the Rāsa Pañcādhyāyī."
+  - q: "Is the Rasa Lila immoral?"
+    a: "The text itself raises the charge through Parīkṣit's objection, and Śuka answers it theologically. It forbids imitation and presents the episode as a cure for lust; Vaiṣṇava schools read the gopīs as souls loving God."
+  - q: "What happens in the Rasa Lila?"
+    a: "Kṛṣṇa's flute draws the gopīs into the forest, he dances with them, disappears when they grow proud, and returns to multiply himself so that each gopī has him beside her."
+search_terms:
+  - "Raas Leela meaning"
+  - "Rasa Lila Krishna gopis"
+  - "Rasa Panchadhyayi"
+  - "Krishna dance with gopis"
+  - "Gopi Gita"
+  - "Bhagavatam 10.29"
 related: [gopi-vastraharana, krishna, radha, bhakti, govardhana-dharana]
 verses: []
 misconceptions:

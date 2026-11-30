@@ -6,6 +6,32 @@ aliases: ["Narakasura", "Bhaumasura", "Krishna's 16,108 wives", "Naraka Chaturda
 short: "Kṛṣṇa, with Satyabhāmā, kills Naraka (Bhauma) of Prāgjyotiṣa and frees 16,100 women he held captive. To save them from social rejection he marries them all, in separate palaces. Bhāgavata Purāṇa 10.59, Viṣṇu Purāṇa 5.29."
 category: story
 tags: [purana, bhagavata, krishna, satyabhama, narakasura, deepavali]
+keyfacts:
+  - label: "Source text and location"
+    value: "Bhāgavata Purāṇa 10.59; Viṣṇu Purāṇa 5.29; Harivaṃśa"
+  - label: "Main figures"
+    value: "Kṛṣṇa, Satyabhāmā, Naraka (Bhauma), Mura, Bhūmi, Bhagadatta"
+  - label: "Theme"
+    value: "Defeat of Naraka and the freeing of 16,100 captive princesses, whom Kṛṣṇa marries to give them honour"
+  - label: "Place"
+    value: "Prāgjyotiṣa, associated with Assam"
+  - label: "Where popular retellings differ"
+    value: "In the Bhāgavata Kṛṣṇa kills Naraka; Satyabhāmā killing him is a later, largely South Indian Dīpāvali tradition"
+  - label: "Festival"
+    value: "Naraka Caturdaśī, before Dīpāvali"
+faq:
+  - q: "Why did Kṛṣṇa have 16,108 wives?"
+    a: "The 16,100 were princesses imprisoned by Naraka; once freed they chose Kṛṣṇa, and he married them to give them status and protection. With his eight principal queens this makes 16,108."
+  - q: "Who killed Narakāsura, Kṛṣṇa or Satyabhāmā?"
+    a: "In Bhāgavata 10.59 Kṛṣṇa kills Naraka with his discus while Satyabhāmā rides with him on Garuḍa; the Satyabhāmā version is a later regional tradition."
+  - q: "How is Narakāsura linked to Dīpāvali?"
+    a: "The Naraka Caturdaśī festival before Dīpāvali commemorates Kṛṣṇa's victory over Naraka."
+search_terms:
+  - "Narakasura story"
+  - "Krishna 16108 wives reason"
+  - "Naraka Chaturdashi story"
+  - "Satyabhama Narakasura"
+  - "Krishna 16000 wives"
 related: [naraka, krishna, satyabhama, dipavali, rasa-lila]
 verses: []
 misconceptions:

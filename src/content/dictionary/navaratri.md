@@ -6,6 +6,30 @@ aliases: ["Navratri", "Navaratri", "Durga Puja", "Sharad Navaratri", "Dasara"]
 short: "The 'nine nights' festival of the Goddess, held most widely in the bright half of Āśvina (September–October) and ending in Vijayadaśamī. It is celebrated as Durgā Pūjā in Bengal, Garbā in Gujarat and Golu in South India."
 category: festival
 tags: [festival, devi, durga, shakta, garba, golu]
+keyfacts:
+  - label: "When"
+    value: "Most widely the bright half of Āśvina (September–October), ending in Vijayadaśamī; also Caitra Navarātri in spring and two 'Gupta' Navarātris"
+  - label: "Where"
+    value: "Across India, with strong regional forms"
+  - label: "Key rites"
+    value: "Worship of nine forms of Durgā (Navadurgā), fasting, recitation of the Devī Māhātmya; Āyudha Pūjā in the south"
+  - label: "Textual basis"
+    value: "Devī Māhātmya (Mārkaṇḍeya Purāṇa), chapter 12's promise of protection at the autumn worship; later Purāṇas and Tantric manuals"
+  - label: "Regional names"
+    value: "Durgā Pūjā (Bengal), Garbā (Gujarat), Golu / Bombe Habba (Tamil Nadu, Karnataka), Dasara (Mysuru)"
+faq:
+  - q: "Why is Navarātri celebrated?"
+    a: "It honours the Goddess in her many forms and her victory over Mahiṣāsura, Śumbha and Niśumbha, as told in the Devī Māhātmya recited throughout the festival."
+  - q: "How many Navarātris are there in a year?"
+    a: "Two main ones, Caitra in spring and Śārada in autumn, and two lesser 'Gupta' Navarātris."
+  - q: "Is Rāma's worship of Durgā in Vālmīki's Rāmāyaṇa?"
+    a: "No. The story of Rāma's untimely invocation (akāla bodhana) comes from the Bengali Kṛttivāsī Rāmāyaṇa and Purāṇas such as the Kālikā and Devī Bhāgavata."
+search_terms:
+  - "Navratri significance"
+  - "why is Navratri celebrated"
+  - "nine forms of Durga Navadurga"
+  - "Durga Puja and Navratri difference"
+  - "Hindu nine nights festival"
 related: [durga, shaktism, dashahara, upavasa, devi-mahatmya]
 verses: []
 misconceptions:

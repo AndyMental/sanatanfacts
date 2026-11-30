@@ -6,6 +6,32 @@ aliases: ["Vakratunda Mahakaya", "Ganesha shloka", "Ganesh mantra"]
 short: "A popular Sanskrit prayer to Gaṇeśa: 'O curved-trunked, mighty-bodied one, radiant as a crore suns, make all my undertakings free of obstacles, always.' It is a later devotional verse of untraced origin, not a Vedic mantra."
 category: verse
 tags: [ganesha, stotra, prayer, misattribution]
+keyfacts:
+  - label: "Source"
+    value: "Traditional devotional verse; often attributed to the Mudgala Purāṇa, exact source untraced"
+  - label: "Addressed to"
+    value: "Gaṇeśa, as remover of obstacles"
+  - label: "Context"
+    value: "Recited before beginning a task, journey or exam"
+  - label: "Meter (if known)"
+    value: "Anuṣṭubh"
+  - label: "Commonly misquoted as"
+    value: "A Vedic mantra"
+  - label: "Vedic Gaṇapati verse"
+    value: "Ṛgveda 2.23.1, 'gaṇānāṃ tvā gaṇapatim', originally addressed to Brahmaṇaspati"
+faq:
+  - q: "What is the meaning of Vakratuṇḍa mahākāya?"
+    a: "'O you of the curved trunk and great body, whose brilliance equals ten million suns, O god, make all my works free of obstacles, always.'"
+  - q: "Is Vakratuṇḍa mahākāya a Vedic mantra?"
+    a: "No. Its imagery belongs to post-Vedic Purāṇic devotion to Gaṇeśa. The Vedic verse used in Gaṇeśa worship is Ṛgveda 2.23.1, which originally addressed Brahmaṇaspati."
+  - q: "Where does Vakratuṇḍa mahākāya come from?"
+    a: "It is commonly said to come from the Mudgala Purāṇa, where Vakratuṇḍa is the first of Gaṇeśa's eight avatāras, but no verified chapter or verse reference is available."
+search_terms:
+  - "Vakratunda Mahakaya meaning"
+  - "Vakratunda Mahakaya lyrics"
+  - "Ganesh shloka meaning"
+  - "Vakratunda Mahakaya source"
+  - "Ganesha mantra Sanskrit"
 related: [ganesha, mantra, puja, purana]
 verses:
   - ref: "Traditional devotional verse (often attributed to the Mudgala Purāṇa; exact source untraced)"

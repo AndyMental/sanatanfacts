@@ -6,7 +6,28 @@ aliases: ["Shankha", "Shankh", "conch"]
 short: "The conch shell, blown in worship and battle and held by Viṣṇu as one of his four emblems. Kṛṣṇa's conch is Pāñcajanya. Right-turning (dakṣiṇāvarta) conches are especially prized."
 category: symbol
 tags: [symbol, vishnu, worship, puja, conch]
-related: [vaishnavism, puja, arti]
+keyfacts:
+  - label: "Meaning"
+    value: "Primordial sound, auspiciousness, Viṣṇu's call to dharma"
+  - label: "Material / form"
+    value: "Shell of the sea snail Turbinella pyrum; right-turning (dakṣiṇāvarta) prized"
+  - label: "Used in"
+    value: "Pūjā and ārtī, weddings, festivals, battle signals; śāṅkhā bangles in Bengal"
+  - label: "Textual basis"
+    value: "Bhagavad Gītā 1.12–19; Bhāgavata Purāṇa 10.45"
+  - label: "Famous conches"
+    value: "Pāñcajanya (Kṛṣṇa), Devadatta (Arjuna), Pauṇḍra (Bhīma), Anantavijaya (Yudhiṣṭhira)"
+  - label: "Held by"
+    value: "Viṣṇu, with cakra, gadā and padma"
+faq:
+  - q: "Why is the conch blown in Hindu worship?"
+    a: "The śaṅkha is blown at the start and end of pūjā and ārtī for auspiciousness; it symbolises the primordial sound and Viṣṇu's call to dharma."
+  - q: "What is Krishna's conch called?"
+    a: "Pāñcajanya. The Bhāgavata (10.45) says Kṛṣṇa took it from the demon Pañcajana, and he blows it at Kurukṣetra in Gītā 1.15."
+  - q: "Does blowing a conch kill germs?"
+    a: "Claims that its sound destroys germs or cures diseases are not supported by rigorous scientific studies; its value is ritual and symbolic."
+search_terms: ["shankh conch Hindu", "Panchajanya Krishna conch", "why blow conch in puja", "dakshinavarti shankh", "conch sound kills germs claim"]
+related: [vaishnavism, puja, arti, vishnu, krishna]
 verses:
   - ref: "Bhagavad Gītā 1.15"
     translation: "Hṛṣīkeśa (Kṛṣṇa) blew Pāñcajanya, Dhanañjaya (Arjuna) blew Devadatta, and Vṛkodara (Bhīma) of terrible deeds blew the great conch Pauṇḍra."

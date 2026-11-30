@@ -6,6 +6,30 @@ aliases: ["Nirvana", "Brahmanirvana", "Nibbana"]
 short: "'Blowing out' or extinction: the Buddhist name for liberation, which also appears in Sanatani texts (e.g. brahma-nirvāṇa in the Bhagavad Gītā). It overlaps with but is not identical to the Sanatani idea of mokṣa."
 category: concept
 tags: [liberation, buddhism, gita, moksha]
+keyfacts:
+  - label: "Root / etymology"
+    value: "From nir-vā, 'to blow out', like a flame"
+  - label: "Key texts"
+    value: "Bhagavad Gītā 2.72, 5.24–26 (brahma-nirvāṇa); Buddhist and Jain scriptures"
+  - label: "Opposite or paired concept"
+    value: "Saṃsāra; compared with mokṣa"
+  - label: "Schools that emphasise it"
+    value: "Buddhism and Jainism; the Gītā uses brahma-nirvāṇa"
+  - label: "Difference from mokṣa"
+    value: "Overlaps with mokṣa but rests on different views of the self"
+faq:
+  - q: "Is nirvana the same as moksha?"
+    a: "They overlap but are not identical. Buddhist nirvāṇa rests on the denial of a permanent self, while the Gītā's brahma-nirvāṇa is the peace of liberation in Brahman."
+  - q: "Does the Bhagavad Gita mention nirvana?"
+    a: "Yes. The Gītā speaks of brahma-nirvāṇa, reached by the person whose mind is at peace and who sees the self in all (2.72; 5.24–26)."
+  - q: "What does nirvana literally mean?"
+    a: "It comes from nir-vā, 'to blow out', like a flame. In Buddhism it is the extinguishing of craving, hatred and delusion."
+search_terms:
+  - "nirvana meaning"
+  - "nirvana vs moksha"
+  - "brahma nirvana Gita"
+  - "Hindu nirvana"
+  - "nirvana Buddhism Jainism"
 related: [moksha, samsara, atman, brahman]
 verses:
   - ref: "Bhagavad Gītā 2.72"

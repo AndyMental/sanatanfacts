@@ -6,6 +6,27 @@ aliases: ["Chakra", "Chakras", "energy centres"]
 short: "In Tantric and Haṭha Yoga traditions, a 'wheel' or lotus-shaped centre in the subtle body, located along the central channel. The familiar seven-cakra system with rainbow colours is a modern Western synthesis; older texts list different numbers."
 category: concept
 tags: [tantra, hatha-yoga, subtle-body, kundalini]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Cakra, 'wheel'; also called padma (lotus)"
+  - label: "Key texts"
+    value: "Ṣaṭcakranirūpaṇa of Pūrṇānanda (1577); earlier Tantras"
+  - label: "Location"
+    value: "Along the central channel (suṣumnā) of the subtle body"
+  - label: "Common sequence"
+    value: "Mūlādhāra, svādhiṣṭhāna, maṇipūra, anāhata, viśuddha, ājñā, sahasrāra"
+  - label: "Schools that emphasise it"
+    value: "Tantric and Haṭha Yoga traditions"
+  - label: "Modern additions"
+    value: "Rainbow colours and gland links from 20th-century Western writers"
+faq:
+  - q: "How many chakras are there?"
+    a: "It varies by text: Tantric sources give four, five, six, nine, twelve and more. The familiar six-plus-one system comes mainly from the Ṣaṭcakranirūpaṇa (1577)."
+  - q: "Are the seven chakras in the Vedas?"
+    a: "No. Cakra systems belong to Tantric and Haṭha Yoga texts, and the rainbow colours and endocrine gland links come from 20th-century Western writers such as C. W. Leadbeater."
+  - q: "Are chakras physical organs?"
+    a: "In the sources they belong to the subtle body (sūkṣma śarīra), a map for meditation and ritual visualisation, not anatomical structures."
+search_terms: ["seven chakras meaning", "are chakras in the Vedas", "chakra origin history", "how many chakras are there", "chakra colours origin", "Hindu chakras subtle body"]
 related: [kundalini, tantra, prana, yoga]
 verses: []
 misconceptions:

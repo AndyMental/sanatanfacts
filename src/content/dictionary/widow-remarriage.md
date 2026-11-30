@@ -6,6 +6,30 @@ aliases: ["Vidhava punarvivaha", "widow remarriage", "punarbhu", "niyoga"]
 short: "Whether widows may remarry is debated within the Dharmaśāstras. Parāśara Smṛti 4.30 and Nārada Smṛti allow a woman to take another husband in five situations, while Manusmṛti largely forbids it. Īśvaracandra Vidyāsāgar cited Parāśara to win the Widow Remarriage Act of 1856."
 category: society
 tags: [women, marriage, dharmashastra, reform, vidyasagar]
+keyfacts:
+  - label: "Key texts"
+    value: "Parāśara Smṛti 1.24 and 4.30; Nārada Smṛti, Strīpuṃsa; Manusmṛti 5.157–162 and 9.64–69; Ṛgveda 10.18.8"
+  - label: "Permitting view"
+    value: "Parāśara Smṛti 4.30 allows another husband in five calamities, including the husband's death"
+  - label: "Opposing view"
+    value: "Manusmṛti largely forbids widow remarriage and praises lifelong chastity"
+  - label: "Related terms"
+    value: "Punarbhū (a remarried woman); niyoga (levirate custom)"
+  - label: "Reform"
+    value: "Īśvaracandra Vidyāsāgar's 1855 treatise led to the Hindu Widows' Remarriage Act, 1856 (Act XV)"
+faq:
+  - q: "Do the scriptures allow widow remarriage?"
+    a: "The Dharmaśāstras disagree. Parāśara Smṛti 4.30 and Nārada Smṛti allow a woman to take another husband in five calamities, including the husband's death, while Manusmṛti largely forbids it."
+  - q: "Who made widow remarriage legal in India?"
+    a: "Īśvaracandra Vidyāsāgar argued from Parāśara Smṛti that remarriage is scriptural for the Kali age, and his petition led the British to pass the Hindu Widows' Remarriage Act in 1856."
+  - q: "Was widow remarriage always forbidden?"
+    a: "No. The prohibition is ancient and was strongly observed among upper castes by the medieval period, but many other communities practised remarriage throughout."
+search_terms:
+  - "widow remarriage in Hindu scriptures"
+  - "Parashara Smriti widow remarriage"
+  - "Vidyasagar widow remarriage act 1856"
+  - "Manusmriti widow remarriage"
+  - "naste mrte pravrajite verse"
 related: [vivaha, sati, women-in-vedic-period, dharmashastra, dowry]
 verses:
   - ref: "Parāśara Smṛti 4.30"

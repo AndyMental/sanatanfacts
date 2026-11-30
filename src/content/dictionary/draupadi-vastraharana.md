@@ -6,6 +6,25 @@ aliases: ["Disrobing of Draupadi", "Draupadi cheer haran", "Draupadi's humiliati
 short: "After the dice game, Duḥśāsana drags Draupadī into the assembly and tries to strip her, but her garment keeps being replaced. The miracle is in the critical edition's Sabhā Parva, but Draupadī's explicit prayer to Kṛṣṇa is not in the constituted text."
 category: story
 tags: [mahabharata, sabha-parva, draupadi, krishna, critical-edition, interpolation]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Sabhā Parva, Dyūta sub-parva (BORI critical edition, ed. F. Edgerton)"
+  - label: "Main figures"
+    value: "Draupadī, Duḥśāsana, Duryodhana, Karṇa, Vikarṇa, Bhīma, Yudhiṣṭhira"
+  - label: "Theme"
+    value: "Draupadī's humiliation after the dice game and her legal question to the court"
+  - label: "Also told in"
+    value: "Udyoga Parva, where Kṛṣṇa recalls Draupadī crying 'Govinda'"
+  - label: "Where popular retellings differ"
+    value: "Draupadī's prayer and Kṛṣṇa supplying the sari are in many manuscripts but not the constituted text; the cut-finger story is folk lore"
+faq:
+  - q: "Did Krishna save Draupadi's sari in the original Mahabharata?"
+    a: "In the critical edition's constituted text, garments keep appearing as Duḥśāsana pulls, but no cause is stated. Her prayer to Kṛṣṇa is in many manuscripts that the editors set aside, and in the Udyoga Parva Kṛṣṇa recalls that she cried out 'Govinda' to him."
+  - q: "Is the Draupadi disrobing a later addition to the Mahabharata?"
+    a: "No. The critical edition keeps her being dragged by the hair, Karṇa's order to strip her, Duḥśāsana's attempt and the miraculous garments. Only how the miracle happened is unclear."
+  - q: "Did Krishna help Draupadi because she bandaged his finger?"
+    a: "That story is folk and devotional lore and is not in the Sanskrit epic."
+search_terms: ["Draupadi vastraharan", "Draupadi cheer haran Krishna", "Draupadi disrobing Mahabharata", "Draupadi sari Krishna critical edition", "Krishna finger Draupadi story"]
 related: [dyuta-krida, draupadi, duryodhana-maya-sabha, krishna]
 verses: []
 misconceptions:

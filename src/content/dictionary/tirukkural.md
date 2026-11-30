@@ -5,6 +5,34 @@ aliases: ["Thirukkural", "Tirukkural", "Kural", "Tamil Marai"]
 short: "Tamil ethical classic by Tiruvaḷḷuvar: 1,330 two-line couplets (kuṟaḷ) in 133 chapters, in three books on virtue (aṟam), wealth/statecraft (poruḷ) and love (iṉpam). Scholarly date c. 450–500 CE. Its author's religion is disputed."
 category: text
 tags: [tamil, ethics, sangam]
+keyfacts:
+  - label: "Type"
+    value: "Tamil ethical classic; called 'Tamiḻ Maṟai' (Tamil Veda), though not Sanskrit śruti or smṛti"
+  - label: "Language"
+    value: "Tamil"
+  - label: "Approx. date (scholarly)"
+    value: "c. 450–500 CE (Zvelebil); other estimates range from 300 BCE to 600 CE"
+  - label: "Traditional view"
+    value: "Composed by Tiruvaḷḷuvar in the Saṅgam period"
+  - label: "Structure"
+    value: "1,330 couplets in 133 chapters of 10; three books: Aṟam (38 ch.), Poruḷ (70 ch.), Iṉpam/Kāmam (25 ch.)"
+  - label: "Attributed to"
+    value: "Tiruvaḷḷuvar"
+  - label: "Main commentators"
+    value: "Parimēlaḻakar (13th century)"
+faq:
+  - q: "How many couplets are in the Tirukkuṟaḷ?"
+    a: "It has 1,330 two-line couplets (kuṟaḷ) in 133 chapters of ten, divided into three books on virtue, wealth and love."
+  - q: "What was Tiruvaḷḷuvar's religion?"
+    a: "The text does not name a religion. It mentions Ādi Bhagavan, Indra, Lakṣmī and rebirth, and stresses non-violence and vegetarianism, so Śaiva, Vaiṣṇava, Jain and secular readings have long coexisted."
+  - q: "How old is the Tirukkuṟaḷ?"
+    a: "Tradition places it in the Saṅgam age, and the Tamil Nadu Tiruvaḷḷuvar calendar starts in 31 BCE. Linguistic analysis by Kamil Zvelebil dates it c. 450–500 CE."
+search_terms:
+  - "Thirukkural"
+  - "Tirukkural number of couplets"
+  - "Thiruvalluvar religion"
+  - "Thirukkural date"
+  - "Tamil Veda Kural"
 related: [purushartha, arthashastra, kamasutra, tevaram, divya-prabandham]
 misconceptions:
   - claim: "Tiruvaḷḷuvar was certainly a Hindu sage (or certainly a Jain, or certainly secular)."

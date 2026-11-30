@@ -6,6 +6,31 @@ aliases: ["Gargi", "Gargi Vachaknavi"]
 short: "Woman philosopher of the Bṛhadāraṇyaka Upaniṣad who twice questions Yājñavalkya in public debate at Janaka's court (BU 3.6 and 3.8) on what the world is 'woven' upon."
 category: person
 tags: [upanishad, women, debate, vedanta]
+keyfacts:
+  - label: "Era"
+    value: "Upaniṣadic period"
+  - label: "Region"
+    value: "Videha, at the court of King Janaka"
+  - label: "Tradition / school"
+    value: "Upaniṣadic brahmodya (theological debate)"
+  - label: "Known for"
+    value: "Twice questioning Yājñavalkya on what the world is 'woven' upon"
+  - label: "Appears in"
+    value: "Bṛhadāraṇyaka Upaniṣad 3.6 and 3.8"
+  - label: "Name"
+    value: "Gārgī Vācaknavī, 'Gārgī, daughter of Vacaknu'"
+faq:
+  - q: "Who was Gārgī?"
+    a: "A woman philosopher of the Bṛhadāraṇyaka Upaniṣad who questioned Yājñavalkya in public debate at King Janaka's court (BU 3.6 and 3.8)."
+  - q: "Did Gārgī lose the debate to Yājñavalkya?"
+    a: "In BU 3.6 she falls silent after his warning, but in BU 3.8 she returns, asks two questions 'like arrows', accepts his answer on the imperishable, and declares that none will defeat him."
+  - q: "Was Gārgī a celibate who composed Vedic hymns?"
+    a: "The Upaniṣad says nothing about her marital status or about composing hymns; these details come from later retellings."
+search_terms:
+  - "Gargi Vachaknavi"
+  - "Gargi and Yajnavalkya debate"
+  - "women philosophers in Upanishads"
+  - "Gargi Brihadaranyaka Upanishad"
 related: [yajnavalkya, maitreyi, brihadaranyaka-upanishad, janaka]
 verses:
   - ref: "Bṛhadāraṇyaka Upaniṣad 3.8.8 (paraphrase)"

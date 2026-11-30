@@ -6,7 +6,28 @@ aliases: ["Mohini", "Mohini avatar"]
 short: "The enchanting female form taken by Viṣṇu to distribute the amṛta to the devas after the churning of the ocean; in other stories she bewilders Śiva and becomes the mother of Ayyappa."
 category: deity
 tags: [vaishnava, avatara, samudra-manthan, ayyappa]
-related: [vishnu, kurma, ayyappa, shiva, navagraha, samudra-manthan]
+keyfacts:
+  - label: "Also known as"
+    value: "'The enchantress'; female form of Viṣṇu"
+  - label: "Associated texts"
+    value: "Mahābhārata, Ādi Parva; Bhāgavata Purāṇa 8.8–8.9, 8.12, 1.3"
+  - label: "Weapon / emblem"
+    value: "Discus (with which she beheads Svarbhānu)"
+  - label: "Known for"
+    value: "Distributing the amṛta to the devas after the churning of the ocean"
+  - label: "Related figures"
+    value: "Rāhu and Ketu (Svarbhānu); Śiva; Ayyappa (son in Kerala tradition)"
+faq:
+  - q: "Who is Mohini?"
+    a: "Mohinī is the enchanting female form taken by Viṣṇu to distribute the amṛta to the devas after the churning of the ocean."
+  - q: "How are Rahu and Ketu connected to Mohini?"
+    a: "The asura Svarbhānu slipped in among the devas to drink the nectar, and Mohinī cut off his head with her discus; his head and body became Rāhu and Ketu."
+  - q: "Is Ayyappa the son of Shiva and Mohini?"
+    a: "Kerala tradition makes Ayyappa (Hariharaputra) the son of Śiva and Mohinī."
+  - q: "Is Mohini an avatar of Vishnu?"
+    a: "Yes, Mohinī is listed among the avatāras in Bhāgavata Purāṇa 1.3."
+search_terms: ["Mohini avatar Vishnu", "Mohini amrit story", "Mohini Shiva Ayyappa", "Rahu Ketu Mohini", "female avatar of Vishnu"]
+related: [vishnu, kurma, ayyappa, shiva, navagraha, samudra-manthana]
 misconceptions:
   - claim: "Mohinī's stories show gender-fluid or same-sex themes that the tradition hides."
     correction: "Viṣṇu does take a female form, and the Bhāgavata Purāṇa (8.12) describes Śiva's attraction to Mohinī; Kerala traditions make Ayyappa their son. Scholars and modern LGBTQ+ readers have discussed these stories; traditional commentators read them as the power of māyā. The stories are not hidden: they are told openly in the Purāṇas, and how to interpret them is a matter of debate."

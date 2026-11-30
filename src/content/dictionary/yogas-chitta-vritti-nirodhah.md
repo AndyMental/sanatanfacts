@@ -6,6 +6,32 @@ aliases: ["Yogas Chitta Vritti Nirodhah", "Yoga Sutra 1.2", "Yoga is the cessati
 short: "Patañjali's Yoga Sūtra 1.2: 'Yoga is the stilling of the modifications of the mind.' This classical definition makes yoga a discipline of mind and meditation. Postures are mentioned in only three of the 195 sūtras."
 category: verse
 tags: [yoga-sutra, patanjali, yoga, meditation, definition]
+keyfacts:
+  - label: "Source"
+    value: "Patañjali, Yoga Sūtra 1.2"
+  - label: "Speaker"
+    value: "Patañjali"
+  - label: "Context"
+    value: "The defining sūtra of the Yoga darśana; 1.3–1.4 state the result, 1.12 and 2.29 the means"
+  - label: "Key words"
+    value: "Citta (mind-field), vṛtti (fluctuations, listed in 1.6), nirodha (restraint, cessation)"
+  - label: "Date of the text"
+    value: "Roughly 2nd century BCE–5th century CE; most scholars favour c. 400 CE"
+  - label: "Commonly misquoted as"
+    value: "A definition of yoga as postures; āsana appears in only three of the 195 sūtras (2.46–48)"
+faq:
+  - q: "What does 'yogaś citta-vṛtti-nirodhaḥ' mean?"
+    a: "'Yoga is the stilling of the fluctuations of the mind' (Yoga Sūtra 1.2), after which the seer abides in its own nature (1.3)."
+  - q: "Does yoga mean physical postures?"
+    a: "Not in Patañjali. Āsana is one limb of eight and means a steady, comfortable seat; modern posture sequences come from later haṭha texts and 20th-century teachers."
+  - q: "What are the vṛttis of the mind?"
+    a: "Yoga Sūtra 1.6 lists five: right knowledge, error, imagination, sleep and memory."
+search_terms:
+  - "yogas chitta vritti nirodhah meaning"
+  - "Yoga Sutra 1.2"
+  - "Patanjali definition of yoga"
+  - "chitta vritti meaning"
+  - "is yoga just asana"
 related: [yoga, ashtanga, asana, yoga-is-asana, yoga-5000-years-old]
 verses:
   - ref: "Yoga Sūtra 1.2"

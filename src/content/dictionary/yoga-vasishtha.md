@@ -6,6 +6,29 @@ aliases: ["Yoga Vasistha", "Vasiṣṭha Rāmāyaṇa", "Mahārāmāyaṇa", "Mo
 short: "Long Sanskrit dialogue in which the sage Vasiṣṭha teaches a despairing young Rāma that the world is a projection of mind. 6 prakaraṇas, about 29,000–32,000 verses; c. 10th c. CE Kashmir (as the Mokṣopāya). Attributed to Vālmīki but not part of his Rāmāyaṇa."
 category: text
 tags: [vedanta, advaita, rama, philosophy]
+keyfacts:
+  - label: "Type"
+    value: "Philosophical dialogue (not part of the Vālmīki Rāmāyaṇa)"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Mokṣopāya c. 10th c. CE Kashmir; reworked c. 11th–14th c."
+  - label: "Traditional view"
+    value: "Composed by Vālmīki, recording Vasiṣṭha's teaching to Rāma"
+  - label: "Structure"
+    value: "6 prakaraṇas: Vairāgya, Mumukṣu, Utpatti, Sthiti, Upaśama, Nirvāṇa; about 29,000–32,000 verses"
+  - label: "Attributed to"
+    value: "Vālmīki"
+  - label: "Abridgement"
+    value: "Laghu Yoga Vāsiṣṭha, attributed to Gauḍa Abhinanda"
+faq:
+  - q: "What is the Yoga Vasistha?"
+    a: "A long Sanskrit dialogue in which the sage Vasiṣṭha teaches a despairing young Rāma that the world is a projection of mind, and that liberation comes through self-effort, inquiry and calming the vāsanās."
+  - q: "Is the Yoga Vasistha part of the Valmiki Ramayana?"
+    a: "No. It frames itself as Vālmīki's work but is a separate, much later text whose idealist philosophy differs from the epic."
+  - q: "When was the Yoga Vasistha written?"
+    a: "Walter Slaje has shown that an earlier version, the Mokṣopāya, was composed in Kashmir around the 10th century CE and later reworked into the Advaita-leaning Yoga Vāsiṣṭha."
+search_terms: ["Yoga Vasistha", "Yoga Vasishtha Rama Vasishtha dialogue", "Mokshopaya", "Yoga Vasistha date", "Laghu Yoga Vasistha"]
 related: [valmiki-ramayana, rama, vasishtha, vedanta, yoga-sutra]
 misconceptions:
   - claim: "The Yoga Vāsiṣṭha is a book of the Vālmīki Rāmāyaṇa."

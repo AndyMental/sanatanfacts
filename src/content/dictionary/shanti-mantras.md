@@ -6,6 +6,31 @@ aliases: ["Shanti Mantras", "Shanti Path", "Peace invocations", "Om Shanti Shant
 short: "The 'peace invocations' chanted before and after Upaniṣad study. Each Veda has its own: e.g. 'Pūrṇam adaḥ' (Śukla Yajur), 'Saha nāv avatu' (Kṛṣṇa Yajur), 'Bhadraṃ karṇebhiḥ' (Atharva), 'Vāṅ me manasi' (Ṛg) and 'Āpyāyantu' (Sāma). They end with a triple 'śāntiḥ'."
 category: verse
 tags: [upanishad, shanti-mantra, liturgy]
+keyfacts:
+  - label: "Source"
+    value: "Invocations of the Upaniṣads, each tied to its Veda; some are Saṃhitā verses (e.g. RV 1.89.8)"
+  - label: "Context"
+    value: "Chanted before and after Upaniṣad study (śānti-pāṭha)"
+  - label: "By Veda"
+    value: "Ṛg: Vāṅ me manasi; Śukla Yajur: Pūrṇam adaḥ; Kṛṣṇa Yajur: Saha nāv avatu, Śaṃ no mitraḥ; Sāma: Āpyāyantu; Atharva: Bhadraṃ karṇebhiḥ"
+  - label: "Ending"
+    value: "Oṃ śāntiḥ śāntiḥ śāntiḥ"
+  - label: "Commonly misquoted as"
+    value: "Including 'sarve bhavantu sukhinaḥ', which is often grouped with them but is not in the canonical set"
+faq:
+  - q: "What are the shanti mantras?"
+    a: "They are the peace invocations chanted before and after Upaniṣad study. Each Veda has its own, and each ends with a triple 'śāntiḥ'."
+  - q: "Which shanti mantra belongs to which Veda?"
+    a: "Ṛg: 'Vāṅ me manasi'; Śukla Yajur: 'Pūrṇam adaḥ'; Kṛṣṇa Yajur: 'Saha nāv avatu'; Sāma: 'Āpyāyantu'; Atharva: 'Bhadraṃ karṇebhiḥ'."
+  - q: "Is Sarve Bhavantu Sukhinah a shanti mantra of the Upanishads?"
+    a: "It is a popular prayer often grouped with them, but it is not part of the canonical set of Veda-specific Upaniṣad invocations."
+search_terms:
+  - "shanti mantras list"
+  - "shanti path meaning"
+  - "om shanti shanti shanti meaning"
+  - "Upanishad peace invocations"
+  - "Hindu peace mantra"
+  - "shanti mantra for each Veda"
 related: [om-purnam-adah, saha-navavatu, bhadram-karnebhih, asato-ma-sad-gamaya, sarve-bhavantu-sukhinah, upanishad]
 verses:
   - ref: "Ṛgveda tradition: Aitareya Upaniṣad śānti"

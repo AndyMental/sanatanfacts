@@ -6,6 +6,32 @@ aliases: ["Vaishnavism", "Vaishnava", "Vaiṣṇava dharma"]
 short: "The family of traditions within Sanatana Dharma that worship Viṣṇu, or his forms and avatāras such as Kṛṣṇa and Rāma, as the supreme deity. Major sampradāyas include Śrī Vaiṣṇava, Mādhva, Gauḍīya, Puṣṭimārga and Vārkarī."
 category: tradition
 tags: [vaishnava, vishnu, krishna, rama, bhakti, sampradaya]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Vaiṣṇava, 'of Viṣṇu'"
+  - label: "Supreme deity"
+    value: "Viṣṇu-Nārāyaṇa, or his forms and avatāras such as Kṛṣṇa and Rāma"
+  - label: "Key texts"
+    value: "Ṛgveda 1.154, Bhagavad Gītā, Viṣṇu Purāṇa, Bhāgavata Purāṇa, Pāñcarātra and Vaikhānasa Āgamas, Nālāyira Divya Prabandham"
+  - label: "Major sampradāyas"
+    value: "Śrī (Rāmānuja), Brahma/Mādhva (Madhva), Kumāra (Nimbārka), Rudra (Viṣṇusvāmin/Vallabha), Gauḍīya (Caitanya), Vārkarī, Rāmānandī"
+  - label: "Philosophies"
+    value: "Viśiṣṭādvaita, Dvaita, Acintya-bhedābheda and others"
+  - label: "Opposite or paired concept"
+    value: "Śaiva and Śākta traditions; Smārta households worship both Viṣṇu and Śiva"
+faq:
+  - q: "Are Vaiṣṇavas and Śaivas separate religions?"
+    a: "No. They are traditions within one wider fold that share the Veda, the Itihāsas, saṃskāras and festivals. There was real historical rivalry, but also deep overlap, as in the Harihara form."
+  - q: "Does ISKCON represent all Vaiṣṇavas?"
+    a: "No. ISKCON (founded 1966) belongs to the Gauḍīya tradition of Caitanya; Śrī Vaiṣṇavas, Mādhvas, Puṣṭimārgīs, Rāmānandīs, Vārkarīs and others have their own lineages."
+  - q: "What are the four Vaiṣṇava sampradāyas?"
+    a: "The four classical sampradāyas are traced to Rāmānuja (Śrī), Madhva (Brahma), Nimbārka (Kumāra) and Viṣṇusvāmin/Vallabha (Rudra)."
+search_terms:
+  - "Vaishnavism"
+  - "what is Vaishnava"
+  - "Vaishnava sampradayas"
+  - "Hindu Vishnu worship tradition"
+  - "Vaishnavism vs Shaivism"
 related: [vishishtadvaita, dvaita, bhakti, avatara, shaivism, shaktism, smarta, bhakti-movement]
 verses:
   - ref: "Ṛgveda 1.154.1"

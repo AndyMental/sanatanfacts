@@ -6,7 +6,33 @@ aliases: ["Janani Janmabhumishcha Swargadapi Gariyasi", "Mother and motherland a
 short: "'Mother and motherland are greater than heaven.' It is widely quoted as Rāma's words in Vālmīki's Rāmāyaṇa. The verse is found in some later recensions and printed versions, but it is not in the Baroda critical edition."
 category: statement
 tags: [ramayana, misattribution, patriotism, interpolation]
-related: [ramayana, rama, valmiki, itihasa]
+keyfacts:
+  - label: "Source"
+    value: "Popularly attributed to Vālmīki Rāmāyaṇa, Yuddhakāṇḍa; absent from the Baroda critical edition"
+  - label: "Speaker"
+    value: "Usually Rāma to Lakṣmaṇa; some sources assign the second line to Bharadvāja"
+  - label: "Context"
+    value: "Rāma refusing to stay in conquered, golden Laṅkā"
+  - label: "Commonly misquoted as"
+    value: "An authentic verse of Vālmīki's original Rāmāyaṇa"
+  - label: "Verdict"
+    value: "Wrong source: a later popular verse found in some recensions and printed versions"
+  - label: "Modern use"
+    value: "National motto of Nepal"
+faq:
+  - q: "Is 'jananī janmabhūmiś ca svargād api garīyasī' in the Rāmāyaṇa?"
+    a: "It is not in the Baroda critical edition of Vālmīki's Rāmāyaṇa, though some later recensions and printed versions carry it."
+  - q: "What does 'jananī janmabhūmiś ca' mean?"
+    a: "'Mother and motherland are greater than heaven.'"
+  - q: "Who said 'mother and motherland are greater than heaven'?"
+    a: "It is usually given as Rāma's words to Lakṣmaṇa, but the attribution varies, and the verse belongs to the text's later reception."
+search_terms:
+  - "janani janmabhumi swargadapi gariyasi meaning"
+  - "janani janmabhumishcha source"
+  - "api swarnamayi lanka"
+  - "mother and motherland greater than heaven Ramayana"
+  - "Nepal national motto"
+related: [valmiki-ramayana, rama, valmiki, itihasa]
 verses:
   - ref: "Popular verse, attributed to Rāmāyaṇa, Yuddhakāṇḍa (not in the critical edition)"
     devanagari: "अपि स्वर्णमयी लङ्का न मे लक्ष्मण रोचते । जननी जन्मभूमिश्च स्वर्गादपि गरीयसी ॥"

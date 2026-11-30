@@ -6,6 +6,35 @@ aliases: ["Panchang", "Panchangam", "Hindu calendar", "tithi", "nakshatra", "kar
 short: "The traditional almanac and lunisolar calendar, named for its 'five limbs': tithi (lunar day), vāra (weekday), nakṣatra (lunar mansion), yoga and karaṇa. It is used to fix festivals, fasts and auspicious times, and varies by region."
 category: time
 tags: [time, calendar, jyotisha, tithi, nakshatra, festival]
+keyfacts:
+  - label: "Length"
+    value: "Daily almanac; a lunar month has 30 tithis, 15 in each pakṣa"
+  - label: "Five limbs"
+    value: "Tithi (lunar day), vāra (weekday), nakṣatra (lunar mansion), yoga, karaṇa (half-tithi)"
+  - label: "Sequence"
+    value: "Śukla pakṣa (bright half) then kṛṣṇa pakṣa (dark half); adhika māsa added about every 32½ months"
+  - label: "Source texts"
+    value: "Sūrya Siddhānta; Āryabhaṭa's school of astronomy"
+  - label: "Calculation methods"
+    value: "Older Sūrya Siddhānta method and modern dṛk (observation-based) method"
+  - label: "Modern reform"
+    value: "Calendar Reform Committee (1955), chaired by Meghnad Saha, found 30+ calendars in use"
+faq:
+  - q: "What are the five limbs of the panchang?"
+    a: "Tithi (lunar day), vāra (weekday), nakṣatra (lunar mansion), yoga (a sun-moon longitude combination) and karaṇa (half a tithi)."
+  - q: "Why do festival dates differ between panchangs?"
+    a: "There is no single calendar: many regional pañcāṅgas exist, and they are calculated by either the older Sūrya Siddhānta method or the modern dṛk method, which can give different dates."
+  - q: "Is a tithi the same as a day?"
+    a: "No. A tithi is a lunar day, one of 30 in a lunar month, and it does not line up with the solar day."
+  - q: "What is adhika masa?"
+    a: "An extra lunar month inserted about every 32½ months to keep the lunar months aligned with the solar year."
+search_terms:
+  - "panchang meaning"
+  - "Hindu calendar panchang"
+  - "what is tithi"
+  - "five limbs of panchanga"
+  - "nakshatra tithi yoga karana"
+  - "drik vs surya siddhanta panchang"
 related: [jyotisha, samvat, makara-sankranti, dipavali, kalpa]
 verses: []
 misconceptions:

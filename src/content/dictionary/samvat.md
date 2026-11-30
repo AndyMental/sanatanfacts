@@ -6,7 +6,34 @@ aliases: ["Samvat", "Vikram Samvat", "Vikrama Samvat", "Shaka Samvat", "Saka era
 short: "A traditional era for counting years. The Vikrama Saṃvat begins in 57 BCE and is used in north and west India and Nepal; the Śaka era begins in 78 CE and is the basis of India's national calendar."
 category: time
 tags: [time, calendar, era, vikramaditya, panchanga]
-related: [panchanga, jyotisha]
+keyfacts:
+  - label: "Length"
+    value: "Counts years from a fixed epoch; saṃvat is short for saṃvatsara, 'year'"
+  - label: "Vikrama Saṃvat"
+    value: "Year 1 = 57 BCE; used in north and west India and official in Nepal"
+  - label: "Śaka Saṃvat"
+    value: "Year 1 = 78 CE; basis of India's national calendar, adopted in 1957"
+  - label: "Sequence"
+    value: "The 57 BCE era appears in inscriptions first as Kṛta, then Mālava, later Vikrama"
+  - label: "New year"
+    value: "Vikrama year starts in Caitra in north India but in Kārttika (after Dīpāvalī) in Gujarat"
+  - label: "Source texts"
+    value: "Inscriptions; D. C. Sircar, Indian Epigraphy; Calendar Reform Committee report (1955)"
+faq:
+  - q: "What is the current Vikram Samvat year?"
+    a: "Vikrama Saṃvat begins in 57 BCE, so in 2026 CE the Vikrama year is 2082–2083, depending on the month."
+  - q: "Is India's national calendar Vikram Samvat or Shaka?"
+    a: "India's official national calendar is based on the Śaka era (78 CE). Vikrama Saṃvat is official in Nepal and widely used for religious dates in India."
+  - q: "Did Vikramaditya found the Vikram Samvat?"
+    a: "The Vikramāditya founding story is a later tradition. Inscriptions call the 57 BCE era first Kṛta, then Mālava, and only later Vikrama."
+search_terms:
+  - "Vikram Samvat"
+  - "Shaka Samvat"
+  - "Vikram Samvat 2082"
+  - "Hindu calendar year"
+  - "Saka era 78 CE"
+  - "Vikram Samvat vs Shaka Samvat"
+related: [panchanga, jyotisha, kalpa, dipavali]
 verses: []
 misconceptions:
   - claim: "King Vikramāditya of Ujjain founded the Vikrama Saṃvat after defeating the Śakas in 57 BCE; this is established history."

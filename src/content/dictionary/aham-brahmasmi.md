@@ -6,6 +6,30 @@ aliases: ["Aham Brahmasmi", "I am Brahman", "Brihadaranyaka 1.4.10"]
 short: "A mahāvākya from the Bṛhadāraṇyaka Upaniṣad (1.4.10): 'In the beginning this was Brahman; it knew itself as \"I am Brahman\", and so it became the All.' It describes a realisation, not ego-inflation."
 category: verse
 tags: [upanishad, mahavakya, brihadaranyaka, advaita]
+keyfacts:
+  - label: "Source"
+    value: "Bṛhadāraṇyaka Upaniṣad 1.4.10 (Śukla Yajurveda)"
+  - label: "Context"
+    value: "Brahman, in the beginning, knew itself as 'I am Brahman' and so became the All"
+  - label: "Classification"
+    value: "One of the four mahāvākyas; the Yajurveda's great saying"
+  - label: "Advaita reading"
+    value: "The anubhava-vākya (sentence of direct experience); the 'I' is pure awareness, not the ego"
+  - label: "Commonly misquoted as"
+    value: "An ego slogan meaning 'I am God, I can do anything'"
+faq:
+  - q: "What does Aham Brahmasmi mean?"
+    a: "It means 'I am Brahman'. In Bṛhadāraṇyaka Upaniṣad 1.4.10 it is the self-knowledge by which one 'becomes the All', a realisation that the self is not a separate, limited being."
+  - q: "Which Upanishad contains Aham Brahmasmi?"
+    a: "The Bṛhadāraṇyaka Upaniṣad of the Śukla Yajurveda, at 1.4.10."
+  - q: "Does Aham Brahmasmi mean I am God?"
+    a: "Not in the ego sense. Advaita teachers stress that the 'I' meant is pure awareness, which this knowledge frees from the ego, while theistic Vedāntins read it as the soul's dependence on Brahman."
+search_terms:
+  - "Aham Brahmasmi meaning"
+  - "I am Brahman"
+  - "Aham Brahmasmi which Upanishad"
+  - "mahavakya Aham Brahmasmi"
+  - "Brihadaranyaka 1.4.10"
 related: [mahavakya, tat-tvam-asi, ayam-atma-brahma, prajnanam-brahma, brahman, atman]
 verses:
   - ref: "Bṛhadāraṇyaka Upaniṣad 1.4.10"

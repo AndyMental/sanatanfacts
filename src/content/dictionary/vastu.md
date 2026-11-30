@@ -6,6 +6,32 @@ aliases: ["Vastu", "Vaastu", "Vastu shastra", "Indian architecture"]
 short: "The traditional science of architecture and site planning, described in texts such as the Mānasāra and Mayamata and in Purāṇic chapters. Modern commercial Vāstu consulting often goes far beyond what these texts say."
 category: practice
 tags: [architecture, temple, shilpa, mandala]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Vāstu, 'dwelling, site'"
+  - label: "Textual basis"
+    value: "Mayamata, Mānasāra, Samarāṅgaṇa Sūtradhāra, Bṛhat Saṃhitā ch. 53, chapters of the Matsya and Agni Purāṇas"
+  - label: "Approx. date of texts"
+    value: "About the 6th–11th centuries CE"
+  - label: "Key concept"
+    value: "The vāstu-puruṣa-maṇḍala, a square grid with deities ruling each square"
+  - label: "Used in"
+    value: "Temples, houses, palaces and towns; linked to Śilpa Śāstra and Āgamic temple ritual"
+  - label: "Modern revival"
+    value: "Consultant-driven popular practice from the 1970s–80s, often mixing in new ideas and Feng Shui"
+faq:
+  - q: "Is Vāstu Śāstra Vedic?"
+    a: "Its main texts date from about the 6th–11th centuries CE, and many modern rules on toilets, mirrors or paid 'remedies' are not found in them."
+  - q: "Does Vāstu bring wealth and health?"
+    a: "Some principles, such as orientation to sunlight and ventilation, are sensible design, but there is no scientific evidence that following Vāstu produces wealth or health."
+  - q: "What is the vāstu-puruṣa-maṇḍala?"
+    a: "A square grid over which a cosmic being is imagined lying, with deities ruling each square, used to plan temples, houses and towns."
+search_terms:
+  - "Vastu Shastra"
+  - "is Vastu scientific"
+  - "Vastu purusha mandala"
+  - "Vastu Shastra texts Mayamata Manasara"
+  - "Hindu architecture Vastu"
 related: [yantra, mandala, jyotisha, murti]
 verses: []
 misconceptions:

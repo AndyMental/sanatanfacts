@@ -6,6 +6,31 @@ aliases: ["Ganga", "Ganges", "Ganga river", "Bhagirathi", "Jahnavi"]
 short: "The Gaṅgā, India's most sacred river, rises at Gaṅgotrī–Gaumukh and flows about 2,500 km to the Bay of Bengal. It is revered as a goddess who descended from heaven at Bhagīratha's request, and it is also one of the world's most polluted major rivers."
 category: place
 tags: [river, tirtha, ganga, environment]
+keyfacts:
+  - label: "Region / state"
+    value: "Gaṅgotrī–Gaumukh (Uttarakhand) to the Bay of Bengal, about 2,500 km"
+  - label: "Associated deity"
+    value: "Goddess Gaṅgā"
+  - label: "Mentioned in"
+    value: "Ṛgveda 10.75.5; Bhagavad Gītā 10.31; Rāmāyaṇa, Bālakāṇḍa"
+  - label: "Pilgrimage sites"
+    value: "Haridvāra, Prayāga, Kāśī"
+  - label: "Best known for"
+    value: "Descent from heaven at Bhagīratha's request"
+  - label: "Other names"
+    value: "Bhāgīrathī, Jāhnavī"
+  - label: "Environment"
+    value: "Among the world's most polluted major rivers; Namami Gange (2014)"
+faq:
+  - q: "Why is the Ganga sacred?"
+    a: "It is revered as a goddess who descended from heaven at King Bhagīratha's request; Śiva caught her in his locks, and Kṛṣṇa says in the Gītā (10.31) that among rivers he is the Jāhnavī."
+  - q: "Does Ganga water never go bad?"
+    a: "Hankin reported antibacterial activity in 1896, later linked to bacteriophages, but pollution monitoring finds faecal coliform far above bathing limits on many stretches. Phages do not make sewage-laden water safe."
+  - q: "Where does the Ganga start?"
+    a: "The Bhāgīrathī rises at the Gaumukh snout of the Gaṅgotrī glacier and joins the Alakanandā at Devaprayāg to form the Gaṅgā."
+  - q: "Is the Ganga mentioned in the Rigveda?"
+    a: "Yes, but only a couple of times, for example in the river hymn 10.75.5; its supreme status develops in the epics and Purāṇas."
+search_terms: ["Ganga river sacred", "Ganges river Hindu", "Ganga water bacteriophage", "origin of Ganga river", "Ganga pollution", "Ganga in Rigveda"]
 related: [ganga, yamuna, sarasvati-river, kashi, prayaga, haridvara, kumbha-mela]
 verses:
   - ref: "Ṛgveda 10.75.5 (Nadīstuti)"

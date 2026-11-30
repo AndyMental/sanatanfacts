@@ -6,6 +6,27 @@ aliases: ["Tulsi", "Tulasi", "Holy basil", "Vrinda", "Ocimum tenuiflorum"]
 short: "Holy basil, worshipped as a goddess and beloved of Viṣṇu and Kṛṣṇa. It is grown in a courtyard shrine (tulasī-vṛndāvana), its leaves are offered in worship, and its 'marriage' to Viṣṇu (Tulasī Vivāha) is celebrated in Kārttika."
 category: object
 tags: [plant, vishnu, krishna, vaishnava, tulasi-vivaha]
+keyfacts:
+  - label: "Meaning"
+    value: "Holy basil, worshipped as a goddess dear to Viṣṇu and Kṛṣṇa"
+  - label: "Material / form"
+    value: "Plant grown in a courtyard tulasī-vṛndāvana; wood used for kaṇṭhī beads and mālās"
+  - label: "Used in"
+    value: "Daily worship, food offerings to Viṣṇu, japa"
+  - label: "Textual basis"
+    value: "Padma Purāṇa (Tulasī māhātmya); Brahmavaivarta Purāṇa, Prakṛti Khaṇḍa"
+  - label: "Festival"
+    value: "Tulasī Vivāha in Kārttika"
+  - label: "Story"
+    value: "Identified with Vṛndā, wife of Jalandhara (or Śaṅkhacūḍa)"
+faq:
+  - q: "Why is tulsi worshipped?"
+    a: "Tulasī is worshipped as a goddess beloved of Viṣṇu and Kṛṣṇa; devotees water and circumambulate it each morning, light a lamp before it at dusk and offer its leaves in worship."
+  - q: "Does tulsi give oxygen 24 hours a day?"
+    a: "No. Like other green plants it releases oxygen through photosynthesis, which needs light, and respires at night."
+  - q: "What is Tulsi Vivah?"
+    a: "The ritual 'marriage' of Tulasī to Viṣṇu as the śālagrāma stone, held on the eleventh or twelfth bright day of Kārttika, marking the start of the wedding season."
+search_terms: ["tulsi plant worship", "tulsi 24 hours oxygen", "Tulsi Vivah story", "holy basil Vishnu", "tulsi Vrinda Jalandhara"]
 related: [vaishnavism, puja, prasada, ayurveda]
 verses: []
 misconceptions:

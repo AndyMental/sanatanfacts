@@ -6,6 +6,30 @@ aliases: ["Punarjanma", "rebirth", "reincarnation", "transmigration"]
 short: "Rebirth: the teaching that the self (ātman or jīva) takes a new body after death according to its karma, until liberation. It is taught in the Upaniṣads and Gītā but is not clearly found in the early Ṛgveda."
 category: concept
 tags: [rebirth, karma, samsara, atman, upanishad]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Punar (again) + janma (birth): 'birth again'"
+  - label: "Key texts"
+    value: "Bṛhadāraṇyaka Upaniṣad 4.4.3–6, 6.2; Chāndogya Upaniṣad 5.3–10; Bhagavad Gītā 2.22"
+  - label: "Paired concept"
+    value: "Karma drives rebirth; mokṣa ends it"
+  - label: "Schools that emphasise it"
+    value: "Shared by most Sanatani schools (not Cārvāka), and by Buddhism and Jainism"
+  - label: "Earliest clear teaching"
+    value: "The early Upaniṣads, not the early Ṛgveda"
+faq:
+  - q: "Does Sanatana Dharma teach reincarnation?"
+    a: "Yes. Most schools hold that the self takes a new body after death according to its karma until liberation; the Gītā compares it to changing worn-out clothes (2.22)."
+  - q: "Is rebirth taught in the Ṛgveda?"
+    a: "Not clearly. The early Ṛgveda speaks of the dead going to the world of the ancestors or of Yama; rebirth driven by karma is first clearly taught in the early Upaniṣads."
+  - q: "Does karma mean people should not help those who suffer?"
+    a: "No text says so. The Gītā asks one to see the same self in all beings and to work for the welfare of all."
+search_terms:
+  - "punarjanma meaning"
+  - "Hindu reincarnation belief"
+  - "rebirth Upanishads"
+  - "Gita 2.22 reincarnation"
+  - "karma and rebirth"
 related: [samsara, karma, atman, moksha, svarga, naraka, shraddha]
 verses:
   - ref: "Bhagavad Gītā 2.22"

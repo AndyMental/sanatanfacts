@@ -6,7 +6,34 @@ aliases: ["Hanuman", "Anjaneya", "Maruti", "Bajrangbali", "Pavanaputra"]
 short: "Vānara devotee and messenger of Śrī Rāma in the Rāmāyaṇa, son of Vāyu and Añjanā, worshipped across Sanatana Dharma as a deity of strength, devotion, learning and protection."
 category: deity
 tags: [ramayana, vanara, bhakti, vayu, chiranjivi]
-related: [rama, sita, vayu, ramayana, sundara-kanda, bhakti]
+keyfacts:
+  - label: "Also known as"
+    value: "Añjaneya, Māruti, Bajrangbali, Pavanaputra"
+  - label: "Parents"
+    value: "Son of Vāyu and Añjanā"
+  - label: "Associated texts"
+    value: "Vālmīki Rāmāyaṇa (esp. Sundara Kāṇḍa); Rāmcaritmānas; Hanumān Cālīsā (attributed to Tulsīdās)"
+  - label: "Main festivals"
+    value: "Hanumān Jayantī"
+  - label: "Role"
+    value: "Minister of Sugrīva; devotee and messenger of Śrī Rāma"
+  - label: "Worshipped for"
+    value: "Strength, courage, brahmacarya, learning, selfless service and protection"
+faq:
+  - q: "Who are Hanuman's parents?"
+    a: "Hanumān is the son of the wind-deva Vāyu and Añjanā."
+  - q: "Is Hanuman just a monkey god?"
+    a: "No. The Vālmīki Rāmāyaṇa presents him as a learned, eloquent vānara; Rāma remarks that one who speaks so well must know the Vedas and grammar. He is worshipped for devotion, wisdom and strength."
+  - q: "Is Hanuman an avatar of Shiva?"
+    a: "Later Śaiva traditions in the Purāṇas describe him as a portion (aṃśa) of Śiva. This is a later theological development, not a statement of the Vālmīki text."
+search_terms:
+  - "Hanuman god"
+  - "who is Hanuman"
+  - "Hanuman Ramayana role"
+  - "Hanuman monkey god meaning"
+  - "Hanuman son of Vayu"
+  - "Hindu god Hanuman"
+related: [rama, sita, vayu, valmiki-ramayana, sundara-kanda, bhakti]
 misconceptions:
   - claim: "Hanumān is just a monkey god, an animal worshipped as a deity."
     correction: "The Vālmīki Rāmāyaṇa presents Hanumān as a vānara who is learned, eloquent and skilled in grammar and the Vedas; in Kiṣkindhā Kāṇḍa 3 Rāma praises his flawless speech. 'Monkey god' reduces a theological figure of devotion and wisdom to zoology."

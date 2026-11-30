@@ -6,6 +6,27 @@ aliases: ["Varuna", "Pracetas"]
 short: "Vedic sovereign deva of cosmic and moral order (ṛta), who binds wrongdoers and forgives the penitent; in later tradition, lord of the waters and guardian of the west."
 category: deity
 tags: [vedic, rigveda, rta, aditya, dikpala]
+keyfacts:
+  - label: "Also known as"
+    value: "An Āditya; paired as Mitra-Varuṇa"
+  - label: "Vāhana (mount)"
+    value: "Makara (in later texts)"
+  - label: "Abode"
+    value: "The waters and ocean; guardian (dikpāla) of the west in later tradition"
+  - label: "Weapon / emblem"
+    value: "Fetters (pāśa) that bind wrongdoers"
+  - label: "Associated texts"
+    value: "Ṛgveda 7.86–89 (Vasiṣṭha's hymns); 5.85"
+  - label: "Domain"
+    value: "Ṛta, cosmic and moral order; punishes untruth (anṛta)"
+faq:
+  - q: "Who is Varuna?"
+    a: "Varuṇa is the Vedic sovereign deva of cosmic and moral order (ṛta), who binds wrongdoers and forgives the penitent; in later tradition he is lord of the waters and guardian of the west."
+  - q: "Is Varuna just a sea god?"
+    a: "Not in the Ṛgveda, where he is a sovereign Āditya who upholds ṛta and sees all. His association with the ocean dominates only in later epic and Purāṇic texts."
+  - q: "What is Rigveda 7.86 about?"
+    a: "It is Vasiṣṭha's confessional prayer asking Varuṇa what offence he has committed and seeking release from its bonds, one of the most personal prayers of the Ṛgveda."
+search_terms: ["Varuna Vedic god", "Varuna rita moral order", "Varuna god of water", "Mitra Varuna", "Rigveda Varuna hymns"]
 related: [mitra, indra, rita, aditya, agni]
 verses:
   - ref: "Ṛgveda 7.86"

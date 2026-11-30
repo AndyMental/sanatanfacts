@@ -6,6 +6,32 @@ aliases: ["Nachiketa", "Nachiketas", "Katha Upanishad story", "Nachiketa and Dea
 short: "Young Naciketas is ‘given to Death’ by his angry father, waits three nights at Yama's door, and is granted three boons. For the third he asks what happens after death, refuses every worldly temptation, and is taught the knowledge of the Self. Kaṭha Upaniṣad, built on an older story in the Taittirīya Brāhmaṇa (3.11.8)."
 category: story
 tags: [upanishad, katha, yama, death, atman, shreyas-preyas]
+keyfacts:
+  - label: "Source text and location"
+    value: "Kaṭha Upaniṣad 1.1–2.3"
+  - label: "Main figures"
+    value: "Naciketas, his father Vājaśravasa, Yama"
+  - label: "Theme"
+    value: "Choosing the good (śreyas) over the pleasant (preyas); knowledge of the deathless Self"
+  - label: "Also told in"
+    value: "An older ritual version in Taittirīya Brāhmaṇa 3.11.8"
+  - label: "The three boons"
+    value: "His father's peace of mind; the fire ritual leading to heaven (the Nāciketa fire); what happens after death"
+  - label: "Where popular retellings differ"
+    value: "'Stop not till the goal is reached' is Vivekananda's addition; the text says 'having approached the great ones, learn' (1.3.14)"
+faq:
+  - q: "What is the story of Naciketas and Yama?"
+    a: "Given to Death by his irritated father, young Naciketas waits three nights at Yama's door, receives three boons, refuses all worldly temptations and is taught the knowledge of the Self."
+  - q: "Was Naciketas a human sacrifice?"
+    a: "No. His father said 'I give you to Death' in irritation, and the text treats the words as binding; no rite of human sacrifice is described."
+  - q: "Does the Kaṭha Upaniṣad say 'stop not till the goal is reached'?"
+    a: "No. It says 'Arise! Awake! Having approached the excellent ones, learn'; the rest is Swami Vivekananda's free rendering."
+search_terms:
+  - "Nachiketa and Yama story"
+  - "Katha Upanishad Nachiketa"
+  - "Nachiketa three boons"
+  - "shreyas and preyas"
+  - "arise awake Katha Upanishad"
 related: [nachiketa, katha-upanishad, yama, atman, savitri-satyavan, upanishad]
 verses:
   - ref: "Kaṭha Upaniṣad 1.3.14"

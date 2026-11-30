@@ -6,6 +6,27 @@ aliases: ["Char Dham", "Chaar Dhaam", "Chota Char Dham", "Four Dhams"]
 short: "The Cār Dhām ('four abodes') are Badrīnāth (north), Dvārakā (west), Purī (east) and Rāmeśvaram (south), linked by tradition to Ādi Śaṅkara. The separate Choṭā Cār Dhām of Uttarakhand is Yamunotrī, Gaṅgotrī, Kedārnāth and Badrīnāth."
 category: place
 tags: [tirtha, pilgrimage-circuit, adi-shankara, uttarakhand]
+keyfacts:
+  - label: "Sites"
+    value: "Badrīnāth (north), Dvārakā (west), Purī (east), Rāmeśvaram (south)"
+  - label: "Associated deity"
+    value: "Badrīnārāyaṇa, Dvārakādhīśa, Jagannātha (Vaiṣṇava) and Rāmanātha (Śaiva)"
+  - label: "Pilgrimage group"
+    value: "Cār Dhām, the four cardinal abodes; distinct from the Choṭā Cār Dhām of Uttarakhand"
+  - label: "Choṭā Cār Dhām"
+    value: "Yamunotrī, Gaṅgotrī, Kedārnāth, Badrīnāth"
+  - label: "Mentioned in"
+    value: "Śaṅkara-digvijaya hagiographies, linking the dhāms to Ādi Śaṅkara"
+  - label: "Best known for"
+    value: "A lifetime pilgrimage around the four directions of Bhāratavarṣa"
+faq:
+  - q: "What are the original Char Dham?"
+    a: "The original Cār Dhām are Badrīnāth, Dvārakā, Purī and Rāmeśvaram, at the four cardinal points of the subcontinent."
+  - q: "What is the difference between Char Dham and Chota Char Dham?"
+    a: "The Choṭā ('little') Cār Dhām is the Uttarakhand circuit of Yamunotrī, Gaṅgotrī, Kedārnāth and Badrīnāth. The name spread with 20th-century road access and tourism."
+  - q: "Did Adi Shankara establish the Char Dham?"
+    a: "Tradition links them to Śaṅkara and his four maṭhas, but this rests on hagiographies written centuries later. It is a strong tradition rather than a documented fact."
+search_terms: ["Char Dham yatra", "original Char Dham", "Chota Char Dham Uttarakhand", "four dhams of India", "Hindu Char Dham pilgrimage"]
 related: [badrinath, dvaraka, puri, rameshvaram, kedarnath, sapta-puri]
 misconceptions:
   - claim: "'Char Dham' means the four Uttarakhand shrines."

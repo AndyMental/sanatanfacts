@@ -6,6 +6,29 @@ aliases: ["Prasad", "Prasadam", "naivedya"]
 short: "Food or other items first offered to a deity (as naivedya) and then shared with devotees as a sign of divine grace. The word itself means 'grace', 'clarity' or 'serenity'."
 category: concept
 tags: [worship, puja, food, grace, temple]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Prasāda, 'grace', 'clarity' or 'serenity'"
+  - label: "Key texts"
+    value: "Bhagavad Gītā 3.13 (remains of sacrifice); 9.26–27 (a leaf, a flower, a fruit or water)"
+  - label: "Paired concept"
+    value: "Naivedya / bhoga: the offering made before it returns as prasāda"
+  - label: "Famous examples"
+    value: "Tirupati laḍḍu; mahāprasāda of the Jagannātha temple in Purī"
+  - label: "Other sense"
+    value: "Mental clarity (Gītā 2.64–65; Yoga Sūtra 1.33)"
+faq:
+  - q: "What is prasāda?"
+    a: "Food or other items first offered to a deity and then shared with devotees as a sign of divine grace."
+  - q: "Is prasāda always vegetarian?"
+    a: "In most Vaiṣṇava temples it is strictly vegetarian, but in some Śākta and village-deity traditions meat from animal sacrifice is distributed as prasāda."
+  - q: "What is the scriptural basis of prasāda?"
+    a: "Gītā 3.13 praises eating the remains of sacrifice, and Gītā 9.26 says the Lord accepts even a leaf or water offered with love."
+search_terms:
+  - "prasad meaning"
+  - "what is prasadam"
+  - "naivedya and prasad"
+  - "Hindu temple prasad"
 related: [puja, murti, darshan, bhakti]
 verses:
   - ref: "Bhagavad Gītā 9.26"

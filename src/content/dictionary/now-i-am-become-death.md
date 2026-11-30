@@ -4,6 +4,32 @@ aliases: ["Oppenheimer Gita quote", "I am become death", "Destroyer of worlds", 
 short: "J. Robert Oppenheimer's free rendering of Bhagavad Gītā 11.32, recalled in a 1965 NBC documentary about the 1945 Trinity test. The Sanskrit word is kāla, usually translated 'Time'. In the Gītā, Kṛṣṇa says it to free Arjuna from the illusion that he alone decides who lives."
 category: statement
 tags: [oppenheimer, bhagavad-gita, quote, kala, misinterpretation]
+keyfacts:
+  - label: "Source"
+    value: "Bhagavad Gītā 11.32, freely rendered by J. Robert Oppenheimer"
+  - label: "Speaker"
+    value: "Kṛṣṇa, in the Gītā; Oppenheimer, recalling the Trinity test"
+  - label: "Context"
+    value: "Arjuna's vision of the universal form; Kṛṣṇa reveals himself as all-consuming Time and asks Arjuna to be 'merely the instrument' (11.33)"
+  - label: "Key word"
+    value: "Kāla, usually translated 'Time'; Arthur Ryder's 1929 translation used 'Death'"
+  - label: "Commonly misquoted as"
+    value: "A word-for-word Gītā line, or as shouted at the moment of the explosion"
+  - label: "Recording"
+    value: "NBC documentary 'The Decision to Drop the Bomb' (1965), recalling the 16 July 1945 test"
+faq:
+  - q: "Where does 'Now I am become Death, the destroyer of worlds' come from?"
+    a: "It is Oppenheimer's own rendering of Bhagavad Gītā 11.32, where Kṛṣṇa reveals himself as Time, the destroyer of the worlds."
+  - q: "Does the Gītā say 'I am Death'?"
+    a: "The Sanskrit is kālo 'smi, 'I am Time'. Time brings death, so 'Death' is a possible sense, but most translators render 'I am Time'."
+  - q: "Did Oppenheimer say the line at the Trinity test?"
+    a: "He said it came to his mind at the test; the famous filmed recitation is from a 1965 NBC documentary, twenty years later."
+search_terms:
+  - "now I am become death meaning"
+  - "Oppenheimer Bhagavad Gita quote"
+  - "destroyer of worlds Gita verse"
+  - "Gita 11.32 Oppenheimer"
+  - "kalo smi meaning"
 related: [gita-11-32, gita-11-12, bhagavad-gita, kala]
 verses:
   - ref: "Bhagavad Gītā 11.32 (first quarter)"

@@ -6,6 +6,35 @@ aliases: ["Lalita", "Tripurasundarī", "Ṣoḍaśī", "Rājarājeśvarī", "Kā
 short: "The supreme goddess of the Śrīvidyā tradition, 'the playful one, beautiful in the three worlds', worshipped through the Śrīcakra and praised in the Lalitā Sahasranāma of the Brahmāṇḍa Purāṇa."
 category: deity
 tags: [devi, shakta, srividya, tantra, mahavidya]
+keyfacts:
+  - label: "Also known as"
+    value: "Tripurasundarī, Ṣoḍaśī, Rājarājeśvarī, Kāmākṣī"
+  - label: "Tradition"
+    value: "Supreme goddess of Śrīvidyā, a Śākta tantric tradition with Kaula and Samaya lines"
+  - label: "Weapon / emblem"
+    value: "Noose, goad, sugarcane bow and flower arrows; her abstract form is the Śrīcakra (Śrī Yantra)"
+  - label: "Abode"
+    value: "Seated on a throne whose legs are Brahmā, Viṣṇu, Rudra and Īśvara; principal centre the Kāmākṣī temple, Kāñcīpuram"
+  - label: "Associated texts"
+    value: "Lalitopākhyāna of the Brahmāṇḍa Purāṇa, Lalitā Sahasranāma and Triśatī, Saundaryalaharī"
+  - label: "Known for"
+    value: "Defeating the demon Bhaṇḍa, born from the ashes of Kāma"
+  - label: "Mahāvidyā"
+    value: "Third of the ten Mahāvidyās, as Ṣoḍaśī"
+faq:
+  - q: "Who is Lalita Tripurasundari?"
+    a: "She is the supreme goddess of the Śrīvidyā tradition, 'beautiful in the three worlds', worshipped through the Śrīcakra and praised in the Lalitā Sahasranāma of the Brahmāṇḍa Purāṇa."
+  - q: "Where does the Lalita Sahasranama come from?"
+    a: "It is part of the Lalitopākhyāna section of the Brahmāṇḍa Purāṇa."
+  - q: "Is Srividya worship sexual?"
+    a: "Most present-day worship of Lalitā is recitation of the Sahasranāma and pūjā of the Śrīcakra. The Samaya line worships internally and uses symbolic substitutes; only the Kaula line's texts include transgressive elements, so the sexual stereotype misrepresents the tradition."
+search_terms:
+  - "Lalita Tripurasundari"
+  - "Lalita Sahasranama origin"
+  - "Srividya goddess"
+  - "Sri Chakra goddess"
+  - "Shodashi Mahavidya"
+  - "Hindu goddess Lalita"
 related: [mahavidya, parvati, sri-chakra, saundarya-lahari, kamakshi]
 misconceptions:
   - claim: "Śrīvidyā worship of Lalitā is mainly about sexual rites."

@@ -6,6 +6,25 @@ aliases: ["Rina", "Rna", "Runa", "three debts", "rinatraya"]
 short: "The Vedic teaching that a person is born owing debts: to the ṛṣis (paid by Vedic study), to the gods (paid by sacrifice) and to the ancestors (paid by having offspring). Later texts add debts to humanity and other beings."
 category: concept
 tags: [vedic, duty, ancestors, grihastha, pitri]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Ṛṇa, 'debt'"
+  - label: "Key texts"
+    value: "Taittirīya Saṃhitā 6.3.10.5; Śatapatha Brāhmaṇa 1.7.2.1–5; Manusmṛti 4.257, 6.35–37"
+  - label: "The three debts"
+    value: "To the ṛṣis (study), the gods (sacrifice), the ancestors (offspring)"
+  - label: "Later additions"
+    value: "Debt to human beings (hospitality); pañca mahāyajña"
+  - label: "Paired concept"
+    value: "Householder duty vs. early renunciation"
+faq:
+  - q: "What are the three debts in Sanatana Dharma?"
+    a: "A person is born owing debts to the ṛṣis, repaid by Vedic study; to the gods, repaid by sacrifice; and to the ancestors, repaid by having offspring (Taittirīya Saṃhitā 6.3.10.5)."
+  - q: "Does pitri rina require having a son?"
+    a: "The texts reflect patrilineal law, but Dharmaśāstra also has the putrikā (appointed daughter, Manusmṛti 9.127–136) provision, and the tradition today increasingly includes daughters."
+  - q: "Why did the debts matter for renunciation?"
+    a: "Manusmṛti 6.35–37 says one should turn to liberation only after paying the three debts, so the doctrine argued for the householder stage before renunciation."
+search_terms: ["three debts rina", "pitru rina deva rina rishi rina", "pancha mahayajna five duties", "debt to ancestors Vedic"]
 related: [ashrama, yajna, shraddha, dharma, gotra]
 verses:
   - ref: "Taittirīya Saṃhitā 6.3.10.5"

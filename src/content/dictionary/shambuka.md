@@ -6,6 +6,30 @@ aliases: ["Shambuka", "Sambuka", "Shambook"]
 short: "Śūdra ascetic in the Uttara Kāṇḍa of the Vālmīki Rāmāyaṇa whom Rāma beheads for doing tapas that the text says was forbidden to his varṇa, after a brāhmaṇa's young son dies. The book is widely regarded as a later layer."
 category: person
 tags: [ramayana, uttara-kanda, caste, varna, interpolation]
+keyfacts:
+  - label: "Appears in"
+    value: "Vālmīki Rāmāyaṇa, Uttara Kāṇḍa (around sargas 73–76 in vulgate editions)"
+  - label: "Known for"
+    value: "A śūdra ascetic beheaded by Rāma for performing tapas the text says was forbidden to his varṇa"
+  - label: "Era"
+    value: "Set in the Tretā age, during Rāma's reign in Ayodhyā"
+  - label: "Retold in"
+    value: "Kālidāsa, Raghuvaṃśa 15; Bhavabhūti, Uttararāmacarita, Act 2"
+  - label: "Textual status"
+    value: "In all major recensions; most scholars (Goldman, Brockington) treat the Uttara Kāṇḍa as a later layer"
+faq:
+  - q: "Why did Rāma kill Śambūka?"
+    a: "In the Uttara Kāṇḍa, Nārada says a brāhmaṇa boy died because a śūdra was performing tapas, which the text treats as adharma in the Tretā age. Rāma finds Śambūka and beheads him, and the boy revives. The stated rationale is explicitly varṇa-based."
+  - q: "Is the Śambūka story in the original Vālmīki Rāmāyaṇa?"
+    a: "It is in the received Uttara Kāṇḍa of all major recensions, so it is not a modern fabrication. Most scholars regard the Uttara Kāṇḍa itself as a later addition to the core epic, perhaps from the early centuries CE."
+  - q: "How did later poets treat the Śambūka episode?"
+    a: "Kālidāsa retells it in Raghuvaṃśa 15. Bhavabhūti's Uttararāmacarita makes Rāma reluctant and has Śambūka rise to heaven."
+search_terms:
+  - "Shambuka Ramayana"
+  - "why did Rama kill Shambuka"
+  - "Shambuka vadh"
+  - "Shambuka Uttara Kanda interpolation"
+  - "Rama Shudra ascetic story"
 related: [rama, uttara-kanda, valmiki, kalidasa, varna, ekalavya]
 misconceptions:
   - claim: "Rāma killed Śambūka because he was a śūdra."

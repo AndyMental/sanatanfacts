@@ -6,6 +6,27 @@ aliases: ["Basavanna", "Basaveshwara", "Basavesvara"]
 short: "12th-century Kannada poet, statesman and Śaiva reformer at Kalyāṇa, whose vacanas reject caste, temple ritual and Brahmanical authority. He is revered as the founder of the Liṅgāyat (Vīraśaiva) community."
 category: person
 tags: [bhakti, lingayat, virashaiva, kannada, reformer, vachana]
+keyfacts:
+  - label: "Era"
+    value: "12th century"
+  - label: "Region"
+    value: "Kalyāṇa (Basavakalyan), Karnataka; died at Kūḍalasaṅgama"
+  - label: "Tradition / school"
+    value: "Śaiva bhakti; revered as founder of the Liṅgāyat (Vīraśaiva) community"
+  - label: "Known for"
+    value: "Vacanas rejecting caste and ritual; the Anubhava Maṇṭapa; kāyakavē kailāsa (work is worship)"
+  - label: "Key works"
+    value: "Vacanas addressed to Kūḍala Saṅgama Deva"
+  - label: "Role"
+    value: "Chief minister to the Kalacuri king Bijjala"
+faq:
+  - q: "Who was Basavanna?"
+    a: "Basava was a 12th-century Kannada poet, statesman and Śaiva reformer at Kalyāṇa, whose vacanas reject caste, temple ritual and Brahmanical authority. Liṅgāyats revere him as their founder."
+  - q: "Is Lingayatism a separate religion?"
+    a: "This is an active dispute. Some Liṅgāyat bodies and scholars call it a separate non-Vedic religion, while Vīraśaiva groups and others see it as a Śaiva tradition; Karnataka recommended minority status in 2018, which the central government did not grant."
+  - q: "What are Basava's vachanas?"
+    a: "Short, plain prose-poems in Kannada addressed to Kūḍala Saṅgama Deva, teaching that the body is the temple, work is worship, and birth confers no holiness."
+search_terms: ["Basavanna vachanas", "Basaveshwara Lingayat", "who was Basava", "Lingayat separate religion", "Basavanna Anubhava Mantapa"]
 related: [lingayat, vachana, akka-mahadevi, allama-prabhu, shiva, nayanars]
 misconceptions:
   - claim: "Liṅgāyatism is settled to be either a separate religion or a sect within Sanatana Dharma."

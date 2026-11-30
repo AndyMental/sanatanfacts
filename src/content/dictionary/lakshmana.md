@@ -6,6 +6,32 @@ aliases: ["Lakshmana", "Laxman", "Saumitri"]
 short: "Rāma's younger half-brother, son of Sumitrā, who follows him into exile and serves him. He disfigures Śūrpaṇakhā on Rāma's word, and he is famed for the 'Lakṣmaṇa-rekhā', which is not in Vālmīki."
 category: person
 tags: [ramayana, brother, loyalty]
+keyfacts:
+  - label: "Era"
+    value: "Epic period of the Rāmāyaṇa"
+  - label: "Known for"
+    value: "Devotion to Rāma (bhrātṛ-bhakti); accompanying him into exile; killing Indrajit"
+  - label: "Family"
+    value: "Son of Daśaratha and Sumitrā; twin of Śatrughna; husband of Urmilā"
+  - label: "Appears in"
+    value: "Vālmīki Rāmāyaṇa (Bāla, Ayodhyā, Araṇya, Yuddha, Uttara Kāṇḍas); Rāmcaritmānas"
+  - label: "Theological status"
+    value: "Incarnation of Śeṣa in Vaiṣṇava theology"
+  - label: "Commonly misattributed"
+    value: "The Lakṣmaṇa-rekhā and Urmilā's fourteen-year sleep, which are not in Vālmīki"
+faq:
+  - q: "Is the Lakshman Rekha in the Valmiki Ramayana?"
+    a: "No. The line is absent from the Vālmīki Rāmāyaṇa and comes from later regional and folk tradition and from TV; the Rāmcaritmānas mentions a line only in passing, in Laṅkā."
+  - q: "Did Urmila sleep for 14 years?"
+    a: "That 'Ūrmilā-nidrā' story is from Telugu and other folk Rāmāyaṇas. Vālmīki mentions Urmilā only briefly, at the weddings in the Bāla Kāṇḍa."
+  - q: "Who revived Lakshmana in the war?"
+    a: "Struck down by Indrajit's weapon, Lakṣmaṇa was revived by herbs brought by Hanumān."
+search_terms:
+  - "Lakshmana Ramayana"
+  - "Lakshman rekha origin"
+  - "Laxman brother of Rama"
+  - "Urmila sleep 14 years"
+  - "Lakshmana Shesha avatar"
 related: [rama, sita, shurpanakha, urmila, hanuman, ravana]
 misconceptions:
   - claim: "Lakṣmaṇa drew the Lakṣmaṇa-rekhā around the hut."

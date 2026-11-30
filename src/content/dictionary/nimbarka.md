@@ -6,7 +6,28 @@ aliases: ["Nimbarka", "Nimbarkacharya", "Niyamananda"]
 short: "Vaiṣṇava ācārya who taught Dvaitādvaita (Svābhāvika Bhedābheda): difference and non-difference between brahman and souls at the same time, with worship of Rādhā and Kṛṣṇa together. His date is strongly disputed."
 category: person
 tags: [acharya, vedanta, bhedabheda, vaishnava, radha-krishna]
-related: [ramanuja, madhva, vallabha, chaitanya, vrindavan]
+keyfacts:
+  - label: "Era"
+    value: "Disputed: historians propose 7th–13th c. CE, many favour 12th–13th c."
+  - label: "Region"
+    value: "Tradition: Telugu brāhmaṇa from the south; centres in Braj and Salemabad (Rajasthan)"
+  - label: "Tradition / school"
+    value: "Dvaitādvaita (Svābhāvika Bhedābheda); Nimbārka (Sanakādi/Haṃsa) Sampradāya"
+  - label: "Known for"
+    value: "Difference and non-difference between brahman, souls and world; worship of Rādhā and Kṛṣṇa together"
+  - label: "Key works"
+    value: "Vedānta-pārijāta-saurabha; Daśaślokī"
+  - label: "Later teachers"
+    value: "Śrībhaṭṭa, Harivyāsadeva"
+faq:
+  - q: "What did Nimbarka teach?"
+    a: "Dvaitādvaita: individual souls and the world are both different and not different from brahman, as rays are from the sun. Brahman is Kṛṣṇa together with Rādhā, reached through surrender and loving devotion."
+  - q: "When did Nimbarka live?"
+    a: "His date is strongly disputed. His sampradāya places him in very ancient times, while historians propose the 7th to 13th century CE, many favouring the 12th–13th."
+  - q: "What is the Nimbarka Sampradaya?"
+    a: "One of the four Vaiṣṇava lineages (catuḥ-sampradāya), also called the Sanakādi or Haṃsa sampradāya, centred in Braj and at Salemabad in Rajasthan."
+search_terms: ["Nimbarkacharya", "Nimbarka Dvaitadvaita", "Nimbarka Sampradaya", "bhedabheda Vedanta", "Nimbarka date"]
+related: [ramanuja, madhva, vallabha, chaitanya, vrindavana]
 misconceptions:
   - claim: "Nimbārka definitely lived before Śaṅkara, in the 3rd millennium BCE."
     correction: "The Nimbārka Sampradāya places him in very ancient times. Historians propose dates ranging from about the 7th to the 13th century CE, and many favour the 12th–13th century, after Rāmānuja. The evidence is thin, so his date should be stated as disputed."

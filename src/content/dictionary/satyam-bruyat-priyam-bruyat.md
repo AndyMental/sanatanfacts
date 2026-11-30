@@ -6,6 +6,27 @@ aliases: ["Satyam Bruyat Priyam Bruyat", "Speak the truth, speak the pleasant", 
 short: "Manusmṛti 4.138: 'Speak the truth; speak what is pleasant; do not speak an unpleasant truth; do not speak a pleasant falsehood: this is the eternal dharma.' It is a rule of courteous speech, not permission to lie."
 category: verse
 tags: [manusmriti, speech, satya, ethics]
+keyfacts:
+  - label: "Source"
+    value: "Manusmṛti 4.138"
+  - label: "Speaker"
+    value: "Manu (Dharmaśāstra voice)"
+  - label: "Context"
+    value: "Rules of conduct for the snātaka (graduate householder), chapter 4"
+  - label: "Structure"
+    value: "Four clauses: speak truth; speak pleasantly; no unpleasant truth; no pleasant untruth"
+  - label: "Related teaching"
+    value: "Bhagavad Gītā 17.15 on austerity of speech (vāṅmaya tapas)"
+  - label: "Commonly misquoted as"
+    value: "A Vedic or Gītā verse, or permission for white lies"
+faq:
+  - q: "What does 'satyam bruyat priyam bruyat' mean?"
+    a: "'Speak the truth, speak what is pleasant; do not speak an unpleasant truth, nor a pleasant untruth: this is the eternal law.' It is Manusmṛti 4.138."
+  - q: "Does 'satyam bruyat' allow white lies?"
+    a: "No. The third clause explicitly forbids a pleasant untruth (priyaṃ ca nānṛtam). The rule is to speak truth gracefully and hold back a hurtful truth that serves no purpose."
+  - q: "Is 'satyam bruyat priyam bruyat' from the Gita?"
+    a: "No, it is from the Manusmṛti. The Gītā (17.15) has a related teaching: words that are truthful, pleasant, beneficial and do not cause agitation."
+search_terms: ["satyam bruyat priyam bruyat meaning", "satyam bruyat source Manusmriti", "speak the truth pleasantly Sanskrit", "na bruyat satyam apriyam", "Manusmriti 4.138"]
 related: [dharma, dharmashastra, satyameva-jayate, ahimsa]
 verses:
   - ref: "Manusmṛti 4.138"

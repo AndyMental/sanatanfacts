@@ -6,6 +6,27 @@ aliases: ["Bhadram Karnebhih", "Rigveda 1.89.8", "Atharva Veda shanti mantra"]
 short: "Ṛgveda 1.89.8, chanted as the śānti invocation of the Muṇḍaka, Māṇḍūkya and Praśna Upaniṣads: 'May we hear what is auspicious with our ears, O gods; may we see what is auspicious with our eyes…'"
 category: verse
 tags: [rigveda, shanti-mantra, upanishad, atharvaveda]
+keyfacts:
+  - label: "Source"
+    value: "Ṛgveda 1.89.8"
+  - label: "Addressed to"
+    value: "The gods (Viśvedeva hymn RV 1.89)"
+  - label: "Context"
+    value: "Śānti invocation of the Muṇḍaka, Māṇḍūkya and Praśna Upaniṣads"
+  - label: "Usually followed by"
+    value: "'Svasti na indro vṛddhaśravāḥ' (RV 1.89.6)"
+  - label: "Theme"
+    value: "Hearing and seeing the auspicious; a full, healthy life span"
+  - label: "Commonly misquoted as"
+    value: "An Atharvaveda mantra composed for the Upaniṣads"
+faq:
+  - q: "What is the meaning of 'bhadram karnebhih shrinuyama devah'?"
+    a: "'May we hear with our ears what is auspicious, O gods; may we see with our eyes what is auspicious.' It goes on to pray for steady health to live out the life span set by the gods."
+  - q: "Where does 'bhadram karnebhih' come from?"
+    a: "It is Ṛgveda 1.89.8. The Atharvavedic Upaniṣads (Muṇḍaka, Māṇḍūkya, Praśna) borrowed it as their śānti invocation."
+  - q: "Why is this mantra chanted before studying the Upanishads?"
+    a: "Teachers explain it as preparing the student's senses and mind: first wholesome perception, then knowledge."
+search_terms: ["bhadram karnebhih shrinuyama devah meaning", "bhadram karnebhih lyrics translation", "shanti mantra Mundaka Upanishad", "Rigveda 1.89.8", "may we hear what is auspicious mantra"]
 related: [shanti-mantras, a-no-bhadrah-kratavo, mundaka-upanishad, mandukya-upanishad]
 verses:
   - ref: "Ṛgveda 1.89.8 (śānti-pāṭha of the Muṇḍaka, Māṇḍūkya and Praśna Upaniṣads)"

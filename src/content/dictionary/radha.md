@@ -6,7 +6,34 @@ aliases: ["Radha", "Rādhārāṇī", "Rādhikā", "Śrīmatī"]
 short: "The beloved gopī of Kṛṣṇa in Vṛndāvana, worshipped as the supreme goddess of love and devotion in Gauḍīya, Nimbārka and Vallabha traditions; she is not named in the Bhāgavata Purāṇa and emerges fully in later texts."
 category: deity
 tags: [vaishnava, bhakti, krishna, vrindavan, gitagovinda]
-related: [krishna, gopis, gitagovinda, chaitanya, lakshmi, bhagavata-purana]
+keyfacts:
+  - label: "Also known as"
+    value: "Rādhārāṇī, Rādhikā, Śrīmatī"
+  - label: "Consort"
+    value: "Kṛṣṇa"
+  - label: "Abode"
+    value: "Vṛndāvana and Vraja; Barsana is honoured as her village"
+  - label: "Associated texts"
+    value: "Jayadeva's Gītagovinda; Brahmavaivarta Purāṇa (Kṛṣṇa Janma Khaṇḍa); Bhāgavata Purāṇa 10.29–33 (unnamed gopī)"
+  - label: "Traditions"
+    value: "Supreme goddess in Gauḍīya, Nimbārka and Vallabha Vaiṣṇavism"
+  - label: "Key greeting"
+    value: "'Rādhe Rādhe'"
+faq:
+  - q: "Is Radha mentioned in the Bhagavata Purana?"
+    a: "Not by name. In the rāsa-līlā (Bhāgavata 10.30) Kṛṣṇa disappears with one particular gopī, whom the tradition identifies as Rādhā."
+  - q: "Where does Radha first appear by name?"
+    a: "She appears by name in Prakrit and Sanskrit poetry from roughly the later first millennium, and is central in Jayadeva's Gītagovinda and the Brahmavaivarta Purāṇa."
+  - q: "Who is Radha in Gaudiya Vaishnavism?"
+    a: "She is the supreme goddess, Kṛṣṇa's own power of bliss. Caitanya's followers hold that Caitanya is Rādhā and Kṛṣṇa in one body."
+search_terms:
+  - "Radha Krishna"
+  - "who is Radha"
+  - "Radha in Bhagavatam"
+  - "Radharani goddess"
+  - "Radha Gita Govinda"
+  - "Hindu goddess Radha"
+related: [krishna, gopis, gita-govinda, chaitanya, lakshmi, bhagavata-purana]
 misconceptions:
   - claim: "Rādhā is a central figure of the Bhāgavata Purāṇa and Mahābhārata."
     correction: "Rādhā is not named in the Mahābhārata, Harivaṃśa, Viṣṇu Purāṇa or Bhāgavata Purāṇa. The Bhāgavata (10.30) mentions one favoured gopī who leaves the rāsa with Kṛṣṇa, whom later commentators identify as Rādhā. She appears in early Prakrit poetry (e.g. the Gāthāsaptaśatī), and becomes central in Jayadeva's Gītagovinda (12th century) and the Brahmavaivarta Purāṇa."

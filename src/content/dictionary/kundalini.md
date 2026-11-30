@@ -6,6 +6,27 @@ aliases: ["Kundalini", "Kundalini shakti", "serpent power"]
 short: "In Tantric and Haṭha Yoga traditions, the coiled power (śakti) said to lie dormant at the base of the spine, which yogic practice awakens and raises through the cakras to unite with Śiva at the crown. It is a Tantric, not Vedic, concept."
 category: concept
 tags: [tantra, hatha-yoga, subtle-body, shakti, chakra]
+keyfacts:
+  - label: "Root / etymology"
+    value: "'She who is coiled'"
+  - label: "Key texts"
+    value: "Haṭhapradīpikā ch. 3 (15th c.); Ṣaṭcakranirūpaṇa (1577)"
+  - label: "Location"
+    value: "Dormant in the mūlādhāra cakra at the base of the spine"
+  - label: "Goal"
+    value: "Rising through the suṣumnā to unite with Śiva at the sahasrāra"
+  - label: "Paired concept"
+    value: "Śakti and Śiva; the cakras"
+  - label: "Schools that emphasise it"
+    value: "Śaiva and Śākta Tantra; Haṭha Yoga; Kashmir Śaivism"
+faq:
+  - q: "What is kundalini?"
+    a: "In Tantric and Haṭha Yoga traditions, kuṇḍalinī is the coiled power (śakti) said to lie dormant at the base of the spine, awakened by practice and raised through the cakras to unite with Śiva at the crown."
+  - q: "Is kundalini mentioned in the Vedas?"
+    a: "No. The Vedic Saṃhitās and early Upaniṣads do not describe it; the concept develops in Śaiva and Śākta Tantras from about the 8th–11th centuries."
+  - q: "Is kundalini awakening dangerous?"
+    a: "Traditional texts insist awakening requires long preparation under a qualified guru. Modern literature reports distressing experiences after intensive practice, but there is no scientific evidence for a literal physical serpent energy."
+search_terms: ["kundalini meaning", "what is kundalini awakening", "is kundalini in the Vedas", "kundalini shakti serpent", "kundalini chakras"]
 related: [chakra, tantra, prana, yoga, shaktism]
 verses: []
 misconceptions:

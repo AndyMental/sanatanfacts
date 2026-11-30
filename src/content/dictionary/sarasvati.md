@@ -6,6 +6,35 @@ aliases: ["Saraswati", "Vāgdevī", "Śāradā", "Bhāratī", "Vīṇāpāṇi"]
 short: "Goddess of knowledge, speech, music and the arts, holding a vīṇā and seated on a white lotus or swan; she grew from the Ṛgveda's river-goddess and was identified with Vāc, sacred speech."
 category: deity
 tags: [devi, knowledge, vasant-panchami, vedic]
+keyfacts:
+  - label: "Also known as"
+    value: "Vāgdevī, Śāradā, Bhāratī, Vīṇāpāṇi"
+  - label: "Consort"
+    value: "Brahmā (in some texts also Viṣṇu)"
+  - label: "Vāhana (mount)"
+    value: "Swan (haṃsa), sometimes peacock"
+  - label: "Weapon / emblem"
+    value: "Vīṇā, book and rosary; seated on a white lotus"
+  - label: "Associated texts"
+    value: "Ṛgveda 2.41.16, 6.61, 10.125 (Vāc hymn); Matsya Purāṇa"
+  - label: "Main festivals"
+    value: "Vasant Pañcamī; Sarasvatī Pūjā on the ninth day of Navarātri"
+  - label: "Domain"
+    value: "Knowledge, speech, music, poetry and the arts"
+faq:
+  - q: "Who is Goddess Saraswati?"
+    a: "Sarasvatī is the goddess of knowledge, speech, music and the arts, shown holding a vīṇā and seated on a white lotus or with a swan."
+  - q: "Was Saraswati always the goddess of learning?"
+    a: "In the Ṛgveda she is first a mighty river-goddess. The Brāhmaṇas identify her with Vāc (sacred speech), and from that link she becomes the goddess of learning."
+  - q: "Is Saraswati Brahma's daughter and wife?"
+    a: "One Purāṇic story tells of Brahmā's desire for the female being born from him, but the texts present it as a fault for which he is punished. Other traditions make Sarasvatī his consort without this story."
+search_terms:
+  - "Saraswati goddess"
+  - "Saraswati vahana swan"
+  - "Saraswati river goddess Rigveda"
+  - "Saraswati Brahma daughter"
+  - "Vasant Panchami Saraswati"
+  - "Hindu goddess of knowledge"
 related: [sarasvati-river, brahma, vac, vasant-panchami, gayatri]
 misconceptions:
   - claim: "Sarasvatī is Brahmā's daughter whom he married, so the tradition endorses incest."

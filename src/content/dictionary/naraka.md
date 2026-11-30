@@ -6,6 +6,33 @@ aliases: ["Narak", "Narakaloka", "Yamaloka", "hell"]
 short: "The realms of punishment ruled by Yama, where souls suffer the results of wrong actions (pāpa) for a time before rebirth. Narakas are temporary and corrective, not an eternal hell."
 category: concept
 tags: [cosmology, afterlife, papa, karma, yama]
+keyfacts:
+  - label: "Meaning"
+    value: "Realms of punishment where souls suffer the results of pāpa for a time before rebirth"
+  - label: "Ruled by"
+    value: "Yama, with his scribe Citragupta"
+  - label: "Key texts"
+    value: "Bhāgavata Purāṇa 5.26; Garuḍa Purāṇa (Pretakhaṇḍa); Manusmṛti 4.87–90"
+  - label: "Number of narakas"
+    value: "Varies: 21 in Manusmṛti 4.88–90, 28 in Bhāgavata Purāṇa 5.26"
+  - label: "Opposite or paired concept"
+    value: "Svarga (heavenly realm)"
+  - label: "Duration"
+    value: "Temporary and corrective, not eternal"
+faq:
+  - q: "Is naraka an eternal hell?"
+    a: "No. In mainstream Sanatani thought naraka is temporary and purificatory: punishment exhausts bad karma, after which the soul takes a new birth."
+  - q: "How many narakas are there?"
+    a: "Lists vary. Manusmṛti 4.88–90 names twenty-one, and the Bhāgavata Purāṇa 5.26 describes twenty-eight, each matched to particular sins."
+  - q: "What does the Bhagavad Gita say about naraka?"
+    a: "The Gītā mentions naraka briefly, calling desire, anger and greed the three gates to it (16.21)."
+search_terms:
+  - "naraka meaning"
+  - "Hindu hell"
+  - "naraka Garuda Purana"
+  - "28 narakas Bhagavata"
+  - "is naraka eternal"
+  - "Yamaloka"
 related: [svarga, papa-punya, punarjanma, karma, garuda-purana]
 verses: []
 misconceptions:

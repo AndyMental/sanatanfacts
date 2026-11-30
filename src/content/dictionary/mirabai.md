@@ -6,7 +6,33 @@ aliases: ["Mirabai", "Meera", "Meera Bai", "Mira"]
 short: "Rajput princess and Kṛṣṇa-bhakti poet-saint of 16th-century Rajasthan (c. 1498–1546), famous for songs of love for Giridhar Gopāl. Most details of her life, and most songs in her name, come from later tradition."
 category: person
 tags: [bhakti, poet, women, krishna, rajasthan]
-related: [bhakti, krishna, kabir, tulsidas, vrindavan]
+keyfacts:
+  - label: "Era"
+    value: "c. 1498–1546"
+  - label: "Region"
+    value: "Rajasthan: born at Merta, married into the Sisodia house of Mewar; later Vṛndāvana and Dvārakā"
+  - label: "Tradition / school"
+    value: "Kṛṣṇa-bhakti"
+  - label: "Known for"
+    value: "Songs (pads) of love for Giridhar Gopāl in Rajasthani and Braj"
+  - label: "Teacher(s)"
+    value: "Tradition says she accepted the saint Raidās as guru"
+  - label: "Appears in"
+    value: "Nābhādās's Bhaktamāl (c. 1600) with Priyādās's commentary"
+faq:
+  - q: "Did Mīrābāī write all the Mīrā bhajans?"
+    a: "No. No manuscript survives from her lifetime, and scholars accept at most a few hundred poems as possibly early; the rest belong to a living tradition of singing in her name."
+  - q: "Is the story of Mīrā being poisoned historical?"
+    a: "The poisoning and her merging into Kṛṣṇa's image at Dvārakā are hagiographical episodes from texts like the Bhaktamāl and folk songs, not historical records."
+  - q: "Who was Mīrābāī's husband?"
+    a: "Tradition names the Mewar prince Bhoj Rāj; after being widowed she devoted herself to Kṛṣṇa as her true husband."
+search_terms:
+  - "Meera Bai life story"
+  - "Mirabai Krishna devotion"
+  - "Meera bhajans authorship"
+  - "Mirabai poems"
+  - "Meera Bai guru Raidas"
+related: [bhakti, krishna, kabir, tulsidas, vrindavana]
 misconceptions:
   - claim: "The thousands of 'Mīrā bhajans' sung today were all written by Mīrābāī."
     correction: "No manuscript of her poems survives from her lifetime. The earliest that credit her are much later, and scholars accept only a few hundred poems, at most, as possibly early. The rest belong to a living tradition of singing in her name."

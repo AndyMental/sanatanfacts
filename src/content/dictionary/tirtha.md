@@ -6,6 +6,29 @@ aliases: ["Tirtha", "Teerth", "Tirthayatra", "Kshetra", "Pilgrimage place"]
 short: "A tīrtha ('ford, crossing place') is a sacred place, often by water, where one 'crosses over' toward the divine. The Mahābhārata and Purāṇas praise tīrthas, yet they also insist that truth, self-control and compassion are the inner tīrthas without which pilgrimage bears no fruit."
 category: concept
 tags: [pilgrimage, tirtha, practice, geography]
+keyfacts:
+  - label: "Root / etymology"
+    value: "From tṝ, 'to cross': a ford or crossing place"
+  - label: "Key texts"
+    value: "Mahābhārata, Āraṇyakaparvan (Pulastya's tīrtha discourse); Skanda Purāṇa, Kāśī Khaṇḍa (mānasa-tīrtha); māhātmya texts"
+  - label: "Kinds"
+    value: "Sthāvara (places), jaṅgama (holy persons), mānasa (virtues such as truth, patience and self-control)"
+  - label: "Paired concept"
+    value: "Kṣetra, a sacred region"
+  - label: "Examples"
+    value: "Prayāga, Kāśī, Kailāsa, Puṣkara, Mānasarovara, Naimiṣa"
+faq:
+  - q: "What does tīrtha mean?"
+    a: "A ford or crossing place, and by extension a sacred place where one crosses from the mundane toward the divine."
+  - q: "Does bathing at a tīrtha wash away all sins automatically?"
+    a: "The texts that praise tīrthas also qualify them: the fruit of pilgrimage goes to one whose mind and senses are controlled, and truth, forbearance and self-control are the inner tīrthas."
+  - q: "What are mānasa tīrthas?"
+    a: "'Mental' tīrthas: virtues such as truth, patience, compassion and self-control."
+search_terms:
+  - "tirtha meaning"
+  - "tirtha yatra"
+  - "Hindu pilgrimage places meaning"
+  - "manasa tirtha"
 related: [kashi, prayaga, char-dham, sapta-puri, jyotirlinga, shakti-pitha]
 misconceptions:
   - claim: "In Sanatana Dharma a dip in a sacred river automatically washes away all sin, whatever one's conduct."

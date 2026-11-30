@@ -6,6 +6,35 @@ aliases: ["Ramana", "Bhagavan Sri Ramana", "Venkataraman Iyer"]
 short: "Tamil sage of Arunachala, Tiruvannamalai (1879–1950), who after a sudden 'death experience' at sixteen taught Self-inquiry (ātma-vicāra), the question 'Who am I?', as the direct path to Self-realisation."
 category: person
 tags: [modern, advaita, sage, self-inquiry, arunachala]
+keyfacts:
+  - label: "Era"
+    value: "1879–1950"
+  - label: "Region"
+    value: "Tamil Nadu; born near Madurai, lived at Arunachala, Tiruvannamalai"
+  - label: "Tradition / school"
+    value: "Agrees with Advaita, based on direct experience"
+  - label: "Known for"
+    value: "Self-inquiry (ātma-vicāra), the question 'Who am I?'"
+  - label: "Key works"
+    value: "Nāṉ Yār? (Who Am I?), Upadeśa Sāram, Ulladu Nāṟpadu; Talks with Sri Ramana Maharshi"
+  - label: "Turning point"
+    value: "A 'death experience' in 1896 at sixteen"
+  - label: "Birth name"
+    value: "Venkataraman"
+faq:
+  - q: "What did Ramana Maharshi teach?"
+    a: "He taught Self-inquiry: turning attention back to the source of the 'I'-thought, so that the ego subsides and the Self, pure being-awareness, shines by itself."
+  - q: "Where did Ramana Maharshi live?"
+    a: "After leaving home in 1896 he lived at the holy hill of Arunachala in Tiruvannamalai, Tamil Nadu, and never left it."
+  - q: "Who made Ramana Maharshi famous in the West?"
+    a: "Paul Brunton, whose books brought visitors from abroad to his ashram."
+search_terms:
+  - "Ramana Maharshi"
+  - "Who am I Ramana"
+  - "Ramana Maharshi self inquiry"
+  - "Arunachala sage"
+  - "Ramana Maharshi teachings"
+  - "Tiruvannamalai ashram"
 related: [advaita-vedanta, atman, arunachala, vivekananda]
 misconceptions:
   - claim: "Ramana Maharshi and Vivekananda inspired the rebellion of 1857."

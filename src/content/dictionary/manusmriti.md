@@ -6,6 +6,35 @@ aliases: ["Manusmriti", "Manu Smriti", "Mānava Dharmaśāstra", "Laws of Manu"]
 short: "The most famous Dharmaśāstra: 12 chapters, about 2,690 verses, on cosmogony, dharma of varṇas and āśramas, kingship, law, women, penance and karma. c. 2nd–3rd c. CE (Olivelle). Smṛti. Publicly burned by Ambedkar in 1927 as a symbol of caste hierarchy."
 category: text
 tags: [dharmashastra, smriti, law, varna, women]
+keyfacts:
+  - label: "Type"
+    value: "Dharmaśāstra (smṛti)"
+  - label: "Language"
+    value: "Sanskrit verse"
+  - label: "Approx. date (scholarly)"
+    value: "c. 2nd–3rd c. CE (Olivelle); others say 2nd c. BCE–2nd c. CE"
+  - label: "Traditional view"
+    value: "Teaching of the first lawgiver Manu, narrated by the sage Bhṛgu"
+  - label: "Structure"
+    value: "12 chapters, about 2,690 verses"
+  - label: "Main commentators"
+    value: "Medhātithi (9th c.), Kullūka"
+  - label: "Modern history"
+    value: "Translated by William Jones (1794) and used in colonial courts; burned by Ambedkar at the Mahad Satyagraha, 25 December 1927"
+faq:
+  - q: "Why did Ambedkar burn the Manusmriti?"
+    a: "He burned it on 25 December 1927 at the Mahad Satyagraha because, on his reading, it gave religious sanction to caste and untouchability. The text does contain passages that rank varṇas and prescribe harsher penalties for śūdras."
+  - q: "Was the Manusmriti the law of ancient India?"
+    a: "No. It was one learned treatise among many Dharmaśāstras; practice was shaped by local custom, caste councils and kings, and British administrators later gave it far more legal weight."
+  - q: "What does the Manusmriti say about women?"
+    a: "Both views are in the text: 3.56 says the gods rejoice where women are honoured, and 9.3 places women under male guardianship. Quoting only one side misrepresents it."
+search_terms:
+  - "Manusmriti"
+  - "Manu Smriti on women"
+  - "Ambedkar burning Manusmriti"
+  - "Laws of Manu"
+  - "Manusmriti caste"
+  - "Manusmriti date"
 related: [dharmashastra, smriti, yajnavalkya-smriti, varna, jati, ambedkar, arthashastra]
 verses:
   - ref: "Manusmṛti 3.56"

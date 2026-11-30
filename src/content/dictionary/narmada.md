@@ -6,6 +6,33 @@ aliases: ["Narmada", "Revā", "Narmadā Mātā"]
 short: "Sacred river of central India and goddess, said to have arisen from Śiva; famous for the Narmadā parikramā, a walking circuit of both banks, and for the bāṇa-liṅga stones of its bed."
 category: deity
 tags: [river, goddess, pilgrimage, shaiva, parikrama]
+keyfacts:
+  - label: "Also known as"
+    value: "Revā, Narmadā Mātā"
+  - label: "Abode"
+    value: "The river itself, flowing about 1,300 km west from Amarkaṇṭak (Madhya Pradesh) to the Gulf of Khambhat (Gujarat)"
+  - label: "Origin in tradition"
+    value: "Said to have arisen from Śiva's body or sweat during his austerities; often called Śiva's daughter"
+  - label: "Associated texts"
+    value: "Skanda Purāṇa, Revā Khaṇḍa; Matsya Purāṇa, Narmadā Māhātmya chapters"
+  - label: "Key practice"
+    value: "Narmadā parikramā: walking source to sea on one bank and back on the other"
+  - label: "Sacred sites"
+    value: "Oṃkāreśvara (a Jyotirliṅga), Maheśvar, Amarkaṇṭak"
+faq:
+  - q: "What is the Narmada parikrama?"
+    a: "It is a walking pilgrimage from the river's source at Amarkaṇṭak to the sea along one bank and back along the other. It takes months and is undertaken by ascetics and householders."
+  - q: "Why are stones from the Narmada worshipped?"
+    a: "Smooth stones from the riverbed, called bāṇa-liṅgas, are worshipped as natural liṅgas of Śiva."
+  - q: "Why is the Narmada considered sacred?"
+    a: "She is worshipped as a goddess said to have arisen from Śiva, and the Skanda and Matsya Purāṇas praise her and list hundreds of tīrthas on her banks."
+search_terms:
+  - "Narmada river goddess"
+  - "Narmada parikrama"
+  - "Reva river"
+  - "bana lingam Narmada"
+  - "Narmada Shiva daughter"
+  - "Hindu sacred river Narmada"
 related: [ganga, shiva, omkareshwar, amarkantak]
 misconceptions:
   - claim: "Narmadā is sacred only as a lesser 'Gaṅgā of the south'."

@@ -6,6 +6,27 @@ aliases: ["Shaktism", "Shakta", "Goddess tradition"]
 short: "The traditions within Sanatana Dharma that worship the Goddess (Devī, Śakti) as the supreme reality, in forms such as Durgā, Kālī, Lalitā Tripurasundarī and the village goddesses. Its key text is the Devī Māhātmya."
 category: tradition
 tags: [shakta, devi, goddess, durga, kali, tantra]
+keyfacts:
+  - label: "Root / etymology"
+    value: "From śakti, 'power'; the Goddess as supreme reality"
+  - label: "Key texts"
+    value: "Devī Māhātmya; Ṛgveda 10.125; Devī Bhāgavata Purāṇa; Lalitā Sahasranāma; Śākta Tantras"
+  - label: "Forms worshipped"
+    value: "Durgā, Kālī, Lalitā Tripurasundarī, the Mahāvidyās, village goddesses"
+  - label: "Sub-traditions"
+    value: "Śrīvidyā (Śrīcakra); Kālī-kula lineages"
+  - label: "Strong regions"
+    value: "Bengal, Assam, Kerala, Kashmir, the Himalayas"
+  - label: "Main festival"
+    value: "Navarātri"
+faq:
+  - q: "What is the Shakta tradition?"
+    a: "The traditions that worship the Goddess (Devī, Śakti) as the supreme reality behind creation, preservation and dissolution, in forms such as Durgā, Kālī and Lalitā Tripurasundarī."
+  - q: "What is the main text of Shaktism?"
+    a: "The Devī Māhātmya (c. 5th–6th century CE), part of the Mārkaṇḍeya Purāṇa, which tells how the Goddess slays Mahiṣāsura and is recited at Navarātri."
+  - q: "Is Kali worship a cult of human sacrifice?"
+    a: "No. Kālī is worshipped by millions as a compassionate mother; human sacrifice is not part of mainstream Śākta practice, and the colonial 'thuggee Kālī cult' is now considered heavily exaggerated."
+search_terms: ["Shaktism", "Shakta tradition goddess worship", "Shakti supreme goddess", "Devi Mahatmya Shakta", "Kali worship", "Hindu goddess tradition"]
 related: [tantra, shaivism, navaratri, durga, kali, shakti-pitha]
 verses:
   - ref: "Devī Māhātmya (Mārkaṇḍeya Purāṇa) 5 (Aparājitā Stuti)"

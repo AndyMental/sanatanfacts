@@ -6,6 +6,29 @@ aliases: ["Kamakhya", "Kamarupa", "Nilachal", "Ambubachi"]
 short: "Kāmākhyā on Nīlācala hill, Guwahati, is the foremost Śākta Pīṭha of Tantric tradition. It is worshipped as the yoni of Satī in a natural spring-fed cleft, and its Ambubācī festival marks the goddess's annual menstruation."
 category: place
 tags: [tirtha, shakti-pitha, tantra, shakta, assam]
+keyfacts:
+  - label: "Region / state"
+    value: "Nīlācala hill, Guwahati, Assam (ancient Kāmarūpa)"
+  - label: "Associated deity"
+    value: "Kāmākhyā, the Goddess, worshipped as the yoni of Satī"
+  - label: "Mentioned in"
+    value: "Kālikā Purāṇa; Yoginī Tantra"
+  - label: "Pilgrimage group"
+    value: "Śakti Pīṭha; among the four principal (ādi) pīṭhas in several Tantric lists"
+  - label: "Best known for"
+    value: "Imageless sanctum with a spring-fed stone cleft; Ambubācī Melā"
+  - label: "History"
+    value: "Rebuilt 1565 under the Koch king Naranārāyaṇa; later Ahom patronage"
+faq:
+  - q: "Why is Kamakhya temple famous?"
+    a: "It is the foremost Śākta Pīṭha of Tantric tradition, where the yoni of Satī is worshipped in a natural spring-fed cleft, and its Ambubācī festival marks the goddess's annual menstruation."
+  - q: "Does the Brahmaputra turn red during Ambubachi?"
+    a: "The menstruation is a theological symbol of the earth's fertility. Reports of red water are attributed variously to iron-rich minerals and to vermilion offered at the shrine."
+  - q: "Is Kamakhya a black magic temple?"
+    a: "No. It is a centre of Śākta Tantra, a textual and ritual tradition with its own scriptures such as the Kālikā Purāṇa and Yoginī Tantra; 'black magic' is a sensational stereotype."
+  - q: "What happens during Ambubachi Mela?"
+    a: "In June the temple closes for three days and then reopens to great crowds, and red cloth (raktavastra) is distributed as prasāda."
+search_terms: ["Kamakhya temple", "Kamakhya Devi Ambubachi", "Kamakhya menstruating goddess", "Kamakhya Shakti Peeth", "Kamakhya black magic", "Hindu temple Guwahati"]
 related: [shakti-pitha, tantra, vaishno-devi, devi]
 misconceptions:
   - claim: "The Brahmaputra literally turns red each year because the goddess menstruates."

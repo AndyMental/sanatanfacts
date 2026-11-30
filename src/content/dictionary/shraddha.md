@@ -6,6 +6,32 @@ aliases: ["Shraddha", "Shraadh", "Pitru Paksha", "pinda daan", "tarpana"]
 short: "Rites offered with faith (śraddhā) to deceased ancestors (pitṛs), including rice balls (piṇḍa), water (tarpaṇa) and feeding of brāhmaṇas or the poor. They are performed on death anniversaries and especially during Pitṛ Pakṣa."
 category: practice
 tags: [ancestors, pitri, ritual, death, pinda]
+keyfacts:
+  - label: "When"
+    value: "Death anniversaries, and especially Pitṛ Pakṣa, the dark fortnight of Bhādrapada or Āśvina"
+  - label: "Where"
+    value: "At home and at tīrthas; Gayā in Bihar is the most famous place"
+  - label: "Key rites"
+    value: "Piṇḍas of rice and sesame to three generations of ancestors; tarpaṇa (water with sesame); feeding brāhmaṇas, relatives, cows, crows and the poor"
+  - label: "Textual basis"
+    value: "Manusmṛti 3.122–286; Yājñavalkya Smṛti, Ācāra-adhyāya; Ṛgveda 10.15 (hymn to the pitṛs)"
+  - label: "Regional names"
+    value: "Shraadh, Pitru Paksha, piṇḍa dāna, tarpaṇa"
+  - label: "Root / etymology"
+    value: "From śraddhā, 'faith'"
+faq:
+  - q: "What is śrāddha?"
+    a: "Rites offered with faith to deceased ancestors, including rice balls (piṇḍa), water (tarpaṇa) and feeding brāhmaṇas or the poor."
+  - q: "Can daughters perform śrāddha?"
+    a: "Dharmaśāstras give sons priority but list other heirs, including the wife, daughter and daughter's son; many families now have daughters perform the rites."
+  - q: "If the dead are reborn, how does śrāddha help them?"
+    a: "Classical answers say ancestors dwell in pitṛloka for a time, that offerings reach them in whatever form they now have, and that the rite fulfils the descendant's debt (pitṛ-ṛṇa); the question is debated within the tradition."
+search_terms:
+  - "Shraddha ritual meaning"
+  - "Pitru Paksha significance"
+  - "can daughters perform shraddha"
+  - "pind daan Gaya"
+  - "Hindu ancestor rites"
 related: [antyeshti, rina, punarjanma, gaya, gotra]
 verses: []
 misconceptions:

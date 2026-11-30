@@ -6,6 +6,32 @@ aliases: ["Gau seva", "Gau mata", "cow veneration", "gomutra", "panchagavya"]
 short: "Reverence and care for the cow, seen as a symbol of generosity and motherhood (Gau Mātā). The cow is called aghnyā ('not to be killed') in the Ṛgveda, but modern health claims such as 'cow urine cures cancer' are not supported by clinical evidence."
 category: practice
 tags: [cow, ahimsa, krishna, panchagavya, vegetarianism]
+keyfacts:
+  - label: "When"
+    value: "Daily care; considered meritorious at any time"
+  - label: "Where"
+    value: "Homes and gośālās (cow shelters)"
+  - label: "Key rites"
+    value: "Feeding and caring for cows; pañcagavya (milk, curd, ghee, urine, dung) in purification rites (prāyaścitta)"
+  - label: "Textual basis"
+    value: "Ṛgveda calls the cow aghnyā, 'not to be killed' (e.g. 1.164.27; 8.101.15–16); later Dharmaśāstras and Purāṇas"
+  - label: "Associated figures"
+    value: "Kṛṣṇa as Gopāla, 'protector of cows'; the wish-granting cow Kāmadhenu"
+  - label: "Health claims"
+    value: "No clinical evidence that cow urine cures cancer"
+faq:
+  - q: "Why is the cow sacred in Sanatana Dharma?"
+    a: "As a giver of milk, ghee and labour and a symbol of the earth and motherly generosity; the Ṛgveda repeatedly calls her aghnyā, 'not to be killed'."
+  - q: "Does cow urine cure cancer?"
+    a: "No human clinical trials show that it does, and oncologists and fact-checkers have rejected the claim. Its use in pañcagavya is ritual, not medicine."
+  - q: "Was beef eaten in Vedic times?"
+    a: "Some Vedic ritual passages describe cattle sacrifice and beef in hospitality, while the Ṛgveda also calls the cow aghnyā; historians and traditional scholars debate how to read them."
+search_terms:
+  - "gau seva meaning"
+  - "why cow is sacred Hindu"
+  - "gau mata"
+  - "does cow urine cure cancer"
+  - "aghnya cow Rigveda"
 related: [vegetarianism, ahimsa, ayurveda, krishna]
 verses: []
 misconceptions:

@@ -6,6 +6,33 @@ aliases: ["Sita", "Janaki", "Vaidehi", "Maithili", "Siya"]
 short: "Heroine of the Rāmāyaṇa, found by King Janaka in a ploughed furrow, wife of Rāma, abducted by Rāvaṇa. She undergoes the fire ordeal in the Yuddha Kāṇḍa and is banished in the Uttara Kāṇḍa. She is worshipped as Lakṣmī."
 category: person
 tags: [ramayana, women, lakshmi, agni-pariksha]
+keyfacts:
+  - label: "Also known as"
+    value: "Jānakī, Vaidehī, Maithilī, Siyā"
+  - label: "Appears in"
+    value: "Vālmīki Rāmāyaṇa, all books from Bāla to Uttara Kāṇḍa"
+  - label: "Known for"
+    value: "Found by Janaka in a ploughed furrow; wife of Rāma; abducted by Rāvaṇa; fire ordeal; banishment and return to the earth"
+  - label: "Family"
+    value: "Daughter of King Janaka of Videha; wife of Rāma; mother of Lava and Kuśa"
+  - label: "Traditional view"
+    value: "Worshipped as Lakṣmī and identified with Bhūdevī, the earth"
+  - label: "Meaning of name"
+    value: "'Furrow'"
+faq:
+  - q: "Is the Lakṣmaṇa-rekhā in Vālmīki's Rāmāyaṇa?"
+    a: "No. In Vālmīki's Araṇya Kāṇḍa, Lakṣmaṇa leaves after Sītā accuses him, and Rāvaṇa comes as an ascetic and is welcomed as a guest. The line appears in later and folk retellings."
+  - q: "How was Sītā born?"
+    a: "Sītā was found by King Janaka of Videha in a ploughed furrow while he was ploughing; her name means 'furrow'."
+  - q: "What happened to Sītā at the end of the Rāmāyaṇa?"
+    a: "In the Uttara Kāṇḍa, Rāma banishes her because of public gossip. She raises Lava and Kuśa in Vālmīki's hermitage, and when asked for another proof she calls on the Earth, which takes her back."
+search_terms:
+  - "Sita Ramayana"
+  - "Goddess Sita"
+  - "Sita birth story Janaka"
+  - "Lakshman rekha Valmiki"
+  - "Sita wife of Rama"
+  - "Janaki Vaidehi meaning"
 related: [rama, ravana, lakshmana, valmiki, tulsidas, uttara-kanda, shurpanakha]
 misconceptions:
   - claim: "Lakṣmaṇa drew a protective line (Lakṣmaṇa-rekhā) that Sītā crossed, and that is why she was abducted."

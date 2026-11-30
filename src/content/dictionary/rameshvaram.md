@@ -6,6 +6,27 @@ aliases: ["Rameswaram", "Rameshwaram", "Ramanathaswamy", "Ramanatha", "Setu"]
 short: "Rāmeśvaram, on Pamban island in Tamil Nadu, holds the Rāmanāthasvāmī jyotirliṅga, said to have been worshipped by Rāma. It is one of the Cār Dhām and the Indian end of Rāma Setu (Adam's Bridge)."
 category: place
 tags: [tirtha, jyotirlinga, char-dham, ramayana, shaiva, tamil-nadu]
+keyfacts:
+  - label: "Region / state"
+    value: "Pamban island, Gulf of Mannar, Tamil Nadu"
+  - label: "Associated deity"
+    value: "Śiva as Rāmanāthasvāmī"
+  - label: "Mentioned in"
+    value: "Skanda Purāṇa, Setu-māhātmya; Śiva Purāṇa jyotirliṅga list; Rāmāyaṇa, Yuddhakāṇḍa (setu)"
+  - label: "Pilgrimage group"
+    value: "Twelve jyotirliṅgas; southern Cār Dhām"
+  - label: "Best known for"
+    value: "Rāma's worship of Śiva; 22 tīrtham wells; long pillared corridors"
+  - label: "History"
+    value: "Built up mainly 12th–18th c. under the Pāṇḍyas and Setupatis"
+faq:
+  - q: "Why is Rameshwaram important?"
+    a: "It holds the Rāmanāthasvāmī jyotirliṅga, said to have been worshipped by Rāma, is the southern dhām of the Cār Dhām, and is the Indian end of Rāma Setu."
+  - q: "Does Valmiki describe Rama installing the lingam at Rameshwaram?"
+    a: "The installation story is elaborated mainly in later texts such as the Skanda Purāṇa's Setu-māhātmya and regional Rāmāyaṇas; the Vālmīki critical edition describes the building of the setu."
+  - q: "What are the two lingas at Rameshwaram?"
+    a: "Tradition says one was made of sand by Sītā (Rāmanātha) and one was brought by Hanumān from Kailāsa (Viśvaliṅga)."
+search_terms: ["Rameshwaram temple", "Ramanathaswamy jyotirlinga", "Rameshwaram Rama Shiva lingam", "Rameshwaram Char Dham", "Kashi Rameshwaram yatra"]
 related: [rama-setu, jyotirlinga, char-dham, lanka, kashi]
 misconceptions:
   - claim: "Vālmīki's Rāmāyaṇa narrates Rāma installing the liṅga at Rāmeśvaram."

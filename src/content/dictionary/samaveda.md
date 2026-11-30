@@ -6,6 +6,33 @@ aliases: ["Samaveda", "Sama Veda"]
 short: "The Veda of chants: about 1,875 verses (Kauthuma recension), nearly all taken from the Ṛgveda and set to melodies (sāman) sung by the udgātṛ priest at the Soma sacrifice. Śruti; c. 1200–1000 BCE."
 category: text
 tags: [veda, shruti, samhita, music]
+keyfacts:
+  - label: "Type"
+    value: "Śruti: one of the four Vedas (Saṃhitā)"
+  - label: "Language"
+    value: "Vedic Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Compiled c. 1200–1000 BCE from earlier Ṛgvedic material"
+  - label: "Traditional view"
+    value: "Eternal śruti; Gītā 10.22: 'Among the Vedas I am the Sāmaveda'"
+  - label: "Structure"
+    value: "Pūrvārcika and Uttarārcika, about 1,875 verses (Kauthuma), nearly all from the Ṛgveda; separate song-books (gānas)"
+  - label: "Recensions"
+    value: "Kauthuma, Rāṇāyanīya, Jaiminīya"
+  - label: "Associated texts"
+    value: "Pañcaviṃśa (Tāṇḍya) and Jaiminīya Brāhmaṇas; Chāndogya and Kena Upaniṣads"
+faq:
+  - q: "What is the Sāmaveda?"
+    a: "The Veda of chants: about 1,875 verses, nearly all from the Ṛgveda, set to melodies sung by the udgātṛ priest at the Soma sacrifice."
+  - q: "Does the Sāmaveda have its own hymns?"
+    a: "Apart from about 75 verses, its words come from the Ṛgveda, mostly maṇḍalas 8 and 9; its distinctiveness lies in the melodies."
+  - q: "Is Indian classical music from the Sāmaveda?"
+    a: "Tradition traces music to the Sāman chants, but the rāga system is a separate, much later development."
+search_terms:
+  - "Samaveda"
+  - "Sama Veda chants"
+  - "Samaveda and Indian music"
+  - "how many verses in Samaveda"
 related: [rigveda, veda, chandogya-upanishad, kena-upanishad, samhita]
 verses:
   - ref: "Bhagavad Gītā 10.22"

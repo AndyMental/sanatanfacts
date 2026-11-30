@@ -6,6 +6,31 @@ aliases: ["Rudra-Śiva", "Tryambaka", "Paśupati"]
 short: "Fierce Vedic deva of storms, wild places and healing, invoked both to spare and to cure; the epithet śiva ('kind') used for him grew into the name of the great deity Śiva."
 category: deity
 tags: [vedic, rigveda, shaiva, healing]
+keyfacts:
+  - label: "Also known as"
+    value: "Rudra-Śiva, Tryambaka, Paśupati"
+  - label: "Root / etymology"
+    value: "'The roarer' or 'the red one'"
+  - label: "Weapon / emblem"
+    value: "Arrows of disease; also the best healing remedies"
+  - label: "Associated texts"
+    value: "Ṛgveda 1.43, 1.114, 2.33, 7.59.12; Śatarudrīya (Taittirīya Saṃhitā 4.5, Vājasaneyi Saṃhitā 16); Śvetāśvatara Upaniṣad 3–4"
+  - label: "Key mantra"
+    value: "Tryambaka verse (ṚV 7.59.12), recited as the Mahāmṛtyuñjaya mantra"
+  - label: "Family"
+    value: "Father of the Maruts"
+faq:
+  - q: "Are Rudra and Śiva the same god?"
+    a: "Śaiva tradition holds that the Vedic Rudra is Śiva himself; historians describe a gradual development in which Rudra becomes the great Śiva of the epics and Purāṇas."
+  - q: "Is Rudra only a god of destruction?"
+    a: "No. The hymns call him the finest of physicians and ask him to protect children and cattle; he is feared and loved at once."
+  - q: "Where does 'namaḥ śivāya' first appear?"
+    a: "In the Śatarudrīya litany of the Yajurveda, which salutes Rudra in hundreds of forms."
+search_terms:
+  - "Rudra Vedic god"
+  - "Rudra and Shiva difference"
+  - "Shri Rudram Shatarudriya"
+  - "Rudra Rigveda hymns"
 related: [shiva, maruts, shatarudriya, mahamrityunjaya-mantra, nandi]
 verses:
   - ref: "Ṛgveda 7.59.12 (Tryambaka / Mahāmṛtyuñjaya mantra)"

@@ -6,6 +6,31 @@ aliases: ["Vivekananda", "Narendranath Datta", "Swamiji"]
 short: "Bengali monk (1863–1902), disciple of Ramakrishna, who presented Vedānta to the West at the 1893 Parliament of the World's Religions in Chicago and founded the Ramakrishna Mission (1897)."
 category: person
 tags: [modern, vedanta, ramakrishna-mission, reformer, monk]
+keyfacts:
+  - label: "Era"
+    value: "1863–1902"
+  - label: "Region"
+    value: "Born in Calcutta; lectured in the USA and England; died at Belur"
+  - label: "Tradition / school"
+    value: "Vedānta; Ramakrishna Order"
+  - label: "Known for"
+    value: "1893 Chicago Parliament address; founding the Ramakrishna Mission (1897)"
+  - label: "Key works"
+    value: "Rāja Yoga, Karma Yoga, Bhakti Yoga, Jñāna Yoga; Complete Works (9 vols.)"
+  - label: "Teacher(s)"
+    value: "Ramakrishna Paramahamsa"
+  - label: "Birth name"
+    value: "Narendranath Datta"
+faq:
+  - q: "Who was Swami Vivekananda?"
+    a: "A Bengali monk (1863–1902) and disciple of Ramakrishna who presented Vedānta to the West at the 1893 Parliament of the World's Religions in Chicago and founded the Ramakrishna Mission."
+  - q: "Is there a real recording of Vivekananda's voice?"
+    a: "No audio or film recording of Vivekananda is known; viral clips have been traced to films and dramatisations."
+  - q: "Did Vivekananda say football is better than the Gita?"
+    a: "Some form of the line is widely reported, but in context he was telling weak youths they needed strength before they could understand the Gītā's call to heroism, not dismissing the scripture."
+  - q: "How can I check a Vivekananda quote?"
+    a: "Look for it in the nine-volume Complete Works (Advaita Ashrama). Many poster quotes are paraphrases, mixed sources or inventions."
+search_terms: ["Swami Vivekananda", "Vivekananda Chicago speech 1893", "Vivekananda fake quotes", "Vivekananda real voice recording", "Vivekananda football Gita quote", "Vivekananda on beef"]
 related: [ramakrishna, vedanta, advaita-vedanta, nachiketa, raja-yoga]
 misconceptions:
   - claim: "Viral 'rare videos' and 'real voice recordings' show Vivekananda speaking in Chicago."

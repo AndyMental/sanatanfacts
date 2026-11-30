@@ -4,6 +4,32 @@ aliases: ["Gandhi Gita quote", "When disappointments stare me in the face", "Gan
 short: "A genuine Gandhi quotation from Young India (6 August 1925): when doubts and disappointments overwhelm him, he turns to the Gītā and finds a verse to comfort him. Gandhi also translated the Gītā into Gujarati (Anāsaktiyoga, 1929)."
 category: statement
 tags: [gandhi, bhagavad-gita, quotes, authentic]
+keyfacts:
+  - label: "Source"
+    value: "Young India, 6 August 1925; reprinted in the Collected Works of Mahatma Gandhi"
+  - label: "Speaker"
+    value: "M. K. Gandhi"
+  - label: "Context"
+    value: "Gandhi on turning to the Bhagavad Gītā for comfort amid doubt and disappointment"
+  - label: "Verdict"
+    value: "Genuine"
+  - label: "Related work"
+    value: "Anāsaktiyoga, Gandhi's Gujarati Gītā translation and commentary (1929)"
+  - label: "First reading of the Gītā"
+    value: "Edwin Arnold's The Song Celestial, as a law student in London (1888–89)"
+faq:
+  - q: "Did Gandhi really say he turns to the Bhagavad Gītā when doubts haunt him?"
+    a: "Yes. The passage appeared in Young India on 6 August 1925 and is reprinted in the Collected Works of Mahatma Gandhi."
+  - q: "Did Gandhi translate the Bhagavad Gītā?"
+    a: "Yes. In 1929 he published a Gujarati translation and commentary, Anāsaktiyoga, 'the yoga of non-attachment'."
+  - q: "How did Gandhi interpret the Gītā's war?"
+    a: "He read the battlefield as an allegory of the inner struggle between good and evil, a reading that differs from most classical commentators."
+search_terms:
+  - "Gandhi Bhagavad Gita quote"
+  - "when doubts haunt me Gandhi"
+  - "when disappointments stare me in the face"
+  - "Gandhi Young India 1925 Gita"
+  - "Gandhi Anasaktiyoga"
 related: [bhagavad-gita, einstein-gita-quote, now-i-am-become-death, karma-yoga]
 misconceptions:
   - claim: "Like the Einstein line, the Gandhi Gītā quote is unsourced."

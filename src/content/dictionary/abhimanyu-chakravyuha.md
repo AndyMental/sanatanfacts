@@ -6,6 +6,32 @@ aliases: ["Chakravyuh", "Abhimanyu vadha", "Padmavyuha", "Death of Abhimanyu"]
 short: "On the thirteenth day of the war, Droṇa forms the circular cakravyūha. Arjuna's young son Abhimanyu, who knows how to break in but not how to get out, enters alone, is cut off by Jayadratha, and is killed by several warriors at once. Told in the Droṇa Parva."
 category: story
 tags: [mahabharata, drona-parva, abhimanyu, arjuna, chakravyuha, jayadratha]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata (BORI critical edition), Droṇa Parva, Abhimanyuvadha sub-parva"
+  - label: "Main figures"
+    value: "Abhimanyu, Droṇa, Jayadratha, Karṇa, Kṛpa, Aśvatthāman, Bṛhadbala, Kṛtavarman, Duḥśāsana's son, Arjuna"
+  - label: "When"
+    value: "Thirteenth day of the Kurukṣetra war"
+  - label: "Theme"
+    value: "Lone valour, and a killing presented as a grave breach of the rules of war"
+  - label: "Consequence"
+    value: "Arjuna vows to kill Jayadratha before sunset the next day or enter fire"
+  - label: "Where popular retellings differ"
+    value: "The story that Abhimanyu learned the formation in Subhadrā's womb is a later folk addition, absent from the critical edition"
+faq:
+  - q: "Did Abhimanyu learn the chakravyuha in his mother's womb?"
+    a: "Not in the critical edition of the Mahābhārata. There Abhimanyu says only that his father taught him how to break in but not how to come out; the womb story is a later popular addition."
+  - q: "Who killed Abhimanyu?"
+    a: "Several warriors, including Droṇa, Karṇa, Kṛpa, Aśvatthāman, Bṛhadbala and Kṛtavarman, attacked him together. He was finally struck down with a mace by Duḥśāsana's son."
+  - q: "Why could the Pandavas not follow Abhimanyu into the chakravyuha?"
+    a: "Jayadratha, using a boon from Śiva, held the Pāṇḍavas back at the breach Abhimanyu had made, leaving him alone inside."
+search_terms:
+  - "Abhimanyu chakravyuh story"
+  - "how did Abhimanyu die"
+  - "Abhimanyu learned chakravyuh in womb"
+  - "chakravyuha Mahabharata"
+  - "Abhimanyu vadh Drona Parva"
 related: [arjuna, subhadra, jayadratha, drona, uttara]
 verses: []
 misconceptions:

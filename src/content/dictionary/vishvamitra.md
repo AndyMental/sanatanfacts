@@ -6,7 +6,32 @@ aliases: ["Vishvamitra", "Vishwamitra", "Kaushika"]
 short: "Ṛgvedic seer credited with the third maṇḍala and the Gāyatrī mantra (RV 3.62.10). In the epics he is a king, Kauśika, who becomes a brahmarṣi through austerity and is Rāma's teacher."
 category: person
 tags: [rishi, rigveda, gayatri, ramayana, varna]
-related: [vasishtha, gayatri-mantra, rigveda, ramayana, harishchandra]
+keyfacts:
+  - label: "Era"
+    value: "Vedic and epic periods"
+  - label: "Tradition / school"
+    value: "Ṛgvedic seer family; one of the seven great seers"
+  - label: "Known for"
+    value: "Seer of the Gāyatrī mantra (RV 3.62.10); kṣatriya who became a brahmarṣi"
+  - label: "Key works"
+    value: "Most of Ṛgveda Maṇḍala 3 (with his family), incl. 3.33 and 3.62.10"
+  - label: "Appears in"
+    value: "Ṛgveda; Rāmāyaṇa, Bāla Kāṇḍa; Mahābhārata; Purāṇas (Hariścandra legend)"
+  - label: "Earlier name"
+    value: "King Kauśika"
+  - label: "Disciples"
+    value: "Rāma and Lakṣmaṇa"
+faq:
+  - q: "Who wrote the Gayatri mantra?"
+    a: "The Ṛgvedic tradition credits Viśvāmitra as the seer of the Gāyatrī mantra, Ṛgveda 3.62.10."
+  - q: "How did Vishvamitra become a brahmarshi?"
+    a: "As King Kauśika he tried to seize Vasiṣṭha's wish-granting cow and was defeated; he then performed tapas for thousands of years, despite failures through anger and Menakā, to become a brahmarṣi."
+  - q: "Does Vishvamitra's story show varna could change easily?"
+    a: "It shows varṇa change was thought possible, but the texts present it as an extraordinary, nearly impossible feat, not a routine one."
+  - q: "What did Vishvamitra teach Rama?"
+    a: "In the Bāla Kāṇḍa he took Rāma and Lakṣmaṇa to protect his sacrifice, taught them divine weapons and led them to Mithilā, where Rāma married Sītā."
+search_terms: ["Vishwamitra rishi", "Gayatri mantra seer Vishwamitra", "Vishwamitra Vasishtha rivalry", "Vishwamitra Menaka", "kshatriya to brahmarishi"]
+related: [vasishtha, gayatri-mantra, rigveda, valmiki-ramayana, harishchandra]
 verses:
   - ref: "Ṛgveda 3.62.10 (Gāyatrī mantra)"
     translation: "Let us meditate on the excellent radiance of the god Savitṛ; may he stir our thoughts."

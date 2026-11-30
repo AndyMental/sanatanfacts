@@ -6,6 +6,30 @@ aliases: ["Shunahshepa", "Sunahsepa", "Harishchandra and Rohita", "Shunashepa le
 short: "In the Aitareya Brāhmaṇa, King Hariścandra vows his son to Varuṇa. The son, Rohita, buys the brāhmaṇa boy Śunaḥśepa from his father as a substitute victim. Bound to the stake, Śunaḥśepa praises the gods with Ṛgvedic hymns, his bonds fall away, and Viśvāmitra adopts him. No sacrifice takes place."
 category: story
 tags: [vedic, brahmana, rigveda, varuna, harishchandra, vishvamitra, human-sacrifice]
+keyfacts:
+  - label: "Source text and location"
+    value: "Aitareya Brāhmaṇa 7.13–7.18; hymns of Ṛgveda 1.24–1.30 ascribed to Śunaḥśepa"
+  - label: "Main figures"
+    value: "Hariścandra, Rohita, Śunaḥśepa, Ajīgarta, Varuṇa, Viśvāmitra"
+  - label: "Theme"
+    value: "A threatened sacrifice averted by prayer; redemption and release"
+  - label: "Ritual use"
+    value: "Recited at the royal consecration (rājasūya), per the Śāṅkhāyana Śrauta Sūtra"
+  - label: "Outcome"
+    value: "Śunaḥśepa's bonds fall away and Viśvāmitra adopts him as Devarāta, 'god-given'"
+faq:
+  - q: "Does the Śunaḥśepa story show human sacrifice in the Vedas?"
+    a: "The text presents a threatened sacrifice that does not take place: the gods free Śunaḥśepa and the father who sold him is condemned. Scholars debate whether it remembers an older practice."
+  - q: "Who was Śunaḥśepa?"
+    a: "He was the middle son of the poor brāhmaṇa Ajīgarta, bought by Rohita for a hundred cows as a substitute victim for Varuṇa. After his prayers freed him, Viśvāmitra adopted him as Devarāta."
+  - q: "Which Ṛgveda hymns are linked to Śunaḥśepa?"
+    a: "Ṛgveda 1.24–1.30 are ascribed to him."
+search_terms:
+  - "Shunahshepa story"
+  - "Sunahsepa Harishchandra Rohita"
+  - "Shunashepa Aitareya Brahmana"
+  - "human sacrifice Vedas Shunahshepa"
+  - "Devarata Vishvamitra"
 related: [rigveda, varuna, vishvamitra, harishchandra, yajna]
 verses: []
 misconceptions:

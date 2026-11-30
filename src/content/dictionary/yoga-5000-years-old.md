@@ -4,6 +4,32 @@ aliases: ["Yoga 5000 years", "Ancient yoga Indus Valley", "Pashupati seal yoga"]
 short: "A common claim based mainly on the Indus 'Pashupati' seal (c. 2500 BCE), whose seated figure some read as a yogī. The seal is ambiguous and the script is undeciphered. Textual evidence for yoga as a practice begins with the Upaniṣads (c. mid-1st millennium BCE), so roughly 2,500 years is defensible."
 category: statement
 tags: [yoga, history, indus-valley, dating, disputed]
+keyfacts:
+  - label: "Source"
+    value: "Tourism, International Yoga Day messaging and studio websites, based mainly on the Indus 'Pashupati' seal (c. 2500 BCE)"
+  - label: "Claim"
+    value: "Yoga has been practised for 5,000 years"
+  - label: "Context"
+    value: "Marshall (1931) read the seal figure as proto-Śiva in a yogic posture; the script is undeciphered"
+  - label: "Earliest clear texts"
+    value: "Kaṭha Upaniṣad 2.3.10–11 and Śvetāśvatara Upaniṣad 2.8–15, roughly 5th–3rd centuries BCE"
+  - label: "Verdict"
+    value: "Views differ: about 2,500 years of documented yoga is defensible"
+  - label: "Later milestones"
+    value: "Yoga Sūtra c. 400 CE; haṭha-yoga texts from the 11th century"
+faq:
+  - q: "Is yoga 5,000 years old?"
+    a: "The claim rests on an ambiguous Indus seal; documented yoga practice begins with the Upaniṣads, so about 2,500 years is defensible."
+  - q: "What is the Pashupati seal?"
+    a: "A Mohenjo-daro seal showing a seated figure that Marshall read as proto-Śiva in a yogic posture; many archaeologists now consider that reading speculative."
+  - q: "Where is yoga first described in the texts?"
+    a: "The Kaṭha Upaniṣad defines yoga as the steady holding of the senses (2.3.11), and the Śvetāśvatara describes posture, breath control and meditation (2.8–15)."
+search_terms:
+  - "how old is yoga"
+  - "is yoga 5000 years old"
+  - "Pashupati seal yoga"
+  - "origin of yoga history"
+  - "yoga Indus Valley"
 related: [yoga, yogas-chitta-vritti-nirodhah, asana, yoga-is-asana]
 misconceptions:
   - claim: "Yoga has been practised for 5,000 years, as proven by the Indus Valley seals."

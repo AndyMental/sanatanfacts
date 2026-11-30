@@ -6,6 +6,33 @@ aliases: ["Gotram", "clan lineage", "sagotra"]
 short: "A patrilineal clan traced to an ancient ṛṣi, such as Bharadvāja, Kaśyapa or Vasiṣṭha. Marriage within the same gotra (sagotra) is forbidden by the Dharmaśāstras. Claims that gotra tracks the Y chromosome are not supported by genetic studies."
 category: society
 tags: [lineage, marriage, rishi, kinship, dharmashastra]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Gotra, originally 'cow-pen', hence 'family group'"
+  - label: "Key texts"
+    value: "Bṛhadāraṇyaka Upaniṣad 2.2.4; Baudhāyana Śrautasūtra, Pravarādhyāya; Manusmṛti 3.5"
+  - label: "Inheritance"
+    value: "Patrilineal; traced to a ṛṣi ancestor"
+  - label: "Paired concept"
+    value: "Pravara: the list of one to five ṛṣis linked to the lineage"
+  - label: "Marriage rule"
+    value: "Sagotra marriage forbidden by Dharmaśāstra; legal under Indian law"
+  - label: "Original seven ṛṣis"
+    value: "Gautama, Bharadvāja, Viśvāmitra, Jamadagni, Vasiṣṭha, Kaśyapa, Atri (Agastya often added)"
+faq:
+  - q: "What is gotra?"
+    a: "A gotra is a patrilineal, exogamous clan named after a ṛṣi ancestor. It is recited with the pravara in rituals such as saṅkalpa and marriage."
+  - q: "Is same gotra marriage illegal in India?"
+    a: "No. Sagotra marriage is legal under the Hindu Marriage Act 1955, and the Supreme Court has ruled that khap panchāyats punishing such couples act illegally (Shakti Vahini v. Union of India, 2018)."
+  - q: "Is gotra based on the Y chromosome?"
+    a: "No. Gotras are traced through lineage and teacher-student succession, and many communities adopted them by affiliation. Genetic studies have not shown that a gotra shares a single Y-chromosome lineage."
+search_terms:
+  - "what is gotra"
+  - "same gotra marriage"
+  - "gotra Y chromosome"
+  - "list of gotras rishis"
+  - "gotra and pravara"
+  - "Hindu gotra system"
 related: [vivaha, varna, jati, rina, shraddha]
 verses: []
 misconceptions:

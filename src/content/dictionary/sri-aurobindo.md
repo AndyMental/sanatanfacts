@@ -6,6 +6,31 @@ aliases: ["Aurobindo Ghose", "Aurobindo", "Sri Aurobindo Ghosh"]
 short: "Revolutionary nationalist turned yogi and philosopher (1872–1950). After his acquittal in the Alipore Bomb Case he moved to Pondicherry, where he developed Integral Yoga and wrote The Life Divine and Savitri."
 category: person
 tags: [modern, yoga, philosopher, nationalist, integral-yoga]
+keyfacts:
+  - label: "Era"
+    value: "1872–1950"
+  - label: "Region"
+    value: "Educated in England; Baroda; Bengal; Pondicherry"
+  - label: "Tradition / school"
+    value: "Integral Yoga"
+  - label: "Known for"
+    value: "Radical nationalism, then philosophy of spiritual evolution and the supramental descent"
+  - label: "Key works"
+    value: "The Life Divine; The Synthesis of Yoga; Essays on the Gita; Savitri"
+  - label: "Collaborator"
+    value: "Mirra Alfassa, 'the Mother'; Sri Aurobindo Ashram (1926)"
+  - label: "Alipore Bomb Case"
+    value: "Arrested 1908, acquitted 1909 (defended by C. R. Das)"
+faq:
+  - q: "Who was Sri Aurobindo?"
+    a: "A revolutionary nationalist turned yogi and philosopher (1872–1950) who developed Integral Yoga in Pondicherry and wrote The Life Divine and Savitri."
+  - q: "Was Aurobindo convicted in the Alipore Bomb Case?"
+    a: "No. He was arrested in 1908 and acquitted in 1909, defended by C. R. Das; his brother Barindra Kumar Ghose was convicted."
+  - q: "What is Integral Yoga?"
+    a: "Aurobindo's yoga combining the Gītā's paths of works, knowledge and devotion with Tantric ideas of transformation, aiming at a 'supramental' change of earthly life rather than escape from it."
+  - q: "Is Aurobindo's Savitri a retelling of the Mahabharata?"
+    a: "It takes the Sāvitrī–Satyavān episode as a symbolic frame for his own vision of the soul conquering death; it is a free philosophical reworking."
+search_terms: ["Sri Aurobindo", "Aurobindo Integral Yoga", "The Life Divine Aurobindo", "Aurobindo Alipore bomb case", "Aurobindo Savitri poem"]
 related: [the-mother, savitri, vivekananda, bhagavad-gita, vedanta]
 misconceptions:
   - claim: "Aurobindo was convicted as the mastermind of the Alipore bomb conspiracy."

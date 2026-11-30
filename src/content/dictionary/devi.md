@@ -6,6 +6,27 @@ aliases: ["Devi", "Mahādevī", "Śakti", "the Goddess", "Ādi Parāśakti"]
 short: "'Goddess': both any female deity and, in Śākta traditions, the one supreme Goddess (Mahādevī) of whom Durgā, Kālī, Lakṣmī, Sarasvatī, Pārvatī and Lalitā are forms; her key text is the Devī Māhātmya."
 category: deity
 tags: [devi, shakta, goddess, devi-mahatmya]
+keyfacts:
+  - label: "Also known as"
+    value: "Mahādevī, Śakti"
+  - label: "Forms"
+    value: "Durgā, Kālī, Lakṣmī, Sarasvatī, Pārvatī, Lalitā, Cāmuṇḍā"
+  - label: "Associated texts"
+    value: "Devī Māhātmya; Devī Bhāgavata Purāṇa; Ṛgveda 10.125 (Devī Sūkta)"
+  - label: "Sacred sites"
+    value: "51 (or 108) Śakti Pīṭhas"
+  - label: "Traditions"
+    value: "Śākta (supreme); Śaiva and Vaiṣṇava (inseparable from Śiva or Viṣṇu)"
+  - label: "Devī Māhātmya episodes"
+    value: "Madhu and Kaiṭabha; Mahiṣāsura; Śumbha and Niśumbha"
+faq:
+  - q: "Who is Devi?"
+    a: "Devī means 'goddess'. It names any female deity and, in Śākta traditions, the one supreme Goddess (Mahādevī), of whom Durgā, Kālī, Lakṣmī, Sarasvatī, Pārvatī and Lalitā are forms."
+  - q: "Are goddesses only consorts of male gods?"
+    a: "No. Śākta traditions hold the Goddess to be supreme; in the Devī Māhātmya the gods' powers combine to form her, and the Devī Bhāgavata Purāṇa identifies her with Brahman."
+  - q: "What is the Devi Sukta?"
+    a: "Ṛgveda 10.125, in which the goddess Vāc (Speech) declares herself the power behind all the gods. Śāktas recite it as the Devī Sūkta."
+search_terms: ["Devi goddess", "who is Mahadevi", "Shakti supreme goddess", "Devi Mahatmya", "forms of Devi", "Hindu mother goddess"]
 related: [durga, kali, lakshmi, sarasvati, parvati, lalita, mahavidya, saptamatrika, deva, brahman]
 verses:
   - ref: "Ṛgveda 10.125 (Devī Sūkta / Vāk Sūkta)"

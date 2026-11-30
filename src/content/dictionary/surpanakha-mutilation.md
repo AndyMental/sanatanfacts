@@ -6,7 +6,29 @@ aliases: ["Surpanakha", "Shurpanakha nose cut", "Panchavati episode"]
 short: "In the Araṇya Kāṇḍa, Rāvaṇa's sister Śūrpaṇakhā proposes to Rāma and then to Lakṣmaṇa and is mocked by both. When she rushes at Sītā to devour her, Rāma has Lakṣmaṇa cut off her nose and ears. This sets off the war with Khara and Rāvaṇa's revenge."
 category: story
 tags: [ramayana, aranya-kanda, surpanakha, lakshmana, rama, sita]
-related: [sita-harana, lakshmana-rekha, ravana]
+keyfacts:
+  - label: "Source text and location"
+    value: "Vālmīki Rāmāyaṇa, Araṇya Kāṇḍa, at Pañcavaṭī"
+  - label: "Main figures"
+    value: "Śūrpaṇakhā, Rāma, Lakṣmaṇa, Sītā; afterwards Khara and Rāvaṇa"
+  - label: "Theme"
+    value: "Proposal and mockery, an attack on Sītā, and the disfigurement that sets off the war"
+  - label: "Sequence in Vālmīki"
+    value: "Proposal, mockery by both brothers, lunge at Sītā, then Lakṣmaṇa cuts off her nose and ears"
+  - label: "Where popular retellings differ"
+    value: "Retellings make her more monstrous or more sympathetic; Kamban gives her a beautiful disguise; films such as Adipurush change the scene"
+faq:
+  - q: "Why did Lakṣmaṇa cut off Śūrpaṇakhā's nose?"
+    a: "In Vālmīki, after both brothers mock her proposals, Śūrpaṇakhā rushes at Sītā to devour her. Rāma stops her and tells Lakṣmaṇa to disfigure her, and Lakṣmaṇa cuts off her nose and ears."
+  - q: "What happened after Śūrpaṇakhā was disfigured?"
+    a: "She ran to her brother Khara, whose army of fourteen thousand Rāma destroyed, and then to Rāvaṇa, whose desire for Sītā she inflamed, leading to the abduction."
+search_terms:
+  - "Surpanakha nose cut story"
+  - "why Lakshmana cut Shurpanakha nose"
+  - "Shurpanakha Ramayana"
+  - "Panchavati episode Ramayana"
+  - "Surpanakha Valmiki"
+related: [sita-harana, lakshmana-rekha, ravana, shurpanakha, lakshmana, sita]
 verses: []
 misconceptions:
   - claim: "Śūrpaṇakhā was mutilated simply for expressing desire."

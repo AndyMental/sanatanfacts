@@ -6,6 +6,31 @@ aliases: ["Saha Navavatu", "Om Saha Navavatu", "Taittiriya Shanti", "Katha Upani
 short: "The śānti invocation of the Kṛṣṇa Yajurveda Upaniṣads (Taittirīya 2.1, Kaṭha, Śvetāśvatara): 'May He protect us both; may He nourish us both; may we work together with vigour; may our study be brilliant; may we not hate each other.' It is a prayer of teacher and student."
 category: verse
 tags: [upanishad, shanti-mantra, taittiriya, education]
+keyfacts:
+  - label: "Source"
+    value: "Taittirīya Upaniṣad 2.1; śānti of the Kṛṣṇa Yajurveda Upaniṣads, also chanted with the Kaṭha and Śvetāśvatara"
+  - label: "Speaker"
+    value: "Teacher and student praying together"
+  - label: "Context"
+    value: "Recited before study, in schools, yoga classes and Vedānta classes"
+  - label: "Grammar"
+    value: "Dual forms (nau, karavāvahai, vidviṣāvahai): 'us two'"
+  - label: "Threefold śāntiḥ"
+    value: "Peace from ādhyātmika, ādhibhautika and ādhidaivika troubles"
+faq:
+  - q: "What is the meaning of Om Saha Navavatu?"
+    a: "'May He protect us both together. May He nourish us both together. May we work together with energy. May our study be luminous. May we not hate one another.' It is a prayer of teacher and student."
+  - q: "Which Upanishad is Saha Navavatu from?"
+    a: "It opens Taittirīya Upaniṣad 2.1 and is the traditional śānti of the Kṛṣṇa Yajurveda Upaniṣads, also chanted with the Kaṭha and Śvetāśvatara."
+  - q: "Why is shanti said three times?"
+    a: "Traditionally, for peace from three kinds of trouble: from oneself, from other beings, and from natural or divine forces."
+search_terms:
+  - "om saha navavatu meaning"
+  - "saha navavatu mantra"
+  - "Taittiriya shanti mantra"
+  - "teacher student prayer Sanskrit"
+  - "saha navavatu lyrics"
+  - "Hindu school prayer"
 related: [shanti-mantras, taittiriya-upanishad, katha-upanishad, guru]
 verses:
   - ref: "Taittirīya Upaniṣad 2.1 (śānti of the Kṛṣṇa Yajurveda Upaniṣads)"

@@ -6,6 +6,33 @@ aliases: ["Gaya", "Vishnupad", "Gaya Shraddha", "Phalgu", "Pitri Paksha Mela"]
 short: "Gayā in Bihar, on the Phalgu river, is the foremost tīrtha for ancestor rites (śrāddha and piṇḍa-dāna), centred on the Viṣṇupada footprint temple. Nearby Bodh Gayā is where the Buddha attained awakening."
 category: place
 tags: [tirtha, shraddha, ancestors, vaishnava, bihar, buddhist]
+keyfacts:
+  - label: "Region / state"
+    value: "Bihar, on the Phalgu river"
+  - label: "Associated deity"
+    value: "Viṣṇu (Viṣṇupada footprint temple)"
+  - label: "Mentioned in"
+    value: "Vāyu Purāṇa (Gayā-māhātmya); Mahābhārata, Āraṇyakaparvan"
+  - label: "Best known for"
+    value: "Śrāddha and piṇḍa-dāna for ancestors, especially during Pitṛ Pakṣa"
+  - label: "Key sites"
+    value: "Viṣṇupada temple, Phalgu river, Akṣayavaṭa, many vedīs (altars)"
+  - label: "Present temple"
+    value: "Viṣṇupada temple built in 1787 with patronage from Ahilyābāī Holkar"
+faq:
+  - q: "Why is Gaya important for pind daan?"
+    a: "The Gayā-māhātmya of the Vāyu Purāṇa says Viṣṇu set his foot on the asura Gayāsura, who asked that the place forever grant liberation to ancestors honoured there. Families therefore offer piṇḍas at Gayā, especially during Pitṛ Pakṣa."
+  - q: "Are Gaya and Bodh Gaya the same place?"
+    a: "No. Gayā town has the Viṣṇupada temple and the śrāddha rites, while Bodh Gayā, about 12 km south, has the Mahābodhi temple where the Buddha's awakening is placed."
+  - q: "Who performs the rites at Gaya?"
+    a: "The Gayāwāl priests hold hereditary rights over the ancestral rites at Gayā."
+search_terms:
+  - "Gaya pind daan"
+  - "Gaya shraddha"
+  - "Vishnupad temple Gaya"
+  - "Gaya Pitru Paksha"
+  - "Gayasura story"
+  - "Hindu ancestor rites Gaya"
 related: [kashi, prayaga, tirtha, nalanda]
 misconceptions:
   - claim: "Gayā and Bodh Gayā are the same sacred site."

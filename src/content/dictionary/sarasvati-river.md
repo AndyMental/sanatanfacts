@@ -6,7 +6,33 @@ aliases: ["Saraswati River", "Sarasvati river"]
 short: "The river-goddess most praised in the Ṛgveda, described as flowing from the mountains to the sea; its identification with the Ghaggar-Hakra system and the timing of its drying are actively debated."
 category: deity
 tags: [vedic, river, rigveda, geography, archaeology]
-related: [sarasvati, ganga, veda, rigveda]
+keyfacts:
+  - label: "Region / state"
+    value: "Most often identified with the Ghaggar-Hakra system (Haryana, Rajasthan, Cholistan); a minority view favours the Helmand"
+  - label: "Associated deity"
+    value: "Sarasvatī as river-goddess; later the goddess of learning"
+  - label: "Mentioned in"
+    value: "Ṛgveda 2.41.16, 6.61, 7.95, 10.75.5; Mahābhārata, Śalya Parva"
+  - label: "Best known for"
+    value: "'Best of mothers, best of rivers, best of goddesses' (ṚV 2.41.16)"
+  - label: "Vanishing point"
+    value: "Vinaśana, where later texts say it disappears into the desert"
+  - label: "Later tradition"
+    value: "Said to join the Gaṅgā and Yamunā invisibly at Prayāga"
+faq:
+  - q: "Was the Sarasvatī river real?"
+    a: "A real river is meant: the Ṛgveda places it between the Yamunā and the Sutlej, and most scholars identify it with the Ghaggar-Hakra, though which river and how large it was are debated."
+  - q: "Has science proven the Vedic Sarasvatī flowed from the Himalaya?"
+    a: "Studies show the Ghaggar-Hakra was once Himalaya-fed, but other work dates the loss of that flow to before any likely date of the Ṛgveda, so the match is still debated."
+  - q: "Where did the Sarasvatī disappear?"
+    a: "Later Vedic texts and the Mahābhārata describe it vanishing into the desert at Vinaśana."
+search_terms:
+  - "Saraswati river history"
+  - "is Saraswati river real"
+  - "Ghaggar Hakra Saraswati"
+  - "lost river Sarasvati"
+  - "Rigveda Sarasvati river"
+related: [sarasvati, ganga, veda, rigveda, prayaga]
 verses:
   - ref: "Ṛgveda 2.41.16"
     translation: "Best of mothers, best of rivers, best of goddesses, Sarasvatī."

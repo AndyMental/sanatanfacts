@@ -6,6 +6,33 @@ aliases: ["Krishna", "Vāsudeva", "Govinda", "Gopāla", "Mādhava", "Keśava", "
 short: "Avatāra of Viṣṇu (for Gauḍīya Vaiṣṇavas the supreme God himself), teacher of the Bhagavad Gītā, the cowherd child of Vṛndāvana and king of Dvārakā in the Mahābhārata, Harivaṃśa and Bhāgavata Purāṇa."
 category: deity
 tags: [vaishnava, avatara, bhagavad-gita, mahabharata, bhagavata-purana]
+keyfacts:
+  - label: "Also known as"
+    value: "Vāsudeva, Govinda, Gopāla, Mādhava, Keśava"
+  - label: "Consort"
+    value: "Rādhā (in devotional tradition)"
+  - label: "Abode"
+    value: "Gokula and Vṛndāvana (childhood); Mathurā and Dvārakā (as prince and king)"
+  - label: "Associated texts"
+    value: "Mahābhārata incl. Bhagavad Gītā; Harivaṃśa; Viṣṇu Purāṇa Book 5; Bhāgavata Purāṇa Book 10"
+  - label: "Theological status"
+    value: "Eighth avatāra of Viṣṇu in most lists; svayam bhagavān for Gauḍīya Vaiṣṇavas (Bhāgavata 1.3.28)"
+  - label: "Early evidence"
+    value: "Heliodorus pillar (c. 113 BCE) shows worship of Vāsudeva"
+faq:
+  - q: "Did Krishna have 16,000 wives?"
+    a: "The Bhāgavata (10.59) and Viṣṇu Purāṇa (5.29) say Naraka had imprisoned some 16,000 princesses; after Kṛṣṇa killed Naraka he married them at their request to give them status and homes. The texts present it as rescue, not a harem."
+  - q: "Is Krishna an avatar of Vishnu or the supreme God?"
+    a: "Śrī Vaiṣṇavas and Mādhvas treat him as an avatāra of Viṣṇu, while Gauḍīyas and Vallabha's Puṣṭimārga, citing Bhāgavata 1.3.28, hold him to be the source of all avatāras."
+  - q: "Where are Krishna's stories told?"
+    a: "His role in the war and the Gītā is in the Mahābhārata; his childhood is told in the Harivaṃśa, Viṣṇu Purāṇa Book 5 and, most fully, Bhāgavata Purāṇa Book 10."
+search_terms:
+  - "Lord Krishna"
+  - "who is Krishna"
+  - "Krishna 16000 wives"
+  - "Krishna avatar of Vishnu"
+  - "Hindu god Krishna"
+  - "Krishna Bhagavad Gita teacher"
 related: [bhagavad-gita, radha, balarama, vishnu, mahabharata, bhagavata-purana, jagannatha, vitthala]
 verses:
   - ref: "Bhagavad Gītā 4.7–8"

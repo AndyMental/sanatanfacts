@@ -6,6 +6,27 @@ aliases: ["Mathura", "Madhupuri", "Krishna Janmabhoomi", "Braj"]
 short: "Mathurā on the Yamunā is Kṛṣṇa's birthplace in the Harivaṃśa and Bhāgavata Purāṇa, one of the Sapta Purī, and the heart of Braj. It was also a great centre of Buddhist, Jain and Kuṣāṇa-era art."
 category: place
 tags: [tirtha, sapta-puri, krishna, vaishnava, yamuna, braj, uttar-pradesh]
+keyfacts:
+  - label: "Region / state"
+    value: "On the Yamunā, western Uttar Pradesh (Braj)"
+  - label: "Associated deity"
+    value: "Kṛṣṇa (birthplace)"
+  - label: "Mentioned in"
+    value: "Harivaṃśa; Bhāgavata Purāṇa Book 10; Megasthenes via Arrian's Indica 8"
+  - label: "Pilgrimage group"
+    value: "Sapta Purī"
+  - label: "Best known for"
+    value: "Kṛṣṇa's birth in Kaṃsa's prison"
+  - label: "Archaeology"
+    value: "Mathurā school of sculpture; Jain stūpa at Kaṅkālī Ṭīlā; Kuṣāṇa portraits"
+faq:
+  - q: "Why is Mathura important?"
+    a: "In the Harivaṃśa and Bhāgavata Purāṇa it is Kṛṣṇa's birthplace, the city of Kaṃsa; it is one of the Sapta Purī and the urban heart of Braj."
+  - q: "Was Mathura only a Krishna city?"
+    a: "No. Archaeology shows a major multi-religious city with a Jain stūpa, Buddhist monasteries, Kuṣāṇa royal portraits and Bhāgavata imagery."
+  - q: "Did Megasthenes mention Mathura?"
+    a: "Arrian, citing Megasthenes, mentions the Sourasenoi whose city is Methora and who honour a 'Herakles'; many scholars read this as early Kṛṣṇa-Vāsudeva worship, but the identification is an inference."
+search_terms: ["Mathura Krishna birthplace", "Mathura Sapta Puri", "Krishna Janmabhoomi Mathura", "Mathura history", "Braj Mathura Vrindavan"]
 related: [vrindavana, yamuna, sapta-puri, dvaraka, krishna]
 misconceptions:
   - claim: "Mathurā was only ever a Kṛṣṇa city."

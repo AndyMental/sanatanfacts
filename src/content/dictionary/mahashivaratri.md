@@ -6,7 +6,33 @@ aliases: ["Maha Shivaratri", "Mahashivratri", "Shivaratri", "Great Night of Shiv
 short: "The 'great night of Śiva', observed on the fourteenth night of the dark half of Māgha/Phālguna (February–March) with fasting, night-long vigil, and abhiṣeka of the liṅga. Its stories include Śiva's appearance as a pillar of light and his marriage to Pārvatī."
 category: festival
 tags: [festival, shiva, shaiva, vigil, fasting, linga]
-related: [shaivism, upavasa, rudraksha, abhisheka]
+keyfacts:
+  - label: "When"
+    value: "Fourteenth night of the dark fortnight of Māgha (amānta) or Phālguna (pūrṇimānta), February–March"
+  - label: "Where"
+    value: "Across India; major celebrations at the twelve Jyotirliṅgas and Paśupatināth, Kathmandu"
+  - label: "Key rites"
+    value: "Fasting, night-long vigil, japa and abhiṣeka of the liṅga with water, milk, honey and bilva in four praharas"
+  - label: "Textual basis"
+    value: "Śiva Purāṇa, Koṭirudra Saṃhitā; Liṅga Purāṇa 1.17 (Liṅgodbhava); Garuḍa and Skanda Purāṇa māhātmyas"
+  - label: "Regional names"
+    value: "Maha Shivaratri, Mahashivratri, Shivaratri"
+  - label: "Associated stories"
+    value: "Liṅgodbhava; Śiva's marriage to Pārvatī; drinking the poison of the churning; the hunter and the bilva tree"
+faq:
+  - q: "Why is Mahāśivarātri celebrated?"
+    a: "The Purāṇas give several reasons: Śiva's appearance as an endless pillar of light, his marriage to Pārvatī, his drinking of the poison from the churning, and the hunter who unknowingly worshipped the liṅga all night."
+  - q: "How is Mahāśivarātri observed?"
+    a: "Devotees fast, stay awake all night and perform abhiṣeka of the liṅga with water, milk, honey and bilva leaves in four watches."
+  - q: "Is bhāṅg required on Mahāśivarātri?"
+    a: "No. Bhāṅg is a popular custom among some devotees, but no major scripture prescribes it as part of the Śivarātri vow."
+search_terms:
+  - "Maha Shivaratri significance"
+  - "why is Mahashivratri celebrated"
+  - "Shivaratri vrat rules"
+  - "Shivaratri hunter story"
+  - "Hindu festival of Shiva"
+related: [shaivism, upavasa, rudraksha, abhisheka, shiva, jyotirlinga]
 verses: []
 misconceptions:
   - claim: "Mahāśivarātri is the night of Śiva's marriage to Pārvatī, and that is its only meaning."

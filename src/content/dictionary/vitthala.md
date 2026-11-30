@@ -6,7 +6,35 @@ aliases: ["Vitthala", "Vithoba", "Pāṇḍuraṅga", "Pandharinath"]
 short: "Form of Kṛṣṇa-Viṣṇu worshipped at Pandharpur, Maharashtra, standing on a brick with hands on hips; centre of the Vārkarī bhakti movement of Jñāneśvar, Nāmdev and Tukārām."
 category: deity
 tags: [vaishnava, maharashtra, varkari, bhakti, pandharpur]
-related: [krishna, vishnu, jnaneshvar, tukaram, namdev, dashavatara]
+keyfacts:
+  - label: "Also known as"
+    value: "Vithoba, Pāṇḍuraṅga, Pandharinath"
+  - label: "Form of"
+    value: "Kṛṣṇa-Viṣṇu, standing on a brick with hands on hips"
+  - label: "Consort"
+    value: "Rukmiṇī (Rakhumāī), in a separate shrine"
+  - label: "Abode"
+    value: "Pandharpur temple on the Bhīmā (Candrabhāgā) river, Maharashtra"
+  - label: "Associated texts"
+    value: "Pāṇḍuraṅga Māhātmya; abhaṅgas of Nāmdev and Tukārām"
+  - label: "Main festivals"
+    value: "Āṣāḍhī Ekādaśī, reached by the annual vārī pilgrimage on foot"
+  - label: "Tradition"
+    value: "Vārkarī bhakti movement of Jñāneśvar, Nāmdev, Janābāī, Eknāth and Tukārām"
+faq:
+  - q: "Why does Viṭṭhala stand on a brick?"
+    a: "The Pāṇḍuraṅga Māhātmya tells that Kṛṣṇa visited his devotee Puṇḍalīka, who was serving his aged parents and tossed him a brick to stand on while he waited. Pleased by this devotion to duty, Kṛṣṇa has stood on the brick ever since."
+  - q: "Is Viṭṭhala the ninth avatāra of Viṣṇu?"
+    a: "Some Marathi and Karnataka traditions place Viṭṭhala in the ninth position instead of the Buddha. This is a regional tradition, not the standard Purāṇic list."
+  - q: "What is the Pandharpur vārī?"
+    a: "Each year hundreds of thousands of Vārkarīs walk to Pandharpur for Āṣāḍhī Ekādaśī."
+search_terms:
+  - "Vitthal Pandharpur"
+  - "Vithoba god"
+  - "Panduranga Vitthala story"
+  - "Varkari wari Pandharpur"
+  - "Vitthal brick Pundalik"
+related: [krishna, vishnu, jnaneshwar, tukaram, namdev, dashavatara]
 misconceptions:
   - claim: "Viṭṭhala is the ninth avatāra of Viṣṇu, replacing the Buddha."
     correction: "Some Marathi and Karnataka traditions and sculptures place Viṭṭhala in the ninth position of the Daśāvatāra instead of the Buddha. This is a regional tradition, not the standard Purāṇic list (which usually has Buddha, or Balarāma). Both are present in practice."

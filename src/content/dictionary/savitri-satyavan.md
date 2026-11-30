@@ -6,6 +6,31 @@ aliases: ["Savitri Satyavan", "Savitri and Yama", "Pativrata Mahatmya", "Vat Sav
 short: "Princess Sāvitrī chooses the exiled prince Satyavān knowing he will die within a year. When Yama comes for him, she follows Death, wins boons through wise speech, and gets her husband back. Told by Mārkaṇḍeya in the Mahābhārata's Āraṇyaka Parva."
 category: story
 tags: [mahabharata, vana-parva, savitri, yama, pativrata, women]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Āraṇyaka Parva, Pativratāmāhātmya sub-parva (CE 3.277–3.283)"
+  - label: "Main figures"
+    value: "Sāvitrī, Satyavān, Yama, Aśvapati of Madra, Dyumatsena, Nārada"
+  - label: "Narrator"
+    value: "Mārkaṇḍeya, to Yudhiṣṭhira"
+  - label: "Theme"
+    value: "A woman's resolve and wise speech winning her husband back from Death"
+  - label: "Also told in"
+    value: "Basis of the Vaṭa Sāvitrī vrata observed by married women"
+  - label: "Where popular retellings differ"
+    value: "Often presented as meek obedience; in the text Sāvitrī chooses her own husband and out-argues Yama"
+faq:
+  - q: "How did Sāvitrī bring Satyavān back from Death?"
+    a: "She followed Yama, and pleased by her words he granted boons; the last, a hundred sons by Satyavān, could only be fulfilled if Satyavān lived, so Yama released him."
+  - q: "Where is the Sāvitrī story told?"
+    a: "In the Mahābhārata's Āraṇyaka Parva (CE 3.277–283), narrated by Mārkaṇḍeya to Yudhiṣṭhira."
+  - q: "Does the Sāvitrī story teach wifely subservience?"
+    a: "Not in the text: Sāvitrī chooses her own husband, overrides her father and Nārada, and out-argues Death."
+search_terms:
+  - "Savitri Satyavan story"
+  - "Savitri and Yama"
+  - "Vat Savitri vrat story"
+  - "Savitri Mahabharata"
 related: [savitri, yama, vat-savitri, nala-damayanti, nachiketa-yama]
 verses: []
 misconceptions:

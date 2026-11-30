@@ -6,6 +6,31 @@ aliases: ["Setting of the Bhagavad Gita", "Gita on the battlefield", "Arjuna Vis
 short: "The Bhagavad Gītā (Mahābhārata, Bhīṣma Parva, CE chapters 23–40) is Kṛṣṇa's dialogue with a despairing Arjuna between the armies at Kurukṣetra. The whole dialogue is reported by Sañjaya to Dhṛtarāṣṭra in a flashback after Bhīṣma's fall on the tenth day."
 category: story
 tags: [mahabharata, bhishma-parva, bhagavad-gita, krishna, arjuna, sanjaya, kurukshetra]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Bhīṣma Parva, critical edition chapters 23–40 (= Gītā 1–18)"
+  - label: "Main figures"
+    value: "Kṛṣṇa, Arjuna, Sañjaya, Dhṛtarāṣṭra"
+  - label: "Theme"
+    value: "Arjuna's moral crisis about duty and violence, answered by Kṛṣṇa's teaching"
+  - label: "Narrative frame"
+    value: "Reported by Sañjaya to Dhṛtarāṣṭra in flashback after Bhīṣma's fall on the tenth day"
+  - label: "Where popular retellings differ"
+    value: "Often shown as narrated live as the battle begins"
+faq:
+  - q: "Why is the Bhagavad Gita set on a battlefield?"
+    a: "Arjuna, seeing teachers and kin in the opposing army, refuses to fight, and Kṛṣṇa's teaching answers that crisis. The battlefield is the occasion; most of the eighteen chapters concern the self, action without attachment, devotion and knowledge."
+  - q: "Who narrates the Bhagavad Gita?"
+    a: "Sañjaya, given divine sight by Vyāsa, reports the dialogue to the blind king Dhṛtarāṣṭra. He does so after announcing Bhīṣma's fall, so the Gītā is told in flashback."
+  - q: "Does the Gita glorify war?"
+    a: "No. Before the war Kṛṣṇa goes on a peace embassy (Udyoga Parva), and readers differ on literal and allegorical readings; the text supports neither glorification of violence nor pure allegory alone."
+search_terms:
+  - "Bhagavad Gita battlefield setting"
+  - "why Gita was told at Kurukshetra"
+  - "who narrated Bhagavad Gita"
+  - "Sanjaya Dhritarashtra Gita"
+  - "Gita war violence"
+  - "Arjuna vishada yoga"
 related: [bhagavad-gita, kurukshetra, arjuna, krishna, sanjaya, ahimsa]
 verses:
   - ref: "Bhagavad Gītā 1.1"

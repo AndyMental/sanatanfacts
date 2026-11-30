@@ -4,6 +4,33 @@ aliases: ["Beef in Vedas", "Did Vedic people eat beef", "Goghna", "Aghnya", "Hol
 short: "Both slogans oversimplify. Vedic texts mention cattle sacrifice and eating (RV 10.86.14; Śatapatha Brāhmaṇa 3.1.2.21; madhuparka rites), and they also call the cow 'aghnyā', 'not to be killed'. Later Dharmaśāstra moved toward prohibition. How to read these passages remains disputed."
 category: statement
 tags: [veda, beef, cow, diet, disputed, ahimsa]
+keyfacts:
+  - label: "Source"
+    value: "Popular slogans on both sides; key passages are Ṛgveda 10.86.14, Śatapatha Brāhmaṇa 3.1.2.21 and the Gṛhyasūtra madhuparka rite"
+  - label: "Context"
+    value: "Vedic sacrificial, narrative and guest-offering passages, alongside the cow's epithet aghnyā, 'not to be killed'"
+  - label: "Commonly misquoted as"
+    value: "'The Vedas command eating beef' or 'The Vedas never mention killing cattle'"
+  - label: "Restriction in the texts"
+    value: "Śatapatha Brāhmaṇa 3.1.2.21 forbids cow and ox meat before reporting Yājñavalkya's dissent; Atharvaveda 12.4–5 stresses the cow's sanctity"
+  - label: "Later development"
+    value: "Dharmaśāstra and the kalivarjya lists ban cow-slaughter in the present age"
+  - label: "Verdict"
+    value: "Both slogans oversimplify; the passages exist and their meaning and scope are disputed"
+faq:
+  - q: "Did Vedic people eat beef?"
+    a: "Most Sanskritists read passages such as Ṛgveda 10.86.14 and some Brāhmaṇa rites as referring to cattle sacrifice and eating, while the Ārya Samāj and others reinterpret key words. The same texts also call the cow aghnyā, 'not to be killed', so the evidence points both ways."
+  - q: "Do the Vedas command eating beef?"
+    a: "No Vedic text commands everyday beef-eating. The passages concern sacrificial animals, Indra's feasts in the hymns, or the madhuparka guest-offering, where the cow could also be released."
+  - q: "What does aghnyā mean?"
+    a: "Aghnyā means 'not to be killed'. It is used many times in the Ṛgveda as an epithet of the cow and marks it as inviolable."
+search_terms:
+  - "beef in Vedas"
+  - "did Vedic people eat beef"
+  - "Rig Veda beef verse"
+  - "aghnya cow not to be killed"
+  - "Yajnavalkya beef Shatapatha Brahmana"
+  - "Hindu scriptures cow slaughter"
 related: [ahimsa, yajna, veda, dharmashastra, ahimsa-paramo-dharma]
 verses:
   - ref: "Ṛgveda 10.86.14 (Indra speaks)"

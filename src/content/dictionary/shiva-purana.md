@@ -6,6 +6,27 @@ aliases: ["Shiva Purana", "Shiv Mahapuran", "Śiva Mahāpurāṇa"]
 short: "Major Śaiva Purāṇa praising Śiva, his forms, the liṅga, the 12 jyotirliṅgas, Pārvatī and their sons. Printed editions have 7 saṃhitās (about 24,000 verses); compiled over many centuries, roughly 10th–14th c. CE for much of it. Smṛti."
 category: text
 tags: [purana, smriti, shaiva]
+keyfacts:
+  - label: "Type"
+    value: "Purāṇa (Mahāpurāṇa), smṛti"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Much of present text c. 10th–14th c. CE; Vāyavīya Saṃhitā perhaps older"
+  - label: "Traditional view"
+    value: "Narrated by Sūta from Vyāsa; once 12 saṃhitās and 100,000 verses"
+  - label: "Structure"
+    value: "7 saṃhitās, about 24,000 verses: Vidyeśvara, Rudra, Śatarudra, Koṭirudra, Umā, Kailāsa, Vāyavīya"
+  - label: "Key content"
+    value: "Liṅga origin, 12 jyotirliṅgas, Satī and Pārvatī, Kārttikeya and Gaṇeśa"
+faq:
+  - q: "What is in the Shiva Purana?"
+    a: "It praises Śiva as supreme lord, tells of the infinite pillar of fire and the origin of liṅga worship, Satī and Dakṣa's sacrifice, Pārvatī's penance and marriage, the births of Kārttikeya and Gaṇeśa, and lists the 12 jyotirliṅgas."
+  - q: "How many samhitas are in the Shiva Purana?"
+    a: "The printed vulgate has 7 saṃhitās and about 24,000 verses, though the text claims originally to have had 12 saṃhitās and 100,000 verses."
+  - q: "Are viral 'Shiv Puran upay' remedies in the Shiva Purana?"
+    a: "Many remedies circulated on social media are not found in the printed text. It does praise rudrākṣa, bilva, ash and liṅga worship, but specific modern 'upāy' should be checked before being attributed to it."
+search_terms: ["Shiva Purana", "Shiv Puran samhitas", "Shiv Puran upay authentic", "Shiva Purana date", "jyotirlinga list Shiva Purana"]
 related: [mahapurana, shiva, parvati, jyotirlinga, linga, ganesha]
 misconceptions:
   - claim: "Popular 'Śiva Purāṇa remedies' (e.g. specific rituals for money, exams or marriage shown in viral kathā clips) are stated in the Śiva Purāṇa."

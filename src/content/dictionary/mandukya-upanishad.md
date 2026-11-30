@@ -6,6 +6,34 @@ aliases: ["Mandukya Upanishad"]
 short: "Shortest principal Upaniṣad: 12 prose verses of the Atharvaveda that explain Om as the four states of the Self: waking, dream, deep sleep and the 'fourth' (turīya). Basis of Gauḍapāda's Kārikā, a founding text of Advaita."
 category: text
 tags: [upanishad, shruti, vedanta, atharvaveda, om, advaita]
+keyfacts:
+  - label: "Type"
+    value: "Śruti: Upaniṣad of the Atharvaveda"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Probably early centuries CE, among the latest principal Upaniṣads"
+  - label: "Traditional view"
+    value: "Śruti; the Muktikā Upaniṣad says it alone suffices for liberation"
+  - label: "Structure"
+    value: "12 prose verses, the shortest principal Upaniṣad"
+  - label: "Main commentators"
+    value: "Gauḍapāda (Māṇḍūkya Kārikā, c. 6th century CE) and Śaṅkara"
+  - label: "Key teaching"
+    value: "Om as the four states of the Self: waking, dream, deep sleep and turīya"
+faq:
+  - q: "What does the Māṇḍūkya Upaniṣad teach?"
+    a: "It explains Om as the four quarters of the Self: vaiśvānara (waking), taijasa (dream), prājña (deep sleep) and turīya, the peaceful 'fourth' beyond distinctions."
+  - q: "Is Gauḍapāda's Kārikā part of the Māṇḍūkya Upaniṣad?"
+    a: "The Upaniṣad is 12 verses; the 215-verse Kārikā is Gauḍapāda's commentary, though Madhva's school treated parts of it as śruti."
+  - q: "What is turīya?"
+    a: "The 'fourth' state of the Self in the Māṇḍūkya, beyond waking, dream and deep sleep, and beyond all distinctions."
+search_terms:
+  - "Mandukya Upanishad"
+  - "Mandukya Upanishad Om four states"
+  - "turiya meaning"
+  - "Gaudapada Karika"
+  - "shortest Upanishad"
 related: [upanishad, om, atman, atharvaveda, vedanta, prashna-upanishad]
 verses:
   - ref: "Māṇḍūkya Upaniṣad 2"

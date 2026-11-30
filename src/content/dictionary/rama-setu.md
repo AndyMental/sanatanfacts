@@ -6,7 +6,33 @@ aliases: ["Ram Setu", "Rama Setu", "Adam's Bridge", "Setu Bandha", "Nala Setu"]
 short: "Rāma Setu is the roughly 48 km chain of limestone and sand shoals between Dhanuṣkoṭi (India) and Mannar (Sri Lanka), revered as the bridge built by Nala for Rāma. Scientific evidence points to a natural formation, and no study has proven it man-made."
 category: place
 tags: [ramayana, geology, rameshvaram, sri-lanka, debate, law]
-related: [rameshvaram, lanka, kishkindha, hanuman]
+keyfacts:
+  - label: "Region / state"
+    value: "Between Dhanuṣkoṭi on Pamban island (Tamil Nadu, India) and Mannar island (Sri Lanka)"
+  - label: "Associated deity"
+    value: "Rāma; built by Nala, son of Viśvakarman, in tradition"
+  - label: "Mentioned in"
+    value: "Vālmīki Rāmāyaṇa, Yuddhakāṇḍa; Skanda Purāṇa, Setu-māhātmya"
+  - label: "Pilgrimage group"
+    value: "Part of the Rāmeśvaram pilgrimage (bathing at Dhanuṣkoṭi)"
+  - label: "Physical form"
+    value: "A roughly 48 km chain of limestone and sand shoals"
+  - label: "Scientific view"
+    value: "Natural formation by the evidence; no peer-reviewed study shows human construction"
+faq:
+  - q: "Is Rāma Setu man-made?"
+    a: "No peer-reviewed study has shown human construction; geologists describe limestone and coral shoals with sand shaped by currents and sea-level change."
+  - q: "Did NASA prove Rāma Setu is 1.7 million years old?"
+    a: "No. NASA said its images do not reveal the origin or age of the shoals, and the 1.7-million-year figure has no scientific basis."
+  - q: "Does the geology disprove the Rāmāyaṇa?"
+    a: "No. Geology addresses how the shoals formed; it neither confirms nor refutes the epic's religious meaning, and the Setu has long been revered as a tīrtha."
+search_terms:
+  - "Ram Setu man made or natural"
+  - "Adam's Bridge"
+  - "Ram Setu NASA"
+  - "Rama Setu age"
+  - "Ram Setu Sethusamudram"
+related: [rameshvaram, lanka, kishkindha, hanuman, rama-setu-nirmana, valmiki-ramayana]
 misconceptions:
   - claim: "NASA (or a 2017 Science Channel show) proved Rāma Setu is man-made and 1.7 million years old."
     correction: "NASA has said its images do not reveal the origin or age of the shoals and that it never dated them. The Science Channel segment was a speculative TV piece, not a peer-reviewed study. The '1.7 million years' figure has no scientific basis."

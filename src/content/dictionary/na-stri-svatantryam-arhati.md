@@ -6,6 +6,27 @@ aliases: ["Na Stri Swatantryam Arhati", "A woman does not deserve independence",
 short: "Manusmṛti 9.3: 'Her father guards her in childhood, her husband in youth, her sons in old age; a woman is not fit for independence.' The verse is genuine (cf. 5.148). It describes guardianship and dependence, and modern defenders and critics read it very differently."
 category: statement
 tags: [manusmriti, women, dharmashastra, gender, disputed]
+keyfacts:
+  - label: "Source"
+    value: "Manusmṛti 9.3 (parallel at 5.148)"
+  - label: "Speaker"
+    value: "Manu (Dharmaśāstra voice)"
+  - label: "Context"
+    value: "Section on guarding women, Manusmṛti 9.2–9.12"
+  - label: "Key word"
+    value: "Rakṣati: guards or protects"
+  - label: "Commentary"
+    value: "Medhātithi, Manubhāṣya"
+  - label: "Commonly misquoted as"
+    value: "A fabrication, or as 'only about protection'"
+faq:
+  - q: "Is 'na stri svatantryam arhati' really in the Manusmriti?"
+    a: "Yes. It is Manusmṛti 9.3, with a close parallel at 5.148, and verse 9.2 says men must keep their women dependent day and night."
+  - q: "Does the verse only mean women deserve protection?"
+    a: "Both protection and dependence are in the text. Rakṣati means guard or protect, but 9.2 and 5.147–148 speak of control and say a woman should do nothing independently."
+  - q: "Does this verse represent all of Sanatana Dharma?"
+    a: "No. The Manusmṛti is one Dharmaśāstra among many and was not universally applied law; the same text says women must be honoured (3.55–57), and the Upaniṣads record Gārgī and Maitreyī."
+search_terms: ["na stri svatantryam arhati meaning", "Manusmriti 9.3", "Manusmriti women independence verse", "pita rakshati kaumare", "Manu on women"]
 related: [manusmriti-law, yatra-naryastu, dharmashastra, dharmo-rakshati-rakshitah]
 verses:
   - ref: "Manusmṛti 9.3"

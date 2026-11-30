@@ -6,6 +6,30 @@ aliases: ["Sindoor", "Sindur", "Sindura", "vermilion"]
 short: "Red powder worn by many married women in the parting of the hair as a sign of marriage, and offered to deities such as Hanumān and Gaṇeśa. It is a widespread custom, not a Vedic injunction, and some commercial sindūr contains dangerous lead."
 category: symbol
 tags: [symbol, marriage, women, vermilion, custom]
+keyfacts:
+  - label: "Meaning"
+    value: "A sign of marriage for many women; red associated with auspiciousness, fertility and the Goddess"
+  - label: "Material / form"
+    value: "Vermilion or orange-red powder; traditionally cinnabar or red lead, both toxic"
+  - label: "Used in"
+    value: "Sindūradāna at north and east Indian weddings; offered to Hanumān, Gaṇeśa and village goddesses"
+  - label: "Textual basis"
+    value: "Not prescribed in the Gṛhyasūtra marriage rites (Āśvalāyana, Pāraskara); a later custom"
+  - label: "Safety"
+    value: "US health authorities have warned of lead in some products; FDA alert 2007, recall 2008"
+faq:
+  - q: "Is sindūr required by the Vedas?"
+    a: "No. The Gṛhyasūtra marriage rites do not mention sindūr; it is a later custom and is not traditional in many South Indian communities."
+  - q: "Does sindūr have health benefits?"
+    a: "No evidence supports health benefits, and some commercial sindūr contains dangerous lead."
+  - q: "Why is sindūr offered to Hanumān?"
+    a: "A popular folk story says Hanumān covered himself in sindūr after seeing Sītā wear it for Rāma's long life; it is not in Vālmīki."
+search_terms:
+  - "sindoor meaning"
+  - "why married women wear sindoor"
+  - "is sindoor Vedic"
+  - "sindoor lead warning"
+  - "Hanuman sindoor story"
 related: [vivaha, mangalasutra, tilaka, karva-chauth, hanuman]
 verses: []
 misconceptions:

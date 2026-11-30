@@ -6,6 +6,33 @@ aliases: ["Sati", "Suttee", "sahagamana", "anumarana"]
 short: "The practice of a widow burning herself, or being burnt, on her husband's pyre. It is praised in some later Dharmaśāstra and Purāṇic passages but absent from the Vedic rites and rejected by other authorities. It was abolished in Bengal in 1829 and is a crime in India today."
 category: society
 tags: [women, widows, reform, dharmashastra, colonial]
+keyfacts:
+  - label: "Meaning"
+    value: "'Good woman'; came to mean a widow dying on her husband's pyre (sahagamana) or with his relics (anumaraṇa)"
+  - label: "Textual basis"
+    value: "Not required by Vedic funeral rites (ṚV 10.18.8 calls the widow back to life); praised in some later smṛti and Purāṇic passages"
+  - label: "Opposed by"
+    value: "Commentators such as Medhātithi, who called it suicide; Manusmṛti 5.157–160 prescribes an austere widowhood instead"
+  - label: "Abolition"
+    value: "Abolished in Bengal in 1829 under Lord William Bentinck, with support from Raja Rammohan Roy"
+  - label: "Modern law"
+    value: "Commission of Sati (Prevention) Act, 1987, after the death of Roop Kanwar"
+  - label: "Regions"
+    value: "Memorial stones and temples found especially in Rajasthan and Karnataka"
+faq:
+  - q: "Is sati in the Vedas?"
+    a: "No. The Vedic funeral rites do not require it, and Ṛgveda 10.18.8 calls the widow to rise and return to the world of the living."
+  - q: "Does Manusmriti prescribe sati?"
+    a: "No. Manusmṛti prescribes an austere life for the widow (5.157–160), not self-immolation."
+  - q: "When was sati abolished?"
+    a: "It was abolished in Bengal in 1829 under Lord William Bentinck, with support from Raja Rammohan Roy. India passed the Commission of Sati (Prevention) Act in 1987."
+search_terms:
+  - "sati practice"
+  - "sati pratha"
+  - "is sati in the Vedas"
+  - "sati abolition 1829"
+  - "Hindu widow burning"
+  - "Rig Veda 10.18.8 widow"
 related: [widow-remarriage, women-in-vedic-period, antyeshti, dharmashastra]
 verses:
   - ref: "Ṛgveda 10.18.8"

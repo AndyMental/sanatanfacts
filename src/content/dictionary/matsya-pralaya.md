@@ -6,6 +6,30 @@ aliases: ["Manu and the fish", "Matsya avatar", "Indian flood myth", "Satyavrata
 short: "Manu saves a small fish, which grows huge and warns him of a coming flood. Manu builds a ship, and the fish tows it to a northern mountain, where Manu alone survives and repopulates the world. The story is first told in the Śatapatha Brāhmaṇa (1.8.1), then in the Mahābhārata and the Purāṇas."
 category: story
 tags: [vedic, brahmana, matsya, manu, flood, avatara, comparative-religion]
+keyfacts:
+  - label: "Source text and location"
+    value: "Śatapatha Brāhmaṇa 1.8.1.1–10 (earliest)"
+  - label: "Main figures"
+    value: "Manu (Satyavrata in the Purāṇas), the fish, Iḍā; in the Purāṇas the demon Hayagrīva"
+  - label: "Theme"
+    value: "A small fish saved by Manu saves him from the flood, and humankind begins again"
+  - label: "Also told in"
+    value: "Mahābhārata, Āraṇyaka Parva (Matsyopākhyāna); Matsya Purāṇa; Bhāgavata Purāṇa 8.24"
+  - label: "Where popular retellings differ"
+    value: "The fish is unnamed in the Śatapatha, Brahmā in the Mahābhārata and Viṣṇu only in the Purāṇas"
+faq:
+  - q: "Was the Matsya story copied from Noah's Ark?"
+    a: "No direct borrowing either way has been shown. Flood stories occur in many cultures, and the Indian version differs sharply: no punishment for sin, a fish as saviour, and Manu alone."
+  - q: "Is the fish Viṣṇu in the earliest version?"
+    a: "No. In the Śatapatha Brāhmaṇa the fish is not identified with any god; the Mahābhārata makes it Brahmā and the Purāṇas make it Viṣṇu's first avatāra."
+  - q: "Where is the Indian flood story first told?"
+    a: "In the Śatapatha Brāhmaṇa 1.8.1."
+search_terms:
+  - "Matsya avatar flood story"
+  - "Manu and the fish"
+  - "Hindu flood story Noah comparison"
+  - "Shatapatha Brahmana flood"
+  - "Satyavrata Manu Matsya"
 related: [matsya, manu, avatara, pralaya, dashavatara]
 verses: []
 misconceptions:

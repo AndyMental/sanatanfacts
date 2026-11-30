@@ -6,6 +6,33 @@ aliases: ["Nachiketa", "Nachiketas", "Nachiketan"]
 short: "Boy in the Kaṭha Upaniṣad whose father gives him to Death. He waits three nights at Yama's house, and with the third of his three boons asks what happens to a person after death."
 category: person
 tags: [upanishad, death, yama, katha]
+keyfacts:
+  - label: "Era"
+    value: "Figure of the late Vedic Upaniṣadic tradition"
+  - label: "Known for"
+    value: "Choosing knowledge of death and the Self over every worldly gift Yama offered"
+  - label: "Father"
+    value: "Vājaśravasa (also called Auddālaki Āruṇi)"
+  - label: "Teacher(s)"
+    value: "Yama, the lord of death"
+  - label: "Appears in"
+    value: "Kaṭha Upaniṣad 1.1–2.3; earlier ritual version in Taittirīya Brāhmaṇa 3.11.8"
+  - label: "Three boons"
+    value: "His father's calm welcome; the Nāciketa fire ritual; the truth of what happens after death"
+faq:
+  - q: "Who was Nachiketa?"
+    a: "Naciketas is the boy in the Kaṭha Upaniṣad whose father, in anger, gives him to Death. He waits three nights at Yama's house and, with his third boon, asks what happens to a person after death."
+  - q: "What did Yama teach Nachiketa?"
+    a: "Yama teaches the difference between the good (śreyas) and the pleasant (preyas), the chariot image of the Self (Kaṭha 1.3.3–9), and the eternal, unborn ātman."
+  - q: "Is 'Arise, awake and stop not till the goal is reached' from the Kaṭha Upaniṣad?"
+    a: "It is Swami Vivekananda's free rendering of Kaṭha Upaniṣad 1.3.14. The words 'stop not till the goal is reached' are his addition."
+search_terms:
+  - "Nachiketa story"
+  - "Nachiketa and Yama"
+  - "Katha Upanishad Nachiketa"
+  - "three boons of Nachiketa"
+  - "arise awake Katha Upanishad"
+  - "Nachiketa Hindu story death"
 related: [katha-upanishad, yama, atman, moksha, vivekananda]
 verses:
   - ref: "Kaṭha Upaniṣad 1.3.14"

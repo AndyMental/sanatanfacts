@@ -6,7 +6,32 @@ aliases: ["Krinvanto Vishvam Aryam", "Make the world noble", "Rigveda 9.63.5", "
 short: "A phrase from Ṛgveda 9.63.5 addressed to the soma juices: '…making everything ārya, smiting the niggardly.' It is the Ārya Samāj motto, rendered 'make the whole world noble', and it is sometimes misread as a racial or conquest slogan."
 category: verse
 tags: [rigveda, soma, arya, motto, arya-samaj]
-related: [arya, arya-samaj, dayananda-saraswati, veda]
+keyfacts:
+  - label: "Source"
+    value: "Ṛgveda 9.63.5 (Soma Pavamāna hymns)"
+  - label: "Speaker"
+    value: "Vedic hymn addressed to the soma drops"
+  - label: "Context"
+    value: "The purifying soma drops strengthen Indra and drive off the arāvan, the ungenerous"
+  - label: "Modern use"
+    value: "Motto of the Ārya Samāj (founded 1875), rendered 'make the whole world noble'"
+  - label: "Commonly misquoted as"
+    value: "A command to conquer the world or a reference to an 'Aryan race'"
+faq:
+  - q: "What does Krinvanto Vishvam Aryam mean?"
+    a: "In Ṛgveda 9.63.5 it describes the soma drops 'making everything ārya'. The Ārya Samāj reads it ethically as 'make the whole world noble'."
+  - q: "Is Krinvanto Vishvam Aryam a racial slogan?"
+    a: "No. The subject is the soma drops of the ritual, not a human army, and ārya in the Ṛgveda is a cultural and religious self-designation, not a race. The racial reading comes from 19th–20th-century theories."
+  - q: "Who made Krinvanto Vishvam Aryam a motto?"
+    a: "Swami Dayananda Saraswati, for the Ārya Samāj."
+search_terms:
+  - "Krinvanto Vishvam Aryam meaning"
+  - "make the world noble Rigveda"
+  - "Rigveda 9.63.5"
+  - "Arya Samaj motto"
+  - "Aryan conquer world Vedas"
+  - "Hindu motto make the world noble"
+related: [arya, arya-samaj, dayananda-saraswati, veda, rigveda, soma]
 verses:
   - ref: "Ṛgveda 9.63.5"
     devanagari: "इन्द्रं वर्धन्तो अप्तुरः कृण्वन्तो विश्वमार्यम् । अपघ्नन्तो अराव्णः ॥"

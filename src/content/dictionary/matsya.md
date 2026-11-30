@@ -6,6 +6,33 @@ aliases: ["Matsya avatar", "Fish avatar"]
 short: "The fish avatāra of Viṣṇu, the first of the Daśāvatāra, who warns Manu of a great flood, tows his boat to safety and in Purāṇic versions recovers the stolen Vedas."
 category: deity
 tags: [vaishnava, avatara, dashavatara, flood]
+keyfacts:
+  - label: "Also known as"
+    value: "Matsya avatāra, the fish avatāra"
+  - label: "Avatāra of"
+    value: "Viṣṇu; first of the Daśāvatāra"
+  - label: "Associated texts"
+    value: "Śatapatha Brāhmaṇa 1.8.1, Mahābhārata (Āraṇyaka Parva), Matsya Purāṇa 1–2, Bhāgavata Purāṇa 8.24"
+  - label: "Known for"
+    value: "Warning Manu of the flood, towing his boat to safety and recovering the Vedas stolen by Hayagrīva"
+  - label: "Main figures"
+    value: "Manu (Satyavrata, later Manu Vaivasvata), the seven sages, the demon Hayagrīva"
+  - label: "Development"
+    value: "Unnamed fish in the Śatapatha Brāhmaṇa, Brahmā in the Mahābhārata, Viṣṇu in the Purāṇas"
+faq:
+  - q: "What is the story of Matsya avatar?"
+    a: "A small fish asks Manu to protect it, grows huge, warns him of a coming flood and tows his boat to safety. In the Purāṇas the fish is Viṣṇu and also kills Hayagrīva, who had stolen the Vedas."
+  - q: "Was the Matsya story copied from Noah's flood?"
+    a: "Flood stories occur in many cultures, and the earliest Indian version (Śatapatha Brāhmaṇa 1.8.1) has distinctive elements. Scholars debate possible links, but no direct copying has been shown."
+  - q: "Where is the Matsya story first told?"
+    a: "In the Śatapatha Brāhmaṇa (1.8.1), where the fish is not yet identified with Viṣṇu."
+search_terms:
+  - "Matsya avatar story"
+  - "Vishnu fish avatar"
+  - "Manu flood story"
+  - "Matsya and Noah flood"
+  - "first avatar of Vishnu"
+  - "Hindu flood story"
 related: [dashavatara, vishnu, manu, avatara, matsya-purana]
 misconceptions:
   - claim: "The Matsya story was copied from the Biblical or Mesopotamian flood story."

@@ -6,6 +6,27 @@ aliases: ["Prakriti", "Pradhana", "primordial nature"]
 short: "Primordial matter or nature: the unconscious source from which mind, senses and the physical world evolve, made of the three guṇas. In Sāṃkhya it is distinct from spirit (puruṣa); in theistic schools it is God's power, and in Śākta thought it is the Goddess."
 category: concept
 tags: [samkhya, guna, metaphysics, matter, shakti]
+keyfacts:
+  - label: "Root / etymology"
+    value: "'That which makes forth' or 'original form'"
+  - label: "Key texts"
+    value: "Sāṃkhya Kārikā 3, 10–22; Bhagavad Gītā 7.4–5, 13.19–23, 14.5"
+  - label: "Composition"
+    value: "The three guṇas: sattva, rajas, tamas"
+  - label: "Opposite or paired concept"
+    value: "Puruṣa (spirit, consciousness)"
+  - label: "Schools that emphasise it"
+    value: "Sāṃkhya; also Vedānta (as God's body or māyā) and Śākta (as the Goddess)"
+  - label: "Evolutes"
+    value: "Mahat, ahaṃkāra, mind, ten senses, five subtle and five gross elements"
+faq:
+  - q: "What is prakriti?"
+    a: "Prakṛti is primordial matter or nature, the unconscious source from which mind, senses and the physical world evolve, made of the three guṇas."
+  - q: "What is the difference between purusha and prakriti?"
+    a: "In Sāṃkhya, puruṣa is consciousness and prakṛti is the unconscious material principle; they are two independent realities. Gītā 13.19 calls both without beginning."
+  - q: "Does prakriti just mean nature or environment?"
+    a: "In philosophy it is the whole material principle, including mind, intellect and ego (Gītā 7.4); using it to mean the natural environment is a modern extension."
+search_terms: ["prakriti meaning", "purusha and prakriti", "prakriti Samkhya philosophy", "three gunas prakriti", "prakriti Bhagavad Gita"]
 related: [purusha, samkhya, guna, maya, ahamkara]
 verses:
   - ref: "Bhagavad Gītā 7.4"

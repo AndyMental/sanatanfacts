@@ -6,6 +6,27 @@ aliases: ["Samhita", "Mantra Saṃhitā"]
 short: "The oldest layer of each Veda: the 'collection' of mantras (hymns, chants, formulas). Followed in time by the Brāhmaṇas, Āraṇyakas and Upaniṣads. Śruti."
 category: text
 tags: [veda, shruti, vedic-layers]
+keyfacts:
+  - label: "Type"
+    value: "Śruti (oldest layer of each Veda)"
+  - label: "Language"
+    value: "Vedic Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 1500–900 BCE overall, Ṛgveda first"
+  - label: "Traditional view"
+    value: "Eternal and unauthored, 'seen' by ṛṣis"
+  - label: "Structure"
+    value: "Ṛk, Sāma, Yajus (several recensions) and Atharva Saṃhitās, preserved by śākhās"
+  - label: "Preservation"
+    value: "Oral methods: padapāṭha, kramapāṭha, ghanapāṭha"
+faq:
+  - q: "What is a Samhita?"
+    a: "A Saṃhitā, 'put together', is the collection of mantras (hymns, chants, formulas) at the core of each Veda, its oldest layer."
+  - q: "Do the Vedas mean only the four Samhitas?"
+    a: "In traditional usage the Veda is 'mantra and brāhmaṇa', so it includes the Brāhmaṇa portion with the Āraṇyakas and Upaniṣads. Modern usage often equates 'Veda' with the Saṃhitās alone."
+  - q: "What are the four layers of the Vedas?"
+    a: "The usual scholarly model is Saṃhitā, Brāhmaṇa, Āraṇyaka and Upaniṣad; tradition instead divides the Veda into karma-kāṇḍa and jñāna-kāṇḍa."
+search_terms: ["Samhita meaning Vedas", "four Vedic Samhitas", "layers of the Vedas", "Samhita Brahmana Aranyaka Upanishad", "Vedic chanting padapatha ghanapatha"]
 related: [veda, brahmana-texts, aranyaka, upanishad, rigveda, samaveda, yajurveda, atharvaveda]
 misconceptions:
   - claim: "'The Vedas' means only the four Saṃhitās."

@@ -6,6 +6,27 @@ aliases: ["Makar Sankranti", "Pongal", "Uttarayan", "Lohri", "Magh Bihu", "Khich
 short: "The day the sun enters sidereal Makara (Capricorn), now around 14–15 January. It is a solar festival of harvest and the sun, called Pongal in Tamil Nadu, Uttarāyaṇ in Gujarat and Māgh Bihu in Assam. It no longer coincides with the winter solstice."
 category: festival
 tags: [festival, sun, harvest, solar-calendar, pongal, uttarayana]
+keyfacts:
+  - label: "When"
+    value: "Sun's entry into sidereal Makara (Capricorn), now around 14–15 January"
+  - label: "Where"
+    value: "Across India; river bathing at Prayāg and Gaṅgāsāgar"
+  - label: "Key rites"
+    value: "River bathing, gifts of sesame and jaggery, kite flying, new-harvest rice"
+  - label: "Textual basis"
+    value: "Sūrya Siddhānta reckoning; Bhīṣma awaiting uttarāyaṇa; Gītā 8.24"
+  - label: "Regional names"
+    value: "Pongal (Tamil Nadu), Uttarāyaṇ (Gujarat), Māgh Bihu (Assam), Khichḍī (UP, Bihar)"
+  - label: "Calendar"
+    value: "Solar (sidereal), not lunar"
+faq:
+  - q: "Is Makar Sankranti the winter solstice?"
+    a: "No. The solstice falls around 21–22 December; because of precession, sidereal Makara Saṅkrānti has drifted about 24 days later since the two roughly coincided in the early centuries CE."
+  - q: "Why is Makar Sankranti always on 14 or 15 January?"
+    a: "Because it follows the solar (sidereal) calendar, unlike lunar festivals such as Dīpāvalī. Precession is slowly moving it later."
+  - q: "Why is uttarayana considered auspicious?"
+    a: "In the Mahābhārata, Bhīṣma waits on his bed of arrows for the sun's northern course before dying, and Gītā 8.24 speaks of departing in the six months of uttarāyaṇa."
+search_terms: ["Makar Sankranti meaning", "Makar Sankranti winter solstice", "why Makar Sankranti on 14 January", "Pongal Uttarayan Bihu", "Hindu harvest festival January"]
 related: [panchanga, surya, jyotisha, kumbha-mela]
 verses: []
 misconceptions:

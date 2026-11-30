@@ -6,6 +6,31 @@ aliases: ["Kalpa", "Day of Brahma", "aeon"]
 short: "In Purāṇic cosmology, a 'day of Brahmā': 1,000 mahāyugas, or 4.32 billion human years, followed by a night of equal length. A kalpa contains fourteen manvantaras; Brahmā lives for 100 years of such days."
 category: time
 tags: [time, cosmology, yuga, manvantara, purana]
+keyfacts:
+  - label: "Length"
+    value: "1,000 mahāyugas = 4.32 billion human years (one day of Brahmā), followed by a night of equal length"
+  - label: "Sequence"
+    value: "Mahāyuga (4,320,000 years) → kalpa (contains 14 manvantaras) → Brahmā-year (360 day-night pairs) → Brahmā's life of 100 years → mahāpralaya"
+  - label: "Source texts"
+    value: "Bhagavad Gītā 8.17–19; Manusmṛti 1.68–80; Viṣṇu Purāṇa 1.3; Sūrya Siddhānta ch. 1"
+  - label: "Present kalpa"
+    value: "Śveta-Varāha"
+  - label: "Commonly misquoted as"
+    value: "A Vedic prediction of the age of the universe"
+faq:
+  - q: "How long is a kalpa?"
+    a: "A kalpa, a day of Brahmā, is 1,000 mahāyugas or 4.32 billion human years. It is followed by a night of the same length."
+  - q: "Is a kalpa the age of the universe?"
+    a: "No. 4.32 billion years is one day of Brahmā, not the age of the universe, and it does not match the modern estimate of about 13.8 billion years. The figure comes from the Purāṇas, Manusmṛti and astronomical texts, not the Vedic Saṃhitās."
+  - q: "Which kalpa are we in now?"
+    a: "The present kalpa is called Śveta-Varāha."
+search_terms:
+  - "kalpa time"
+  - "day of Brahma years"
+  - "kalpa 4.32 billion years"
+  - "Hindu time cycles"
+  - "kalpa manvantara yuga"
+  - "Brahma's lifespan"
 related: [yuga, manvantara, panchanga, samsara]
 verses:
   - ref: "Bhagavad Gītā 8.17"

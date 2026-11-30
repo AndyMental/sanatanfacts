@@ -6,6 +6,32 @@ aliases: ["Sindhu", "Indus", "Sindhu river", "Sapta Sindhu", "Sindhu Darshan"]
 short: "The Sindhu (Indus) is the great river of the Ṛgveda and of the Harappan civilisation. The word 'sindhu' ('river') gave rise, through Old Persian 'Hindu' and Greek 'Indos', to the names 'Hindu' and 'India'."
 category: place
 tags: [river, rigveda, harappan, etymology, geography]
+keyfacts:
+  - label: "Region / state"
+    value: "Rises in Tibet near Mānasarovara and Kailāsa; flows through Ladakh, Gilgit-Baltistan and Pakistan to the Arabian Sea"
+  - label: "Length"
+    value: "About 3,180 km"
+  - label: "Mentioned in"
+    value: "Ṛgveda, especially the Nadīstuti hymn (10.75); Achaemenid inscriptions of Darius I"
+  - label: "Best known for"
+    value: "Chief river of the Sapta Sindhu country and of the Harappan civilisation"
+  - label: "Etymology"
+    value: "Sanskrit sindhu 'river'; Old Persian Hindu and Greek Indos, hence 'Hindu' and 'India'"
+  - label: "Festival"
+    value: "Annual Sindhu Darśan festival at Leh"
+faq:
+  - q: "Where does the word 'Hindu' come from?"
+    a: "From Sanskrit sindhu, 'river', the name of the Indus. Old Persian turned it into Hindu, and Darius I's inscriptions use it for the Indus province, so it began as a geographic term."
+  - q: "Did 'Hindu' originally mean 'thief' or 'black'?"
+    a: "No. The earliest attestations are geographic, and pejorative senses in much later Persian dictionaries do not explain the term's origin."
+  - q: "What does the Ṛgveda say about the Sindhu?"
+    a: "The Nadīstuti hymn (Ṛgveda 10.75) praises the Sindhu as the mightiest of rivers, rich in horses, chariots and wealth."
+search_terms:
+  - "Sindhu river Rigveda"
+  - "Indus river Hindu name origin"
+  - "meaning of word Hindu Sindhu"
+  - "Sapta Sindhu"
+  - "Indus river source Kailash"
 related: [sarasvati-river, ganga-river, aryavarta, bharatavarsha, kailasa]
 verses:
   - ref: "Ṛgveda 10.75 (Nadīstuti), verses on the Sindhu"

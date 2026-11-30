@@ -6,6 +6,27 @@ aliases: ["Dattatreya", "Datta", "Gurudeva Datta"]
 short: "Son of the sage Atri and Anasūyā, revered as the Trimūrti in one person and as the supreme guru of yogīs; worshipped especially in Maharashtra, Karnataka and Gujarat."
 category: deity
 tags: [guru, trimurti, avadhuta, maharashtra]
+keyfacts:
+  - label: "Also known as"
+    value: "Datta, Gurudeva Datta"
+  - label: "Parents"
+    value: "The sage Atri and Anasūyā"
+  - label: "Form"
+    value: "Commonly three heads and six arms, with a cow and four dogs under an audumbara tree"
+  - label: "Associated texts"
+    value: "Bhāgavata Purāṇa 1.3, 11.7–9; Mārkaṇḍeya Purāṇa; Avadhūta Gītā; Gurucaritra"
+  - label: "Role"
+    value: "Ādi Guru of yogīs; the Trimūrti in one person"
+  - label: "Main centres"
+    value: "Gāṇagāpur and Audumbar; worship strong in Maharashtra, Karnataka and Gujarat"
+faq:
+  - q: "Who is Dattatreya?"
+    a: "Dattātreya is the son of the sage Atri and Anasūyā, revered as the Trimūrti in one person and as the supreme guru of yogīs."
+  - q: "Why does Dattatreya have three heads?"
+    a: "The three heads represent Brahmā, Viṣṇu and Śiva. This form became common in the medieval period; early texts show him as a single-headed avatāra of Viṣṇu."
+  - q: "Who are Dattatreya's 24 gurus?"
+    a: "In Bhāgavata Purāṇa 11.7–9 an avadhūta identified with Dattātreya says he learned from twenty-four teachers in nature, such as the earth, the python, the bee and the child."
+search_terms: ["Dattatreya story", "Lord Dattatreya three heads", "Dattatreya 24 gurus", "Datta guru", "Hindu god Dattatreya"]
 related: [trimurti, brahma, vishnu, shiva, guru, avadhuta-gita]
 misconceptions:
   - claim: "Dattātreya was always shown as three-headed, combining Brahmā, Viṣṇu and Śiva."

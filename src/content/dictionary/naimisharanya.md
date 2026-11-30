@@ -6,6 +6,31 @@ aliases: ["Naimisharanya", "Naimisaranya", "Nimsar", "Naimisha forest"]
 short: "Naimiṣāraṇya (modern Nimsar, Uttar Pradesh) is the forest where Ugraśravas Sauti recites the Mahābhārata and many Purāṇas to the sages led by Śaunaka. It is the narrative 'home' of Purāṇic storytelling."
 category: place
 tags: [tirtha, mahabharata, purana, uttar-pradesh, gomti]
+keyfacts:
+  - label: "Region / state"
+    value: "Nimsar, on the Gomtī, Uttar Pradesh"
+  - label: "Mentioned in"
+    value: "Mahābhārata Ādiparvan 1; Bhāgavata Purāṇa 1.1; Vāyu Purāṇa and other Purāṇic frame narratives"
+  - label: "Best known for"
+    value: "Where Ugraśravas Sauti recited the Mahābhārata and Purāṇas to the sages led by Śaunaka during a twelve-year sattra"
+  - label: "Name explained as"
+    value: "Where the rim (nemi) of Brahmā's mind-wheel fell, or where Viṣṇu destroyed demons in a twinkling (nimiṣa)"
+  - label: "Notable site"
+    value: "Cakra-tīrtha pool"
+faq:
+  - q: "Where is Naimisharanya?"
+    a: "Naimiṣāraṇya is modern Nimsar on the Gomtī river in Uttar Pradesh. It is still visited as a tīrtha."
+  - q: "Why is Naimisharanya important?"
+    a: "It is the forest where the sages under Śaunaka held a twelve-year sacrifice and heard the bard Ugraśravas recite the Mahābhārata and the Purāṇas. Many Purāṇas, including the Bhāgavata, open with this frame."
+  - q: "What is the meaning of the name Naimisharanya?"
+    a: "Purāṇic accounts explain it either by the rim (nemi) of Brahmā's mind-wheel breaking here, or by Viṣṇu destroying demons in a nimiṣa, 'the twinkling of an eye'."
+search_terms:
+  - "Naimisharanya"
+  - "Nimsar Uttar Pradesh"
+  - "Naimisharanya story"
+  - "Naimisha forest Puranas"
+  - "Chakra Tirtha Naimisharanya"
+  - "Hindu pilgrimage Nimsar"
 related: [purana, mahabharata, itihasa, kurukshetra]
 misconceptions:
   - claim: "Naimiṣāraṇya is only a literary device with no real place."

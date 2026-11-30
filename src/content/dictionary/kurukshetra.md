@@ -6,6 +6,33 @@ aliases: ["Kurukshetra", "Dharmakshetra", "Brahmasarovar", "Jyotisar"]
 short: "Kurukṣetra in Haryana, the 'field of the Kurus', is the Vedic land of sacrifice and the Mahābhārata battlefield where the Bhagavad Gītā is set. Archaeology confirms ancient settlement but cannot confirm the war."
 category: place
 tags: [tirtha, mahabharata, bhagavad-gita, vedic, haryana]
+keyfacts:
+  - label: "Region / state"
+    value: "Haryana, between the Sarasvatī and Dṛṣadvatī streams (Brahmāvarta in the Manusmṛti)"
+  - label: "Associated deity"
+    value: "Kṛṣṇa, who taught Arjuna the Gītā here by tradition (Jyotisar)"
+  - label: "Mentioned in"
+    value: "Śatapatha Brāhmaṇa, Taittirīya Āraṇyaka, Mahābhārata, Bhagavad Gītā 1.1"
+  - label: "Best known for"
+    value: "The Mahābhārata battlefield and the setting of the Bhagavad Gītā"
+  - label: "Sacred sites"
+    value: "Brahmasarovar, Sannihit Sarovar, Jyotisar and the 48-kos parikramā of tīrthas"
+  - label: "Archaeology"
+    value: "Painted Grey Ware sites show 1st-millennium-BCE settlement; no battlefield remains identified"
+faq:
+  - q: "Has archaeology proven the Mahabharata war at Kurukshetra?"
+    a: "No. Sites in the region show 1st-millennium-BCE occupation consistent with the Kuru heartland, but no battlefield remains have been identified, and proposed dates for the war are contested."
+  - q: "Why is Kurukshetra called Dharmakshetra?"
+    a: "The Gītā opens with 'dharmakṣetre kurukṣetre', and long before the epic the Brāhmaṇa texts call Kurukṣetra the gods' place of sacrifice (devayajana)."
+  - q: "Where exactly was the Bhagavad Gita spoken?"
+    a: "Tradition marks the spot at Jyotisar near Kurukṣetra, where a banyan tree stands."
+search_terms:
+  - "Kurukshetra Mahabharata war place"
+  - "Kurukshetra archaeology proof"
+  - "Jyotisar Gita birthplace"
+  - "dharmakshetre kurukshetre meaning"
+  - "Brahmasarovar Kurukshetra"
+  - "Hindu pilgrimage Kurukshetra"
 related: [bhagavad-gita, mahabharata, sarasvati-river, aryavarta]
 verses:
   - ref: "Bhagavad Gītā 1.1"

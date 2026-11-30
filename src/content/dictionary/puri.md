@@ -6,6 +6,27 @@ aliases: ["Puri", "Jagannath Puri", "Purushottama Kshetra", "Shri Kshetra", "Nil
 short: "Purī in Odisha, Puruṣottama-kṣetra, is home to the 12th-century Jagannātha temple and its Ratha Yātrā. It is one of the Cār Dhām but is not one of the Sapta Purī."
 category: place
 tags: [tirtha, char-dham, vaishnava, jagannatha, ratha-yatra, odisha]
+keyfacts:
+  - label: "Region / state"
+    value: "Odisha, on the Bay of Bengal"
+  - label: "Associated deity"
+    value: "Jagannātha with Balabhadra and Subhadrā"
+  - label: "Mentioned in"
+    value: "Skanda Purāṇa, Puruṣottama-kṣetra-māhātmya"
+  - label: "Pilgrimage group"
+    value: "Cār Dhām (not one of the Sapta Purī)"
+  - label: "Best known for"
+    value: "12th-century Jagannātha temple, Ratha Yātrā, mahāprasāda"
+  - label: "Other institutions"
+    value: "Govardhana Maṭha, eastern maṭha of Ādi Śaṅkara"
+faq:
+  - q: "Is Puri one of the Sapta Puri?"
+    a: "No. In the Sapta Purī verse the word purī qualifies Dvārāvatī; Jagannātha Purī belongs to the separate Cār Dhām scheme."
+  - q: "Does the Jagannath temple cast no shadow?"
+    a: "These popular claims about shadows, flags and birds have no documented measurement behind them; buildings cast shadows according to sun angle and the flag follows local sea-land breezes."
+  - q: "Was the Jagannath temple a Buddhist shrine?"
+    a: "This 19th-century theory rests on symbolic parallels, and no inscription or excavation confirms it. Scholars see the tradition as a synthesis of Śabara, Vaiṣṇava and royal Gaṅga strands."
+search_terms: ["Puri Jagannath temple", "Jagannath Puri mysteries", "Puri Char Dham", "Jagannath temple no shadow", "Puri Buddhist tooth relic theory"]
 related: [char-dham, sapta-puri, konark, jagannatha]
 misconceptions:
   - claim: "The Jagannātha temple is proven to be a converted Buddhist shrine housing the Buddha's tooth relic."

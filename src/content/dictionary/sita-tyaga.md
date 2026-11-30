@@ -6,6 +6,32 @@ aliases: ["Sita's exile", "Banishment of Sita", "Sita parityaga"]
 short: "In the Uttara Kāṇḍa, Rāma hears that the citizens doubt Sītā and sends her, pregnant, to the forest near Vālmīki's hermitage, where Lava and Kuśa are born. Most scholars treat the Uttara Kāṇḍa as a later layer of the Rāmāyaṇa, but it is part of the critical edition and of the classical tradition."
 category: story
 tags: [ramayana, uttara-kanda, sita, rama, lava-kusha, valmiki]
+keyfacts:
+  - label: "Source text and location"
+    value: "Vālmīki Rāmāyaṇa, Uttara Kāṇḍa (Baroda critical edition)"
+  - label: "Main figures"
+    value: "Rāma, Sītā, Lakṣmaṇa, Bhadra, Vālmīki, Lava and Kuśa"
+  - label: "Theme"
+    value: "Rājadharma set against personal feeling; the cost borne by Sītā"
+  - label: "Also told in"
+    value: "Kālidāsa's Raghuvaṃśa, canto 14; Bhavabhūti's Uttararāmacarita (which ends in reunion)"
+  - label: "Where popular retellings differ"
+    value: "The washerman (dhobī) is not in Vālmīki; Tulsīdās and Kamban leave out the exile"
+  - label: "Textual layer"
+    value: "Most Indologists (Jacobi, Brockington, Goldman) date the Uttara Kāṇḍa later than Books 2–6"
+faq:
+  - q: "Why did Rāma send Sītā to the forest?"
+    a: "In the Uttara Kāṇḍa, Bhadra reports that the citizens doubt Sītā, and Rāma puts his duty as king above his feelings and has Lakṣmaṇa leave her near Vālmīki's hermitage."
+  - q: "Is Sītā's exile in the original Rāmāyaṇa?"
+    a: "It is in the Uttara Kāṇḍa, which is part of the critical edition, but most scholars consider that book a later layer; it was already known to Kālidāsa and Bhavabhūti."
+  - q: "Was it a washerman's remark that made Rāma exile Sītā?"
+    a: "Not in Vālmīki, where Bhadra reports what the citizens say in general; the washerman story comes from later retellings."
+search_terms:
+  - "why Rama abandoned Sita"
+  - "Sita exile Uttara Kanda"
+  - "Sita tyag story"
+  - "dhobi story Ramayana"
+  - "Lava Kusha birth"
 related: [sita-agni-pariksha, shambuka-vadha, uttara-kanda, lava-kusha]
 verses: []
 misconceptions:

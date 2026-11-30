@@ -6,7 +6,33 @@ aliases: ["Eklavya", "Ekalavya Nishada"]
 short: "Niṣāda prince of the Mahābhārata (Ādi Parva) whom Droṇa refuses as a pupil. He masters archery before a clay image of Droṇa, and gives up his right thumb when Droṇa demands it as guru-dakṣiṇā."
 category: person
 tags: [mahabharata, nishada, caste, archery, guru-dakshina]
-related: [drona, arjuna, karna, guru, jati, varna]
+keyfacts:
+  - label: "Era"
+    value: "Epic period of the Mahābhārata"
+  - label: "Region"
+    value: "Forest kingdom of the Niṣādas"
+  - label: "Parent"
+    value: "Hiraṇyadhanus, king of the Niṣādas"
+  - label: "Teacher(s)"
+    value: "Droṇa, whom he worships as a clay image after Droṇa refuses him"
+  - label: "Known for"
+    value: "Self-taught mastery of archery and giving his right thumb as guru-dakṣiṇā"
+  - label: "Appears in"
+    value: "Mahābhārata, Ādi Parva 1.123 (critical edition); also the Harivaṃśa as an ally of Jarāsandha"
+faq:
+  - q: "Why did Droṇa ask for Ekalavya's thumb?"
+    a: "Droṇa had refused him for being a Niṣāda's son; the thumb was demanded after Arjuna reminded Droṇa of his promise that no pupil would surpass Arjuna."
+  - q: "Was Ekalavya a tribal boy with no status?"
+    a: "He was the son of Hiraṇyadhanus, king of the Niṣādas: a forest chieftain's son outside the varṇa order of the Kuru court."
+  - q: "What happened to Ekalavya after giving his thumb?"
+    a: "The epic says he shot with his fingers but was no longer as quick; elsewhere he fights as Jarāsandha's ally and is said to be slain by Kṛṣṇa."
+search_terms:
+  - "Ekalavya story"
+  - "Eklavya thumb Drona"
+  - "Eklavya caste Mahabharata"
+  - "Ekalavya guru dakshina"
+  - "who was Eklavya"
+related: [drona, arjuna, karna, guru, jati, varna, ekalavya-thumb]
 misconceptions:
   - claim: "Ekalavya's thumb was taken only because of his caste."
     correction: "Both caste and favouritism are in the text. The Ādi Parva says Droṇa refused to take him because he was a Niṣāda's son. The thumb, however, is demanded after Arjuna reminds Droṇa of his promise that no pupil would ever surpass Arjuna. The text gives Droṇa's promise to Arjuna as the motive. Caste explains the original exclusion, and protecting Arjuna's supremacy explains the thumb."

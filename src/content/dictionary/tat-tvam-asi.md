@@ -6,6 +6,32 @@ aliases: ["Tat Tvam Asi", "Thou art That", "You are that", "Chandogya 6.8.7"]
 short: "A mahāvākya of the Chāndogya Upaniṣad (6.8.7, repeated nine times through 6.16). Uddālaka teaches his son Śvetaketu: 'That finest essence is the self of all this… that is the Self; you are that, Śvetaketu.' Vedānta schools disagree on how to read it."
 category: verse
 tags: [upanishad, mahavakya, chandogya, vedanta, advaita, dvaita]
+keyfacts:
+  - label: "Source"
+    value: "Chāndogya Upaniṣad 6.8.7, refrain repeated through 6.16.3"
+  - label: "Speaker"
+    value: "Uddālaka Āruṇi, teaching his son Śvetaketu"
+  - label: "Context"
+    value: "Teaching on sat (being) as the finest essence of all, with nine illustrations such as salt in water and the banyan seed"
+  - label: "Veda"
+    value: "Sāmaveda (one of the four mahāvākyas)"
+  - label: "Commonly misquoted as"
+    value: "A claim that every person is an all-powerful creator God"
+  - label: "Schools that emphasise it"
+    value: "Advaita (identity), Viśiṣṭādvaita (inseparability), Dvaita (read as 'atat tvam asi', difference)"
+faq:
+  - q: "What does 'tat tvam asi' mean?"
+    a: "It means 'you are that'. In Chāndogya 6.8.7 Uddālaka tells Śvetaketu that the finest essence, the self of all this, is the real and the Self, and that he is that."
+  - q: "Do all Vedānta schools read 'tat tvam asi' as identity?"
+    a: "No. Advaita reads identity of essence, Viśiṣṭādvaita reads Brahman as the inner controller of the soul, and Madhva's Dvaita reads 'atat tvam asi', 'you are not that', or resemblance."
+  - q: "Does 'tat tvam asi' mean I am God the creator?"
+    a: "Not in context. Even Advaita reads it as identity of the essential self with Brahman, not as a claim to Īśvara's powers, and the Brahmasūtra (4.4.17) denies the liberated soul the power of creating the world."
+search_terms:
+  - "tat tvam asi meaning"
+  - "thou art that Upanishad"
+  - "Chandogya Upanishad 6.8.7"
+  - "mahavakya tat tvam asi"
+  - "Uddalaka Shvetaketu"
 related: [mahavakya, aham-brahmasmi, ayam-atma-brahma, prajnanam-brahma, atman, brahman, vedanta]
 verses:
   - ref: "Chāndogya Upaniṣad 6.8.7 (refrain repeated to 6.16.3)"

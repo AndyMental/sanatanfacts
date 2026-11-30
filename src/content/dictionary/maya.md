@@ -6,6 +6,27 @@ aliases: ["Maya", "Mayaa"]
 short: "A Sanskrit term that in the Veda means a god's wondrous creative power, and in later Vedānta names the power by which the one reality appears as the many. It does not simply mean 'the world is an illusion'; its meaning differs by school."
 category: concept
 tags: [vedanta, advaita, metaphysics, prakriti, shakti]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Uncertain; often linked to mā, 'to measure, to form'"
+  - label: "Key texts"
+    value: "Ṛgveda 6.47.18; Śvetāśvatara Upaniṣad 4.9–10; Bhagavad Gītā 7.14"
+  - label: "Vedic sense"
+    value: "A god's wondrous creative power"
+  - label: "Opposite or paired concept"
+    value: "Brahman; prakṛti (equated with māyā in ŚU 4.10)"
+  - label: "Advaita view"
+    value: "Indescribable (anirvacanīya) power by which Brahman appears as the world"
+  - label: "Theistic view"
+    value: "God's real, wonderful power; the world is real (Rāmānuja, Madhva)"
+faq:
+  - q: "Does maya mean the world is an illusion?"
+    a: "Not simply. In the Veda māyā is the gods' creative power, the Śvetāśvatara Upaniṣad equates it with prakṛti, and even Advaita holds the world to be empirically real though not ultimately real."
+  - q: "What is maya in the Bhagavad Gita?"
+    a: "Kṛṣṇa calls the guṇa-made world 'my divine māyā', hard to cross, which those who take refuge in him cross over (7.14)."
+  - q: "If everything is maya, does nothing matter?"
+    a: "No school draws that conclusion. The Gītā insists on right action, and Advaita treats dharma and ethical discipline as prerequisites for knowledge."
+search_terms: ["maya meaning", "is the world an illusion Hindu", "maya Advaita Vedanta", "maya Bhagavad Gita 7.14", "maya illusion philosophy"]
 related: [advaita-vedanta, vishishtadvaita, brahman, prakriti, lila, guna]
 verses:
   - ref: "Ṛgveda 6.47.18"

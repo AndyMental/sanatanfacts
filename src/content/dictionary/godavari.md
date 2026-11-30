@@ -6,6 +6,33 @@ aliases: ["Godavari", "Dakshina Ganga", "Gautami", "Gautami Ganga"]
 short: "The Godāvarī, called the 'Dakṣiṇa Gaṅgā', rises at Tryambakeśvara near Nashik and crosses the Deccan to the Bay of Bengal. Tradition says the sage Gautama brought it down, and the Rāmāyaṇa's Pañcavaṭī lies on its banks."
 category: place
 tags: [river, tirtha, ramayana, kumbha-mela, deccan]
+keyfacts:
+  - label: "Region / state"
+    value: "Maharashtra, Telangana and Andhra Pradesh, flowing to the Bay of Bengal"
+  - label: "Source"
+    value: "Brahmagiri hill at Tryambak, beside the Tryambakeśvara jyotirliṅga, near Nashik"
+  - label: "Length"
+    value: "About 1,465 km, the longest river of peninsular India"
+  - label: "Mentioned in"
+    value: "Vālmīki Rāmāyaṇa, Araṇyakāṇḍa (Pañcavaṭī); Brahma Purāṇa, Gautamī-māhātmya"
+  - label: "Associated figures"
+    value: "The sage Gautama, who by tradition brought the river down; Rāma, Sītā and Lakṣmaṇa at Pañcavaṭī"
+  - label: "Best known for"
+    value: "The Nashik–Tryambakeśvara Kumbha (Siṃhastha) and the twelve-yearly Godāvarī Puṣkaram"
+faq:
+  - q: "Why is the Godavari called Dakshina Ganga?"
+    a: "It is the 'southern Gaṅgā' because the Brahma Purāṇa tells how Śiva released the Gaṅgā from his locks as the Godāvarī at the request of the sage Gautama."
+  - q: "Where does the Godavari river start?"
+    a: "It rises on the Brahmagiri hill at Tryambak near Nashik, beside the Tryambakeśvara jyotirliṅga."
+  - q: "Is Nashik the real Panchavati of the Ramayana?"
+    a: "The Rāmāyaṇa places Pañcavaṭī near the Godāvarī and Nashik's identification is centuries old, but Bhadrācalam also has a claim, and the exact epic geography cannot be fixed with certainty."
+search_terms:
+  - "Godavari river significance"
+  - "Dakshina Ganga"
+  - "Godavari river origin Tryambakeshwar"
+  - "Panchavati Nashik Ramayana"
+  - "Godavari Pushkaram"
+  - "Hindu sacred river Godavari"
 related: [ganga-river, kumbha-mela, kaveri, narmada-river, jyotirlinga]
 misconceptions:
   - claim: "The Nashik Pañcavaṭī is the certain site of Rāma's forest hermitage."

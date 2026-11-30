@@ -6,6 +6,27 @@ aliases: ["Kaikeyi", "Kaikai"]
 short: "Daśaratha's youngest queen and Bharata's mother who, urged by her maid Mantharā, uses two old boons to demand Bharata's coronation and Rāma's fourteen-year exile."
 category: person
 tags: [ramayana, women, ayodhya-kanda, queen]
+keyfacts:
+  - label: "Era"
+    value: "Epic period (Rāmāyaṇa)"
+  - label: "Region"
+    value: "Princess of Kekaya; queen in Ayodhyā"
+  - label: "Known for"
+    value: "Using two boons to demand Bharata's coronation and Rāma's 14-year exile"
+  - label: "Appears in"
+    value: "Vālmīki Rāmāyaṇa, Ayodhyā Kāṇḍa; Adhyātma Rāmāyaṇa; Rāmcaritmānas"
+  - label: "Family"
+    value: "Wife of Daśaratha; mother of Bharata"
+  - label: "Influenced by"
+    value: "Her maid Mantharā"
+faq:
+  - q: "Why did Kaikeyi send Rama to exile?"
+    a: "Urged by her maid Mantharā, she used two boons Daśaratha had promised when she saved his life in battle, demanding Bharata's coronation and Rāma's fourteen-year exile."
+  - q: "Did Kaikeyi hate Rama?"
+    a: "Not at first. In the Ayodhyā Kāṇḍa she is delighted at news of Rāma's coronation and says she loves him as much as Bharata; she turns only after Mantharā's repeated arguments."
+  - q: "Was Kaikeyi part of a divine plan?"
+    a: "Later devotional retellings such as the Adhyātma Rāmāyaṇa and Rāmcaritmānas say so, while in Vālmīki she acts from ambition and fear and Bharata denounces her. Both readings exist in the tradition."
+search_terms: ["Kaikeyi Ramayana", "why Kaikeyi asked for Rama's exile", "Kaikeyi two boons", "Kaikeyi Manthara", "was Kaikeyi good or bad"]
 related: [dasharatha, bharata, rama, manthara, sita]
 misconceptions:
   - claim: "Kaikeyī hated Rāma from the start."

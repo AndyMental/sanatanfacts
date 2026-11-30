@@ -6,6 +6,34 @@ aliases: ["Kena Upanishad", "Talavakāra Upaniṣad"]
 short: "Short Upaniṣad of the Sāmaveda (Jaiminīya/Talavakāra school), 4 khaṇḍas, named after its first word 'kena' (by whom?). It asks what moves the mind and senses, and tells the story of Umā Haimavatī revealing Brahman to the gods."
 category: text
 tags: [upanishad, shruti, vedanta, samaveda]
+keyfacts:
+  - label: "Type"
+    value: "Śruti; Upaniṣad of the Sāmaveda (Talavakāra / Jaiminīya school)"
+  - label: "Language"
+    value: "Vedic Sanskrit; first two khaṇḍas in verse, last two in prose"
+  - label: "Approx. date (scholarly)"
+    value: "c. 5th–4th century BCE (Olivelle: middle Upaniṣads)"
+  - label: "Traditional view"
+    value: "Śruti"
+  - label: "Structure"
+    value: "4 khaṇḍas, within book 4 of the Jaiminīya Upaniṣad Brāhmaṇa"
+  - label: "Name"
+    value: "From its first word, kena, 'by whom?'"
+  - label: "Main figures"
+    value: "Umā Haimavatī, Indra, Agni, Vāyu and the yakṣa"
+faq:
+  - q: "What is the Kena Upanishad about?"
+    a: "It asks by whom the mind, breath, speech, eye and ear are directed, and answers that Brahman is 'the ear of the ear, the mind of the mind'. It then tells how Umā Haimavatī revealed Brahman to Indra."
+  - q: "Who is Uma in the Kena Upanishad?"
+    a: "Umā Haimavatī is a radiant woman who explains to Indra that the mysterious yakṣa was Brahman. Later Śākta and Śaiva readers identify her with Pārvatī."
+  - q: "Why is it called the Kena Upanishad?"
+    a: "It is named after its first word, kena, meaning 'by whom?'."
+search_terms:
+  - "Kena Upanishad summary"
+  - "Kenopanishad meaning"
+  - "Uma Haimavati Kena Upanishad"
+  - "Talavakara Upanishad"
+  - "Kena Upanishad yaksha story"
 related: [upanishad, samaveda, brahman, parvati]
 misconceptions:
   - claim: "The Vedic texts have no goddess who teaches spiritual knowledge."

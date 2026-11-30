@@ -6,6 +6,35 @@ aliases: ["Vishnu", "Nārāyaṇa", "Hari", "Janārdana", "Trivikrama"]
 short: "The all-pervading preserver of the cosmos, supreme being of the Vaiṣṇava traditions, who descends as avatāras such as Rāma and Kṛṣṇa to restore dharma; in the Ṛgveda he is the deva of three strides."
 category: deity
 tags: [vaishnava, trimurti, avatara, rigveda]
+keyfacts:
+  - label: "Also known as"
+    value: "Nārāyaṇa, Hari, Janārdana, Trivikrama"
+  - label: "Consort"
+    value: "Lakṣmī"
+  - label: "Vāhana (mount)"
+    value: "Garuḍa"
+  - label: "Abode"
+    value: "Reclining on the serpent Śeṣa in the cosmic ocean"
+  - label: "Weapon / emblem"
+    value: "Conch, discus, mace and lotus"
+  - label: "Associated texts"
+    value: "Ṛgveda 1.154–156 and 7.99–100; Bhagavad Gītā; Viṣṇu Purāṇa; Bhāgavata Purāṇa; Pañcarātra Āgamas"
+  - label: "Avatāras"
+    value: "Daśāvatāra in later texts, including Rāma and Kṛṣṇa; twenty-two in Bhāgavata 1.3"
+faq:
+  - q: "Who is Viṣṇu?"
+    a: "Viṣṇu, 'the pervader', is the preserver in the Trimūrti and the supreme being for Vaiṣṇava traditions, who descends as avatāras such as Rāma and Kṛṣṇa to restore dharma."
+  - q: "Was Viṣṇu a minor Vedic god?"
+    a: "He has only a handful of Ṛgvedic hymns, but they already present his three strides spanning the cosmos. His later supremacy is a real historical development, which Vaiṣṇava theology reads as the gradual revelation of his nature."
+  - q: "Why does Viṣṇu take avatāras?"
+    a: "In Bhagavad Gītā 4.7–8 Kṛṣṇa says that whenever dharma declines and adharma rises, he comes into being age after age to protect the good, destroy evildoers and establish dharma."
+search_terms:
+  - "Lord Vishnu"
+  - "who is Vishnu"
+  - "Vishnu avatars"
+  - "Vishnu in Rigveda three strides"
+  - "Hindu god Vishnu preserver"
+  - "Narayana Vishnu meaning"
 related: [avatara, dashavatara, lakshmi, shesha, garuda, krishna, rama, narayana]
 verses:
   - ref: "Ṛgveda 1.154"

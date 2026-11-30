@@ -6,7 +6,33 @@ aliases: ["Vrindavan", "Brindavan", "Vrindaban", "Braj"]
 short: "Vṛndāvana, the 'forest of tulasī (vṛndā)' on the Yamunā near Mathurā, is the setting of Kṛṣṇa's childhood and rāsa-līlā in the Bhāgavata Purāṇa. Its present town and temples were largely shaped from the 16th century by Caitanya's Gosvāmīs."
 category: place
 tags: [tirtha, krishna, vaishnava, gaudiya, braj, yamuna]
-related: [mathura, yamuna, krishna, bhakti]
+keyfacts:
+  - label: "Region / state"
+    value: "On the Yamunā about 15 km north of Mathurā, Braj (Uttar Pradesh)"
+  - label: "Associated deity"
+    value: "Kṛṣṇa, with the gopīs and Rādhā"
+  - label: "Mentioned in"
+    value: "Harivaṃśa; Bhāgavata Purāṇa Book 10, including the rāsa-pañcādhyāyī (10.29–33)"
+  - label: "Best known for"
+    value: "Setting of Kṛṣṇa's childhood and the rāsa-līlā; centre of Gauḍīya, Puṣṭimārga, Nimbārka and Rādhāvallabha devotion"
+  - label: "Etymology"
+    value: "'Forest of tulasī (vṛndā)'"
+  - label: "Key temples"
+    value: "Govindadeva (1590, built by Rājā Mān Singh), Madana-Mohana, Gopīnātha"
+faq:
+  - q: "Has Vṛndāvana been a temple town since Kṛṣṇa's time?"
+    a: "The sacred geography is old, but tradition credits Caitanya and the Gosvāmīs Rūpa and Sanātana with rediscovering the līlā sites in the 16th century. Major temples such as Govindadeva date from that revival."
+  - q: "Is the Nidhivan legend true?"
+    a: "The belief that anyone who watches Kṛṣṇa's rāsa at night in Nidhivan dies or goes mad is a local devotional belief. There is no documented, verifiable case."
+  - q: "What does Vṛndāvana mean?"
+    a: "It means the 'forest of tulasī (vṛndā)'."
+search_terms:
+  - "Vrindavan Krishna"
+  - "Vrindavan temples history"
+  - "Nidhivan mystery"
+  - "Braj Vrindavan Mathura"
+  - "Vrindavan rasa lila"
+related: [mathura, yamuna, krishna, bhakti, radha, rasa-lila]
 misconceptions:
   - claim: "Anyone who stays in Nidhivan at night to watch Kṛṣṇa's rāsa dies or goes mad, and this has been proven."
     correction: "This is a local devotional belief, and the grove is closed at night. There is no documented, verifiable case. It belongs to faith and folklore, not to established fact."

@@ -6,6 +6,27 @@ aliases: ["Tapasya", "austerity", "penance"]
 short: "Literally 'heat': disciplined austerity and self-control that generates spiritual power. The Bhagavad Gītā defines it as discipline of body, speech and mind, and condemns self-torture."
 category: concept
 tags: [austerity, discipline, yoga, niyama, gita]
+keyfacts:
+  - label: "Root / etymology"
+    value: "From tap, 'to heat, to burn'"
+  - label: "Key texts"
+    value: "Ṛgveda 10.129.3, 10.190.1; Bhagavad Gītā 17.5–6, 17.14–19; Yoga Sūtra 2.1, 2.32, 2.43"
+  - label: "Threefold division"
+    value: "Austerity of body, speech and mind (Gītā 17.14–16)"
+  - label: "By guṇa"
+    value: "Sāttvika, rājasika, tāmasika tapas (Gītā 17.17–19)"
+  - label: "Schools that emphasise it"
+    value: "Yoga (a niyama and part of kriyā-yoga); ascetic traditions"
+  - label: "Condemned form"
+    value: "Self-torture not enjoined by scripture (Gītā 17.5–6)"
+faq:
+  - q: "What does tapas mean?"
+    a: "Literally 'heat': disciplined austerity and self-control that generates spiritual power and burns away impurity."
+  - q: "Does tapas mean self-torture?"
+    a: "No. The Gītā condemns austerities that torture the body (17.5–6) and defines true tapas as discipline of body, speech and mind (17.14–16)."
+  - q: "What is tapas in the Yoga Sutra?"
+    a: "It is one of the niyamas (2.32) and part of kriyā-yoga (2.1); 2.43 says tapas destroys impurity and brings perfection of body and senses."
+search_terms: ["tapas meaning", "tapas austerity", "tapas Bhagavad Gita 17", "tapas niyama yoga", "what is tapasya"]
 related: [yoga, upavasa, vrata, rita, papa-punya]
 verses:
   - ref: "Bhagavad Gītā 17.14–16"

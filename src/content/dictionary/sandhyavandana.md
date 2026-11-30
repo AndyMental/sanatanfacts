@@ -6,6 +6,32 @@ aliases: ["Sandhyavandanam", "Sandhya", "Sandhya upasana", "twilight worship"]
 short: "The daily worship at the junctions (sandhyā) of the day, at dawn, noon and dusk, in which an initiated person sips water, offers water to the sun (arghya) and recites the Gāyatrī mantra."
 category: practice
 tags: [daily-ritual, gayatri, upanayana, surya, nitya-karma]
+keyfacts:
+  - label: "When"
+    value: "Daily at the junctions (sandhyā) of the day: dawn, noon and dusk"
+  - label: "Who"
+    value: "Those who have received upanayana; a nitya-karma (obligatory daily rite)"
+  - label: "Key rites"
+    value: "Ācamana, prāṇāyāma, mārjana, arghya to the sun, japa of the Gāyatrī mantra"
+  - label: "Textual basis"
+    value: "Manusmṛti 2.101–103; Taittirīya Āraṇyaka 2.2"
+  - label: "Regional names"
+    value: "Sandhyāvandanam, Sandhyā upāsanā"
+  - label: "Core mantra"
+    value: "Gāyatrī (Ṛgveda 3.62.10)"
+faq:
+  - q: "What is sandhyavandanam?"
+    a: "It is the daily worship at dawn, noon and dusk in which an initiated person sips water, offers water to the sun (arghya) and recites the Gāyatrī mantra."
+  - q: "Is sandhyavandana compulsory?"
+    a: "Dharmaśāstra treats it as an obligatory daily rite for the initiated (Manusmṛti 2.101–103), though observance today varies widely."
+  - q: "Why is water offered to the sun in sandhya?"
+    a: "Taittirīya Āraṇyaka 2.2 explains that the water offered at twilight strikes down the Mandeha demons who attack the sun."
+search_terms:
+  - "sandhyavandanam meaning"
+  - "sandhya vandana procedure"
+  - "Gayatri sandhya"
+  - "Hindu daily prayer three times"
+  - "trikala sandhya"
 related: [upanayana, yajnopavita, mantra, japa]
 verses:
   - ref: "Ṛgveda 3.62.10 (Gāyatrī mantra)"

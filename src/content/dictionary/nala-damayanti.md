@@ -6,7 +6,30 @@ aliases: ["Nalopakhyana", "Nala Damayanti", "Story of Nala"]
 short: "The Nalopākhyāna, an embedded tale in the Mahābhārata's Āraṇyaka Parva: King Nala of Niṣadha wins Damayantī over the gods, loses his kingdom at dice while possessed by Kali, and after long separation is reunited with her through her persistence."
 category: story
 tags: [mahabharata, vana-parva, nala, damayanti, kali, dice]
-related: [dyuta-krida, savitri-satyavan, kali]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Āraṇyaka Parva, Nalopākhyāna sub-parva (CE 3.50–3.78)"
+  - label: "Main figures"
+    value: "Nala of Niṣadha, Damayantī of Vidarbha, Kali, Puṣkara, Karkoṭaka, Ṛtuparṇa"
+  - label: "Narrator"
+    value: "The sage Bṛhadaśva, to Yudhiṣṭhira in exile"
+  - label: "Theme"
+    value: "Gambling, loss and fidelity; what is lost at dice can be regained"
+  - label: "Also told in"
+    value: "Śrīharṣa's Naiṣadhīyacarita"
+faq:
+  - q: "Is Nala and Damayantī part of the Mahābhārata?"
+    a: "Yes. The sage Bṛhadaśva tells it to Yudhiṣṭhira in the Āraṇyaka Parva to console him after his loss at dice."
+  - q: "How did Damayantī recognise the real Nala at her svayaṃvara?"
+    a: "The four gods who took Nala's form did not sweat or blink and their feet did not touch the ground."
+  - q: "How did Nala lose his kingdom?"
+    a: "The spirit Kali possessed him and he gambled his kingdom away to his brother Puṣkara."
+search_terms:
+  - "Nala Damayanti story"
+  - "Nalopakhyana Mahabharata"
+  - "Nala and Damayanti swan"
+  - "Naishadhiya Charita"
+related: [dyuta-krida, savitri-satyavan, kali, mahabharata, yudhishthira]
 verses: []
 misconceptions:
   - claim: "Nala and Damayantī is a separate folk tale unrelated to the Mahābhārata."

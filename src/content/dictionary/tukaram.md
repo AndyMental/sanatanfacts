@@ -6,6 +6,32 @@ aliases: ["Tukaram", "Sant Tukaram", "Tukoba"]
 short: "17th-century Marathi Vārkarī saint-poet of Dehu (c. 1608–1650), devotee of Viṭṭhala of Paṇḍharpur, whose abhaṅgas are among the most widely sung devotional songs in Maharashtra."
 category: person
 tags: [bhakti, varkari, marathi, poet, vitthala]
+keyfacts:
+  - label: "Era"
+    value: "17th century (c. 1608–1650)"
+  - label: "Region"
+    value: "Dehu, near Pune, Maharashtra"
+  - label: "Tradition / school"
+    value: "Vārkarī bhakti, devotion to Viṭṭhala of Paṇḍharpur"
+  - label: "Known for"
+    value: "Marathi abhaṅgas, sung on the annual vārī to Paṇḍharpur"
+  - label: "Key works"
+    value: "Tukārām Gāthā"
+  - label: "Appears in"
+    value: "Mahīpati's Bhaktalīlāmṛta (18th century)"
+faq:
+  - q: "Who was Sant Tukārām?"
+    a: "Tukārām was a 17th-century Marathi Vārkarī saint-poet of Dehu, a devotee of Viṭṭhala of Paṇḍharpur, whose abhaṅgas are among the most widely sung devotional songs in Maharashtra."
+  - q: "Was Tukārām Śivājī's guru?"
+    a: "A popular tradition says Śivājī visited Tukārām and offered gifts he refused, but the details are hagiographical. Historians do not accept a guru relationship as documented."
+  - q: "How did Tukārām die?"
+    a: "Hagiography says he ascended bodily to Vaikuṇṭha in 1650. Some modern writers suggest he was killed by opponents, but there is no direct evidence either way."
+search_terms:
+  - "Sant Tukaram"
+  - "Tukaram abhang"
+  - "Tukaram Gatha"
+  - "Tukaram and Shivaji"
+  - "Tukaram Dehu Vitthal"
 related: [jnaneshwar, vitthala, pandharpur, namdev, shivaji]
 misconceptions:
   - claim: "Tukārām was murdered, and the story of his bodily ascent to Vaikuṇṭha was invented to hide it."

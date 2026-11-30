@@ -6,6 +6,33 @@ aliases: ["Nasadiya Sukta", "Hymn of Creation", "Rigveda 10.129", "Nasad asin no
 short: "Ṛgveda 10.129, the 'Hymn of Creation'. It begins 'Then there was neither non-existence nor existence' and ends by asking whether even the overseer in the highest heaven knows how creation arose. It is famous for its speculative questioning."
 category: verse
 tags: [rigveda, cosmology, creation, philosophy]
+keyfacts:
+  - label: "Source"
+    value: "Ṛgveda 10.129 (seven verses, tenth maṇḍala)"
+  - label: "Speaker"
+    value: "Attributed to the ṛṣi Prajāpati Parameṣṭhin"
+  - label: "Context"
+    value: "Speculative hymn on the origin of all things, from a late layer of the Ṛgveda"
+  - label: "Opening words"
+    value: "nāsad āsīn no sad āsīt tadānīm, 'then there was neither non-existence nor existence'"
+  - label: "Key ideas"
+    value: "'That One' (tad ekam), tapas, kāma as the first seed of mind, the gods as later than creation"
+  - label: "Commonly misquoted as"
+    value: "A description of the Big Bang, or a manifesto of atheism"
+faq:
+  - q: "What does the Nasadiya Sukta say?"
+    a: "It says that before creation there was neither being nor non-being, only 'That One' breathing by its own power; desire arose as the first seed of mind. It ends by asking whether even the overseer in the highest heaven knows how creation arose."
+  - q: "Does the Nasadiya Sukta describe the Big Bang?"
+    a: "No. The hymn poses questions about first origins; comparisons with modern cosmology are analogies, not the content of the text."
+  - q: "Is the Nasadiya Sukta atheistic?"
+    a: "It expresses philosophical humility about first origins within a collection full of hymns to the gods. Labels like 'atheist' or 'agnostic' are modern."
+search_terms:
+  - "Nasadiya Sukta meaning"
+  - "Rigveda hymn of creation"
+  - "Rigveda 10.129"
+  - "Nasadiya Sukta Big Bang"
+  - "Nasadiya Sukta translation"
+  - "Hindu creation hymn"
 related: [veda, purusha-sukta, hiranyagarbha, brahman]
 verses:
   - ref: "Ṛgveda 10.129.1"

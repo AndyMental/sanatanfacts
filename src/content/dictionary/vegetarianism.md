@@ -6,6 +6,33 @@ aliases: ["Shakahara", "Vegetarianism", "meat eating", "Hindu diet"]
 short: "Vegetarianism is strongly encouraged in many Sanatani texts and traditions on grounds of ahiṃsā, but it is not a universal requirement. Texts contain both permissions and prohibitions for meat, and practice varies by region, community and sampradāya."
 category: practice
 tags: [diet, ahimsa, food, ethics, vaishnava]
+keyfacts:
+  - label: "Textual basis"
+    value: "Manusmṛti 5.27–56 (permissions and praise of abstention); Mahābhārata, Anuśāsana Parva; Bhāgavata Purāṇa"
+  - label: "Ethical ground"
+    value: "Ahiṃsā (non-injury)"
+  - label: "Where"
+    value: "Largely vegetarian: Vaiṣṇava and many brāhmaṇa, Gujarati and Rajasthani communities; coastal, eastern and Himalayan communities often eat meat or fish"
+  - label: "Survey figure"
+    value: "Pew Research (2021): 44% of Indian Hindus say they are vegetarian"
+  - label: "Regional names"
+    value: "Śākāhāra"
+faq:
+  - q: "Is vegetarianism compulsory in Sanatana Dharma?"
+    a: "No. It is a strongly encouraged ideal grounded in ahiṃsā, but texts contain both permissions and prohibitions for meat, and practice varies by region, community and sampradāya."
+  - q: "What does the Manusmṛti say about eating meat?"
+    a: "Manusmṛti 5 allows meat in sacrifice and in certain conditions (5.27–44), yet argues that meat involves injury and that abstention brings great reward (5.48, 5.56)."
+  - q: "Did ancient Sanatanis eat meat?"
+    a: "Meat appears in Vedic ritual, Gṛhyasūtra hospitality rules and the epics. Traditional commentators debated these passages but did not deny that they exist."
+  - q: "Did vegetarianism come from Jainism or Buddhism?"
+    a: "Śramaṇa traditions influenced the trend, but Sanatani texts such as Manusmṛti 5.48–55 and the Anuśāsana Parva argue for non-violence in diet themselves."
+search_terms:
+  - "are Hindus vegetarian"
+  - "Hindu vegetarianism scripture"
+  - "Manusmriti meat eating"
+  - "vegetarianism in Hindu texts"
+  - "ahimsa diet Hindu"
+  - "did ancient Hindus eat meat"
 related: [ahimsa, go-seva, prasada, dharmashastra, upavasa]
 verses:
   - ref: "Manusmṛti 5.56"

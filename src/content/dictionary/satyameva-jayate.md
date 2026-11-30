@@ -6,6 +6,32 @@ aliases: ["Satyamev Jayate", "Truth alone triumphs", "Mundaka 3.1.6", "National 
 short: "India's national motto, from the Muṇḍaka Upaniṣad (3.1.6): 'Truth alone conquers, not falsehood. By truth the path to the gods is laid out.' In context it is about the spiritual path, not courtroom or election victories."
 category: verse
 tags: [upanishad, mundaka, national-motto, satya]
+keyfacts:
+  - label: "Source"
+    value: "Muṇḍaka Upaniṣad 3.1.6 (Atharvaveda)"
+  - label: "Context"
+    value: "Follows 3.1.5 on reaching the Self by truth and austerity; truth lays the devayāna path to the abode of truth"
+  - label: "Modern use"
+    value: "India's national motto, inscribed below the Lion Capital in the State Emblem"
+  - label: "Popularised by"
+    value: "Madan Mohan Malaviya during the independence movement"
+  - label: "Variant reading"
+    value: "Some recensions read jayati; the motto uses jayate"
+  - label: "Commonly misquoted as"
+    value: "The Supreme Court motto (that is 'yato dharmas tato jayaḥ') or a promise of worldly victory"
+faq:
+  - q: "Where does Satyameva Jayate come from?"
+    a: "It is from the Muṇḍaka Upaniṣad 3.1.6 of the Atharvaveda: 'Truth alone conquers, not untruth.'"
+  - q: "What does Satyameva Jayate mean in context?"
+    a: "In the Upaniṣad, truth's victory lies in where it leads: by truth the path of the gods is laid out, along which seers reach the highest abode of truth."
+  - q: "Is Satyameva Jayate the Supreme Court motto?"
+    a: "No. The Supreme Court's motto is 'yato dharmas tato jayaḥ', from the Mahābhārata. Satyameva jayate is the national motto in the State Emblem."
+search_terms:
+  - "Satyameva Jayate meaning"
+  - "Satyameva Jayate source"
+  - "Mundaka Upanishad 3.1.6"
+  - "India national motto"
+  - "truth alone triumphs Sanskrit"
 related: [mundaka-upanishad, yato-dharmas-tato-jayah, dharma, satya]
 verses:
   - ref: "Muṇḍaka Upaniṣad 3.1.6"

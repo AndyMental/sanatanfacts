@@ -6,6 +6,29 @@ aliases: ["Purusha", "Purusa", "cosmic person"]
 short: "A word meaning 'person' with several technical senses: the cosmic Person of Ṛgveda 10.90, the pure witness-consciousness of Sāṃkhya-Yoga, and the Supreme Person (Puruṣottama) of the Gītā."
 category: concept
 tags: [samkhya, yoga, rigveda, consciousness, purusha-sukta]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Puruṣa, 'person'"
+  - label: "Key texts"
+    value: "Ṛgveda 10.90 (Puruṣa Sūkta); Sāṃkhya Kārikā 17–21; Bhagavad Gītā 15.16–18"
+  - label: "Opposite or paired concept"
+    value: "Prakṛti (matter / nature) in Sāṃkhya-Yoga"
+  - label: "Schools that emphasise it"
+    value: "Sāṃkhya and Yoga (witness-consciousness); Vedānta and the Gītā (inner self, Supreme Person)"
+  - label: "Senses"
+    value: "Cosmic Person of ṚV 10.90; pure consciousness of Sāṃkhya; Puruṣottama of the Gītā"
+faq:
+  - q: "What does Puruṣa mean?"
+    a: "'Person': the cosmic Person of Ṛgveda 10.90, the pure witness-consciousness of Sāṃkhya-Yoga, and the Supreme Person of the Gītā."
+  - q: "Does Puruṣa mean the male principle?"
+    a: "In everyday Sanskrit it can mean a man, but in Sāṃkhya and Vedānta it is a technical term for consciousness, which has no gender."
+  - q: "What is the difference between Puruṣa and Prakṛti?"
+    a: "In Sāṃkhya, Puruṣa is pure consciousness that witnesses but does not act, while Prakṛti is the active material nature it witnesses."
+search_terms:
+  - "Purusha meaning"
+  - "Purusha and Prakriti"
+  - "Purusha Sukta"
+  - "Purushottama Gita"
 related: [prakriti, samkhya, atman, brahman, varna]
 verses:
   - ref: "Ṛgveda 10.90.1"

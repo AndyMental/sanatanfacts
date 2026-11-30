@@ -6,7 +6,32 @@ aliases: ["Madurai", "Meenakshi Amman Temple", "Meenakshi Sundareswarar", "Alava
 short: "Madurai, the ancient Pāṇḍya capital and seat of the Tamil Saṅgam tradition, is centred on the Mīnākṣī–Sundareśvara temple, whose present form is largely 16th–17th-century Nāyaka work."
 category: place
 tags: [tirtha, shaiva, shakta, pandya, nayaka, tamil-nadu]
-related: [shakti-pitha, chidambaram, kanchipuram]
+keyfacts:
+  - label: "Region / state"
+    value: "Madurai, Tamil Nadu, on the Vaigai river"
+  - label: "Associated deity"
+    value: "Mīnākṣī ('fish-eyed'), who has precedence, and Sundareśvara (Śiva)"
+  - label: "Mentioned in"
+    value: "Saṅgam poem Maturaikkāñci; Tēvāram (as Tiru-ālavāy); Tiruviḷaiyāṭal Purāṇam"
+  - label: "Best known for"
+    value: "14 gopurams, the Hall of a Thousand Pillars and the Golden Lotus tank"
+  - label: "Present structure"
+    value: "Largely 16th–17th-century Nāyaka rebuilding after the 14th-century destruction"
+  - label: "Main festival"
+    value: "Cittirai festival: Mīnākṣī Tirukkalyāṇam and the arrival of Kaḷḷaḻakar"
+faq:
+  - q: "Is the Mīnākṣī temple 2,500 years old?"
+    a: "Madurai and its shrine are ancient, but the present gopurams and halls mostly date from Nāyaka rebuilding in the 16th–17th centuries."
+  - q: "Who is Mīnākṣī?"
+    a: "The 'fish-eyed' goddess, a Pāṇḍya princess who marries Sundareśvara (Śiva) after conquering the world, as told in the Tiruviḷaiyāṭal Purāṇam."
+  - q: "What is the Cittirai festival?"
+    a: "It re-enacts Mīnākṣī's divine wedding and the arrival of Kaḷḷaḻakar, Viṣṇu as her brother, bridging Śaiva and Vaiṣṇava communities."
+search_terms:
+  - "Meenakshi Amman temple history"
+  - "Madurai Meenakshi temple age"
+  - "Meenakshi Sundareswarar wedding"
+  - "Chithirai festival Madurai"
+related: [shakti-pitha, chidambaram, kanchipuram, shiva, parvati, tevaram]
 misconceptions:
   - claim: "The Mīnākṣī temple as it stands is 2,500 years old."
     correction: "Madurai and its shrine are ancient, attested in Saṅgam poetry and the Tēvāram. The present gopurams and halls, however, mostly date from after the 14th-century destruction by Malik Kafur's forces, rebuilt by the Madurai Nāyakas, notably Viśvanātha and Tirumala Nāyaka, in the 16th–17th centuries."

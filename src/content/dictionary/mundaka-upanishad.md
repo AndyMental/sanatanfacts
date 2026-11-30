@@ -6,7 +6,34 @@ aliases: ["Mundaka Upanishad"]
 short: "Atharvaveda Upaniṣad in 3 muṇḍakas of 2 sections each. It distinguishes 'lower knowledge' (the Vedas and Vedāṅgas) from 'higher knowledge' of the imperishable, and is the source of India's motto 'satyam eva jayate'."
 category: text
 tags: [upanishad, shruti, vedanta, atharvaveda]
-related: [upanishad, atharvaveda, vedanga, brahman, prashna-upanishad]
+keyfacts:
+  - label: "Type"
+    value: "Śruti: Upaniṣad of the Atharvaveda"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. last centuries BCE (a later verse Upaniṣad, per Olivelle)"
+  - label: "Traditional view"
+    value: "Śruti"
+  - label: "Structure"
+    value: "3 muṇḍakas of 2 khaṇḍas each, about 64 verses"
+  - label: "Teaching lineage"
+    value: "Brahmā to Atharvan to Aṅgiras, who teaches the householder Śaunaka"
+  - label: "Famous verses"
+    value: "Higher and lower knowledge (1.1.4–5); two birds on one tree (3.1.1); 'satyam eva jayate' (3.1.6)"
+faq:
+  - q: "Where does 'Satyameva Jayate' come from?"
+    a: "From Muṇḍaka Upaniṣad 3.1.6, 'truth alone conquers, not falsehood'; it was adopted as India's national motto in 1950."
+  - q: "Does the Muṇḍaka Upaniṣad reject the Vedas?"
+    a: "No. It ranks Vedic learning as 'lower knowledge' and calls sacrifices 'unsteady boats', but it is itself part of the Veda and subordinates ritual to knowledge."
+  - q: "What are higher and lower knowledge?"
+    a: "Lower knowledge is the four Vedas and six Vedāṅgas; higher knowledge is that by which the imperishable is grasped (1.1.4–5)."
+search_terms:
+  - "Mundaka Upanishad"
+  - "Satyameva Jayate source"
+  - "two birds on a tree Upanishad"
+  - "para and apara vidya"
+related: [upanishad, atharvaveda, vedanga, brahman, prashna-upanishad, satyameva-jayate]
 verses:
   - ref: "Muṇḍaka Upaniṣad 3.1.6"
     iast: "satyam eva jayate nānṛtam"

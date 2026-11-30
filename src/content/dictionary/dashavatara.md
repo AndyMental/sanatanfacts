@@ -6,6 +6,32 @@ aliases: ["Dashavatara", "Ten avatars of Vishnu"]
 short: "The ten principal avatāras of Viṣṇu, most often Matsya, Kūrma, Varāha, Narasiṃha, Vāmana, Paraśurāma, Rāma, Kṛṣṇa (or Balarāma), Buddha and Kalki; the list varies between texts and regions."
 category: deity
 tags: [vaishnava, avatara, puranic]
+keyfacts:
+  - label: "Also known as"
+    value: "The ten avatāras of Viṣṇu"
+  - label: "Common list"
+    value: "Matsya, Kūrma, Varāha, Narasiṃha, Vāmana, Paraśurāma, Rāma, Kṛṣṇa or Balarāma, Buddha, Kalki"
+  - label: "Associated texts"
+    value: "Bhāgavata Purāṇa 1.3 (22 avatāras); Garuḍa, Matsya and Agni Purāṇa lists; Jayadeva's Gītagovinda"
+  - label: "Key verse"
+    value: "Bhagavad Gītā 4.7–8 (the avatāra principle)"
+  - label: "Popularised by"
+    value: "Jayadeva's 12th-century hymn 'Pralaya payodhi jale'"
+  - label: "Regional variants"
+    value: "Some lists put Viṭṭhala or Jagannātha ninth, or omit the Buddha"
+faq:
+  - q: "What are the ten avatāras of Viṣṇu?"
+    a: "The most common list is Matsya, Kūrma, Varāha, Narasiṃha, Vāmana, Paraśurāma, Rāma, Kṛṣṇa or Balarāma, Buddha and Kalki, though lists vary."
+  - q: "Is there one fixed list of ten avatāras?"
+    a: "No. The Bhāgavata Purāṇa lists twenty-two and calls them countless, and lists of ten differ between texts and regions."
+  - q: "Does the Daśāvatāra describe evolution?"
+    a: "The comparison is a modern analogy. The Purāṇas describe divine descents to restore dharma, not the descent of species."
+search_terms:
+  - "10 avatars of Vishnu"
+  - "Dashavatara list"
+  - "Dashavatara and evolution"
+  - "Vishnu avatars names"
+  - "Hindu ten incarnations of Vishnu"
 related: [avatara, vishnu, matsya, kurma, varaha, narasimha, vamana, parashurama, rama, krishna, balarama, buddha-avatara, kalki, vitthala]
 verses:
   - ref: "Bhagavad Gītā 4.7–8"

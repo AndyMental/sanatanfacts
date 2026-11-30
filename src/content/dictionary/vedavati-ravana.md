@@ -6,6 +6,25 @@ aliases: ["Vedavati", "Vedavati's curse", "Sita as Vedavati reborn"]
 short: "In the Uttara Kāṇḍa, Rāvaṇa assaults the ascetic Vedavatī, who was doing penance to win Viṣṇu as husband. She enters fire, vowing to be reborn to destroy him. She is identified with Sītā, and some later texts make her the Māyā Sītā."
 category: story
 tags: [ramayana, uttara-kanda, ravana, vedavati, sita, curse]
+keyfacts:
+  - label: "Source text and location"
+    value: "Vālmīki Rāmāyaṇa, Uttara Kāṇḍa (vulgate sarga 17)"
+  - label: "Main figures"
+    value: "Vedavatī, Rāvaṇa, Kuśadhvaja; Sītā"
+  - label: "Theme"
+    value: "Assault, curse and rebirth as the cause of Rāvaṇa's doom"
+  - label: "Also told in"
+    value: "Brahmavaivarta and Devī Bhāgavata Purāṇas; devotional Rāmāyaṇas"
+  - label: "Where popular retellings differ"
+    value: "Vedavatī as the Māyā Sītā who is abducted (later Purāṇic elaboration)"
+faq:
+  - q: "Who was Vedavati?"
+    a: "The daughter of the sage Kuśadhvaja, who did penance to win Viṣṇu as husband. When Rāvaṇa seized her by the hair, she entered fire vowing to be reborn to bring about his death."
+  - q: "Was Sita a rebirth of Vedavati?"
+    a: "The Uttara Kāṇḍa identifies Vedavatī as the one born again as Sītā, Janaka's daughter."
+  - q: "Was Vedavati the Maya Sita abducted by Ravana?"
+    a: "That swap comes from later texts such as the Brahmavaivarta and Devī Bhāgavata Purāṇas and devotional Rāmāyaṇas, not from Vālmīki."
+search_terms: ["Vedavati Ravana curse", "Vedavati Sita rebirth", "Maya Sita Vedavati", "Ravana curse women", "Uttara Kanda Vedavati"]
 related: [sita-harana, sita-agni-pariksha, ravana, maya-sita]
 verses: []
 misconceptions:

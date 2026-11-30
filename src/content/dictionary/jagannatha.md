@@ -6,6 +6,29 @@ aliases: ["Jagannath", "Jagannātha of Puri", "Kālia", "Patitapāvana"]
 short: "'Lord of the universe': the form of Viṣṇu-Kṛṣṇa worshipped at Puri, Odisha, with Balabhadra and Subhadrā as large wooden images; his annual Ratha Yātrā gave English the word 'juggernaut'."
 category: deity
 tags: [vaishnava, odisha, puri, ratha-yatra, krishna]
+keyfacts:
+  - label: "Also known as"
+    value: "'Lord of the universe'; Viṣṇu-Kṛṣṇa of Puri; Nīlamādhava"
+  - label: "Worshipped with"
+    value: "Balabhadra and Subhadrā"
+  - label: "Abode"
+    value: "Jagannātha temple, Puri, Odisha (present form 12th c., Anantavarman Coḍagaṅga)"
+  - label: "Form"
+    value: "Large wooden images with round eyes, periodically renewed in Navakalevara"
+  - label: "Associated texts"
+    value: "Skanda Purāṇa, Puruṣottama-kṣetra Māhātmya"
+  - label: "Main festivals"
+    value: "Ratha Yātrā"
+faq:
+  - q: "Who is Lord Jagannath?"
+    a: "Jagannātha, 'Lord of the universe', is the form of Viṣṇu-Kṛṣṇa worshipped at Puri, Odisha, with his brother Balabhadra and sister Subhadrā as large wooden images."
+  - q: "Does 'juggernaut' come from Jagannath?"
+    a: "Yes, the English word comes from Jagannātha's Ratha Yātrā. The image of devotees sacrificing themselves under the chariots comes mainly from colonial accounts; deaths were usually crowd accidents."
+  - q: "Why are the Jagannath images unfinished?"
+    a: "According to the Skanda Purāṇa, the mysterious carpenter who carved them from a sacred log left them unfinished when he was disturbed."
+  - q: "Was Jagannath originally a tribal deity?"
+    a: "Scholars note real links with Śabara traditions, and Buddhist or Jain origins have also been proposed; these are disputed hypotheses, and the temple's tradition presents him as Viṣṇu-Kṛṣṇa."
+search_terms: ["Lord Jagannath Puri", "Jagannath Rath Yatra", "juggernaut word origin", "why Jagannath has no hands", "Jagannath tribal origin", "Hindu god Jagannath"]
 related: [krishna, balarama, subhadra, ratha-yatra, chaitanya, vishnu]
 misconceptions:
   - claim: "Devotees threw themselves under Jagannātha's chariot as sacrifices, hence 'juggernaut' means a crushing force."

@@ -6,6 +6,34 @@ aliases: ["Jyotisha", "Jyotish", "Vedic astrology", "Vedāṅga Jyotiṣa"]
 short: "The Vedāṅga of time-reckoning. Its oldest text, Lagadha's Vedāṅga Jyotiṣa (c. 5th c. BCE), is a lunisolar calendar for rituals with no zodiac or horoscopes. Horoscopic astrology entered later, notably via the Greek-derived Yavanajātaka (c. 2nd–3rd c. CE)."
 category: text
 tags: [vedanga, astronomy, astrology, calendar]
+keyfacts:
+  - label: "Type"
+    value: "Vedāṅga (the sixth), a śāstra of time-reckoning"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Vedāṅga Jyotiṣa c. 5th–4th century BCE (Pingree); its solstice data read by some as c. 1400–1200 BCE"
+  - label: "Traditional view"
+    value: "A limb of the eternal Veda, taught by Lagadha"
+  - label: "Structure"
+    value: "Ṛgvedic recension (36 verses) and Yajurvedic recension (43–44 verses); a five-year lunisolar cycle"
+  - label: "Attributed to"
+    value: "Lagadha"
+  - label: "Later branches"
+    value: "Gaṇita (astronomy), horā/jātaka (natal astrology), saṃhitā (omens)"
+faq:
+  - q: "Is Vedic astrology from the Vedas?"
+    a: "The Vedāṅga Jyotiṣa is a ritual calendar with no zodiac or horoscopes; horoscopic astrology entered later through Hellenistic contact, e.g. the Yavanajātaka, and 'Vedic astrology' is a 20th-century label."
+  - q: "What is the Vedāṅga Jyotiṣa?"
+    a: "Lagadha's text that sets out a five-year lunisolar cycle with intercalary months to time Vedic sacrifices."
+  - q: "When did the zodiac enter Indian astrology?"
+    a: "The twelve signs and horoscopes appear after contact with Hellenistic astrology, in the Yavanajātaka (c. 2nd–3rd century CE) and Varāhamihira's Bṛhajjātaka (6th century)."
+search_terms:
+  - "Jyotisha Vedanga"
+  - "is Vedic astrology from the Vedas"
+  - "Vedanga Jyotisha Lagadha"
+  - "Yavanajataka Greek astrology India"
+  - "Hindu astrology history"
 related: [vedanga, surya-siddhanta, nakshatra, panchanga, yuga]
 misconceptions:
   - claim: "Modern 'Vedic astrology' (horoscopes, zodiac signs, planetary periods) comes from the Vedas."

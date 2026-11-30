@@ -6,6 +6,30 @@ aliases: ["Vibhishana", "Bibhishan"]
 short: "Rāvaṇa's righteous younger brother who urges him to return Sītā, is kicked out, takes refuge with Rāma, and is crowned king of Laṅkā after the war. To some he is the model of surrender; to others, a traitor."
 category: person
 tags: [ramayana, rakshasa, sharanagati, lanka]
+keyfacts:
+  - label: "Appears in"
+    value: "Vālmīki Rāmāyaṇa, Yuddha Kāṇḍa (counsel, exile and refuge) and Uttara Kāṇḍa (boon from Brahmā)"
+  - label: "Family"
+    value: "Son of Viśravas and Kaikasī; younger brother of Rāvaṇa and Kumbhakarṇa"
+  - label: "Known for"
+    value: "Urging Rāvaṇa to return Sītā, taking refuge with Rāma, and being crowned king of Laṅkā"
+  - label: "Tradition / school"
+    value: "Śrīvaiṣṇava theology treats him as the model of prapatti (surrender)"
+  - label: "Status"
+    value: "Counted among the seven cirañjīvīs (immortals); worshipped at Kelaniya in Sri Lanka"
+faq:
+  - q: "Was Vibhīṣaṇa a traitor?"
+    a: "Popular speech, as in the proverb 'ghar kā bhedī Laṅkā ḍhāe', calls him one. Vālmīki presents him as acting on dharma: he counsels Rāvaṇa openly to return Sītā, is insulted and threatened, and only then leaves."
+  - q: "Why did Rāma accept Vibhīṣaṇa?"
+    a: "When Sugrīva and others suspected a spy, Rāma declared he would protect anyone who comes for refuge, even Rāvaṇa himself. This is the classic scriptural basis for śaraṇāgati."
+  - q: "Is Vibhīṣaṇa immortal?"
+    a: "Tradition counts him among the seven cirañjīvīs, the immortals."
+search_terms:
+  - "Vibhishana Ramayana"
+  - "was Vibhishana a traitor"
+  - "Vibhishana surrender to Rama"
+  - "ghar ka bhedi Lanka dhaye"
+  - "Vibhishana chiranjeevi"
 related: [ravana, rama, hanuman, kumbhakarna]
 misconceptions:
   - claim: "Vibhīṣaṇa was simply a traitor, as in the proverb 'ghar kā bhedī Laṅkā ḍhāe'."

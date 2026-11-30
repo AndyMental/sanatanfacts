@@ -6,6 +6,34 @@ aliases: ["Vishishtadvaita", "qualified non-dualism", "Ramanuja's Vedanta"]
 short: "The Vedānta school of 'qualified non-dualism' systematised by Rāmānuja (traditionally 1017–1137 CE): Brahman, identified with Viṣṇu-Nārāyaṇa, is the one reality, and souls and the world are real, distinct modes forming His body."
 category: darshana
 tags: [vedanta, darshana, ramanuja, sri-vaishnavism, bhakti]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Viśiṣṭa-advaita, 'non-duality of the qualified'"
+  - label: "Founder / systematiser"
+    value: "Rāmānuja (traditionally 1017–1137 CE), after Nāthamuni and Yāmuna"
+  - label: "Key texts"
+    value: "Rāmānuja's Śrībhāṣya and Vedārthasaṅgraha; Bṛhadāraṇyaka Upaniṣad 3.7 (Antaryāmi Brāhmaṇa)"
+  - label: "Core doctrine"
+    value: "Brahman (Viṣṇu-Nārāyaṇa) is one reality, qualified by real souls (cit) and real matter (acit) as His body"
+  - label: "Path to liberation"
+    value: "Bhakti and surrender (prapatti, śaraṇāgati)"
+  - label: "Opposite or paired concept"
+    value: "Advaita Vedānta; Dvaita"
+  - label: "Schools that emphasise it"
+    value: "Śrī Vaiṣṇava tradition, with Vaḍakalai and Teṅkalai branches"
+faq:
+  - q: "What is Viśiṣṭādvaita in simple terms?"
+    a: "It is 'qualified non-dualism': Brahman, identified with Nārāyaṇa, is the one reality, and souls and the world are real, distinct modes that form His body."
+  - q: "How does Viśiṣṭādvaita differ from Advaita?"
+    a: "Rāmānuja rejects the view that the world is unreal māyā, and holds that the liberated soul enjoys Nārāyaṇa in Vaikuṇṭha without losing its individuality."
+  - q: "How does Rāmānuja read 'tat tvam asi'?"
+    a: "He reads it to mean that the inner controller of the individual self is Brahman, not that the two are simply identical."
+search_terms:
+  - "Vishishtadvaita"
+  - "qualified non-dualism Ramanuja"
+  - "Ramanuja philosophy"
+  - "Vishishtadvaita vs Advaita"
+  - "Sri Vaishnavism philosophy"
 related: [vedanta, advaita-vedanta, dvaita, vaishnavism, bhakti, brahman]
 verses:
   - ref: "Bṛhadāraṇyaka Upaniṣad 3.7.3 (Antaryāmi Brāhmaṇa)"

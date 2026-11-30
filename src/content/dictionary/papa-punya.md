@@ -6,6 +6,31 @@ aliases: ["Papa", "Punya", "sin and merit", "paap punya"]
 short: "Pāpa is demerit or wrongdoing and puṇya is merit from good action. Both are karmic results that bind the soul to saṃsāra; pāpa is not 'sin' against a commanding God in the Abrahamic sense, and even puṇya must finally be transcended for liberation."
 category: concept
 tags: [karma, ethics, merit, sin, prayashchitta]
+keyfacts:
+  - label: "Meaning"
+    value: "Pāpa: demerit from wrong action; puṇya: merit from good action"
+  - label: "Key texts"
+    value: "Bhagavad Gītā 4.36–37, 5.15, 18.66; Manusmṛti 11 (prāyaścitta); BU 4.4.22"
+  - label: "Opposite or paired concept"
+    value: "Each other; both are forms of karma that drive rebirth, beyond which lies mokṣa"
+  - label: "Remedy for pāpa"
+    value: "Prāyaścitta (expiation), knowledge, and in bhakti traditions divine grace"
+  - label: "Difference from 'sin'"
+    value: "Not sin against a commanding God in the Abrahamic sense"
+faq:
+  - q: "Is papa the same as sin?"
+    a: "Not exactly. Pāpa is the karmic demerit of wrong action that ripens as suffering and drives rebirth; it is not sin against a commanding God in the Abrahamic sense."
+  - q: "Can punya cancel papa?"
+    a: "Karma theory holds that merit and demerit do not simply cancel: both bear fruit. Liberation requires going beyond both, which the Gītā says knowledge achieves like fire burning wood (4.37)."
+  - q: "How is papa removed?"
+    a: "Dharmaśāstras such as Manusmṛti 11 prescribe expiations (prāyaścitta), the Gītā says knowledge burns all karma, and bhakti traditions stress grace (Gītā 18.66)."
+search_terms:
+  - "paap punya meaning"
+  - "papa and punya karma"
+  - "Hindu concept of sin"
+  - "punya meaning"
+  - "prayaschitta"
+  - "does punya cancel paap"
 related: [karma, svarga, naraka, punarjanma, moksha, dana, tapas]
 verses:
   - ref: "Bhagavad Gītā 5.15"

@@ -6,6 +6,33 @@ aliases: ["Śakra", "Vāsava", "Purandara", "Maghavan", "Devendra"]
 short: "Vedic king of the devas, wielder of the vajra and slayer of Vṛtra, who receives about a quarter of the Ṛgveda's hymns; in later tradition he is the king of svarga but no longer a supreme deity."
 category: deity
 tags: [vedic, rigveda, vajra, soma, dikpala]
+keyfacts:
+  - label: "Also known as"
+    value: "Śakra, Vāsava, Purandara, Maghavan, Devendra"
+  - label: "Weapon / emblem"
+    value: "The vajra (thunderbolt)"
+  - label: "Abode"
+    value: "Svarga, as king of the devas"
+  - label: "Associated texts"
+    value: "Ṛgveda (about a quarter of its hymns, incl. 1.32 and 2.12), Mahābhārata, Rāmāyaṇa, Kena Upaniṣad"
+  - label: "Known for"
+    value: "Slaying the serpent Vṛtra and releasing the waters (RV 1.32); drinking soma"
+  - label: "Role"
+    value: "King of the devas and guardian of the east; father of Arjuna in the Mahābhārata"
+faq:
+  - q: "Is Indra the supreme god of the Vedas?"
+    a: "He receives the most Ṛgvedic hymns, but Vedic praise is henotheistic: each deva is praised as highest in turn, and RV 1.164.46 treats Indra, Mitra, Varuṇa and Agni as names of the One."
+  - q: "Why is Indra not widely worshipped today?"
+    a: "His later decline reflects the rise of Viṣṇu, Śiva and the Devī and the Upaniṣadic turn to Brahman; later tradition keeps him as king of svarga under higher principles."
+  - q: "Is Indra a villain because of the Ahalya story?"
+    a: "The texts use the Ahalyā episode to show that even the king of the devas is subject to dharma and karma; he is punished by Gautama's curse but is not presented as evil, and Vedic hymns praise him as protector."
+search_terms:
+  - "Indra god"
+  - "Indra king of devas"
+  - "Indra Vritra story"
+  - "why Indra is not worshipped"
+  - "Indra in Rigveda"
+  - "Hindu god Indra"
 related: [agni, varuna, soma, vritra, deva, vishnu]
 verses:
   - ref: "Ṛgveda 2.12 (refrain)"

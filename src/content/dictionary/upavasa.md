@@ -6,6 +6,32 @@ aliases: ["Upavasa", "Upvas", "fasting", "vrat fasting", "Ekadashi fast"]
 short: "Religious fasting, from full abstention to a restricted diet, observed on days such as Ekādaśī, Mahāśivarātri and Navarātri. Its literal meaning is 'sitting near' the deity, and the Gītā warns against both overeating and extreme starvation."
 category: practice
 tags: [fasting, vrata, ekadashi, discipline, tapas]
+keyfacts:
+  - label: "When"
+    value: "Ekādaśī, Mondays or Pradoṣa, Mahāśivarātri, Navarātri and many vow days"
+  - label: "Where"
+    value: "Observed at home as part of a vrata"
+  - label: "Key rites"
+    value: "Full or partial abstention (one meal, no grains, no salt, fruit and milk); breaking the fast (pāraṇa) at the proper time"
+  - label: "Textual basis"
+    value: "Bhagavad Gītā 6.16–17, 17.5–6; Hemādri's Caturvargacintāmaṇi (Vratakhaṇḍa)"
+  - label: "Root / etymology"
+    value: "Upa + vāsa, 'dwelling near' the deity"
+  - label: "Regional names"
+    value: "Upvas, vrat; Nirjalā (waterless) fasts are exceptional"
+faq:
+  - q: "What does upavāsa mean?"
+    a: "Literally 'dwelling near', traditionally explained as dwelling near God through restraint; it is religious fasting tied to vows and holy days."
+  - q: "Does a real fast mean no food or water?"
+    a: "No. Most vrata texts allow fruit, milk, water or fasting foods and exempt the sick, children, the elderly and pregnant women; the Gītā warns against extremes."
+  - q: "Is upavāsa ancient intermittent fasting?"
+    a: "Upavāsa is a religious discipline for purification and devotion; projecting modern metabolic science onto the texts is not supported by the sources."
+search_terms:
+  - "upvas meaning"
+  - "Hindu fasting rules"
+  - "Ekadashi fasting"
+  - "vrat fasting foods"
+  - "Gita on fasting"
 related: [vrata, tapas, ekadashi, navaratri, mahashivaratri, karva-chauth]
 verses:
   - ref: "Bhagavad Gītā 6.16"

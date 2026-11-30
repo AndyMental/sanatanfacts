@@ -6,6 +6,27 @@ aliases: ["Dasha Mahavidya", "Ten Mahavidyas", "Daśamahāvidyā"]
 short: "A group of ten tantric goddesses, from Kālī and Tārā to Kamalā, understood as forms of the one Devī; they became popular in medieval Bengal and are known for unusual, often fierce iconography."
 category: deity
 tags: [devi, shakta, tantra, kali]
+keyfacts:
+  - label: "Also known as"
+    value: "The ten 'great wisdoms', forms of the one Devī"
+  - label: "Members"
+    value: "Kālī, Tārā, Ṣoḍaśī, Bhuvaneśvarī, Bhairavī, Chinnamastā, Dhūmāvatī, Bagalāmukhī, Mātaṅgī, Kamalā"
+  - label: "Associated texts"
+    value: "Mahābhāgavata Purāṇa; Bṛhaddharma Purāṇa"
+  - label: "Origin story"
+    value: "Satī reveals ten forms to Śiva before Dakṣa's sacrifice"
+  - label: "Abode / centres"
+    value: "Kāmākhyā (Assam); Tārāpīṭh (Bengal)"
+  - label: "Region of popularity"
+    value: "Medieval Bengal"
+faq:
+  - q: "Who are the 10 Mahavidyas?"
+    a: "Kālī, Tārā, Ṣoḍaśī (Tripurasundarī), Bhuvaneśvarī, Bhairavī, Chinnamastā, Dhūmāvatī, Bagalāmukhī, Mātaṅgī and Kamalā, though lists vary slightly between texts."
+  - q: "How did the Mahavidyas originate?"
+    a: "In the Mahābhāgavata and Bṛhaddharma Purāṇas, Satī wants to attend Dakṣa's sacrifice; when Śiva forbids it, she appears in ten terrifying forms surrounding him in the ten directions, and he gives way."
+  - q: "Are the Mahavidyas evil or black magic goddesses?"
+    a: "No. They are forms of the one Devī, and their fierce imagery is used in tantric practice to break conventional ideas of purity and point to the Goddess's power over life, death and liberation."
+search_terms: ["10 Mahavidyas names", "Dasa Mahavidya", "Mahavidya goddesses", "Chinnamasta Dhumavati meaning", "tantric goddesses Sati ten forms"]
 related: [kali, lalita, lakshmi, sati, parvati, tantra]
 misconceptions:
   - claim: "The Mahāvidyās are black-magic or evil goddesses."

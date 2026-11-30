@@ -6,6 +6,31 @@ aliases: ["Patanjali"]
 short: "Name of the compiler of the Yoga Sūtra (c. 2nd century BCE–5th century CE), and of the grammarian who wrote the Mahābhāṣya (c. 2nd century BCE). Whether they are one person is debated."
 category: person
 tags: [yoga, author, grammar, darshana]
+keyfacts:
+  - label: "Era"
+    value: "Yoga Sūtra c. 2nd c. BCE–5th c. CE; Mahābhāṣya c. 2nd c. BCE"
+  - label: "Tradition / school"
+    value: "Yoga darśana; vyākaraṇa (grammar)"
+  - label: "Known for"
+    value: "Systematising yoga as a meditative discipline aimed at kaivalya"
+  - label: "Key works"
+    value: "Yoga Sūtra; Mahābhāṣya"
+  - label: "Appears in"
+    value: "Later tradition as an incarnation of the serpent Śeṣa"
+  - label: "Commentators"
+    value: "Vyāsa (Bhāṣya), Vācaspati Miśra, Vijñānabhikṣu"
+  - label: "Identity"
+    value: "Whether grammarian and yoga author are one person is disputed"
+faq:
+  - q: "Who was Patanjali?"
+    a: "The name of the compiler of the Yoga Sūtra and of the grammarian who wrote the Mahābhāṣya on Pāṇini; tradition identifies them, but whether they are one person is debated."
+  - q: "Does the Yoga Sutra teach yoga postures?"
+    a: "Only three sūtras (2.46–2.48) deal with āsana, describing a steady, comfortable seat for meditation. Modern posture sequences come mostly from medieval haṭha texts and 20th-century teachers such as Krishnamacharya."
+  - q: "Did Patanjali invent yoga?"
+    a: "No. Meditative practice is described earlier, for example in the Kaṭha and Śvetāśvatara Upaniṣads; Patañjali systematised it into a darśana."
+  - q: "What are the eight limbs of yoga?"
+    a: "Yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna and samādhi (Yoga Sūtra 2.29)."
+search_terms: ["Patanjali Yoga Sutra", "who was Patanjali", "Patanjali eight limbs of yoga", "Patanjali Mahabhashya same person", "father of yoga"]
 related: [yoga-sutra, yoga, ashtanga, panini, asana]
 verses:
   - ref: "Yoga Sūtra 1.2"

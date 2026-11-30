@@ -6,6 +6,31 @@ aliases: ["Somnath", "Somanatha", "Prabhas Patan", "Prabhasa"]
 short: "Somnāth at Prabhāsa on the Gujarat coast is counted first among the twelve jyotirliṅgas. It was raided by Mahmud of Ghazni in 1026 and attacked several times afterwards, and the present temple was rebuilt in 1951."
 category: place
 tags: [tirtha, jyotirlinga, shaiva, history, gujarat]
+keyfacts:
+  - label: "Region / state"
+    value: "Prabhāsa Pāṭan near Veraval, Gujarat coast"
+  - label: "Associated deity"
+    value: "Śiva as Somanātha, 'lord of Soma' (the Moon)"
+  - label: "Pilgrimage group"
+    value: "First of the twelve jyotirliṅgas"
+  - label: "Mentioned in"
+    value: "Mahābhārata (Prabhāsa tīrtha); Śiva Purāṇa jyotirliṅga list; Skanda Purāṇa, Prabhāsa Khaṇḍa"
+  - label: "Best known for"
+    value: "Raided by Mahmud of Ghazni in 1026 and attacked several times later; rebuilt and consecrated on 11 May 1951"
+faq:
+  - q: "How many times was Somnāth destroyed?"
+    a: "Serious histories count about five or six documented attacks, including Mahmud of Ghazni (1026), Ulugh Khan (1299), later Gujarat Sultanate actions and orders under Aurangzeb. The popular figure of 17 appears to conflate the temple with the 17 raids ascribed to Mahmud."
+  - q: "Why is the temple called Somnāth?"
+    a: "Somnāth means 'lord of Soma', the Moon. The Purāṇic account says the Moon, cursed by Dakṣa to wane, was restored by worshipping Śiva here."
+  - q: "When was the present Somnāth temple built?"
+    a: "After independence, Sardar Patel and K. M. Munshi led reconstruction, and President Rajendra Prasad installed the liṅga on 11 May 1951."
+search_terms:
+  - "Somnath temple history"
+  - "Somnath jyotirlinga"
+  - "how many times Somnath was destroyed"
+  - "Mahmud of Ghazni Somnath"
+  - "Somnath temple Gujarat"
+  - "first jyotirlinga"
 related: [jyotirlinga, dvaraka, kashi, ujjayini]
 misconceptions:
   - claim: "Somnāth was destroyed (and rebuilt) 17 times."

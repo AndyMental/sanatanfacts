@@ -6,6 +6,30 @@ aliases: ["Yoga Karmasu Kaushalam", "Gita 2.50", "Yoga is skill in action"]
 short: "Bhagavad Gītā 2.50: 'One joined to understanding casts off both good and bad deeds here; therefore devote yourself to yoga, for yoga is skill in action.' It is often reduced to 'yoga = efficiency at work'."
 category: verse
 tags: [bhagavad-gita, karma-yoga, motto]
+keyfacts:
+  - label: "Source"
+    value: "Bhagavad Gītā 2.50"
+  - label: "Speaker"
+    value: "Kṛṣṇa, to Arjuna"
+  - label: "Context"
+    value: "Passage on buddhi-yoga (2.47–2.51), after 'evenness is called yoga' (2.48)"
+  - label: "Key phrase"
+    value: "Yogaḥ karmasu kauśalam: 'yoga is skill in actions'"
+  - label: "Commonly misquoted as"
+    value: "'Yoga means efficiency or productivity at work'"
+faq:
+  - q: "What is the meaning of yogah karmasu kaushalam?"
+    a: "It means 'yoga is skill in action'. In context, the skill is acting with evenness and without attachment to fruits, so that deeds, good or bad, do not bind."
+  - q: "How does Shankara explain Gita 2.50?"
+    a: "Śaṅkara glosses it as the skill by which actions that would bind become a means of freedom."
+  - q: "Where is yogah karmasu kaushalam used as a motto?"
+    a: "It is the motto of several Indian institutions and appears in many corporate slogans, usually in the sense of excellence at work."
+search_terms:
+  - "yogah karmasu kaushalam meaning"
+  - "Gita 2.50"
+  - "yoga is skill in action"
+  - "karma yoga verse"
+  - "yoga karmasu kaushalam Sanskrit"
 related: [gita-2-47, karma-yoga, yoga, bhagavad-gita]
 verses:
   - ref: "Bhagavad Gītā 2.50"

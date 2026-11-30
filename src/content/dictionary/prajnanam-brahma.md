@@ -6,6 +6,32 @@ aliases: ["Prajnanam Brahma", "Consciousness is Brahman", "Aitareya Upanishad 3.
 short: "The Ṛgveda's mahāvākya, from the Aitareya Upaniṣad (3.3; also numbered 3.1.3 or 5.3): 'Brahman is consciousness (prajñāna).' After listing every power of awareness, the text says that all of it is guided by consciousness."
 category: verse
 tags: [upanishad, mahavakya, aitareya, consciousness]
+keyfacts:
+  - label: "Source"
+    value: "Aitareya Upaniṣad 3.3 (also numbered 3.1.3 or 5.3)"
+  - label: "Context"
+    value: "Ends the Upaniṣad's inquiry 'Who is this self?' after listing every faculty of awareness"
+  - label: "Veda"
+    value: "Ṛgveda (Aitareya Āraṇyaka)"
+  - label: "Meaning"
+    value: "'Brahman is consciousness (prajñāna)'"
+  - label: "Role in Advaita"
+    value: "Lakṣaṇa-vākya, the sentence defining the nature of Brahman; one of four mahāvākyas"
+  - label: "Commonly misquoted as"
+    value: "A saying the Upaniṣad itself calls a 'mahāvākya'; that label is later Advaita tradition"
+faq:
+  - q: "What does Prajnanam Brahma mean?"
+    a: "It means 'Brahman is consciousness'. The Aitareya Upaniṣad says all beings and faculties are guided by and established in consciousness, and concludes that this consciousness is Brahman."
+  - q: "Which Upanishad contains Prajnanam Brahma?"
+    a: "The Aitareya Upaniṣad of the Ṛgveda, at the end of its third chapter (3.3; numbering varies by edition)."
+  - q: "Is Prajnanam Brahma a mahavakya?"
+    a: "Later Advaita tradition, for example the Pañcadaśī, groups it as the Ṛgveda's mahāvākya. The Upaniṣad itself simply states the sentence."
+search_terms:
+  - "Prajnanam Brahma meaning"
+  - "consciousness is Brahman"
+  - "Aitareya Upanishad mahavakya"
+  - "four mahavakyas"
+  - "Prajnanam Brahma Rigveda"
 related: [mahavakya, tat-tvam-asi, aham-brahmasmi, ayam-atma-brahma, brahman]
 verses:
   - ref: "Aitareya Upaniṣad 3.3 (numbering varies: 3.1.3 / 5.3)"

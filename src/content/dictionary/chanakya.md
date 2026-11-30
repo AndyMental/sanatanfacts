@@ -6,6 +6,32 @@ aliases: ["Chanakya", "Kautilya", "Vishnugupta"]
 short: "Brāhmaṇa minister who, by tradition, helped Candragupta Maurya overthrow the Nandas (c. 320 BCE) and wrote the Arthaśāstra. Modern scholars think the Arthaśāstra was compiled later, and that 'Cāṇakya Nīti' is a separate collection."
 category: person
 tags: [statecraft, arthashastra, maurya, author]
+keyfacts:
+  - label: "Also known as"
+    value: "Kauṭilya, Viṣṇugupta"
+  - label: "Era"
+    value: "Traditionally c. 320 BCE, at the founding of the Maurya empire"
+  - label: "Known for"
+    value: "By tradition, helping Candragupta Maurya overthrow the Nandas"
+  - label: "Key works"
+    value: "Arthaśāstra (traditional attribution; the text names Kauṭilya and may have reached its present form c. 50–300 CE)"
+  - label: "Appears in"
+    value: "Mudrārākṣasa of Viśākhadatta; Viṣṇu Purāṇa; Buddhist Mahāvaṃsa commentary; Jaina Pariśiṣṭaparvan"
+  - label: "Attributed, not his"
+    value: "Cāṇakya Nīti, a medieval anthology of proverbs in many versions"
+faq:
+  - q: "Did Chanakya write the Arthashastra?"
+    a: "Tradition says so, and the text names Kauṭilya as its author. Scholars such as Patrick Olivelle argue it was composed in stages and reached its present form around 50–300 CE, and Cāṇakya and Kauṭilya are identified only in later sources."
+  - q: "Are Chanakya Niti quotes genuine?"
+    a: "The Cāṇakya Nīti is a medieval anthology of proverbs attributed to him by tradition, and many viral 'Chanakya quotes' are not in it at all. None can be securely tied to the historical minister."
+  - q: "Are Chanakya and Kautilya the same person?"
+    a: "Later sources such as the Viṣṇu Purāṇa and the Mudrārākṣasa identify them, along with the name Viṣṇugupta. The identification is a tradition rather than a proven fact."
+search_terms:
+  - "Chanakya Kautilya"
+  - "Chanakya Arthashastra"
+  - "Chanakya Niti quotes real"
+  - "who was Chanakya"
+  - "Chanakya Chandragupta Maurya"
 related: [arthashastra, chandragupta-maurya, artha, niti]
 misconceptions:
   - claim: "Viral 'Chanakya Niti' quotes on social media are genuine sayings of the Mauryan minister."

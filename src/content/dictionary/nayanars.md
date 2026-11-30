@@ -6,6 +6,35 @@ aliases: ["Nayanars", "Nayanmars", "63 Nayanars"]
 short: "The 63 Tamil Śaiva saints (c. 6th–9th century) whose lives are told in Cēkkiḻār's Periya Purāṇam (12th century). Three of them, Appar, Campantar and Cuntarar, composed the Tēvāram hymns."
 category: person
 tags: [bhakti, tamil, shaiva, saints, shaiva-siddhanta]
+keyfacts:
+  - label: "Era"
+    value: "c. 6th–9th century"
+  - label: "Region"
+    value: "Tamil country"
+  - label: "Tradition / school"
+    value: "Tamil Śaiva bhakti; Śaiva Siddhānta"
+  - label: "Known for"
+    value: "63 saints of all classes, with stories of extreme devotion to Śiva"
+  - label: "Key works"
+    value: "Tēvāram hymns of Appar, Campantar and Cuntarar (Tirumuṟai 1–7)"
+  - label: "Appears in"
+    value: "Cēkkiḻār's Periya Purāṇam (12th century); Cuntarar's Tiruttoṇṭattokai"
+  - label: "Notable saints"
+    value: "Kāraikkāl Ammaiyār, Kaṇṇappar, Nandanār, Ciṟuttoṇṭar"
+faq:
+  - q: "Who are the 63 Nayanars?"
+    a: "They are the 63 saints of Tamil Śaivism (c. 6th–9th century), including kings, brāhmaṇas, merchants, potters, hunters and the woman poet Kāraikkāl Ammaiyār. Their lives are told in Cēkkiḻār's Periya Purāṇam."
+  - q: "What is the Tevaram?"
+    a: "The Tēvāram is the hymn collection of three Nāyaṉārs, Appar, Campantar and Cuntarar, gathered in the Tirumuṟai canon and still sung by ōtuvārs in Tamil temples."
+  - q: "What is the story of Nandanar?"
+    a: "Nandanār, of a pulaiyar caste, longs to see Śiva at Chidambaram; he passes through fire and emerges as a sage-like brāhmaṇa before entering the temple. Scholars read it either as acceptance through devotion or as purification that keeps caste hierarchy intact."
+search_terms:
+  - "63 Nayanars"
+  - "Nayanmars list"
+  - "Tamil Shaiva saints"
+  - "Periya Puranam"
+  - "Nayanars and Alvars"
+  - "Nandanar story"
 related: [alvars, karaikkal-ammaiyar, nandanar, tevaram, chidambaram, shiva]
 misconceptions:
   - claim: "The story of Nandanār proves Śaiva bhakti accepted untouchables without condition."

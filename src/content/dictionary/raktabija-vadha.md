@@ -6,7 +6,33 @@ aliases: ["Raktabija", "Killing of Raktabija", "Chamunda and Raktabija"]
 short: "In the Devī Māhātmya (chapter 8), every drop of the asura Raktabīja's blood that touches the ground becomes a new Raktabīja. Kālī (Cāmuṇḍā) spreads her mouth wide and drinks the blood while the Goddess and the Mātṛkās strike him down."
 category: story
 tags: [devi-mahatmya, kali, chamunda, matrikas, shakta]
-related: [mahishasura-mardini, kali, devi-mahatmya, matrika]
+keyfacts:
+  - label: "Source text and location"
+    value: "Devī Māhātmya (Mārkaṇḍeya Purāṇa), chapter 8, Uttama Carita"
+  - label: "Main figures"
+    value: "Raktabīja, the Goddess, Kālī (Cāmuṇḍā), the Mātṛkās"
+  - label: "Theme"
+    value: "Evil that multiplies until it is consumed at the root"
+  - label: "Raktabīja's power"
+    value: "Every drop of his blood that touches the ground becomes a new Raktabīja"
+  - label: "Context"
+    value: "The war against Śumbha and Niśumbha; Kālī is born earlier, in chapter 7"
+  - label: "Where popular retellings differ"
+    value: "The tale of Kālī stepping on Śiva is a later Bengali folk explanation, not in the Devī Māhātmya"
+faq:
+  - q: "Who was Raktabija?"
+    a: "Raktabīja is an asura in the Devī Māhātmya whose every drop of blood that touches the ground becomes another warrior like him."
+  - q: "How did Kali kill Raktabija?"
+    a: "The Goddess told Cāmuṇḍā (Kālī) to open her mouth wide and drink every drop of his blood and swallow each new asura, while the Goddess and the Mātṛkās struck him down. Drained, Raktabīja fell."
+  - q: "Did Kali step on Shiva after killing Raktabija?"
+    a: "Not in the Devī Māhātmya, where the battle ends with Raktabīja's death and the Mātṛkās dancing. The tongue-and-Śiva story is a later Bengali folk explanation of Dakṣiṇa Kālī iconography."
+search_terms:
+  - "Raktabija story"
+  - "Kali and Raktabija"
+  - "Raktabija Devi Mahatmya"
+  - "why Kali tongue out"
+  - "Chamunda Raktabija"
+related: [mahishasura-mardini, kali, devi-mahatmya, saptamatrika]
 verses: []
 misconceptions:
   - claim: "After killing Raktabīja, Kālī went on a rampage and stopped only when she stepped on Śiva, which is why her tongue sticks out."

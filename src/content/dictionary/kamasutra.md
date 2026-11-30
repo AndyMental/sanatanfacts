@@ -6,6 +6,34 @@ aliases: ["Kamasutra", "Kama Sutra"]
 short: "Vātsyāyana Mallanāga's treatise on kāma (pleasure, love, desire) as one of the legitimate goals of life: 7 books, 36 chapters, c. 3rd c. CE. Only one book deals with sexual technique; the rest cover courtship, marriage, wives, courtesans and the cultured life."
 category: text
 tags: [shastra, kama, purushartha]
+keyfacts:
+  - label: "Type"
+    value: "Śāstra (technical treatise) on kāma, one of the four puruṣārthas"
+  - label: "Language"
+    value: "Sanskrit (prose sūtras with some verses)"
+  - label: "Approx. date (scholarly)"
+    value: "c. 3rd c. CE, probably north India"
+  - label: "Traditional view"
+    value: "Science of kāma traced to Nandin, shortened by successive teachers to Vātsyāyana's version"
+  - label: "Structure"
+    value: "7 adhikaraṇas, 36 chapters, 64 sections; only book 2 deals with sexual union"
+  - label: "Attributed to"
+    value: "Vātsyāyana Mallanāga"
+  - label: "Main commentators"
+    value: "Yaśodhara, Jayamaṅgalā (13th c.)"
+faq:
+  - q: "Is the Kamasutra only about sex positions?"
+    a: "No. Of its 7 books only book 2 deals with sexual union; the others cover the aims of life, the cultivated townsman, courtship and marriage, wives, courtesans and attraction. It had no original illustrations."
+  - q: "Who wrote the Kamasutra?"
+    a: "Vātsyāyana Mallanāga, around the 3rd century CE, who says he condensed the work of earlier teachers."
+  - q: "Is the Kamasutra a religious scripture?"
+    a: "No. It is a śāstra on one of the four puruṣārthas, not śruti and not a devotional text, and it says kāma should be pursued in harmony with dharma and artha."
+search_terms:
+  - "Kamasutra meaning"
+  - "who wrote Kamasutra"
+  - "Kamasutra books chapters"
+  - "Kama Sutra Vatsyayana"
+  - "is Kamasutra a Hindu scripture"
 related: [kama, purushartha, arthashastra, natya-shastra]
 misconceptions:
   - claim: "The Kāmasūtra is an illustrated sex-positions manual."

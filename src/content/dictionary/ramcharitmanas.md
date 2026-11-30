@@ -6,6 +6,35 @@ aliases: ["Ramcharitmanas", "Ramacharitamanasa", "Manas", "Tulsi Ramayan"]
 short: "Tulsīdās's Awadhi retelling of the Rāma story, begun in 1574 CE: 7 kāṇḍs in dohā-chaupāī verse. The most widely recited scripture of north India and the basis of Rāmlīlā. A devotional work, not a translation of Vālmīki."
 category: text
 tags: [bhakti, rama, awadhi, ramayana]
+keyfacts:
+  - label: "Type"
+    value: "Bhakti text; functions as scripture in north India"
+  - label: "Language"
+    value: "Awadhi, in dohā-chaupāī verse"
+  - label: "Approx. date (scholarly)"
+    value: "Begun 1574 CE (Saṃvat 1631), completed c. 1577"
+  - label: "Traditional view"
+    value: "Tulsīdās as an incarnation of Vālmīki, writing with Hanumān's blessing"
+  - label: "Structure"
+    value: "7 kāṇḍs: Bāl, Ayodhyā, Araṇya, Kiṣkindhā, Sundar, Laṅkā, Uttar"
+  - label: "Attributed to"
+    value: "Tulsīdās"
+  - label: "Sources drawn on"
+    value: "Vālmīki Rāmāyaṇa, Adhyātma Rāmāyaṇa and others"
+faq:
+  - q: "Who wrote the Ramcharitmanas?"
+    a: "Tulsīdās, who says he began it in Ayodhyā in Saṃvat 1631 (1574 CE)."
+  - q: "Is the Ramcharitmanas a translation of the Valmiki Ramayana?"
+    a: "No. It is an independent devotional retelling in Awadhi that draws on Vālmīki, the Adhyātma Rāmāyaṇa and other sources, and it differs in many episodes."
+  - q: "Who says 'dhol, gavar, shudra, pashu, nari' in the Ramcharitmanas?"
+    a: "The line is in the Sundar Kāṇḍ and is spoken by the personified Ocean, not by Rāma. Its meaning, especially of 'tāṛan', is still debated."
+search_terms:
+  - "Ramcharitmanas"
+  - "Tulsidas Ramayan"
+  - "Ramcharitmanas kand list"
+  - "dhol ganwar shudra pashu nari meaning"
+  - "Ramcharitmanas vs Valmiki Ramayana"
+  - "Ramcharitmanas language Awadhi"
 related: [valmiki-ramayana, uttara-kanda, rama, tulsidas, hanuman-chalisa, bhakti]
 misconceptions:
   - claim: "The line 'dhol, gavãr, śūdra, paśu, nārī… tāṛan ke adhikārī' shows Tulsīdās or Rāma teaching that women and śūdras should be beaten."

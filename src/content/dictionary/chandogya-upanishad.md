@@ -6,6 +6,34 @@ aliases: ["Chandogya Upanishad"]
 short: "One of the two oldest and longest Upaniṣads: 8 prapāṭhakas of the Sāmaveda. Contains Uddālaka's teaching to Śvetaketu, 'tat tvam asi' (you are that), the story of Satyakāma Jābāla and meditations on Om and the chant."
 category: text
 tags: [upanishad, shruti, vedanta, samaveda, mahavakya]
+keyfacts:
+  - label: "Type"
+    value: "Śruti: Upaniṣad of the Sāmaveda"
+  - label: "Language"
+    value: "Vedic Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 7th–6th century BCE, pre-Buddhist (Olivelle)"
+  - label: "Traditional view"
+    value: "Śruti"
+  - label: "Structure"
+    value: "8 prapāṭhakas; the last 8 chapters of the Chāndogya Brāhmaṇa (Kauthuma–Rāṇāyanīya school)"
+  - label: "Key teachings"
+    value: "Om and the chant; 'all this is Brahman' (3.14); five fires; 'tat tvam asi' (6.8.7)"
+  - label: "Main commentators"
+    value: "Read by Advaita, Viśiṣṭādvaita and Dvaita, which interpret 'tat tvam asi' differently"
+faq:
+  - q: "Where does 'tat tvam asi' come from?"
+    a: "From Chāndogya Upaniṣad chapter 6, Uddālaka Āruṇi's teaching to his son Śvetaketu, with the refrain at 6.8.7."
+  - q: "Which Veda does the Chāndogya Upaniṣad belong to?"
+    a: "The Sāmaveda, as the last 8 chapters of the Chāndogya Brāhmaṇa."
+  - q: "What is the story of Satyakāma Jābāla?"
+    a: "In Chāndogya 4.4 a boy who did not know his father's lineage is accepted as a student by Hāridrumata Gautama because he told the truth."
+search_terms:
+  - "Chandogya Upanishad"
+  - "Chandogya Upanishad tat tvam asi"
+  - "Uddalaka Shvetaketu story"
+  - "Chandogya Upanishad summary"
+  - "Samaveda Upanishad"
 related: [upanishad, samaveda, brihadaranyaka-upanishad, atman, brahman, varna]
 verses:
   - ref: "Chāndogya Upaniṣad 6.8.7"

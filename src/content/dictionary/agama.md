@@ -6,6 +6,35 @@ aliases: ["Agama", "Agamas", "Tantra", "Tantras", "Saṃhitā (Pāñcarātra)"]
 short: "Āgamas and Tantras are bodies of post-Vedic revealed scripture of the Śaiva, Vaiṣṇava (Pāñcarātra, Vaikhānasa) and Śākta traditions, governing temple building, consecration, image worship, initiation, mantra and yoga. Largely c. 5th–12th c. CE. Their followers treat them as revelation."
 category: text
 tags: [agama, tantra, temple, shaiva, vaishnava, shakta]
+keyfacts:
+  - label: "Type"
+    value: "Post-Vedic revealed scripture of Śaiva, Vaiṣṇava (Pāñcarātra, Vaikhānasa) and Śākta traditions"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Mostly c. 5th–12th c. CE; earliest Śaiva scriptures c. 5th–7th c."
+  - label: "Traditional view"
+    value: "Revealed by Śiva, Viṣṇu or the Goddess; regarded by followers as śruti-like revelation"
+  - label: "Structure"
+    value: "Classically four pādas: jñāna (doctrine), yoga, kriyā (ritual, temple building) and caryā (conduct)"
+  - label: "Main collections"
+    value: "28 Śaiva Siddhānta Āgamas with Upāgamas; Pāñcarātra Saṃhitās (traditionally 108); Vaikhānasa texts; Śākta Tantras"
+  - label: "Main commentators"
+    value: "Yāmuna (Āgamaprāmāṇya) defended Pāñcarātra; Abhinavagupta on Kaula and Tantric texts"
+faq:
+  - q: "What are the Agamas?"
+    a: "Āgamas are bodies of post-Vedic scripture of the Śaiva, Vaiṣṇava and Śākta traditions. They govern temple building, consecration, image worship, initiation, mantra and yoga."
+  - q: "Is Tantra about sex?"
+    a: "Mostly not. Most Tantric and Āgamic literature concerns ritual, initiation, mantra, temple worship, yoga and philosophy; only a minority of left-hand and Kaula currents used transgressive rites, often read symbolically."
+  - q: "Are the Agamas against the Vedas?"
+    a: "Views differed. Some Mīmāṃsakas and Vedāntins criticised certain Āgamas as non-Vedic, while Śaiva Siddhānta and Śrīvaiṣṇava teachers such as Yāmuna and Rāmānuja defended them as consistent with the Veda."
+search_terms:
+  - "what are Agamas"
+  - "Agama and Tantra difference"
+  - "Shaiva Agamas list"
+  - "Pancharatra Agama"
+  - "Hindu temple worship scriptures"
+  - "Tantra meaning"
 related: [murti, puja, mantra, shiva, vishnu, devi-mahatmya, tevaram]
 misconceptions:
   - claim: "Tantra means sex magic."

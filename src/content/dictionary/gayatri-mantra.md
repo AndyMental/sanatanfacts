@@ -6,7 +6,35 @@ aliases: ["Gayatri Mantra", "Savitri Mantra", "Sāvitrī", "Tat savitur vareṇy
 short: "Ṛgveda 3.62.10, a prayer to the sun-god Savitṛ in gāyatrī metre: 'May we receive the excellent radiance of god Savitṛ, who shall inspire our thoughts.' The 'oṃ bhūr bhuvaḥ svaḥ' opening is a later liturgical prefix."
 category: verse
 tags: [rigveda, mantra, savitr, sandhya, vishvamitra]
-related: [mantra, veda, om, sandhya, vishvamitra, upanayana]
+keyfacts:
+  - label: "Source"
+    value: "Ṛgveda 3.62.10; also Vājasaneyi Saṃhitā 36.3 with the vyāhṛtis"
+  - label: "Speaker"
+    value: "Maṇḍala 3, the family book of Viśvāmitra"
+  - label: "Addressed to"
+    value: "Savitṛ, the 'impeller', a solar deity"
+  - label: "Meter (if known)"
+    value: "Gāyatrī: three lines of eight syllables (24 syllables)"
+  - label: "Context"
+    value: "Central to upanayana and the daily sandhyā (Gṛhyasūtras; Manu 2.77–2.81)"
+  - label: "Commonly misquoted as"
+    value: "Including 'oṃ bhūr bhuvaḥ svaḥ', which is a later liturgical prefix, not part of RV 3.62.10"
+faq:
+  - q: "What does the Gāyatrī Mantra mean?"
+    a: "It is a prayer to the sun-god Savitṛ: 'May we attain that excellent radiance of the god Savitṛ, who shall stir up our thoughts.'"
+  - q: "Is 'Om bhūr bhuvaḥ svaḥ' part of the Ṛgveda verse?"
+    a: "No. RV 3.62.10 begins at 'tat savitur'; oṃ and the three vyāhṛtis are a prefix used in Yajurvedic and later ritual."
+  - q: "Can women chant the Gāyatrī Mantra?"
+    a: "No Ṛgvedic verse forbids it. The classical restriction came from the rules of upanayana, and many modern traditions teach it to everyone."
+  - q: "Did NASA prove the Gāyatrī Mantra's power?"
+    a: "No study or NASA statement backs the '110,000 sound waves per second' claim; its status rests on tradition."
+search_terms:
+  - "Gayatri Mantra meaning"
+  - "Gayatri Mantra Rigveda 3.62.10"
+  - "Om bhur bhuva swaha meaning"
+  - "can women chant Gayatri Mantra"
+  - "Gayatri Mantra NASA claim"
+related: [mantra, veda, om, sandhyavandana, vishvamitra, upanayana]
 verses:
   - ref: "Ṛgveda 3.62.10 (also Vājasaneyi Saṃhitā 36.3, with the vyāhṛtis)"
     devanagari: "तत् सवितुर्वरेण्यं भर्गो देवस्य धीमहि । धियो यो नः प्रचोदयात् ॥"

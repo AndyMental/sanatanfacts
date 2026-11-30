@@ -6,6 +6,31 @@ aliases: ["Purnamadah", "Purnam Adah Purnam Idam", "Isha Upanishad Shanti Mantra
 short: "The śānti (peace) invocation of the Īśa and Bṛhadāraṇyaka Upaniṣads (BU 5.1.1): 'That is full, this is full; from the full the full arises; taking the full from the full, the full remains.' It is a statement about Brahman's completeness."
 category: verse
 tags: [upanishad, shanti-mantra, brahman, isha, brihadaranyaka]
+keyfacts:
+  - label: "Source"
+    value: "Bṛhadāraṇyaka Upaniṣad 5.1.1; śānti-pāṭha of the Īśa Upaniṣad"
+  - label: "Context"
+    value: "Peace invocation of the Īśa and the Śukla Yajurveda Upaniṣads; in BU 5.1 it is followed by 'oṃ khaṃ brahma'"
+  - label: "Key words"
+    value: "Adaḥ ('that'): the unmanifest Brahman; idam ('this'): the manifest world or self; pūrṇa: full, complete"
+  - label: "Classical commentary"
+    value: "Śaṅkara, Bṛhadāraṇyaka-bhāṣya 5.1.1"
+  - label: "Commonly misquoted as"
+    value: "An ancient formula about mathematical infinity"
+faq:
+  - q: "What is the meaning of Om purnamadah purnamidam?"
+    a: "'That is full; this is full. From the full, the full comes forth. When the full is taken from the full, the full alone remains.' It says that Brahman is complete and that the world arising from it does not diminish that completeness."
+  - q: "Which Upanishad is Purnamadah from?"
+    a: "It is the first verse of Bṛhadāraṇyaka Upaniṣad 5.1.1 and is chanted as the śānti invocation of the Īśa Upaniṣad and the other Śukla Yajurveda Upaniṣads."
+  - q: "Is Purnamadah about infinity in mathematics?"
+    a: "Modern writers often compare it to set-theoretic infinity, which is a useful analogy. The verse's original purpose is metaphysical, about Brahman's fullness, not a math formula."
+search_terms:
+  - "om purnamadah purnamidam meaning"
+  - "purnamadah shanti mantra"
+  - "Isha Upanishad peace invocation"
+  - "Brihadaranyaka 5.1.1"
+  - "purnam adah lyrics meaning"
+  - "Hindu mantra infinity"
 related: [isha-upanishad, brihadaranyaka-upanishad, brahman, shanti-mantras, ishavasyam-idam-sarvam]
 verses:
   - ref: "Bṛhadāraṇyaka Upaniṣad 5.1.1; śānti-pāṭha of the Īśa Upaniṣad"

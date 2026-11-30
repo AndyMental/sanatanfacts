@@ -6,6 +6,33 @@ aliases: ["Prahlad", "Narasimha avatar", "Hiranyakashipu vadha", "Holika"]
 short: "The asura king Hiraṇyakaśipu, nearly invulnerable through a boon, persecutes his son Prahlāda for worshipping Viṣṇu. Viṣṇu bursts from a pillar as Narasiṃha, half man and half lion, and kills him at twilight, on a threshold, on his lap. Told in the Viṣṇu Purāṇa (1.16–20) and the Bhāgavata Purāṇa (7.1–10)."
 category: story
 tags: [purana, vishnu, narasimha, prahlada, bhakti, holi]
+keyfacts:
+  - label: "Source text and location"
+    value: "Bhāgavata Purāṇa 7.1–10; Viṣṇu Purāṇa 1.16–20"
+  - label: "Main figures"
+    value: "Prahlāda, Hiraṇyakaśipu, Narasiṃha (Viṣṇu), Brahmā, Nārada"
+  - label: "Theme"
+    value: "Bhakti and the Lord's protection of the devotee, reaching past every loophole of a boon"
+  - label: "Key moment"
+    value: "Narasiṃha bursts from a pillar and kills Hiraṇyakaśipu at dusk, on the threshold, on his lap, with his claws"
+  - label: "Famous hymn"
+    value: "Prahlāda's hymn, Bhāgavata Purāṇa 7.9"
+  - label: "Where popular retellings differ"
+    value: "Holikā's burning is a later festival tradition, absent from both Purāṇas"
+faq:
+  - q: "How did Narasimha kill Hiranyakashipu despite his boon?"
+    a: "The boon said he could not be killed by man or beast, by day or night, indoors or outdoors, on the ground or in the sky, by any weapon. Narasiṃha, half man and half lion, killed him with his claws at dusk, on the threshold, on his lap."
+  - q: "Is Holika in the Bhagavata Purana?"
+    a: "No. Holikā does not appear in either the Bhāgavata or the Viṣṇu Purāṇa version; her burning is a later festival tradition linked to Holi."
+  - q: "Who taught Prahlada devotion to Vishnu?"
+    a: "In the Bhāgavata, Prahlāda was taught by Nārada while still in his mother's womb."
+search_terms:
+  - "Prahlad Narasimha story"
+  - "Narasimha avatar story"
+  - "Hiranyakashipu boon"
+  - "Prahlad and Holika"
+  - "Narasimha pillar"
+  - "Hindu story of Prahlad"
 related: [narasimha, holi, hiranyakashipu, avatara, bhakti]
 verses: []
 misconceptions:

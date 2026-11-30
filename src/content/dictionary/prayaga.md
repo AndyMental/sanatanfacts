@@ -6,6 +6,29 @@ aliases: ["Prayag", "Prayagraj", "Allahabad", "Triveni Sangam", "Tirtharaja"]
 short: "Prayāga, the 'king of tīrthas', is the confluence (saṅgama) of the Gaṅgā and Yamunā, with the Sarasvatī believed to join unseen. It hosts the annual Māgh Melā and the Kumbha and Ardha Kumbha Melās."
 category: place
 tags: [tirtha, sangam, kumbha-mela, ganga, yamuna, uttar-pradesh]
+keyfacts:
+  - label: "Region / state"
+    value: "Uttar Pradesh (Prayagraj)"
+  - label: "Associated deity"
+    value: "Confluence of the Gaṅgā and Yamunā, with the hidden Sarasvatī (Triveṇī)"
+  - label: "Mentioned in"
+    value: "Mahābhārata, Āraṇyakaparvan; Matsya Purāṇa, Prayāga-māhātmya"
+  - label: "Pilgrimage group"
+    value: "'Tīrtharāja', king of tīrthas"
+  - label: "Best known for"
+    value: "Kumbha, Ardha Kumbha and annual Māgh Melās; kalpavāsa"
+  - label: "Landmarks"
+    value: "Akṣayavaṭa; Aśokan pillar with Samudragupta's praśasti"
+  - label: "Name"
+    value: "Ancient Prayāga; Allahabad from Akbar's Ilahabas; renamed Prayagraj in 2018"
+faq:
+  - q: "Why is Prayag called Triveni Sangam?"
+    a: "Because tradition holds that a third river, the Sarasvatī, joins the Gaṅgā and Yamunā there unseen (gupta)."
+  - q: "Can the Saraswati be seen at Prayagraj?"
+    a: "No. There is no third surface stream at the confluence; the Sarasvatī's presence is an article of faith, and the Vedic Sarasvatī is usually located far to the north-west."
+  - q: "Is the name Prayagraj new?"
+    a: "No. Prayāga is used in the Mahābhārata and Purāṇas and 'Prayāgarāja' is a traditional epithet; in 2018 the city was officially renamed from Allahabad to Prayagraj."
+search_terms: ["Prayagraj Triveni Sangam", "Prayag Kumbh Mela", "Saraswati river Prayagraj", "Prayagraj name history Allahabad", "Tirtharaj Prayag"]
 related: [ganga-river, yamuna, sarasvati-river, kumbha-mela, tirtha, kashi]
 misconceptions:
   - claim: "The Sarasvatī can be physically seen flowing into the Saṅgam."

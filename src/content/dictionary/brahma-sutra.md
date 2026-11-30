@@ -6,7 +6,37 @@ aliases: ["Brahma Sutra", "Vedānta Sūtra", "Uttara Mīmāṃsā Sūtra", "Śā
 short: "Bādarāyaṇa's aphorisms systematising the Upaniṣads: about 555 sūtras in 4 adhyāyas and 16 pādas. One of the three foundations (prasthānatrayī) of Vedānta, read as Advaita, Viśiṣṭādvaita, Dvaita and more by rival commentators. Not śruti."
 category: text
 tags: [vedanta, darshana, sutra, prasthanatrayi]
-related: [vedanta, upanishad, bhagavad-gita, brahman, shankara, ramanuja, madhva]
+keyfacts:
+  - label: "Type"
+    value: "Śāstra (sūtra text of Vedānta); not śruti"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Final form c. 200 BCE–450 CE; Nakamura argues for redaction c. 400–450 CE"
+  - label: "Traditional view"
+    value: "Composed by Vyāsa at the end of the Dvāpara age"
+  - label: "Structure"
+    value: "4 adhyāyas × 4 pādas, about 555 sūtras (Samanvaya, Avirodha, Sādhana, Phala)"
+  - label: "Attributed to"
+    value: "Bādarāyaṇa, identified by tradition with Vyāsa"
+  - label: "Main commentators"
+    value: "Śaṅkara, Bhāskara, Rāmānuja, Madhva, Nimbārka, Vallabha, Baladeva"
+  - label: "Place in tradition"
+    value: "Nyāya-prasthāna of the prasthānatrayī, with the Upaniṣads and the Bhagavad Gītā"
+faq:
+  - q: "Who wrote the Brahma Sutras?"
+    a: "They are attributed to Bādarāyaṇa, whom tradition identifies with Vyāsa. Scholars date the final form to roughly 200 BCE–450 CE."
+  - q: "Does the Brahma Sutra teach Advaita or Dvaita?"
+    a: "The sūtras are too terse to read without a commentary, and Śaṅkara, Rāmānuja, Madhva and others each read them as their own system. Scholars still debate Bādarāyaṇa's own position."
+  - q: "What is the first Brahma Sutra?"
+    a: "'Athāto brahma-jijñāsā': 'Now, therefore, the inquiry into Brahman' (1.1.1)."
+search_terms:
+  - "Brahma Sutra Badarayana"
+  - "Vedanta Sutra"
+  - "prasthanatrayi"
+  - "athato brahma jijnasa meaning"
+  - "Brahma Sutra commentaries"
+related: [vedanta, upanishad, bhagavad-gita, brahman, adi-shankara, ramanuja, madhva]
 verses:
   - ref: "Brahma Sūtra 1.1.1"
     iast: "athāto brahma-jijñāsā"

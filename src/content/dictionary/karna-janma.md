@@ -6,6 +6,33 @@ aliases: ["Karna's birth", "Karna and Kunti", "Kavacha Kundala", "Radheya"]
 short: "Kuntī, before her marriage, invokes Sūrya with a mantra from Durvāsas and bears Karṇa, born with natural armour and earrings. She sets him adrift, and he is raised by the charioteer Adhiratha and his wife Rādhā. Told in the Mahābhārata's Ādi and Āraṇyaka (Vana) Parvas."
 category: story
 tags: [mahabharata, karna, kunti, surya, adi-parva, vana-parva]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata (BORI CE), Ādi Parva 1.104; Āraṇyaka Parva, Kuṇḍalāharaṇa sub-parva; Udyoga Parva"
+  - label: "Main figures"
+    value: "Kuntī (Pṛthā), Sūrya, Durvāsas, Karṇa, Adhiratha and Rādhā, Indra"
+  - label: "Theme"
+    value: "Hidden birth, abandonment and generosity"
+  - label: "Birth gifts"
+    value: "Natural armour (kavaca) and earrings (kuṇḍala)"
+  - label: "Where popular retellings differ"
+    value: "Karṇa is often called a Śūdra; the text makes him Kuntī's son by Sūrya, raised by a sūta family"
+faq:
+  - q: "Who is Karna's real father?"
+    a: "Karṇa's father is Sūrya, the Sun. Kuntī invoked him before her marriage with a mantra given by the sage Durvāsas."
+  - q: "Who raised Karna?"
+    a: "The charioteer Adhiratha and his wife Rādhā found the baby adrift on the river and raised him as Vasuṣeṇa; hence he is called Rādheya."
+  - q: "Was Karna a Shudra?"
+    a: "No. He was born to Kuntī from Sūrya, a Kṣatriya by birth, and raised in a sūta family; sūtas are charioteers and bards, not Śūdras, in the epic's scheme."
+  - q: "What happened to Karna's armour and earrings?"
+    a: "In the Āraṇyaka Parva Karṇa, bound by his vow of generosity, gives them to Indra disguised as a brāhmaṇa, and receives a spear that can be used once."
+search_terms:
+  - "Karna birth story"
+  - "Karna and Kunti"
+  - "Karna kavach kundal"
+  - "who was Karna's father"
+  - "was Karna a shudra"
+  - "Radheya Karna"
 related: [karna, karna-rangabhumi, kunti, indra, surya]
 verses: []
 misconceptions:

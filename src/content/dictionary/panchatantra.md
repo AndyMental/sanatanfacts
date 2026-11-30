@@ -6,7 +6,35 @@ aliases: ["Panchatantra", "Kalila wa Dimna"]
 short: "Animal-fable collection attributed to Viṣṇuśarman, in 5 books, composed to teach statecraft (nīti) to princes. c. 300 BCE–300 CE. Translated into Middle Persian in the 6th c. and then into Arabic (Kalīla wa Dimna), it became one of the most widely travelled books in the world."
 category: text
 tags: [niti, fables, literature]
-related: [hitopadesha, arthashastra]
+keyfacts:
+  - label: "Type"
+    value: "Nīti-śāstra: secular literature on statecraft, not scripture"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 300 BCE–300 CE for the original"
+  - label: "Traditional view"
+    value: "Composed by Viṣṇuśarman for the sons of King Amaraśakti"
+  - label: "Structure"
+    value: "5 books: Mitrabheda, Mitrasamprāpti, Kākolūkīya, Labdhapraṇāśa, Aparīkṣitakāraka"
+  - label: "Attributed to"
+    value: "Viṣṇuśarman"
+  - label: "Spread"
+    value: "Middle Persian (6th c.), then Arabic Kalīla wa Dimna (8th c.), then Hebrew, Latin and European versions"
+faq:
+  - q: "Is the Pañcatantra a book of moral stories for children?"
+    a: "Not mainly. Its frame says it was composed to teach practical wisdom (nīti) to three dull princes, and its lessons are often about cunning, alliances and survival."
+  - q: "Who wrote the Pañcatantra?"
+    a: "Tradition attributes it to Viṣṇuśarman; scholars date the original to c. 300 BCE–300 CE, with many later recensions."
+  - q: "What are the five books of the Pañcatantra?"
+    a: "Mitrabheda (breaking of friends), Mitrasamprāpti (winning of friends), Kākolūkīya (crows and owls), Labdhapraṇāśa (loss of gains) and Aparīkṣitakāraka (rash action)."
+search_terms:
+  - "Panchatantra stories"
+  - "who wrote Panchatantra"
+  - "Panchatantra five books"
+  - "Kalila wa Dimna Panchatantra"
+  - "Vishnu Sharma Panchatantra"
+related: [hitopadesha, arthashastra, chanakya, kalidasa]
 misconceptions:
   - claim: "The Pañcatantra is a set of simple moral stories for children."
     correction: "Its frame story says Viṣṇuśarman composed it to teach practical wisdom (nīti) to three dull princes in six months. Its lessons are often about cunning, alliances and survival, close to the Arthaśāstra, rather than conventional morality."

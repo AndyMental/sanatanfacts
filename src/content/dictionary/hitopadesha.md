@@ -6,7 +6,33 @@ aliases: ["Hitopadesha", "Hitopadesa"]
 short: "'Beneficial instruction': Nārāyaṇa's Sanskrit fable collection in 4 books, drawing largely on the Pañcatantra, written for teaching princes nīti and good Sanskrit. Composed c. 9th–14th c. CE in Bengal under a king Dhavalacandra; oldest manuscript 1373 CE."
 category: text
 tags: [niti, fables, literature]
-related: [panchatantra, arthashastra]
+keyfacts:
+  - label: "Type"
+    value: "Nīti literature (fable collection); not scripture"
+  - label: "Language"
+    value: "Sanskrit (prose with verses)"
+  - label: "Approx. date (scholarly)"
+    value: "c. 9th–14th c. CE, probably Bengal; oldest dated manuscript 1373 CE"
+  - label: "Structure"
+    value: "4 books: Mitralābha, Suhṛdbheda, Vigraha, Sandhi"
+  - label: "Attributed to"
+    value: "Nārāyaṇa, under patron King Dhavalacandra"
+  - label: "Main source"
+    value: "Largely drawn from the Pañcatantra"
+faq:
+  - q: "Who wrote the Hitopadesha?"
+    a: "The Hitopadeśa was written by Nārāyaṇa, who names his patron as King Dhavalacandra. It was probably composed in eastern India (Bengal) between the 9th and 14th centuries CE."
+  - q: "What is the difference between Hitopadesha and Panchatantra?"
+    a: "The Hitopadeśa reuses many Pañcatantra stories but rearranges them into 4 books, adds new stories and many verses from other sources, and has a different author and date."
+  - q: "What are the four books of the Hitopadesha?"
+    a: "Mitralābha (gaining friends), Suhṛdbheda (separating friends), Vigraha (war) and Sandhi (peace)."
+search_terms:
+  - "Hitopadesha stories"
+  - "Hitopadesha author"
+  - "Hitopadesha vs Panchatantra"
+  - "Hitopadesa Sanskrit fables"
+  - "Narayana Hitopadesha"
+related: [panchatantra, arthashastra, chanakya, purushartha]
 misconceptions:
   - claim: "The Hitopadeśa and the Pañcatantra are the same book."
     correction: "The Hitopadeśa reuses many Pañcatantra stories but rearranges them into 4 books, adds new stories and many verses from other sources, and has a different author and date."

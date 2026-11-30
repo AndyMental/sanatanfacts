@@ -6,6 +6,25 @@ aliases: ["Dharmo Rakshati Rakshitah", "Dharma protects those who protect it", "
 short: "From Manusmṛti 8.15: 'Dharma, when violated, destroys; dharma, when protected, protects.' In context it warns judges and kings that unjust verdicts destroy them. It is not a slogan about defending a religious community."
 category: verse
 tags: [manusmriti, dharmashastra, justice, motto]
+keyfacts:
+  - label: "Source"
+    value: "Manusmṛti 8.15"
+  - label: "Context"
+    value: "Chapter on the administration of justice (vyavahāra), addressed to judges and kings (Manu 8.12–16)"
+  - label: "Meaning in context"
+    value: "Dharma destroyed destroys; dharma protected protects: an unjust verdict ruins the court and realm"
+  - label: "Commonly misquoted as"
+    value: "A Vedic or Mahābhārata verse, or a call to defend a religious community"
+  - label: "Modern use"
+    value: "Motto of the Research and Analysis Wing (R&AW) and many institutions"
+faq:
+  - q: "What is the meaning of Dharmo rakshati rakshitah?"
+    a: "It means 'dharma, when protected, protects'. The full verse, Manusmṛti 8.15, adds that dharma destroyed destroys, so dharma must not be destroyed."
+  - q: "Where does Dharmo rakshati rakshitah come from?"
+    a: "It comes from Manusmṛti 8.15, in the chapter on justice. Similar ideas appear in the Mahābhārata, but this exact verse is Manu's."
+  - q: "Does Dharmo rakshati rakshitah mean defend your religion?"
+    a: "Not in context. Manu 8.12–16 warn judges that failing to uphold justice destroys them; 'dharma' here is justice and right conduct in judgment. The communal reading is a modern political usage."
+search_terms: ["Dharmo rakshati rakshitah meaning", "Dharmo rakshati rakshitah source", "Manusmriti 8.15", "dharma protects those who protect it", "RAW motto meaning"]
 related: [dharma, dharmashastra, manusmriti-law, yato-dharmas-tato-jayah]
 verses:
   - ref: "Manusmṛti 8.15"

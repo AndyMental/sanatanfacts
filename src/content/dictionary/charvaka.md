@@ -6,6 +6,27 @@ aliases: ["Charvaka", "Lokayata", "Lokāyata", "Barhaspatya"]
 short: "An ancient Indian materialist school (also called Lokāyata) that accepted only perception as valid knowledge and denied the Veda's authority, an afterlife and karma. It is a nāstika school, known mostly from its opponents' summaries."
 category: darshana
 tags: [darshana, nastika, materialism, lokayata, skepticism]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Also called Lokāyata ('worldly') and Bārhaspatya (after Bṛhaspati)"
+  - label: "Key texts"
+    value: "Bārhaspatya Sūtra (lost); known from Sarvadarśanasaṃgraha ch. 1"
+  - label: "Means of knowledge"
+    value: "Perception (pratyakṣa) only"
+  - label: "Classification"
+    value: "Nāstika: rejects the Veda's authority"
+  - label: "Denies"
+    value: "Afterlife, rebirth and karmic results"
+  - label: "Opposed by"
+    value: "Nyāya, Vedānta, Jaina and Buddhist authors"
+faq:
+  - q: "What is Charvaka philosophy?"
+    a: "Cārvāka (Lokāyata) was India's main materialist school. It accepted only perception as valid knowledge and denied the Veda's authority, an afterlife and karma."
+  - q: "Is 'rinam kritva ghritam pibet' a real Charvaka quote?"
+    a: "The verse survives only in opponents' summaries such as Mādhava's Sarvadarśanasaṃgraha (14th century) and may caricature the school; no Cārvāka work survives."
+  - q: "Did Sanatana Dharma tolerate atheism?"
+    a: "Yes, in debate. Cārvāka views were named and argued with for over a thousand years, and the Sarvadarśanasaṃgraha places Cārvāka first in its survey of schools."
+search_terms: ["Charvaka philosophy", "Lokayata materialism", "Charvaka atheism ancient India", "yavaj jivet sukham jivet meaning", "nastika schools of Indian philosophy", "Hindu atheist philosophy"]
 related: [nyaya, mimamsa, karma, punarjanma]
 verses: []
 misconceptions:

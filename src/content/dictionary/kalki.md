@@ -6,6 +6,29 @@ aliases: ["Kalki avatar", "Kalkin"]
 short: "The tenth and future avatāra of Viṣṇu, foretold to appear at the end of the Kali age on a white horse with a sword, to end the reign of adharma and begin a new Kṛta (Satya) age."
 category: deity
 tags: [vaishnava, avatara, dashavatara, eschatology, yuga]
+keyfacts:
+  - label: "Also known as"
+    value: "The tenth avatāra of Viṣṇu"
+  - label: "Vāhana (mount)"
+    value: "White horse named Devadatta"
+  - label: "Weapon / emblem"
+    value: "Blazing sword"
+  - label: "Birthplace (foretold)"
+    value: "Village of Śambhala, to the brahmin Viṣṇuyaśas"
+  - label: "Associated texts"
+    value: "Mahābhārata, Āraṇyaka Parva; Viṣṇu Purāṇa 4.24; Bhāgavata Purāṇa 1.3.25, 12.2; Kalki Purāṇa"
+  - label: "Role"
+    value: "To end adharma at the close of the Kali age and begin a new Kṛta (Satya) age"
+faq:
+  - q: "Who is Kalki?"
+    a: "Kalki is the tenth and future avatāra of Viṣṇu, foretold to appear at the end of the Kali age on a white horse with a sword, to end adharma and begin a new Satya age."
+  - q: "Has Kalki already come?"
+    a: "No claimant is accepted by the major traditions. The Purāṇas place Kalki at the end of the Kali age, which by traditional reckoning has hundreds of thousands of years left."
+  - q: "Where will Kalki be born?"
+    a: "The Viṣṇu Purāṇa (4.24) and Bhāgavata Purāṇa (1.3.25, 12.2) say he will be born in the village of Śambhala to a brahmin named Viṣṇuyaśas."
+  - q: "Is Kalki prophesied to be the founder of another religion?"
+    a: "No. The Purāṇic descriptions do not match such claims, and traditional commentators reject those readings."
+search_terms: ["Kalki avatar", "who is Kalki", "when will Kalki come", "Kalki Shambhala", "tenth avatar of Vishnu", "Kalki Muhammad claim"]
 related: [dashavatara, vishnu, yuga, kali-yuga, avatara]
 misconceptions:
   - claim: "Kalki has already come, or a particular living person is Kalki."

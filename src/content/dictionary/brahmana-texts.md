@@ -6,6 +6,27 @@ aliases: ["Brahmana texts", "Brāhmaṇas"]
 short: "Vedic prose texts that explain and justify the sacrificial ritual, with narratives and etymologies, e.g. Aitareya, Śatapatha, Taittirīya, Jaiminīya, Gopatha. Second layer of śruti, c. 900–600 BCE. Not to be confused with the brāhmaṇa varṇa."
 category: text
 tags: [veda, shruti, vedic-layers, ritual]
+keyfacts:
+  - label: "Type"
+    value: "Śruti (second layer of each Veda)"
+  - label: "Language"
+    value: "Vedic Sanskrit prose"
+  - label: "Approx. date (scholarly)"
+    value: "c. 900–600 BCE (Gopatha perhaps later)"
+  - label: "Traditional view"
+    value: "Śruti, part of the Veda itself"
+  - label: "Structure"
+    value: "Prose explanations of ritual, with narratives, equivalences (bandhu) and etymologies"
+  - label: "Main texts"
+    value: "Aitareya, Kauṣītaki, Pañcaviṃśa, Jaiminīya, Taittirīya, Śatapatha, Gopatha"
+faq:
+  - q: "What are the Brahmana texts?"
+    a: "They are Vedic prose texts that explain how and why the sacrificial ritual is performed, connecting ritual acts to cosmic events and telling stories to justify rules."
+  - q: "Are the Brahmanas about the brahmin caste?"
+    a: "No. The word here means 'explanation of brahman', the sacred utterance and ritual. They are commentaries on the ritual attached to each Veda."
+  - q: "Which Brahmana belongs to which Veda?"
+    a: "Aitareya and Kauṣītaki (Ṛgveda); Pañcaviṃśa and Jaiminīya (Sāmaveda); Taittirīya (Kṛṣṇa Yajurveda); Śatapatha (Śukla Yajurveda); Gopatha (Atharvaveda)."
+search_terms: ["Brahmana texts Vedas", "what are Brahmanas", "Shatapatha Brahmana", "four layers of the Vedas", "Vedic Brahmanas list"]
 related: [samhita, aranyaka, shatapatha-brahmana, veda, yajna, varna]
 misconceptions:
   - claim: "Brāhmaṇa texts are books about or for the brāhmaṇa caste."

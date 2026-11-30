@@ -6,6 +6,25 @@ aliases: ["Om Namah Shivaya", "Panchakshara mantra", "Pañcākṣarī", "Namah S
 short: "The Śaiva 'five-syllable' mantra (na-maḥ-śi-vā-ya). Its words come from the Śrī Rudram of the Yajurveda (Taittirīya Saṃhitā 4.5.8; Vājasaneyi Saṃhitā 16.41): 'namaḥ śivāya ca śivatarāya ca', 'homage to the auspicious and the more auspicious'. It became a standalone mantra in later Śaiva tradition."
 category: verse
 tags: [shiva, rudra, mantra, yajurveda, shaiva]
+keyfacts:
+  - label: "Source"
+    value: "Words from Śrī Rudram: Taittirīya Saṃhitā 4.5.8; Vājasaneyi Saṃhitā 16.41"
+  - label: "Addressed to"
+    value: "Śiva (in the Rudram, Rudra as 'the auspicious')"
+  - label: "Context"
+    value: "Litany of homage in the Yajurvedic Śatarudrīya; later a standalone Śaiva mantra"
+  - label: "Names"
+    value: "Pañcākṣara (five syllables); ṣaḍakṣara with Oṃ; Tamil añceḻuttu"
+  - label: "Commonly misquoted as"
+    value: "A complete Vedic mantra with Oṃ"
+faq:
+  - q: "What does Om Namah Shivaya mean?"
+    a: "It means 'Om, homage to Śiva', the auspicious one. Its five syllables na-maḥ-śi-vā-ya form the Śaiva pañcākṣara mantra."
+  - q: "Is Om Namah Shivaya in the Vedas?"
+    a: "The words 'namaḥ śivāya' occur in the Yajurvedic Śrī Rudram (TS 4.5.8; VS 16.41) in a litany to Rudra. The distinct five-syllable mantra with Oṃ is a later Śaiva formulation."
+  - q: "What do the five syllables of Namah Shivaya represent?"
+    a: "In Śaiva Siddhānta: na for concealment, ma for bondage (mala), śi for Śiva, vā for grace and ya for the soul."
+search_terms: ["Om Namah Shivaya meaning", "panchakshari mantra", "Om Namah Shivaya in Vedas", "namah shivaya Sri Rudram", "Shiva five syllable mantra"]
 related: [shiva, rudra, mantra, mahamrityunjaya-mantra, om]
 verses:
   - ref: "Taittirīya Saṃhitā 4.5.8 (Śrī Rudram, 8th anuvāka); Vājasaneyi Saṃhitā 16.41"

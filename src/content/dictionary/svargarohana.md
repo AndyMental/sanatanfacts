@@ -6,7 +6,31 @@ aliases: ["Mahaprasthana", "Yudhishthira and the dog", "Ascent to heaven", "Pand
 short: "In the Mahābhārata's Mahāprasthānika and Svargārohaṇa Parvas (Books 17–18), the Pāṇḍavas and Draupadī walk towards Mount Meru and fall one by one. Yudhiṣṭhira refuses to enter heaven without the dog that followed him, who turns out to be Dharma. He is shown an illusory hell before all are united in heaven."
 category: story
 tags: [mahabharata, mahaprasthanika-parva, svargarohana-parva, yudhishthira, dharma, dog]
-related: [yudhishthira, draupadi, yaksha-prashna, dharma]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Mahāprasthānika Parva (Book 17) and Svargārohaṇa Parva (Book 18)"
+  - label: "Main figures"
+    value: "Yudhiṣṭhira, Draupadī, Bhīma, Arjuna, Nakula, Sahadeva, the dog (Dharma), Indra"
+  - label: "Theme"
+    value: "Final tests of Yudhiṣṭhira's dharma: loyalty to the dog and choosing to stay with his family in an illusory hell"
+  - label: "Order of falling"
+    value: "Draupadī, Sahadeva, Nakula, Arjuna, Bhīma"
+  - label: "Outcome"
+    value: "The hell vanishes, and all reach heaven in their divine forms"
+faq:
+  - q: "Why did Yudhiṣṭhira refuse to enter heaven without the dog?"
+    a: "He would not abandon a being that had been devoted to him. The dog turned out to be Dharma, his father, testing him."
+  - q: "Why did Draupadī fall first on the way to heaven?"
+    a: "Yudhiṣṭhira tells Bhīma she fell because she was partial to Arjuna. The others fell for pride or boasting; these are small faults of attachment, not adultery."
+  - q: "Did the Pāṇḍavas go to hell?"
+    a: "Yudhiṣṭhira is shown his brothers apparently suffering in hell, but Indra and Dharma reveal it was an illusion, his third test. All of them reach heaven."
+search_terms:
+  - "Yudhishthira and the dog"
+  - "Pandavas journey to heaven"
+  - "Mahaprasthanika Parva"
+  - "why Draupadi fell first"
+  - "Svargarohana Parva summary"
+related: [yudhishthira, draupadi, yaksha-prashna, dharma, mahabharata, arjuna]
 verses: []
 misconceptions:
   - claim: "Yudhiṣṭhira's brothers and Draupadī were sent to hell for their sins."

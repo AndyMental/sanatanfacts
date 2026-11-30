@@ -6,6 +6,25 @@ aliases: ["Descent of the Ganges", "Bhagiratha's penance", "Bhagirathi", "Ganga 
 short: "King Bhagīratha's penance brings the heavenly Gaṅgā to earth to purify the ashes of his ancestors, the 60,000 sons of Sagara burnt by Kapila. Śiva catches her in his matted hair to break her fall. Told in the Rāmāyaṇa's Bāla Kāṇḍa, the Mahābhārata's Āraṇyaka Parva and the Bhāgavata Purāṇa."
 category: story
 tags: [ramayana, mahabharata, ganga, bhagiratha, shiva, sagara, kapila]
+keyfacts:
+  - label: "Source text and location"
+    value: "Rāmāyaṇa, Bāla Kāṇḍa (Viśvāmitra's narration); Mahābhārata, Āraṇyaka Parva, Tīrthayātrā; Bhāgavata Purāṇa 9.8–9.9"
+  - label: "Main figures"
+    value: "Bhagīratha, Gaṅgā, Śiva, Sagara and his 60,000 sons, Kapila, Aṃśumān, Dilīpa, Brahmā"
+  - label: "Theme"
+    value: "Generations of penance bring the heavenly Gaṅgā to earth to free Sagara's sons"
+  - label: "Where popular retellings differ"
+    value: "Episodes such as the sage Jahnu swallowing the river are not in every version"
+  - label: "Legacy"
+    value: "Explains the names Bhāgīrathī and Gaṅgādhara and the idiom 'Bhagīratha prayatna'"
+faq:
+  - q: "How did the Ganga come to earth?"
+    a: "King Bhagīratha's penance won Brahmā's assent for the heavenly Gaṅgā to descend and purify the ashes of his ancestors, the 60,000 sons of Sagara. Śiva caught her in his matted hair to break her fall."
+  - q: "Why is the Ganga called Bhagirathi?"
+    a: "Because she followed Bhagīratha's chariot to the ocean and the underworld, freeing his ancestors."
+  - q: "What does Bhagiratha prayatna mean?"
+    a: "It is an idiom for tireless, heroic effort, from the generations of penance by Aṃśumān, Dilīpa and Bhagīratha."
+search_terms: ["Ganga descent story", "Bhagiratha and Ganga", "why Shiva holds Ganga in his hair", "Bhagiratha prayatna meaning", "Ganga avataran"]
 related: [ganga, shiva, kapila, sagara]
 verses: []
 misconceptions:

@@ -6,7 +6,28 @@ aliases: ["Pushkar", "Pushkar Lake", "Brahma Temple Pushkar", "Tirtharaja Pushka
 short: "Puṣkara in Rajasthan is a lake-tīrtha sacred to Brahmā. It is famous for its Brahmā temple and its Kārttika fair. The common claim that it has 'the only Brahmā temple in the world' is false."
 category: place
 tags: [tirtha, brahma, rajasthan, lake, festival]
-related: [tirtha, prambanan, prayaga]
+keyfacts:
+  - label: "Region / state"
+    value: "Near Ajmer, Rajasthan"
+  - label: "Associated deity"
+    value: "Brahmā (Jagatpita Brahmā temple); Sāvitrī's hill temple"
+  - label: "Mentioned in"
+    value: "Mahābhārata, Āraṇyakaparvan; Padma Purāṇa, Sṛṣṭi Khaṇḍa"
+  - label: "Pilgrimage group"
+    value: "Lake-tīrtha, ranked by some passages as tīrtha-guru"
+  - label: "Best known for"
+    value: "Sacred lake with 52 ghāṭs; Kārttika Pūrṇimā camel and cattle fair"
+  - label: "Temple"
+    value: "Present form largely 14th century, with later rebuilding"
+faq:
+  - q: "Is Pushkar the only Brahma temple in the world?"
+    a: "No. Brahmā temples are rare, but others exist, for example at Khedbrahma (Gujarat), Asotra (Rajasthan), Kumbakonam and Uttamar Koil (Tamil Nadu), and at Prambanan in Java. Puṣkara's is the most famous."
+  - q: "Why is Brahma rarely worshipped?"
+    a: "The Padma Purāṇa tells that Sāvitrī, angered when Brahmā married Gāyatrī to complete his sacrifice at Puṣkara, cursed him to be little worshipped."
+  - q: "How was Pushkar lake formed?"
+    a: "Tradition says the lake formed where a lotus (puṣkara) fell from Brahmā's hand."
+search_terms: ["Pushkar Brahma temple", "only Brahma temple in the world", "why Brahma is not worshipped", "Pushkar lake legend", "Pushkar camel fair Kartik Purnima"]
+related: [tirtha, prambanan, prayaga, brahma]
 misconceptions:
   - claim: "Puṣkara has the only Brahmā temple in the world because of Sāvitrī's curse."
     correction: "The Padma Purāṇa tells of Sāvitrī cursing Brahmā to be worshipped rarely, which explains why Brahmā temples are rare. But others exist, for example at Khedbrahma (Gujarat), Asotra (Rajasthan), Kumbakonam and Uttamar Koil (Tamil Nadu), and Brahmā's shrine at Prambanan in Java. Puṣkara's is the most famous, not the only one."

@@ -4,7 +4,33 @@ aliases: ["Tejo Mahalaya", "Taj Mahal Shiva temple theory", "P. N. Oak theory"]
 short: "The claim that the Taj Mahal was originally a Śiva temple called 'Tejo Mahālaya' comes from P. N. Oak's 1989 book. Courts have dismissed related petitions, and the ASI has told a court the monument is a tomb. The verdict: unsupported."
 category: statement
 tags: [taj-mahal, history, misconception, law, asi]
-related: [ayodhya, kashi]
+keyfacts:
+  - label: "Source"
+    value: "P. N. Oak, Tajmahal: The True Story (1989)"
+  - label: "Claim"
+    value: "The Taj Mahal was a Rajput-built Śiva temple called 'Tejo Mahālaya'"
+  - label: "Evidence"
+    value: "Lāhorī's Bādshāhnāma, farmāns and Mughal architecture show a mausoleum built from 1632 for Mumtaz Mahal"
+  - label: "Kernel of truth"
+    value: "The land belonged to Raja Jai Singh of Amber and was acquired by exchange, as Jaipur records show"
+  - label: "Courts and ASI"
+    value: "Allahabad High Court (May 2022) and Supreme Court (Oct 2022) dismissed petitions; ASI says the monument is a tomb"
+  - label: "Verdict"
+    value: "Not supported"
+faq:
+  - q: "Was the Taj Mahal a Śiva temple called Tejo Mahālaya?"
+    a: "No primary source, excavation or architectural feature supports it; the name appears in no pre-modern source and comes from P. N. Oak's 1989 book."
+  - q: "What is in the Taj Mahal's 22 locked rooms?"
+    a: "The ASI published photographs of the cells showing conservation work, not mūrtis, and the courts dismissed petitions to open them."
+  - q: "Was the Taj Mahal's land owned by a Rajput king?"
+    a: "Yes. The land belonged to Raja Jai Singh of Amber and was acquired in exchange for other havelis."
+search_terms:
+  - "Tejo Mahalaya"
+  - "Taj Mahal Shiva temple claim"
+  - "PN Oak Taj Mahal theory"
+  - "Taj Mahal 22 rooms"
+  - "was Taj Mahal a temple"
+related: [ayodhya, kashi, rama-setu, dvaraka]
 misconceptions:
   - claim: "The Taj Mahal was a Rajput-built Śiva temple, 'Tejo Mahālaya', which Shah Jahan only converted."
     correction: "Persian court chronicles (Lāhorī's Bādshāhnāma), surviving farmāns and architectural evidence show the Taj was built from 1632 as Mumtaz Mahal's mausoleum. The kernel of truth is that the land belonged to Raja Jai Singh of Amber and was acquired in exchange for other havelis, as documented in Jaipur's records. There is no evidence of a temple, and 'Tejo Mahālaya' appears in no pre-modern source."

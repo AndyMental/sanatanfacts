@@ -6,6 +6,30 @@ aliases: ["Ishavasyam Idam Sarvam", "Isha Upanishad 1", "Isavasya", "Vajasaneyi 
 short: "Īśa Upaniṣad 1 (= Vājasaneyi Saṃhitā 40.1): 'All this, whatever moves in this moving world, is to be pervaded (or clothed) by the Lord. Enjoy through renunciation; do not covet anyone's wealth.'"
 category: verse
 tags: [upanishad, isha, renunciation, ethics]
+keyfacts:
+  - label: "Source"
+    value: "Īśa Upaniṣad 1 (= Vājasaneyi Saṃhitā 40.1, Śukla Yajurveda)"
+  - label: "Context"
+    value: "Opening verse of the shortest principal Upaniṣad (18 verses); followed by the call to live a hundred years doing works (verse 2)"
+  - label: "Key phrase"
+    value: "Tena tyaktena bhuñjīthāḥ, mā gṛdhaḥ: 'by that renunciation enjoy; do not covet'"
+  - label: "Main commentator"
+    value: "Śaṅkara, Īśopaniṣad-bhāṣya"
+  - label: "Commonly misquoted as"
+    value: "A pantheistic licence ('everything is God, so nothing need be renounced')"
+faq:
+  - q: "What is the meaning of Ishavasyam idam sarvam?"
+    a: "It means that all this moving world is to be pervaded, dwelt in or clothed by the Lord. The verse then concludes: enjoy through renunciation and do not covet anyone's wealth."
+  - q: "What does tena tyaktena bhunjitha mean?"
+    a: "The phrase is grammatically open. Śaṅkara reads it as 'protect (the Self) by renunciation'; others read 'enjoy by giving up' or 'enjoy what has been left or allotted by Him'."
+  - q: "Where does Ishavasyam come from?"
+    a: "It is the first verse of the Īśa Upaniṣad, which is the 40th chapter of the Vājasaneyi Saṃhitā of the Śukla Yajurveda."
+search_terms:
+  - "Ishavasyam idam sarvam meaning"
+  - "Isha Upanishad verse 1"
+  - "tena tyaktena bhunjitha meaning"
+  - "Isavasya Upanishad first verse"
+  - "Gandhi Isha Upanishad"
 related: [isha-upanishad, om-purnam-adah, ishvara, karma-yoga]
 verses:
   - ref: "Īśa Upaniṣad 1 (Vājasaneyi Saṃhitā 40.1)"

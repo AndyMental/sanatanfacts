@@ -6,6 +6,33 @@ aliases: ["Purusha Sukta", "Rigveda 10.90", "Sahasra shirsha purushah", "Brahman
 short: "Ṛgveda 10.90: the cosmic Person (Puruṣa), 'thousand-headed, thousand-eyed, thousand-footed', is sacrificed by the gods to create the world. Verse 12 is the earliest mention of the four varṇas, which is why the hymn is at the centre of the debate on caste."
 category: verse
 tags: [rigveda, cosmology, varna, sacrifice, disputed]
+keyfacts:
+  - label: "Source"
+    value: "Ṛgveda 10.90 (16 verses); also Vājasaneyi Saṃhitā 31"
+  - label: "Speaker"
+    value: "Attributed to the seer Nārāyaṇa"
+  - label: "Context"
+    value: "Creation as the gods' sacrifice of the cosmic Puruṣa, from whose body the world comes"
+  - label: "Verse 12"
+    value: "Earliest textual mention of the four varṇas, from the Puruṣa's mouth, arms, thighs and feet"
+  - label: "Liturgical use"
+    value: "Recited in temple worship as part of the Vaiṣṇava pañca-sūkta"
+  - label: "Commonly misquoted as"
+    value: "A settled command for birth-based hierarchy; whether it prescribes that is debated"
+faq:
+  - q: "What does the Purusha Sukta say about caste?"
+    a: "Verse 12 says the brāhmaṇa was the Puruṣa's mouth, the rājanya his arms, the vaiśya his thighs, and the śūdra was born from his feet. Traditional readers see interdependent organs of one body; Ambedkar and others read it as sacralising hierarchy."
+  - q: "Where is the Purusha Sukta found?"
+    a: "It is Ṛgveda 10.90, and it also appears in Vājasaneyi Saṃhitā 31 of the Śukla Yajurveda."
+  - q: "Is the Purusha Sukta a late hymn?"
+    a: "Jamison and Brereton and other scholars regard it as one of the latest Ṛgvedic hymns, reflecting emerging social classes."
+search_terms:
+  - "Purusha Sukta meaning"
+  - "Rigveda 10.90"
+  - "Purusha Sukta caste"
+  - "sahasra shirsha purushah"
+  - "brahmano asya mukham asit"
+  - "Hindu caste origin Vedas"
 related: [varna, jati, veda, nasadiya-sukta, gita-4-13-varna, yajna]
 verses:
   - ref: "Ṛgveda 10.90.1"

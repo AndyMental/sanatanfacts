@@ -6,6 +6,33 @@ aliases: ["Asprishyata", "Achhut", "chandala", "Dalit discrimination"]
 short: "The practice of treating certain communities as ritually polluting and excluding them from wells, temples and social contact. It is found in later Dharmaśāstra texts, though not in the Vedic Puruṣa Sūkta, and is opposed by many saints and teachers. It is abolished by Article 17 of the Indian Constitution."
 category: society
 tags: [caste, varna, jati, dalit, reform, ambedkar]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Aspṛśyatā, 'untouchability'"
+  - label: "Key texts"
+    value: "Manusmṛti 10.51–56; Āpastamba Dharmasūtra 2.2.8–9; Faxian's record (c. 400 CE)"
+  - label: "Not found in"
+    value: "The Vedic Puruṣa Sūkta (ṚV 10.90.12), which names four varṇas and no fifth class"
+  - label: "Opposed by"
+    value: "Rāmānuja, Nandanār, Ravidās, Cokhāmeḷā, Vivekananda, Narayana Guru, Gandhi, the Ārya Samāj"
+  - label: "Legal status"
+    value: "Abolished by Article 17 of the Indian Constitution (1950); Protection of Civil Rights Act, 1955"
+  - label: "Reform milestones"
+    value: "Vaikom satyāgraha (1924–25); Travancore Temple Entry Proclamation (1936)"
+faq:
+  - q: "Is untouchability mentioned in the scriptures?"
+    a: "Yes, in later Dharmaśāstra texts, which describe groups such as caṇḍālas as impure and require purification after contact (e.g. Manusmṛti 10.51–56). It is not in the Vedic Puruṣa Sūkta, which names only four varṇas."
+  - q: "Did the British invent untouchability?"
+    a: "No. Faxian recorded around 400 CE that caṇḍālas had to warn others of their approach. Colonial census practices hardened caste categories, but they did not invent untouchability."
+  - q: "Which law abolished untouchability in India?"
+    a: "Article 17 of the Constitution of India (1950) abolishes untouchability and makes its practice an offence, and the Protection of Civil Rights Act, 1955 enforces it."
+search_terms:
+  - "untouchability in Hindu scriptures"
+  - "origin of untouchability"
+  - "Article 17 untouchability"
+  - "is untouchability in the Vedas"
+  - "chandala Manusmriti"
+  - "Dalit discrimination history"
 related: [varna, jati, bhakti-movement, purusha, devadasi]
 verses:
   - ref: "Bhagavad Gītā 5.18"

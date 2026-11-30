@@ -6,6 +6,32 @@ aliases: ["Eklavya's thumb", "Ekalavya guru dakshina", "Eklavya and Drona"]
 short: "In the Ādi Parva of the Mahābhārata, Ekalavya, son of the Niṣāda king Hiraṇyadhanus, is turned away by Droṇa, teaches himself archery before a clay image of him, and gives his right thumb when Droṇa asks for it as guru-dakṣiṇā to keep Arjuna unrivalled."
 category: story
 tags: [mahabharata, adi-parva, ekalavya, drona, arjuna, nishada, caste]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata (BORI critical edition), Ādi Parva 1.123"
+  - label: "Main figures"
+    value: "Ekalavya, son of the Niṣāda king Hiraṇyadhanus; Droṇa; Arjuna"
+  - label: "Theme"
+    value: "Devotion to a teacher, exclusion by birth and favouritism toward Arjuna"
+  - label: "Reason for refusal (text)"
+    value: "Droṇa thought 'he is a Niṣāda' and acted out of regard for the Kuru princes"
+  - label: "Also told in"
+    value: "Later parvas mention Ekalavya as a Niṣāda king allied with Jarāsandha"
+  - label: "Where popular retellings differ"
+    value: "He is often shown as a destitute outcaste; the text makes him a prince of a forest people"
+faq:
+  - q: "Why did Drona ask for Ekalavya's thumb?"
+    a: "Arjuna was dismayed that Ekalavya equalled him, because Droṇa had promised no pupil would. Droṇa then asked for Ekalavya's right thumb as guru-dakṣiṇā."
+  - q: "Was Ekalavya rejected because of caste?"
+    a: "The critical edition gives both reasons: Droṇa thought 'he is a Niṣāda' and acted in the interest of the Kuru princes. Birth, politics and favouritism toward Arjuna all play a part."
+  - q: "What happened to Ekalavya after giving his thumb?"
+    a: "He drew the bow with his fingers and was less quick. Later the Mahābhārata mentions him as a powerful Niṣāda king allied with Jarāsandha."
+search_terms:
+  - "Ekalavya thumb story"
+  - "Eklavya Dronacharya"
+  - "Eklavya guru dakshina"
+  - "was Ekalavya rejected for caste"
+  - "Ekalavya Mahabharata Adi Parva"
 related: [ekalavya, drona, arjuna, karna-rangabhumi, nishada]
 verses: []
 misconceptions:

@@ -6,6 +6,32 @@ aliases: ["Maitri Upanishad", "Maitrayaniya Upanishad", "Maitrāyaṇīya Upani�
 short: "Late Kṛṣṇa Yajurveda Upaniṣad (Maitrāyaṇī school), 7 prapāṭhakas, in which the sage Śākāyanya teaches King Bṛhadratha. It knows Sāṃkhya's guṇas and a six-limbed yoga."
 category: text
 tags: [upanishad, shruti, vedanta, yajurveda, yoga]
+keyfacts:
+  - label: "Type"
+    value: "Śruti; Upaniṣad of the Kṛṣṇa Yajurveda (Maitrāyaṇī school)"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Among the latest principal Upaniṣads, c. 300 BCE to the early centuries CE"
+  - label: "Traditional view"
+    value: "Śruti"
+  - label: "Structure"
+    value: "7 prapāṭhakas, the last two or three regarded as later additions"
+  - label: "Main figures"
+    value: "The sage Śākāyanya teaching King Bṛhadratha"
+  - label: "Key teachings"
+    value: "Elemental self vs pure Self, the three guṇas, Om, a six-limbed yoga (6.18), Brahmā–Viṣṇu–Rudra linked to the guṇas"
+faq:
+  - q: "What is the Maitri Upanishad about?"
+    a: "King Bṛhadratha, having renounced his throne, asks the sage Śākāyanya about the Self. The teaching contrasts the elemental self driven by the three guṇas with the pure Self, and describes Om and a six-limbed yoga."
+  - q: "Is Patanjali's eight-limbed yoga the oldest systematic yoga?"
+    a: "The Maitrī Upaniṣad (6.18) lists a six-limbed yoga that may be earlier than or independent of Patañjali, but its date is uncertain, so the priority is debated."
+search_terms:
+  - "Maitri Upanishad"
+  - "Maitrayaniya Upanishad summary"
+  - "six limbed yoga Maitri Upanishad"
+  - "Maitri Upanishad date"
+  - "Brihadratha Shakayanya"
 related: [upanishad, krishna-yajurveda, guna, yoga, yoga-sutra]
 misconceptions:
   - claim: "Patañjali's eight-limbed yoga is the oldest form of systematic yoga."

@@ -6,6 +6,27 @@ aliases: ["Nandin", "Nandikeśvara", "Nandi the bull"]
 short: "The bull who is Śiva's mount and chief attendant, gatekeeper of Kailāsa; his image sits facing the sanctum of Śiva temples, gazing at the liṅga."
 category: deity
 tags: [shaiva, vahana, gana, temple]
+keyfacts:
+  - label: "Also known as"
+    value: "Nandikeśvara; 'the joyful'"
+  - label: "Role"
+    value: "Śiva's bull mount, chief of the gaṇas and gatekeeper of Kailāsa"
+  - label: "Abode"
+    value: "Kailāsa; faces the sanctum in Śiva temples"
+  - label: "Associated texts"
+    value: "Śiva Purāṇa, Śatarudra Saṃhitā; Liṅga Purāṇa"
+  - label: "Birth"
+    value: "Born to the sage Śilāda after his austerities"
+  - label: "Notable images"
+    value: "Colossal Nandis at Thanjavur and Lepakshi"
+faq:
+  - q: "Why does Nandi face Shiva in temples?"
+    a: "Nandi is Śiva's foremost devotee, always gazing at the liṅga, a model of steady devotion; his statue sits facing the sanctum in nearly every Śiva temple."
+  - q: "Why do people whisper in Nandi's ear?"
+    a: "Devotees whisper their wishes into the ear of Nandi images before approaching the sanctum, because Nandi is Śiva's chief attendant and devotee."
+  - q: "How was Nandi born?"
+    a: "Purāṇic stories say the sage Śilāda performed austerities for a son, and Śiva himself was born as Nandi, who later became Śiva's attendant and chief of the gaṇas."
+search_terms: ["Nandi Shiva bull", "why Nandi faces Shiva", "whisper in Nandi ear", "Nandi story Shilada", "Nandikeshvara"]
 related: [shiva, parvati, rudra, gana]
 misconceptions:
   - claim: "Nandi is only an animal mount, not a figure of devotion."

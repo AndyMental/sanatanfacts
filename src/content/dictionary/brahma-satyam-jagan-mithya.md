@@ -6,6 +6,25 @@ aliases: ["Brahma Satyam Jagan Mithya", "Brahman is real, the world is illusion"
 short: "'Brahman is real, the world is mithyā, the individual self is Brahman alone.' It is the standard one-line summary of Advaita, from verse 20 of the Brahmajñānāvalīmālā, a short text attributed to Śaṅkara. 'Mithyā' does not mean 'non-existent'."
 category: statement
 tags: [advaita, shankara, maya, vedanta]
+keyfacts:
+  - label: "Source"
+    value: "Brahmajñānāvalīmālā, verse 20"
+  - label: "Attributed to"
+    value: "Ādi Śaṅkara (authorship of the minor work not certain)"
+  - label: "Context"
+    value: "One-line summary of Advaita Vedānta"
+  - label: "Key term"
+    value: "Mithyā: neither real nor unreal; empirically real, not ultimately real"
+  - label: "Commonly misquoted as"
+    value: "'The world is a hallucination' or as a line from Śaṅkara's major commentaries"
+faq:
+  - q: "What does 'brahma satyam jagan mithya' mean?"
+    a: "'Brahman is real, the world is mithyā, the individual self is Brahman alone.' Mithyā means dependent and not ultimately real, not non-existent."
+  - q: "Where is 'brahma satyam jagan mithya' from?"
+    a: "It is verse 20 of the Brahmajñānāvalīmālā, a short text attributed to Śaṅkara. The exact wording is not found in his Brahmasūtra, Upaniṣad or Gītā commentaries."
+  - q: "Did Shankara say the world is an illusion?"
+    a: "Not in the sense of a hallucination. Śaṅkara insisted waking objects are not like dream objects (BSBh 2.2.29); the world is empirically real but negated by knowledge of Brahman, like a snake seen in a rope."
+search_terms: ["brahma satyam jagan mithya meaning", "brahma satyam jagan mithya source", "Shankaracharya world is illusion", "jagan mithya meaning", "Advaita one line summary"]
 related: [vedanta, brahman, maya, advaita-vedanta, tat-tvam-asi]
 verses:
   - ref: "Brahmajñānāvalīmālā 20 (attributed to Śaṅkara)"

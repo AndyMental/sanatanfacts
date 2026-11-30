@@ -6,6 +6,25 @@ aliases: ["Andhe ka putra andha", "Draupadi laughs at Duryodhana", "Maya Sabha i
 short: "At the Pāṇḍavas' hall built by the asura architect Maya, Duryodhana mistakes floor for water and water for floor, falls in, and is laughed at. The famous taunt ‘a blind man's son is blind’, attributed to Draupadī, is not in the Sanskrit Mahābhārata; it comes from later retellings and TV."
 category: story
 tags: [mahabharata, sabha-parva, duryodhana, draupadi, maya, retellings]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Sabhā Parva (Duryodhana in the hall; his complaint to Dhṛtarāṣṭra)"
+  - label: "Main figures"
+    value: "Duryodhana, Maya, Bhīma, Draupadī, Śakuni, Dhṛtarāṣṭra"
+  - label: "Theme"
+    value: "Duryodhana's humiliation and envy of the Pāṇḍavas' wealth after the rājasūya"
+  - label: "Where popular retellings differ"
+    value: "Draupadī's taunt 'a blind man's son is blind' is not in the Sanskrit text; it comes from later plays, films and B. R. Chopra's 1988 serial"
+  - label: "Setting"
+    value: "The assembly hall at Indraprastha built by the asura architect Maya"
+faq:
+  - q: "Did Draupadi say 'andhe ka putra andha' to Duryodhana?"
+    a: "No. The Sabhā Parva says Bhīma and attendants laughed at Duryodhana's mishaps, but there is no line in which Draupadī insults Dhṛtarāṣṭra's blindness. The taunt was made famous by the 1988 TV serial and earlier popular retellings."
+  - q: "What happened to Duryodhana in the Maya Sabha?"
+    a: "He mistook a crystal floor for water, fell into a pool he took for floor, and walked into a wall he took for a door. Humiliated and envious, he went home and planned the dice game with Śakuni."
+  - q: "Why did Duryodhana hate the Pandavas, according to the epic?"
+    a: "His long complaint to his father centres on envy of the Pāṇḍavas' prosperity and their rājasūya, not on an insult from Draupadī."
+search_terms: ["Draupadi andhe ka putra andha", "Duryodhana Maya Sabha", "did Draupadi insult Duryodhana", "Maya Sabha illusion Mahabharata", "cause of Mahabharata war Draupadi laugh"]
 related: [dyuta-krida, draupadi-vastraharana, duryodhana, draupadi]
 verses: []
 misconceptions:

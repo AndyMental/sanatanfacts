@@ -6,7 +6,28 @@ aliases: ["Cheer Haran", "Krishna steals the gopis' clothes", "Vastraharana lila
 short: "In Bhāgavata Purāṇa 10.22, unmarried gopīs keep a month-long vow to the goddess Kātyāyanī to win Kṛṣṇa as husband. Kṛṣṇa takes the clothes they left on the bank while bathing naked and returns them when they come forward and salute. He tells them their vow is fulfilled."
 category: story
 tags: [purana, bhagavata, krishna, gopis, katyayani, vrata]
-related: [rasa-lila, krishna, katyayani]
+keyfacts:
+  - label: "Source text and location"
+    value: "Bhāgavata Purāṇa 10.22"
+  - label: "Main figures"
+    value: "Kṛṣṇa and the unmarried gopīs of Vraja"
+  - label: "Theme"
+    value: "Fulfilment of the gopīs' month-long Kātyāyanī vow; surrender of the ego"
+  - label: "Setting"
+    value: "Yamunā bank, month of Mārgaśīrṣa"
+  - label: "Also told in"
+    value: "Not in this form in the Harivaṃśa; a favourite of Pahari and Rajasthani painting"
+  - label: "Leads to"
+    value: "The Rāsa Līlā"
+faq:
+  - q: "What is the story of Krishna stealing the gopis' clothes?"
+    a: "In Bhāgavata Purāṇa 10.22, unmarried gopīs keep a vow to Kātyāyanī to win Kṛṣṇa as husband. Kṛṣṇa takes the clothes they left on the bank, returns them when they come forward and salute, and tells them their vow is fulfilled."
+  - q: "Why did Krishna take the gopis' clothes?"
+    a: "In the text he says their naked bathing during the vow offended the deity of the waters and asks them to bow to make amends. Commentators read the clothes as the last veil of self-regard and the salute as complete surrender."
+  - q: "Is the vastraharana episode harassment?"
+    a: "Interpretations differ: devotional tradition reads it as stripping away the ego before God, while some modern readers find it troubling. The text frames it as the fulfilment of the girls' vow."
+search_terms: ["Krishna stealing gopis clothes", "gopi vastraharan meaning", "cheer haran Krishna story", "Katyayani vrata gopis", "Bhagavata 10.22"]
+related: [rasa-lila, krishna, katyayani, bhagavata-purana, yamuna]
 verses: []
 misconceptions:
   - claim: "The episode shows Kṛṣṇa harassing women for his pleasure."

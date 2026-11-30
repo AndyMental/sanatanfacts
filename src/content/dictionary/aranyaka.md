@@ -6,6 +6,32 @@ aliases: ["Aranyaka", "Forest texts", "Forest books"]
 short: "'Forest books': Vedic texts that discuss dangerous or secret rites and their symbolic meaning, forming a bridge between the Brāhmaṇas and the Upaniṣads. Main ones: Aitareya, Kauṣītaki, Taittirīya. Śruti."
 category: text
 tags: [veda, shruti, vedic-layers]
+keyfacts:
+  - label: "Type"
+    value: "Śruti: Vedic texts within the Brāhmaṇa portion"
+  - label: "Language"
+    value: "Vedic Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 800–500 BCE"
+  - label: "Traditional view"
+    value: "Part of the eternal śruti"
+  - label: "Structure"
+    value: "A layer between the Brāhmaṇas and the Upaniṣads; several contain Upaniṣads"
+  - label: "Main texts"
+    value: "Aitareya and Kauṣītaki (Ṛgveda), Taittirīya (Kṛṣṇa Yajurveda); the Bṛhadāraṇyaka closes the Śatapatha Brāhmaṇa"
+faq:
+  - q: "What are the Āraṇyakas?"
+    a: "The 'forest books' of the Veda: ritual texts, read symbolically, that form a bridge between the Brāhmaṇas and the Upaniṣads."
+  - q: "Why are they called forest books?"
+    a: "Probably because their rites and teachings were considered powerful or secret and were learned away from the village, not because hermits who rejected ritual wrote them."
+  - q: "Which Upaniṣads are inside the Āraṇyakas?"
+    a: "The Aitareya, Kauṣītaki, Taittirīya and Mahānārāyaṇa Upaniṣads are contained in Āraṇyakas, and the Bṛhadāraṇyaka is itself an Āraṇyaka."
+search_terms:
+  - "Aranyaka meaning"
+  - "what are Aranyakas"
+  - "Aranyakas forest books Veda"
+  - "Aitareya Aranyaka"
+  - "Brahmanas Aranyakas Upanishads"
 related: [brahmana-texts, upanishad, aitareya-upanishad, kaushitaki-upanishad, taittiriya-upanishad, brihadaranyaka-upanishad]
 misconceptions:
   - claim: "Āraṇyakas were written by forest-dwelling hermits who rejected ritual."

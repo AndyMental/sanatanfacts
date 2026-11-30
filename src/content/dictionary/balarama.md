@@ -6,6 +6,32 @@ aliases: ["Balarama", "Baladeva", "Balabhadra", "Saṅkarṣaṇa", "Haladhara"]
 short: "Elder brother of Kṛṣṇa, the plough-bearing strong one, an incarnation of Śeṣa; in some avatāra lists he is the eighth avatāra of Viṣṇu, especially where Kṛṣṇa is counted as the source of all."
 category: deity
 tags: [vaishnava, avatara, krishna, dashavatara]
+keyfacts:
+  - label: "Also known as"
+    value: "Baladeva, Balabhadra, Saṅkarṣaṇa, Haladhara"
+  - label: "Consort"
+    value: "Revatī"
+  - label: "Weapon / emblem"
+    value: "Plough (hala) and pestle"
+  - label: "Identity"
+    value: "Elder brother of Kṛṣṇa; an incarnation of Śeṣa (Ananta)"
+  - label: "Associated texts"
+    value: "Bhāgavata Purāṇa (1.3; Book 10), Harivaṃśa, Mahābhārata Śalya Parva, Jayadeva's Gītagovinda"
+  - label: "Abode"
+    value: "Worshipped at Puri as Balabhadra beside Jagannātha"
+faq:
+  - q: "Is Balarama an avatar of Vishnu?"
+    a: "In some lists, such as Jayadeva's Gītagovinda, Balarāma is the eighth avatāra, with Kṛṣṇa treated as the source of all. Other lists put Kṛṣṇa eighth, and the Bhāgavata names both among twenty-two avatāras."
+  - q: "Why is Balarama called Sankarshana?"
+    a: "He was conceived in Devakī's womb and transferred to Rohiṇī's; Saṅkarṣaṇa means 'drawn out'."
+  - q: "Did Balarama fight in the Kurukshetra war?"
+    a: "No. In the Mahābhārata he refuses to fight and goes on pilgrimage along the Sarasvatī river instead; he had taught mace-fighting to both Bhīma and Duryodhana."
+search_terms:
+  - "Balarama brother of Krishna"
+  - "Balarama avatar"
+  - "Balarama Sheshnag"
+  - "Baladeva Balabhadra"
+  - "Haladhara plough"
 related: [krishna, shesha, jagannatha, dashavatara, revati, sarasvati-river]
 misconceptions:
   - claim: "Balarāma is always the eighth avatāra and Kṛṣṇa the ninth."

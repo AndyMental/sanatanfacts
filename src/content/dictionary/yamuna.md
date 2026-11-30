@@ -6,6 +6,27 @@ aliases: ["Yamuna", "Jamuna", "Kalindi", "Yami", "Surya-tanaya"]
 short: "The Yamunā, daughter of Sūrya and sister of Yama in tradition, rises at Yamunotrī and joins the Gaṅgā at Prayāga after flowing past Delhi, Mathurā and Vṛndāvana. It is Kṛṣṇa's river in the Bhāgavata, and it is now severely polluted."
 category: place
 tags: [river, tirtha, krishna, devi, environment]
+keyfacts:
+  - label: "Region / state"
+    value: "Yamunotrī (Uttarakhand) past Delhi, Mathurā and Vṛndāvana to Prayāga, about 1,370 km"
+  - label: "Associated deity"
+    value: "Goddess Yamunā (Kālindī); daughter of Sūrya, sister of Yama"
+  - label: "Mentioned in"
+    value: "Ṛgveda 10.75.5; Bhāgavata Purāṇa Book 10"
+  - label: "Pilgrimage group"
+    value: "Yamunotrī is the westernmost Choṭā Cār Dhām"
+  - label: "Best known for"
+    value: "Kṛṣṇa's river; Kāliya episode; Bhāī Dūj bath at Viśrām Ghāṭ"
+  - label: "Environment"
+    value: "Heavy sewage and industrial pollution below Delhi"
+faq:
+  - q: "Why is the Yamuna sacred?"
+    a: "It is a Vedic river named in Ṛgveda 10.75.5 and, in the Bhāgavata, Kṛṣṇa's river, where he subdued the serpent Kāliya and played with the gopīs; devotees worship her as a goddess of love and grace."
+  - q: "Is Yami in the Rigveda the river Yamuna?"
+    a: "No. RV 10.10 is a dialogue between the twins Yama and Yamī and does not mention a river; the identification is a later Purāṇic development."
+  - q: "What is the connection between Yamuna and Bhai Dooj?"
+    a: "Bhāī Dūj (Yama Dvitīyā) remembers Yamunā feeding her brother Yama, and bathing at Mathurā's Viśrām Ghāṭ that day is believed to free one from fear of death."
+search_terms: ["Yamuna river sacred", "Yamuna Krishna", "Yamuna Yama sister Bhai Dooj", "Yamunotri", "Yamuna pollution foam"]
 related: [ganga-river, prayaga, mathura, vrindavana, char-dham]
 misconceptions:
   - claim: "Yamī in Ṛgveda 10.10 is the river Yamunā."

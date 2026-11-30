@@ -6,7 +6,35 @@ aliases: ["Ganesha", "Ganesh", "Gaṇapati", "Vināyaka", "Vighneśvara", "Pilla
 short: "Elephant-headed son of Śiva and Pārvatī, lord of beginnings and remover of obstacles, worshipped first in almost every rite; the Purāṇas give several different stories of how he got his elephant head."
 category: deity
 tags: [ganapatya, shaiva, beginnings, ganesh-chaturthi]
-related: [shiva, parvati, kartikeya, mahabharata, ganesh-chaturthi]
+keyfacts:
+  - label: "Also known as"
+    value: "Gaṇapati, Vināyaka, Vighneśvara, Pillaiyar"
+  - label: "Parents"
+    value: "Śiva and Pārvatī"
+  - label: "Vāhana (mount)"
+    value: "Mouse"
+  - label: "Weapon / emblem"
+    value: "Broken tusk and modaka sweets"
+  - label: "Associated texts"
+    value: "Gaṇeśa Purāṇa, Mudgala Purāṇa, Gaṇapati Atharvaśīrṣa; Śiva and Brahmavaivarta Purāṇas"
+  - label: "Main festivals"
+    value: "Gaṇeśa Caturthī"
+  - label: "Role"
+    value: "Lord of beginnings and remover of obstacles, invoked first in rites; supreme for the Gāṇapatya tradition"
+faq:
+  - q: "How did Gaṇeśa get his elephant head?"
+    a: "The Purāṇas differ: in the Śiva Purāṇa Śiva beheads Pārvatī's guardian and restores him with an elephant's head; in the Brahmavaivarta Purāṇa the head falls under Śani's gaze; other texts make him born with it."
+  - q: "Does Gaṇeśa's head prove ancient plastic surgery?"
+    a: "No. The Purāṇas describe divine power or Śani's gaze, not a surgical procedure; Gaṇeśa's story is sacred narrative, not medical history."
+  - q: "Did Gaṇeśa write the Mahābhārata?"
+    a: "The scribe episode appears in many manuscripts, but the BORI critical edition omits it from the main text as a later addition."
+search_terms:
+  - "Lord Ganesha story"
+  - "Ganesha elephant head story"
+  - "Ganesha remover of obstacles"
+  - "Ganesha plastic surgery claim"
+  - "Hindu god Ganesh"
+related: [shiva, parvati, kartikeya, mahabharata, ganesha-chaturthi, ganesha-head]
 misconceptions:
   - claim: "Gaṇeśa's elephant head proves that ancient India practised plastic surgery."
     correction: "In 2014 the Indian Prime Minister cited Gaṇeśa as evidence of ancient plastic surgery. The Purāṇas describe the head as placed by divine power (Śiva Purāṇa) or as a result of Śani's gaze (Brahmavaivarta Purāṇa); they do not describe a surgical procedure. Ancient Indian surgery is real (the Suśruta Saṃhitā describes rhinoplasty), but Gaṇeśa's story is sacred narrative, not medical history."

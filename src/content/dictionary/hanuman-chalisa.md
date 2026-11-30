@@ -6,6 +6,35 @@ aliases: ["Hanuman Chalisa", "Shri Guru Charan Saroj Raj", "Forty verses to Hanu
 short: "A devotional hymn of forty caupāīs (plus dohās) in Awadhi, praising Hanumān. It is traditionally attributed to Tulsīdās (16th century), whose name appears in its last verse. It is not part of the Rāmcaritmānas, and some scholars question the attribution."
 category: verse
 tags: [hanuman, tulsidas, awadhi, bhakti, stotra]
+keyfacts:
+  - label: "Source"
+    value: "An independent devotional hymn, not part of the Rāmcaritmānas or Vālmīki's Rāmāyaṇa"
+  - label: "Attributed to"
+    value: "Tulsīdās (16th century), named in the final caupāī; the attribution is traditional rather than documented"
+  - label: "Language"
+    value: "Awadhi"
+  - label: "Structure"
+    value: "Forty caupāīs framed by opening and closing dohās"
+  - label: "Addressed to"
+    value: "Hanumān"
+  - label: "Commonly misquoted as"
+    value: "A Sanskrit Vedic hymn, or part of the Rāmāyaṇa"
+faq:
+  - q: "Who wrote the Hanuman Chalisa?"
+    a: "Tradition firmly assigns it to Tulsīdās, whose name appears in the last verse. Scholars accept the attribution as traditional while noting that early manuscript and commentary evidence is lacking."
+  - q: "Is the Hanuman Chalisa part of the Ramcharitmanas?"
+    a: "No. It is a separate Awadhi hymn, though it draws on episodes the Rāmcaritmānas also tells."
+  - q: "What language is the Hanuman Chalisa in?"
+    a: "Awadhi, a form of early modern Hindi, not Sanskrit."
+  - q: "Why is it called Chalisa?"
+    a: "Cālīsā means 'forty', after its forty caupāī verses."
+search_terms:
+  - "Hanuman Chalisa meaning"
+  - "who wrote Hanuman Chalisa"
+  - "Hanuman Chalisa Tulsidas"
+  - "Hanuman Chalisa language"
+  - "is Hanuman Chalisa in Ramayana"
+  - "Hindu prayer to Hanuman"
 related: [hanuman, tulsidas, ramcharitmanas, hanuman-chalisa-sun-distance, bhakti]
 verses:
   - ref: "Hanumān Cālīsā, opening dohā"

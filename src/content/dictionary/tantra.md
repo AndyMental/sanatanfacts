@@ -6,6 +6,33 @@ aliases: ["Tantric tradition", "Agama", "Tantrism"]
 short: "A family of ritual, yogic and philosophical traditions within Sanatana Dharma (and Buddhism and Jainism), based on texts called Tantras or Āgamas, that teach initiation, mantra, deity worship, yantra and meditation. It is neither primarily sexual nor 'black magic'."
 category: tradition
 tags: [tantra, agama, shaiva, shakta, vaishnava, ritual, initiation]
+keyfacts:
+  - label: "Root / etymology"
+    value: "'Loom' or 'framework', by extension a systematic treatise"
+  - label: "Key texts"
+    value: "Śaiva and Śākta Tantras, Śaiva Āgamas, Vaiṣṇava Pāñcarātra Saṃhitās; Abhinavagupta's Tantrāloka"
+  - label: "Approx. date (scholarly)"
+    value: "Texts appear from about the 5th–6th century CE"
+  - label: "Four topics (pādas)"
+    value: "Knowledge (jñāna), yoga, ritual (kriyā) and conduct (caryā)"
+  - label: "Schools that emphasise it"
+    value: "Śaiva, Śākta and Vaiṣṇava Pāñcarātra traditions; also Buddhist and Jain streams"
+  - label: "Streams"
+    value: "Right-hand (dakṣiṇa) and left-hand (vāma, kaula)"
+faq:
+  - q: "Is Tantra about sex?"
+    a: "Mostly not. The vast majority of Tantric literature deals with initiation, mantra, temple building, image consecration, daily worship, yoga and philosophy. Sexual ritual appears only in some kaula lineages and was often symbolic even there."
+  - q: "Is Tantra black magic?"
+    a: "No. Some Tantras include rites for worldly aims, which gave rise to that popular image, but they are a small part of a vast literature. Most South Indian temple worship today follows Āgamic, that is Tantric, ritual manuals."
+  - q: "What does the word Tantra mean?"
+    a: "Tantra literally means 'loom' or 'framework', and by extension a systematic treatise."
+search_terms:
+  - "what is Tantra"
+  - "Tantra meaning"
+  - "is Tantra black magic"
+  - "Hindu Tantra Agama"
+  - "Tantra vs tantric sex"
+  - "left hand path Tantra"
 related: [shaktism, shaivism, kashmir-shaivism, mantra, diksha, kundalini, chakra, aghori]
 verses: []
 misconceptions:

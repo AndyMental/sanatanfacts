@@ -6,7 +6,32 @@ aliases: ["Tripurantaka", "Destruction of the three cities", "Tripurasura"]
 short: "Śiva destroys the three flying cities that Maya built for Tāraka's asura sons with a single arrow at the moment they align, riding a chariot made of the cosmos. Told in the Mahābhārata (Karṇa Parva) and the Śiva and Matsya Purāṇas, with Vedic roots."
 category: story
 tags: [mahabharata, purana, shiva, tripurantaka, maya, asuras]
-related: [shiva, karthika-purnima, maya-danava]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata, Karṇa Parva (CE 8.24); Śiva Purāṇa, Rudra Saṃhitā, Yuddha Khaṇḍa; Matsya Purāṇa"
+  - label: "Main figures"
+    value: "Śiva; Tāraka's sons Tārakākṣa, Kamalākṣa and Vidyunmālī; the architect Maya; Brahmā as charioteer; Viṣṇu as the arrow"
+  - label: "Theme"
+    value: "Śiva destroys three flying cities with a single arrow when they align"
+  - label: "Narrator"
+    value: "Duryodhana, persuading Śalya to drive Karṇa's chariot"
+  - label: "Legacy"
+    value: "Śiva's title Tripurāntaka; commemorated on Kārttika (Tripurī) Pūrṇimā"
+  - label: "Vedic roots"
+    value: "Brāhmaṇa literature already speaks of the asuras' three forts"
+faq:
+  - q: "What is the story of Tripura Saṃhāra?"
+    a: "Tāraka's three sons received three cities that could be destroyed only by a single arrow when they aligned; Śiva, on a chariot made of the cosmos, shot once and burned all three."
+  - q: "Where is Tripura Saṃhāra told?"
+    a: "In the Mahābhārata's Karṇa Parva, told by Duryodhana, and in the Śiva and Matsya Purāṇas."
+  - q: "Why is Śiva called Tripurāntaka?"
+    a: "Because he destroyed the three cities (tripura) of the asuras."
+search_terms:
+  - "Tripurasura story"
+  - "Shiva Tripurantaka"
+  - "Tripura Samhara"
+  - "Tripuri Purnima significance"
+related: [shiva, karthika-purnima, maya-danava, mahabharata, karna, shiva-purana]
 verses: []
 misconceptions:
   - claim: "Tripura is described in the Mahābhārata only as a Śaiva sectarian story."

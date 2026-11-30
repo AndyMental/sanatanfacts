@@ -6,6 +6,33 @@ aliases: ["Yajnavalkya Smriti", "Yājñavalkya Dharmaśāstra"]
 short: "Concise, systematic Dharmaśāstra of about 1,000 verses in 3 books (conduct, law, penance). c. 4th–5th c. CE. Through Vijñāneśvara's Mitākṣarā commentary it became the main basis of personal law across most of India. Smṛti."
 category: text
 tags: [dharmashastra, smriti, law]
+keyfacts:
+  - label: "Type"
+    value: "Śāstra (smṛti): Dharmaśāstra"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 4th–5th century CE"
+  - label: "Traditional view"
+    value: "Taught by the sage Yājñavalkya"
+  - label: "Structure"
+    value: "3 adhyāyas, about 1,000 verses: Ācāra, Vyavahāra, Prāyaścitta"
+  - label: "Main commentators"
+    value: "Vijñāneśvara, Mitākṣarā (12th century)"
+  - label: "Influence"
+    value: "Mitākṣarā school governed inheritance in most of India (Bengal followed the Dāyabhāga) until the 1950s statutes"
+faq:
+  - q: "Who wrote the Yājñavalkya Smṛti?"
+    a: "Tradition attributes it to the sage Yājñavalkya, but scholars date it to c. 4th–5th century CE, centuries after the Bṛhadāraṇyaka Upaniṣad."
+  - q: "What is the Mitākṣarā?"
+    a: "Vijñāneśvara's 12th-century commentary on the Yājñavalkya Smṛti, which became the main basis of inheritance and joint-family law across most of India."
+  - q: "How is the Yājñavalkya Smṛti different from the Manusmṛti?"
+    a: "It is shorter, better organised and more legally technical, recognising written documents as evidence and treating women's property (strīdhana) in detail."
+search_terms:
+  - "Yajnavalkya Smriti"
+  - "Mitakshara law"
+  - "Mitakshara vs Dayabhaga"
+  - "Yajnavalkya Smriti date"
 related: [dharmashastra, manusmriti, smriti, yajnavalkya]
 misconceptions:
   - claim: "The Yājñavalkya Smṛti was written by the Upaniṣadic sage Yājñavalkya."

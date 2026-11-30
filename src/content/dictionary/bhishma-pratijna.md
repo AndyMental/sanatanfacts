@@ -6,6 +6,32 @@ aliases: ["Bhishma's vow", "Bhishma Pratigya", "Devavrata's oath"]
 short: "To let his father Śantanu marry Satyavatī, Prince Devavrata gives up his claim to the throne and vows lifelong celibacy so that no son of his can contest the succession. He is named Bhīṣma, ‘the terrible’, and given the boon of choosing the time of his death. Mahābhārata, Ādi Parva."
 category: story
 tags: [mahabharata, adi-parva, bhishma, shantanu, satyavati, brahmacharya]
+keyfacts:
+  - label: "Source text and location"
+    value: "Mahābhārata (BORI critical edition), Ādi Parva 1.94"
+  - label: "Main figures"
+    value: "Devavrata (Bhīṣma), Śantanu, Satyavatī, the fisher chief (Dāśa)"
+  - label: "The vow"
+    value: "Renunciation of the throne and lifelong celibacy, so no son of his could contest the succession"
+  - label: "Boon"
+    value: "Svacchanda-mṛtyu: to die only when he chooses, granted by Śantanu"
+  - label: "Theme"
+    value: "Keeping one's word, and the costs of a rigid vow"
+  - label: "Where popular retellings differ"
+    value: "A vow of loyalty 'to the throne' of Hastināpura is a framing made central by B. R. Chopra's serial, not part of the Ādi Parva vow"
+faq:
+  - q: "What was Bhishma's vow?"
+    a: "Devavrata gave up his claim to the throne and vowed never to marry, so that Satyavatī's son could become king. The gods called him Bhīṣma, 'the terrible', for the vow."
+  - q: "Why did Bhishma fight for the Kauravas?"
+    a: "In the epic he explains it by obligation, saying he is bound to the Kauravas by their support, and by kṣatriya duty. A separate oath of loyalty to the throne is a later dramatic emphasis."
+  - q: "Was Bhishma immortal?"
+    a: "No. His boon was to die when he chose; he fell on the tenth day and lay on a bed of arrows until uttarāyaṇa, teaching Yudhiṣṭhira before giving up his life."
+search_terms:
+  - "Bhishma pratigya"
+  - "Bhishma vow story"
+  - "why Bhishma took vow of celibacy"
+  - "Bhishma iccha mrityu"
+  - "Devavrata Satyavati Shantanu"
 related: [bhishma, satyavati, amba-shikhandi, shantanu]
 verses: []
 misconceptions:

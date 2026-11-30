@@ -6,6 +6,32 @@ aliases: ["Bhartrihari", "Bhartruhari"]
 short: "Name of the 5th-century grammarian-philosopher of the Vākyapadīya (śabda-brahman, sphoṭa), and of the poet of the Śatakatraya (verses on worldly wisdom, love and renunciation). They may be two different people."
 category: person
 tags: [grammar, philosophy-of-language, poet, author]
+keyfacts:
+  - label: "Era"
+    value: "c. 5th century CE (the grammarian)"
+  - label: "Tradition / school"
+    value: "Sanskrit grammar and philosophy of language (śabda-brahman, sphoṭa)"
+  - label: "Key works"
+    value: "Vākyapadīya; Śatakatraya (Nīti-, Śṛṅgāra-, Vairāgya-śataka)"
+  - label: "Known for"
+    value: "Holding that meaning belongs to the whole sentence, grasped in a flash (sphoṭa / pratibhā)"
+  - label: "Identity"
+    value: "Scholars disagree whether the grammarian and the poet are one person"
+  - label: "Early mention"
+    value: "The Chinese pilgrim Yijing (7th century) mentions a grammarian Bhartṛhari"
+faq:
+  - q: "Who was Bhartṛhari?"
+    a: "The name of the 5th-century grammarian-philosopher of the Vākyapadīya and of the poet of the Śatakatraya; they may be two different people."
+  - q: "What is the sphoṭa theory?"
+    a: "Bhartṛhari's view that meaning belongs to the whole sentence, grasped in a single flash of understanding, rather than being built up from separate words."
+  - q: "Was Bhartṛhari a king of Ujjain?"
+    a: "The story of a king who renounced the throne after a magic fruit revealed his queen's infidelity is late folklore, not confirmed by his works."
+search_terms:
+  - "Bhartrihari Vakyapadiya"
+  - "Bhartrihari sphota theory"
+  - "Bhartrihari Shatakatraya"
+  - "Niti Shataka Bhartrihari"
+  - "Bhartrihari king of Ujjain story"
 related: [panini, patanjali, sphota, vyakarana]
 misconceptions:
   - claim: "Bhartṛhari was a king of Ujjain who renounced the throne after a magic fruit revealed his queen's infidelity, and then wrote all his works."

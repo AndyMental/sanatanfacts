@@ -6,6 +6,34 @@ aliases: ["Kuvera", "Vaiśravaṇa", "Dhanapati", "Yakṣarāja"]
 short: "Lord of wealth and king of the yakṣas, guardian of the north, who rules from Alakā; in the Rāmāyaṇa he is Rāvaṇa's half-brother, from whom Rāvaṇa seizes Laṅkā and the Puṣpaka chariot."
 category: deity
 tags: [wealth, yaksha, dikpala, ramayana]
+keyfacts:
+  - label: "Also known as"
+    value: "Vaiśravaṇa ('son of Viśravas'), Dhanapati, Yakṣarāja"
+  - label: "Abode"
+    value: "Alakā, near Kailāsa; earlier ruler of Laṅkā"
+  - label: "Vāhana (mount)"
+    value: "Originally the flying chariot Puṣpaka, seized by Rāvaṇa"
+  - label: "Weapon / emblem"
+    value: "Money-bag, or a mongoose that spits jewels"
+  - label: "Role"
+    value: "Lord of wealth, king of the yakṣas, guardian (dikpāla) of the north"
+  - label: "Associated texts"
+    value: "Rāmāyaṇa, Uttara Kāṇḍa; Mahābhārata, Sabhā Parva; Kālidāsa's Meghadūta; Bhagavad Gītā 10.23"
+  - label: "Main festivals"
+    value: "Worshipped with Lakṣmī at Dhanteras and Dīpāvalī"
+faq:
+  - q: "Who is Kubera?"
+    a: "The lord of wealth, king of the yakṣas and guardian of the north, who rules from Alakā near Kailāsa."
+  - q: "How is Kubera related to Rāvaṇa?"
+    a: "In the Rāmāyaṇa's Uttara Kāṇḍa he is Rāvaṇa's half-brother; Rāvaṇa drives him out of Laṅkā and takes his Puṣpaka chariot."
+  - q: "What is the difference between Kubera and Lakṣmī?"
+    a: "Kubera is the treasurer and guardian of wealth, while Lakṣmī is prosperity and fortune itself; they are often worshipped together."
+search_terms:
+  - "Kubera god of wealth"
+  - "Kubera and Ravana"
+  - "Kuber Lakshmi puja"
+  - "Kubera Tirupati loan story"
+  - "Hindu god of wealth"
 related: [ravana, lakshmi, venkateshvara, pushpaka-vimana, shiva]
 verses:
   - ref: "Bhagavad Gītā 10.23"

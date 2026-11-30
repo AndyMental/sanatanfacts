@@ -6,6 +6,32 @@ aliases: ["Halahala", "Kalakuta", "Neelakantha story", "Shiva drinks poison"]
 short: "During the churning of the ocean a world-burning poison (halāhala or kālakūṭa) rises first. Śiva holds it in his throat, which turns blue, and so he is called Nīlakaṇṭha. Told in the Mahābhārata (Ādi Parva) and the Bhāgavata Purāṇa (8.7)."
 category: story
 tags: [shiva, samudra-manthana, purana, mahabharata, neelakantha]
+keyfacts:
+  - label: "Source text and location"
+    value: "Bhāgavata Purāṇa 8.7; Mahābhārata, Ādi Parva 1.16"
+  - label: "Main figures"
+    value: "Śiva, Bhavānī (Pārvatī), devas, asuras, the Prajāpatis"
+  - label: "Theme"
+    value: "Compassion: the Lord takes in the world's poison to protect living beings"
+  - label: "Also told in"
+    value: "Part of the samudra-manthana (churning of the ocean)"
+  - label: "Where popular retellings differ"
+    value: "Pārvatī pressing Śiva's throat to stop the poison, which is not in Bhāgavata 8.7"
+  - label: "Epithet earned"
+    value: "Nīlakaṇṭha, 'blue-throated'"
+faq:
+  - q: "Why is Shiva's throat blue?"
+    a: "During the churning of the ocean Śiva drank or held the halāhala poison to save the worlds, and it stayed in his throat, turning it blue. Hence he is called Nīlakaṇṭha."
+  - q: "Did Parvati stop the poison in Shiva's throat?"
+    a: "That detail comes from popular retellings and iconographic lore. The Bhāgavata says only that Śiva drank the poison out of compassion and it remained in his throat."
+  - q: "What happened to the drops of poison that fell?"
+    a: "The Bhāgavata says the spilled drops were taken up by scorpions, snakes and poisonous plants."
+search_terms:
+  - "Shiva drinks poison story"
+  - "why is Shiva's throat blue"
+  - "Neelkanth story"
+  - "halahala poison samudra manthan"
+  - "kalakuta poison Shiva"
 related: [samudra-manthana, shiva, parvati, mahashivaratri]
 verses: []
 misconceptions:

@@ -6,6 +6,33 @@ aliases: ["Mimamsa", "Purva Mimamsa", "Karma Mimamsa"]
 short: "One of the six āstika darśanas: the school of Vedic exegesis founded on Jaimini's Mīmāṃsā Sūtra. It interprets Vedic injunctions on ritual and dharma, and its rules of interpretation shaped Dharmaśāstra and Indian law."
 category: darshana
 tags: [darshana, astika, hermeneutics, ritual, dharma, veda]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Mīmāṃsā, 'reflection, inquiry'"
+  - label: "Key texts"
+    value: "Jaimini's Mīmāṃsā Sūtra with Śabara's Bhāṣya; Kumārila Bhaṭṭa's Ślokavārttika"
+  - label: "Opposite or paired concept"
+    value: "Uttara Mīmāṃsā (Vedānta); Mīmāṃsā is Pūrva ('prior') Mīmāṃsā"
+  - label: "Schools that emphasise it"
+    value: "Bhāṭṭa (Kumārila) and Prābhākara (Prabhākara) branches"
+  - label: "Core doctrines"
+    value: "Dharma known through Vedic injunction; Veda as authorless (apauruṣeya); apūrva; intrinsic validity of knowledge (svataḥ-prāmāṇya)"
+  - label: "Approx. date"
+    value: "Mīmāṃsā Sūtra c. 3rd–1st century BCE; Śabara c. 5th century CE"
+faq:
+  - q: "What is Purva Mimamsa?"
+    a: "Pūrva Mīmāṃsā is the darśana of Vedic exegesis founded on Jaimini's Mīmāṃsā Sūtra. It interprets Vedic injunctions on ritual and dharma."
+  - q: "Does Mimamsa believe in God?"
+    a: "Classical Mīmāṃsā holds that a sacrifice's result comes from the ritual act itself through an unseen potency (apūrva), not from a god's favour, and several Mīmāṃsakas denied a creator God."
+  - q: "Is Mimamsa just ritualism?"
+    a: "No. It developed sophisticated theories of language, meaning and the validity of knowledge, and its rules of interpretation shaped Dharmaśāstra and have been cited in modern Indian court judgments."
+search_terms:
+  - "Mimamsa philosophy"
+  - "Purva Mimamsa"
+  - "Jaimini Mimamsa Sutra"
+  - "Mimamsa and Vedanta difference"
+  - "Kumarila Bhatta"
+  - "six schools of Hindu philosophy Mimamsa"
 related: [vedanta, dharma, veda, yajna, dharmashastra]
 verses:
   - ref: "Mīmāṃsā Sūtra 1.1.1–1.1.2"

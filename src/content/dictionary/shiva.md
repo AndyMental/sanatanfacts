@@ -6,7 +6,38 @@ aliases: ["Shiva", "Mahādeva", "Maheśvara", "Śaṅkara", "Rudra", "Naṭarāj
 short: "Supreme deity of the Śaiva traditions and dissolver in the Trimūrti: ascetic yogī, householder with Pārvatī, cosmic dancer Naṭarāja, worshipped above all in the aniconic liṅga."
 category: deity
 tags: [shaiva, trimurti, linga, yoga, tantra]
-related: [rudra, parvati, ganesha, kartikeya, nandi, shiva-linga, trimurti]
+keyfacts:
+  - label: "Also known as"
+    value: "Mahādeva, Maheśvara, Śaṅkara, Rudra, Naṭarāja, Bholenath"
+  - label: "Consort"
+    value: "Pārvatī"
+  - label: "Abode"
+    value: "Kailāsa"
+  - label: "Weapon / emblem"
+    value: "Liṅga (principal form of worship); matted hair with the Gaṅgā and crescent moon, third eye, serpent"
+  - label: "Children"
+    value: "Gaṇeśa and Kārttikeya"
+  - label: "Associated texts"
+    value: "Śvetāśvatara Upaniṣad, Śiva Purāṇa, Liṅga Purāṇa, Śaiva Āgamas"
+  - label: "Role in the Trimūrti"
+    value: "Dissolver (saṃhāra); for Śaivas, the supreme being who performs all five cosmic acts"
+faq:
+  - q: "What does the Śiva liṅga represent?"
+    a: "Liṅga means 'sign' or 'mark'. Śaiva texts such as the Śiva Purāṇa present it as an endless pillar of light, a sign of the formless; some Purāṇic accounts and scholars also read sexual symbolism into it, so its meaning is disputed."
+  - q: "Is Śiva only the destroyer?"
+    a: "In the Trimūrti schema he performs dissolution, but for Śaiva traditions he is the supreme being who creates, preserves, dissolves, conceals and grants grace. He is also the ideal yogī and teacher as Dakṣiṇāmūrti."
+  - q: "Where does Śiva come from in the Vedas?"
+    a: "Śiva develops from the Vedic Rudra. The Śvetāśvatara Upaniṣad already presents Rudra-Śiva as the one lord."
+  - q: "Is the Paśupati seal proof of pre-Vedic Śiva worship?"
+    a: "No. John Marshall's 'proto-Śiva' reading of the Mohenjo-daro seal is debated, and it is at most a possible precursor, not proof."
+search_terms:
+  - "Shiva god meaning"
+  - "Hindu god Shiva"
+  - "Shiva lingam meaning"
+  - "Lord Shiva Mahadev"
+  - "Shiva destroyer Trimurti"
+  - "who is Shiva"
+related: [rudra, parvati, ganesha, kartikeya, nandi, trimurti]
 verses:
   - ref: "Bhagavad Gītā 10.23"
     translation: "Of the Rudras I am Śaṅkara; of the yakṣas and rākṣasas, the lord of wealth (Kubera)."

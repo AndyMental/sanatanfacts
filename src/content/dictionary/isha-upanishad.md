@@ -6,6 +6,29 @@ aliases: ["Isha Upanishad", "Ishavasya Upanishad", "Īśāvāsya Upaniṣad"]
 short: "Shortest principal Upaniṣad: 18 verses forming chapter 40 of the Vājasaneyi Saṃhitā (Śukla Yajurveda). It teaches that all is pervaded by the Lord and reconciles action with knowledge. Śruti; c. 5th–3rd c. BCE."
 category: text
 tags: [upanishad, shruti, vedanta, yajurveda]
+keyfacts:
+  - label: "Type"
+    value: "Śruti (principal Upaniṣad)"
+  - label: "Language"
+    value: "Vedic Sanskrit verse"
+  - label: "Approx. date (scholarly)"
+    value: "c. 5th–3rd c. BCE (later verse Upaniṣads)"
+  - label: "Traditional view"
+    value: "Śruti, eternal; first in the Muktikā list"
+  - label: "Structure"
+    value: "18 verses = Vājasaneyi Saṃhitā chapter 40 (Mādhyandina and Kāṇva versions)"
+  - label: "Veda"
+    value: "Śukla Yajurveda"
+  - label: "Main commentators"
+    value: "Śaṅkara; Madhva and Rāmānuja's school; modern readings by Gandhi and Aurobindo"
+faq:
+  - q: "What does the first verse of the Isha Upanishad say?"
+    a: "'All this, whatever moves in this moving world, is to be pervaded by the Lord. Enjoy through renunciation; do not covet anyone's wealth.'"
+  - q: "How many verses are in the Isha Upanishad?"
+    a: "Eighteen. It forms chapter 40 of the Vājasaneyi Saṃhitā of the Śukla Yajurveda and is the only principal Upaniṣad that is part of a Saṃhitā."
+  - q: "Did Gandhi write 'ishavasyam idam sarvam'?"
+    a: "No. The verse is from the Upaniṣad itself (Īśa 1 = VS 40.1); Gandhi praised it in his speeches."
+search_terms: ["Isha Upanishad", "Ishavasya Upanishad meaning", "ishavasyam idam sarvam", "shortest Upanishad", "Isopanishad 18 verses"]
 related: [upanishad, shukla-yajurveda, vedanta, karma-yoga, brahman]
 verses:
   - ref: "Īśa Upaniṣad 1"

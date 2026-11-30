@@ -6,7 +6,34 @@ aliases: ["Rudraksha", "Rudraksh", "Rudraksha mala"]
 short: "The seed of the Elaeocarpus tree, worn as beads and used in japa mālās, sacred especially to Śiva. Its name means 'eye of Rudra'. Claims that it controls blood pressure or emits healing electromagnetic energy are not scientifically established."
 category: object
 tags: [object, shiva, mala, japa, beads]
-related: [shaivism, mahashivaratri, mantra]
+keyfacts:
+  - label: "Meaning"
+    value: "'Eye of Rudra'; sacred especially to Śiva"
+  - label: "Material / form"
+    value: "Seed of Elaeocarpus ganitrus and related species, divided into 'faces' (mukha)"
+  - label: "Used in"
+    value: "Necklaces and 108-bead japa mālās"
+  - label: "Textual basis"
+    value: "Rudrākṣajābāla Upaniṣad; Śiva Purāṇa, Vidyeśvara Saṃhitā; Devī Bhāgavata Purāṇa, Book 11"
+  - label: "Origin story"
+    value: "Arose from Śiva's tears after a long meditation"
+  - label: "Where grown"
+    value: "Himalayan foothills, Nepal and Indonesia"
+faq:
+  - q: "What is a rudraksha?"
+    a: "Rudrākṣa ('eye of Rudra') is the seed of the Elaeocarpus tree, worn as beads and used in japa mālās, sacred especially to Śiva."
+  - q: "Does rudraksha control blood pressure?"
+    a: "This claim is not supported by robust clinical research. The texts praise rudrākṣa for spiritual merit, not as medicine."
+  - q: "How many mukhi rudraksha are there?"
+    a: "Texts describe beads from one to fourteen or more faces (mukhī), each linked to a deity. Rare multi-faced beads are often faked, so a high price is no guarantee."
+search_terms:
+  - "rudraksha meaning"
+  - "rudraksha benefits"
+  - "rudraksha mukhi types"
+  - "rudraksha mala 108"
+  - "rudraksha Shiva tears"
+  - "is rudraksha scientific"
+related: [shaivism, mahashivaratri, mantra, shiva, rudra]
 verses: []
 misconceptions:
   - claim: "Rudrākṣa beads have proven electromagnetic and medical properties that regulate blood pressure and heart rate."

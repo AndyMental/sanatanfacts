@@ -6,6 +6,27 @@ aliases: ["Badrinath", "Badarikashrama", "Badri Vishal", "Badrinarayan"]
 short: "Badrīnāth (Badarikāśrama) on the Alakanandā is where Nara and Nārāyaṇa perform austerity in the Mahābhārata. It is the northern Cār Dhām and a Divya Deśam, and is linked by tradition to Ādi Śaṅkara."
 category: place
 tags: [tirtha, char-dham, divya-desam, vaishnava, himalaya, uttarakhand]
+keyfacts:
+  - label: "Region / state"
+    value: "Chamoli district, Uttarakhand, on the Alakanandā (about 3,100 m)"
+  - label: "Associated deity"
+    value: "Badrīnārāyaṇa (Viṣṇu), seated in meditation"
+  - label: "Mentioned in"
+    value: "Mahābhārata (Nara-Nārāyaṇa at Badarī); Divya Prabandham"
+  - label: "Pilgrimage group"
+    value: "Northern Cār Dhām; Choṭā Cār Dhām; Divya Deśam"
+  - label: "Best known for"
+    value: "Hermitage where Nara and Nārāyaṇa perform tapas"
+  - label: "Priesthood"
+    value: "Chief priest (Rāval) traditionally a Nambūdiri brāhmaṇa from Kerala"
+faq:
+  - q: "Why is Badrinath famous?"
+    a: "It is the northern seat of the Cār Dhām and a Divya Deśam, and in the Mahābhārata it is Badarikāśrama, the hermitage where the sages Nara and Nārāyaṇa perform austerity."
+  - q: "Was Badrinath a Buddhist monastery?"
+    a: "There is no inscription or excavation supporting that claim. Badarikāśrama is already a Nara-Nārāyaṇa hermitage in the Mahābhārata; comparisons of the image's posture with Buddhist iconography are speculation."
+  - q: "Why is the Badrinath priest from Kerala?"
+    a: "The chief priest (Rāval) is traditionally a Nambūdiri brāhmaṇa from Kerala, a custom linked to Ādi Śaṅkara, who by tradition recovered the image from the Nārada Kuṇḍa."
+search_terms: ["Badrinath temple history", "Badrinath Char Dham", "Badrinath Nara Narayana", "Badrinath Buddhist claim", "Badrinath Kerala priest", "Hindu temple Badrinath"]
 related: [char-dham, kedarnath, divya-desam, haridvara, adi-shankara]
 misconceptions:
   - claim: "Badrīnāth was a Buddhist monastery until the 8th century and was converted by Śaṅkara."

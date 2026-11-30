@@ -6,6 +6,27 @@ aliases: ["Naga sadhu", "Naga baba", "Naga sannyasi"]
 short: "Naked or ash-smeared ascetics of the militant akhāḍās, mostly of the Daśanāmī Śaiva orders, who renounce clothing as a sign of total renunciation and lead processions at the Kumbha Melā."
 category: tradition
 tags: [ascetic, sannyasa, akhada, kumbha, shaiva, dashanami]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Nāgā, 'naked'"
+  - label: "Key texts"
+    value: "Jābāla and Paramahaṃsa Upaniṣads (sky-clad renouncer)"
+  - label: "Orders"
+    value: "Daśanāmī Saṃnyāsī akhāḍās (Juna, Niranjani, Mahanirvani); also Vaiṣṇava Bairāgī Nāgās"
+  - label: "Initiation"
+    value: "Formal saṃskāra including performing one's own piṇḍadāna"
+  - label: "Best known for"
+    value: "Leading the śāhī snān at the Kumbha Melā"
+  - label: "History"
+    value: "Armed ascetic akhāḍās documented from about the 16th–18th centuries"
+faq:
+  - q: "Who are Naga sadhus?"
+    a: "Naked or ash-smeared initiated ascetics of the militant akhāḍās, mostly of the Daśanāmī Śaiva orders, who renounce clothing as a sign of total renunciation and lead processions at the Kumbha Melā."
+  - q: "Are Naga sadhus and Aghoris the same?"
+    a: "No. Nāgās belong to organised akhāḍās and are initiated through a formal saṃskāra, while Aghorīs are a separate Tantric Śaiva lineage."
+  - q: "Were Naga sadhus created to fight invaders?"
+    a: "Armed akhāḍās fought as mercenaries, traders and defenders of pilgrim routes from about the 16th–18th centuries, sometimes against each other; their founding by Śaṅkara is a tradition, not a historical record."
+search_terms: ["Naga sadhu", "Naga sadhus Kumbh Mela", "Naga sadhu vs Aghori", "naked sadhus akhara", "Naga sadhu initiation", "Hindu naked ascetics"]
 related: [shaivism, aghori, kumbha-mela, ashrama, sannyasa]
 verses: []
 misconceptions:

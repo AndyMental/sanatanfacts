@@ -6,6 +6,33 @@ aliases: ["Mitra Deva"]
 short: "Vedic Āditya of friendship, contract and alliance, nearly always paired with Varuṇa; the name also means 'friend' and 'treaty'."
 category: deity
 tags: [vedic, rigveda, aditya, rta]
+keyfacts:
+  - label: "Also known as"
+    value: "Mitra Deva; one of the Ādityas"
+  - label: "Domain"
+    value: "Friendship, contract, alliance and the bonds between people"
+  - label: "Paired with"
+    value: "Varuṇa (Mitra-Varuṇa), as guardians of ṛta"
+  - label: "Associated texts"
+    value: "Ṛgveda 3.59 (the only hymn to Mitra alone); Mitra-Varuṇa hymns of books 5 and 7"
+  - label: "Key mantra"
+    value: "oṃ mitrāya namaḥ (first of the Sūrya Namaskāra names)"
+  - label: "Earliest outside record"
+    value: "Mitanni treaty, c. 1380 BCE, invoking Mitra, Varuṇa, Indra and the Nāsatyas"
+faq:
+  - q: "Who is Mitra in the Vedas?"
+    a: "Mitra is a Vedic Āditya, the deva of friendship, agreement and alliance. In the Ṛgveda he is almost always invoked with Varuṇa as a guardian of ṛta and of oaths."
+  - q: "Is Vedic Mitra the same as Roman Mithras?"
+    a: "They share an Indo-Iranian name, but the Roman mystery religion of Mithras developed separately. Treating them as one god is incorrect."
+  - q: "Why is Mitra named in Sūrya Namaskāra?"
+    a: "In later tradition Mitra is one of the twelve Ādityas and is treated as a name of the sun, so 'oṃ mitrāya namaḥ' is one of the names recited in the Sūrya Namaskāra mantras."
+search_terms:
+  - "Mitra Vedic god"
+  - "Mitra and Varuna"
+  - "Mitra Hindu god of friendship"
+  - "Mitra vs Mithras"
+  - "Rigveda 3.59 Mitra hymn"
+  - "Mitanni treaty Mitra Varuna"
 related: [varuna, aditya, surya, rita]
 verses:
   - ref: "Ṛgveda 3.59"

@@ -6,6 +6,33 @@ aliases: ["Kartikeya", "Skanda", "Murugan", "Subrahmaṇya", "Kumāra", "Ṣaṇ
 short: "Son of Śiva, commander of the devas' army who slays Tāraka; in Tamil tradition he is Murugan, the beloved god of the hills, merged with the Sanskrit Skanda."
 category: deity
 tags: [shaiva, war, tamil, murugan]
+keyfacts:
+  - label: "Also known as"
+    value: "Skanda, Kumāra, Subrahmaṇya, Murugan, Ṣaṇmukha"
+  - label: "Consort"
+    value: "Vaḷḷi and Devasenā (Teyvānai) in Tamil tradition; celibate in many northern traditions"
+  - label: "Vāhana (mount)"
+    value: "Peacock"
+  - label: "Weapon / emblem"
+    value: "Spear (vel)"
+  - label: "Abode"
+    value: "The Six Abodes (Āṟupaṭai vīṭu), e.g. Palani and Tiruchendur"
+  - label: "Associated texts"
+    value: "Mahābhārata; Kālidāsa's Kumārasambhava; Tirumurukāṟṟuppaṭai"
+  - label: "Main festivals"
+    value: "Tai Pūcam"
+  - label: "Known for"
+    value: "Commanding the devas' army and slaying Tāraka"
+faq:
+  - q: "Are Murugan and Kartikeya the same god?"
+    a: "Yes, today they form one deity. Sangam literature celebrates Murugan as a Tamil god of the hills, and over the early centuries CE he merged with the Sanskrit Skanda-Kārttikeya of the Mahābhārata."
+  - q: "Why does Kartikeya have six faces?"
+    a: "He was nursed by the six Kṛttikās (the Pleiades), hence the name Kārttikeya and his six heads."
+  - q: "Why is Kartikeya less worshipped in North India?"
+    a: "Mostly because of a historical shift; he was widely worshipped in the north in the Kuṣāṇa and Gupta periods. Local customs, such as women not entering his shrine at Pehowa, do not alone explain it."
+  - q: "Who are Murugan's wives?"
+    a: "Tamil tradition gives him two consorts, Vaḷḷi, a girl of the hunting people, and Devasenā (Teyvānai)."
+search_terms: ["Kartikeya Murugan", "Skanda god of war", "Murugan Valli Devasena", "why Kartikeya has six faces", "Kartikeya North India", "Hindu god Murugan"]
 related: [shiva, parvati, ganesha, saptamatrika, thaipusam]
 verses:
   - ref: "Bhagavad Gītā 10.24"

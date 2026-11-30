@@ -6,6 +6,32 @@ aliases: ["Aryavarta", "Aryavarta region", "Brahmavarta", "Madhyadesha"]
 short: "Āryāvarta, 'the abode of the Āryas', is the Dharmaśāstra name for the heartland of approved custom. Manusmṛti 2.22 defines it as the land between the Himālaya and the Vindhya, from the eastern to the western sea. It is a cultural and ritual region, not a racial one."
 category: place
 tags: [geography, dharmashastra, concept, north-india]
+keyfacts:
+  - label: "Region / state"
+    value: "Northern India between the Himālaya and the Vindhya, from the eastern to the western sea (Manusmṛti 2.22)"
+  - label: "Meaning"
+    value: "'Abode of the Āryas', i.e. of the noble or cultured who follow Vedic norms"
+  - label: "Mentioned in"
+    value: "Manusmṛti 2.17–2.24; Baudhāyana Dharmasūtra 1.2; Vasiṣṭha Dharmasūtra 1; Patañjali's Mahābhāṣya"
+  - label: "Nested regions"
+    value: "Brahmāvarta, Brahmarṣideśa, Madhyadeśa, Āryāvarta (Manusmṛti 2.17–2.22)"
+  - label: "Best known for"
+    value: "Marking the region whose customs (śiṣṭācāra) count as authoritative for dharma"
+  - label: "Earlier boundaries"
+    value: "Dharmasūtras: from where the Sarasvatī disappears (Vinaśana) to the Kālaka forest"
+faq:
+  - q: "What does Aryavarta mean?"
+    a: "Āryāvarta means 'the abode of the Āryas', the noble or cultured who follow Vedic norms. In the Dharmaśāstras it is a cultural and ritual region, not a racial one."
+  - q: "Was Aryavarta the name for all of India?"
+    a: "No. Manusmṛti 2.22 bounds it by the Himālaya and the Vindhya, which is northern India; Bhāratavarṣa is the term for the whole subcontinent."
+  - q: "Does Aryavarta mean land of the Aryan race?"
+    a: "No. In the texts ārya means noble or honourable, and the racial reading comes from 19th–20th-century European race theory, which the Sanskrit sources do not support."
+search_terms:
+  - "Aryavarta meaning"
+  - "Aryavarta boundaries Manusmriti"
+  - "Aryavarta vs Bharatavarsha"
+  - "Brahmavarta"
+  - "ancient name of India Aryavarta"
 related: [bharatavarsha, jambudvipa, kurukshetra, sindhu, dharmashastra]
 verses:
   - ref: "Manusmṛti 2.22"

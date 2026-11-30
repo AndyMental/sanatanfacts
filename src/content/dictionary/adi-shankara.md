@@ -6,6 +6,31 @@ aliases: ["Adi Shankara", "Shankaracharya", "Sankara", "Shankara Bhagavatpada"]
 short: "Advaita Vedānta teacher from Kālaḍi in Kerala (c. 700–750 CE by most scholars), author of the Brahma Sūtra Bhāṣya and commentaries on the principal Upaniṣads and the Gītā, who taught the non-duality of ātman and brahman."
 category: person
 tags: [acharya, advaita, vedanta, author]
+keyfacts:
+  - label: "Era"
+    value: "c. 700–750 CE (most scholars); some maṭha lists give 509–477 BCE"
+  - label: "Region"
+    value: "Born at Kālaḍi, Kerala; travelled across India"
+  - label: "Tradition / school"
+    value: "Advaita Vedānta; credited with the Daśanāmī order"
+  - label: "Known for"
+    value: "Systematising Advaita: the non-duality of ātman and brahman"
+  - label: "Key works"
+    value: "Brahma Sūtra Bhāṣya; commentaries on the principal Upaniṣads and the Gītā; Upadeśasāhasrī"
+  - label: "Teacher(s)"
+    value: "Govinda Bhagavatpāda (by tradition)"
+  - label: "Maṭhas (by tradition)"
+    value: "Śṛṅgeri, Dvārakā, Purī and Jyotirmaṭh"
+faq:
+  - q: "When did Adi Shankaracharya live?"
+    a: "Most historians place Śaṅkara in the 8th century CE, about 700–750, based on the thinkers he answers and the authors who quote him. Some maṭha lists give 509–477 BCE, but that date is not accepted by most scholars."
+  - q: "Did Adi Shankara write the Vivekachudamani?"
+    a: "Tradition credits him with it, but scholars such as Paul Hacker and Sengaku Mayeda doubt it. They accept the Brahma Sūtra Bhāṣya, the major Upaniṣad commentaries and the Upadeśasāhasrī as genuine."
+  - q: "Did Shankara drive Buddhism out of India by force?"
+    a: "No contemporary evidence supports this. He argued against Buddhist philosophy in his works, and the stories of his conquests come from hagiographies written centuries later."
+  - q: "What did Adi Shankara teach?"
+    a: "He taught that brahman alone is real, that the world of distinctions arises from ignorance (avidyā), and that liberation comes from knowing the identity of the Self and brahman."
+search_terms: ["Adi Shankaracharya", "Shankaracharya Advaita philosophy", "Adi Shankara date of birth", "who was Adi Shankara", "Hindu philosopher Shankara", "Shankara four mathas"]
 related: [advaita-vedanta, brahman, atman, maya, brahma-sutra, vivekachudamani]
 misconceptions:
   - claim: "Śaṅkara drove Buddhism out of India and had Buddhists killed."

@@ -6,6 +6,34 @@ aliases: ["Parashurama", "Rāma Jāmadagnya", "Bhārgava Rāma"]
 short: "Brahmin warrior with an axe, son of the sage Jamadagni and sixth avatāra of Viṣṇu, who in the epics destroys the kṣatriyas twenty-one times after his father's murder; counted among the cirañjīvins."
 category: deity
 tags: [vaishnava, avatara, dashavatara, chiranjivi, mahabharata]
+keyfacts:
+  - label: "Also known as"
+    value: "Rāma Jāmadagnya, Bhārgava Rāma"
+  - label: "Parents"
+    value: "Son of the sage Jamadagni, of the Bhṛgu clan"
+  - label: "Weapon / emblem"
+    value: "Axe (paraśu), received from Śiva"
+  - label: "Abode"
+    value: "Said to live on as a cirañjīvin, performing austerities on Mount Mahendra"
+  - label: "Place in the list"
+    value: "Sixth avatāra of Viṣṇu"
+  - label: "Associated texts"
+    value: "Mahābhārata (Āraṇyaka, Śānti, Udyoga Parvas); Vālmīki Rāmāyaṇa, Bāla Kāṇḍa"
+  - label: "Students"
+    value: "Bhīṣma, Droṇa and Karṇa"
+faq:
+  - q: "Why did Paraśurāma kill the kṣatriyas?"
+    a: "In the Mahābhārata the sons of the Haihaya king Kārtavīrya Arjuna murdered his father Jamadagni, and he then rid the earth of kṣatriyas twenty-one times."
+  - q: "Is Paraśurāma still alive?"
+    a: "Tradition counts him among the cirañjīvins, said to live on performing austerities on Mount Mahendra."
+  - q: "Is Paraśurāma a symbol of caste supremacy?"
+    a: "The epic portrays him ambiguously: he renounces violence, gives the earth to Kaśyapa and teaches kṣatriyas. Modern caste readings are interpretations."
+search_terms:
+  - "Parashurama avatar story"
+  - "Parashurama 21 times kshatriyas"
+  - "Parshuram chiranjeevi"
+  - "Parashurama Karna curse"
+  - "sixth avatar of Vishnu"
 related: [dashavatara, vishnu, jamadagni, kartavirya-arjuna, bhishma, karna, drona]
 misconceptions:
   - claim: "Paraśurāma's story proves brahmins committed genocide of kṣatriyas, or that he is a symbol of caste supremacy."

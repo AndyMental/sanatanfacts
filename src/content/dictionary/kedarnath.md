@@ -6,6 +6,32 @@ aliases: ["Kedarnath", "Kedara", "Kedareshwar", "Panch Kedar"]
 short: "Kedārnāth in the Garhwal Himalaya (about 3,580 m) is the highest of the twelve jyotirliṅgas and one of Uttarakhand's Choṭā Cār Dhām. It is famous for surviving the 2013 flash flood."
 category: place
 tags: [tirtha, jyotirlinga, char-dham, shaiva, himalaya, uttarakhand]
+keyfacts:
+  - label: "Region / state"
+    value: "Rudraprayag district, Uttarakhand, near the source of the Mandākinī (about 3,580 m)"
+  - label: "Associated deity"
+    value: "Śiva, as an irregular hump-shaped rock liṅga"
+  - label: "Mentioned in"
+    value: "Mahābhārata tīrtha lists; Śiva Purāṇa, Koṭirudra Saṃhitā; Skanda Purāṇa, Kedāra Khaṇḍa"
+  - label: "Pilgrimage group"
+    value: "Twelve jyotirliṅgas (the highest); Choṭā Cār Dhām; Pañca Kedāra"
+  - label: "Season"
+    value: "Open from about Akṣaya Tṛtīyā to Kārttika; winter worship at Ukhimath"
+  - label: "Best known for"
+    value: "Surviving the June 2013 flood, helped by the 'Bhīm Śilā' boulder"
+faq:
+  - q: "Did the Pāṇḍavas build Kedārnāth?"
+    a: "The Mahābhārata mentions Kedāra as a tīrtha, but the Pāṇḍava and Pañca Kedāra story is later Purāṇic and local tradition; the present stone temple is usually dated to about the 8th–12th century."
+  - q: "Was Kedārnāth buried under snow for 400 years?"
+    a: "Lichen-dating of nearby moraines suggested glacial advance from about the 14th to the 18th century, but that the temple was fully buried is a popular extrapolation."
+  - q: "How did Kedārnāth survive the 2013 flood?"
+    a: "A large boulder lodged behind the temple and diverted the debris; devotees revere it as Bhīm Śilā."
+search_terms:
+  - "Kedarnath temple history"
+  - "Kedarnath jyotirlinga"
+  - "Kedarnath 2013 flood Bhim Shila"
+  - "Kedarnath 400 years under snow"
+  - "Panch Kedar story"
 related: [jyotirlinga, char-dham, badrinath, haridvara, adi-shankara]
 misconceptions:
   - claim: "Scientists proved Kedārnāth temple was buried under snow for 400 years and emerged unharmed."

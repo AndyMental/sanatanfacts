@@ -6,6 +6,35 @@ aliases: ["Nyaya", "Nyaya darshana", "Indian logic"]
 short: "One of the six āstika darśanas of Sanatana Dharma: a school of logic and epistemology founded on the Nyāya Sūtra of Gautama (Akṣapāda), which holds that right knowledge (pramāṇa) leads to liberation."
 category: darshana
 tags: [darshana, astika, logic, epistemology, pramana]
+keyfacts:
+  - label: "Root / etymology"
+    value: "nyāya, 'method' or 'rule'"
+  - label: "Founder"
+    value: "Gautama (Akṣapāda), author of the Nyāya Sūtra"
+  - label: "Key texts"
+    value: "Nyāya Sūtra with Vātsyāyana's Bhāṣya; Udayana's Nyāyakusumāñjali; Gaṅgeśa's Tattvacintāmaṇi"
+  - label: "Pramāṇas accepted"
+    value: "Perception, inference, comparison and verbal testimony (four)"
+  - label: "Paired concept"
+    value: "Vaiśeṣika, with which it merged as Nyāya-Vaiśeṣika"
+  - label: "Later form"
+    value: "Navya-Nyāya, founded by Gaṅgeśa (c. 14th century)"
+  - label: "Goal"
+    value: "Apavarga (liberation) through removal of false knowledge"
+faq:
+  - q: "What is Nyaya philosophy?"
+    a: "Nyāya is one of the six āstika darśanas, a school of logic and epistemology founded on Gautama's Nyāya Sūtra. It holds that true knowledge of the means and objects of knowledge removes error and leads to liberation."
+  - q: "What are the four pramanas of Nyaya?"
+    a: "Nyāya accepts perception (pratyakṣa), inference (anumāna), comparison (upamāna) and verbal testimony (śabda), which includes the Veda."
+  - q: "Did ancient India have formal logic?"
+    a: "Yes. Nyāya built a theory of inference with a five-member syllogism, a catalogue of fallacies and rules of debate, and Navya-Nyāya became the technical language of Indian philosophy."
+search_terms:
+  - "Nyaya philosophy"
+  - "Nyaya Sutra Gautama"
+  - "Indian logic Nyaya"
+  - "Nyaya pramanas"
+  - "Navya Nyaya"
+  - "six schools of Hindu philosophy Nyaya"
 related: [vaisheshika, samkhya, mimamsa, vedanta, charvaka]
 verses:
   - ref: "Nyāya Sūtra 1.1.1"

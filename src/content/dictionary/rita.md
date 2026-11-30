@@ -6,6 +6,31 @@ aliases: ["Rita", "Rta", "cosmic order"]
 short: "The Vedic principle of cosmic, natural, ritual and moral order, upheld by the gods Mitra and Varuṇa. It is the forerunner of the later idea of dharma."
 category: concept
 tags: [vedic, rigveda, order, dharma, varuna]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Related to the root ṛ, 'to move, to fit'; cognate with Avestan aṣa (arta)"
+  - label: "Meaning"
+    value: "Cosmic, natural, ritual and moral order"
+  - label: "Key texts"
+    value: "Ṛgveda 10.190.1; hymns to Mitra-Varuṇa (e.g. 7.66)"
+  - label: "Opposite or paired concept"
+    value: "Opposite: anṛta (untruth); paired with satya; forerunner of dharma"
+  - label: "Guardians"
+    value: "Mitra and Varuṇa"
+faq:
+  - q: "What is rita in the Vedas?"
+    a: "Ṛta is the Vedic principle of the right way things go: the course of sun and seasons, correct ritual and truthful conduct. Mitra and Varuṇa uphold it."
+  - q: "Is rita the same as dharma?"
+    a: "They belong to the same family of ideas but come from different layers of the tradition. Ṛta is Vedic; later thought expresses much of the same idea through dharma and satya."
+  - q: "What is the opposite of rita?"
+    a: "Anṛta, untruth, whose violation Varuṇa punishes."
+search_terms:
+  - "rita cosmic order"
+  - "rta meaning Rigveda"
+  - "rita vs dharma"
+  - "Vedic concept of order"
+  - "rita Varuna"
+  - "Hindu cosmic order"
 related: [dharma, satya, yajna, veda, karma]
 verses:
   - ref: "Ṛgveda 10.190.1"

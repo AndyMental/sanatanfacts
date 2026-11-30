@@ -6,6 +6,29 @@ aliases: ["Draupadi", "Panchali", "Krishnaa", "Yajnaseni"]
 short: "Daughter of King Drupada, born from the sacrificial fire, wife of the five Pāṇḍavas. Her humiliation in the dice-hall (Sabhā Parva) and her demand for justice drive the Mahābhārata war."
 category: person
 tags: [mahabharata, women, sabha-parva, dharma]
+keyfacts:
+  - label: "Also known as"
+    value: "Pāñcālī, Kṛṣṇā, Yājñasenī"
+  - label: "Appears in"
+    value: "Mahābhārata, esp. Sabhā Parva 2.58–2.65 and Āraṇyaka Parva"
+  - label: "Parentage"
+    value: "Daughter of King Drupada, born from the sacrificial fire"
+  - label: "Spouses"
+    value: "The five Pāṇḍavas"
+  - label: "Known for"
+    value: "Her legal question in the dice-hall and her demand for justice"
+  - label: "Worship"
+    value: "Draupadī Amman goddess tradition in Tamil Nadu"
+faq:
+  - q: "Did Krishna save Draupadi's sari in the original Mahabharata?"
+    a: "The BORI Critical Edition keeps the attempt to strip her and the miraculous appearance of more garments, but the passages where she prays to Kṛṣṇa and he supplies the cloth are relegated to the apparatus. Hiltebeitel argues later references still imply Kṛṣṇa's help."
+  - q: "Did Draupadi say 'a blind man's son is blind'?"
+    a: "That taunt is popular in TV versions and later retellings but is not in the Critical Edition; in the Sabhā Parva Bhīma and others laugh at Duryodhana at the Maya palace."
+  - q: "Why did Draupadi have five husbands?"
+    a: "Arjuna won her at her svayaṃvara, and Kuntī told the brothers to share what they had brought; the epic justifies the marriage by several divine stories."
+  - q: "What question did Draupadi ask in the dice hall?"
+    a: "She asked whether Yudhiṣṭhira had lost himself before staking her, and if so whether he still owned her. Bhīṣma replied that dharma is subtle and he could not decide."
+search_terms: ["Draupadi Mahabharata", "Draupadi vastraharan Krishna", "Draupadi five husbands", "Draupadi question dice game", "andhe ka putra andha Draupadi"]
 related: [yudhishthira, arjuna, bhima, karna, duryodhana, krishna, bhishma, kunti]
 misconceptions:
   - claim: "Kṛṣṇa appeared in the Sabhā and miraculously supplied Draupadī's endless sari, as the critical text records."

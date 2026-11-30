@@ -6,6 +6,31 @@ aliases: ["Yug sahastra yojan par bhanu", "Hanuman Chalisa sun distance", "NASA 
 short: "A viral claim that Hanumān Cālīsā verse 18 encodes the Earth–Sun distance (yuga × sahasra × yojana ≈ 153.6 million km). The arithmetic relies on chosen unit values, the verse is a poetic image of Hanumān leaping at the sun, and no NASA confirmation exists."
 category: statement
 tags: [hanuman-chalisa, pseudo-science, viral, whatsapp]
+keyfacts:
+  - label: "Source"
+    value: "Hanumān Cālīsā, caupāī 18 (Tulsīdās)"
+  - label: "Context"
+    value: "Hanumān's childhood leap at the sun, mistaking it for a ripe fruit"
+  - label: "Claim"
+    value: "yuga × sahasra × yojana ≈ 153.6 million km, said to equal the Earth–Sun distance"
+  - label: "Actual mean distance"
+    value: "About 149.6 million km (1 astronomical unit)"
+  - label: "Why it fails"
+    value: "Yuga and yojana each have several values; the match depends on choosing them after the answer is known"
+  - label: "Verdict"
+    value: "Often misread; no NASA confirmation exists"
+faq:
+  - q: "Does the Hanumān Cālīsā give the distance from the Earth to the Sun?"
+    a: "No. 'Juga sahasra jojana' is a poetic image of a vast distance; the arithmetic works only by picking particular values of yuga and yojana."
+  - q: "Did NASA confirm the Hanumān Cālīsā sun distance?"
+    a: "No NASA statement on this exists."
+  - q: "What is the story behind verse 18?"
+    a: "The infant Hanumān sees the rising sun, mistakes it for a ripe fruit and leaps to seize it."
+search_terms:
+  - "yug sahastra yojan par bhanu meaning"
+  - "Hanuman Chalisa sun distance"
+  - "Hanuman Chalisa NASA"
+  - "Hanuman Chalisa science claim"
 related: [hanuman-chalisa, hanuman, yuga, vaimanika-shastra]
 verses:
   - ref: "Hanumān Cālīsā, caupāī 18"

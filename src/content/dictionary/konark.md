@@ -6,7 +6,33 @@ aliases: ["Konark", "Konarak", "Black Pagoda", "Surya Temple Konark", "Arka Kshe
 short: "The Konārk Sun temple in Odisha, built around 1250 by the Eastern Gaṅga king Narasiṃhadeva I, is conceived as Sūrya's chariot with 24 carved wheels and seven horses. The story of a mūrti floating in the air, held by a giant magnet, is legend."
 category: place
 tags: [surya, temple, odisha, eastern-ganga, unesco]
-related: [puri, khajuraho, ellora-kailasa]
+keyfacts:
+  - label: "Region / state"
+    value: "Odisha coast, about 35 km from Purī"
+  - label: "Associated deity"
+    value: "Sūrya"
+  - label: "Built"
+    value: "Around 1250 by the Eastern Gaṅga king Narasiṃhadeva I"
+  - label: "Mentioned in"
+    value: "Sāmba Purāṇa (Sun worship at Mitravana); Madalapanji and Eastern Gaṅga inscriptions"
+  - label: "Best known for"
+    value: "Its design as Sūrya's chariot with 24 carved wheels and seven horses; UNESCO site since 1984"
+  - label: "Other names"
+    value: "Black Pagoda (European sailors), Arka Kṣetra"
+faq:
+  - q: "Did a giant magnet make the Konārk mūrti float?"
+    a: "No contemporary text or archaeological find supports a magnet; historians attribute the tower's collapse to structural and foundation failure and possibly deliberate damage."
+  - q: "Are the Konārk wheels sundials?"
+    a: "The 24 wheels symbolise hours or fortnights, and guides read time from their shadows, but whether they were designed as working sundials is not established."
+  - q: "Who built the Konārk Sun temple?"
+    a: "The Eastern Gaṅga king Narasiṃhadeva I, around 1250 CE."
+search_terms:
+  - "Konark Sun Temple history"
+  - "Konark magnet legend"
+  - "Konark wheel sundial"
+  - "Black Pagoda Odisha"
+  - "who built Konark temple"
+related: [puri, khajuraho, ellora-kailasa, surya, jagannatha]
 misconceptions:
   - claim: "A 52-ton magnet at the top of the temple made the idol float and pulled ships ashore until the Portuguese removed it, which caused the temple to collapse."
     correction: "No contemporary text or archaeological find supports a magnet. Historians attribute the collapse of the main tower to structural failure, foundation problems and possibly deliberate damage. A similar floating-image trope is told of Somnāth, which suggests a wandering legend."

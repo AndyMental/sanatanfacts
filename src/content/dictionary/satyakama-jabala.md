@@ -6,6 +6,32 @@ aliases: ["Satyakama Jabala", "Satyakam"]
 short: "Boy in the Chāndogya Upaniṣad (4.4–4.9) who does not know his father. He tells the teacher Gautama the truth and is accepted as a student because of his honesty."
 category: person
 tags: [upanishad, varna, truth, chandogya]
+keyfacts:
+  - label: "Era"
+    value: "Late Vedic, Upaniṣadic period"
+  - label: "Known for"
+    value: "Telling the truth about his unknown father and being accepted as a student for his honesty"
+  - label: "Teacher(s)"
+    value: "Hāridrumata Gautama; also taught by a bull, the fire, a goose and a diver bird"
+  - label: "Students"
+    value: "Upakosala Kāmalāyana (ChU 4.10–4.15)"
+  - label: "Appears in"
+    value: "Chāndogya Upaniṣad 4.4–4.9"
+  - label: "Mother"
+    value: "Jabālā, who served in many households in her youth"
+faq:
+  - q: "Who was Satyakama Jabala?"
+    a: "Satyakāma is a boy in the Chāndogya Upaniṣad who does not know his father. He tells the teacher Gautama the truth and is initiated because of his honesty."
+  - q: "Does the Satyakama story prove varna was by quality, not birth?"
+    a: "It shows truthfulness was treated as a sign of brāhmaṇa-hood and that the rule could be read flexibly. But the teacher's first question is about lineage, so it does not state a general principle that birth never mattered."
+  - q: "Was Satyakama's mother a prostitute?"
+    a: "The text says she moved about as a servant (paricāriṇī) in her youth. Calling her a prostitute comes from some modern retellings."
+search_terms:
+  - "Satyakama Jabala story"
+  - "Satyakama Jabala varna"
+  - "Chandogya Upanishad Satyakama"
+  - "Jabala mother of Satyakama"
+  - "Upanishad story truthfulness"
 related: [chandogya-upanishad, varna, jati, guru, upanayana]
 verses:
   - ref: "Chāndogya Upaniṣad 4.4.5 (paraphrase)"

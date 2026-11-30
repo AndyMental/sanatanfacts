@@ -6,7 +6,31 @@ aliases: ["Sita Agnipravesham", "Sita's fire ordeal", "Agni Pariksha"]
 short: "After Rāvaṇa's death, Rāma publicly rejects Sītā, she enters a fire, and Agni returns her unharmed and declares her pure. The episode is in the Yuddha Kāṇḍa of Vālmīki's Rāmāyaṇa, including the critical edition. The ‘Māyā Sītā’ twist comes from later Rāmāyaṇas."
 category: story
 tags: [ramayana, sita, rama, yuddha-kanda, agni]
-related: [sita-tyaga, sita-harana, vedavati-ravana, ramayana, maya-sita]
+keyfacts:
+  - label: "Source text and location"
+    value: "Vālmīki Rāmāyaṇa, Yuddha Kāṇḍa, sargas 103–106 of the critical edition (vulgate c. 6.115–6.118)"
+  - label: "Main figures"
+    value: "Sītā, Rāma, Lakṣmaṇa, Agni, Brahmā"
+  - label: "Theme"
+    value: "Rāma's public rejection of Sītā after the war, her entry into fire and Agni's declaration of her purity"
+  - label: "Also told in"
+    value: "Adhyātma Rāmāyaṇa; Tulsīdās, Rāmacaritamānasa (Laṅkā Kāṇḍa)"
+  - label: "Where popular retellings differ"
+    value: "Later Rāmāyaṇas add Māyā Sītā, a shadow Sītā who was abducted, so the fire merely returns the real Sītā"
+faq:
+  - q: "Is Sītā's agni parīkṣā in Vālmīki's Rāmāyaṇa?"
+    a: "Yes. The fire ordeal is in the Yuddha Kāṇḍa of the Baroda critical edition. Some scholars think the passage praising Rāma's divinity that follows may be an expansion, so its originality is debated."
+  - q: "Is Māyā Sītā in Vālmīki?"
+    a: "No. The idea that only an illusory Sītā was abducted comes from later texts such as the Adhyātma Rāmāyaṇa and the Rāmacaritamānasa, and was used in Ramanand Sagar's 1987 serial."
+  - q: "Did Sītā protest during the fire ordeal?"
+    a: "Yes. In Vālmīki she answers Rāma sharply, saying he speaks like a common man to a common woman and that her heart was always his, before asking Lakṣmaṇa to build the pyre."
+search_terms:
+  - "Sita agni pariksha"
+  - "Sita fire test Ramayana"
+  - "is agni pariksha in Valmiki Ramayana"
+  - "Maya Sita"
+  - "why did Rama ask Sita for agni pariksha"
+related: [sita-tyaga, sita-harana, vedavati-ravana, valmiki-ramayana, maya-sita]
 verses: []
 misconceptions:
   - claim: "The Agni Parīkṣā is a later interpolation and not in Vālmīki's Rāmāyaṇa."

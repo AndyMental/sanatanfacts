@@ -6,6 +6,31 @@ aliases: ["Jambudvipa", "Jambudweep", "Jambu island", "Rose-apple continent"]
 short: "Jambudvīpa, the 'rose-apple island', is the central continent of Purāṇic, Buddhist and Jain cosmography, with Mount Meru at its centre and Bhāratavarṣa in its south. Aśoka's edicts already use the name for his realm. It is a cosmological model, not a literal world map."
 category: place
 tags: [cosmography, purana, buddhist, jain, geography]
+keyfacts:
+  - label: "Region / state"
+    value: "Central continent of Purāṇic cosmography; Bhāratavarṣa lies in its south"
+  - label: "Meaning"
+    value: "'Rose-apple island', named after a giant jambū tree on Meru's slopes"
+  - label: "Mentioned in"
+    value: "Viṣṇu Purāṇa Book 2; Mahābhārata, Bhīṣmaparvan; Aśoka's Minor Rock Edict I"
+  - label: "Structure"
+    value: "Meru at the centre; nine varṣas including Ilāvṛta, Uttarakuru and Bhāratavarṣa"
+  - label: "Shared with"
+    value: "Buddhist and Jain cosmography"
+faq:
+  - q: "Is Jambudvipa the same as India?"
+    a: "Not exactly. In Purāṇic cosmography Jambudvīpa is the whole central continent, of which Bhāratavarṣa is the southern part; Aśoka and Buddhist usage apply 'Jambudīpa' more loosely to the inhabited world or the Indian realm."
+  - q: "What is at the centre of Jambudvipa?"
+    a: "Mount Meru stands at its centre, with a giant jambū (rose-apple) tree on its slopes that gives the continent its name."
+  - q: "Did the Mahabharata contain a map of the Earth seen from the Moon?"
+    a: "No. The Bhīṣmaparvan describes Sudarśana-dvīpa seen reflected like a hare and a pippala leaf in the Moon; modern viral posts that overlay this onto world maps are not supported by the text."
+search_terms:
+  - "Jambudvipa meaning"
+  - "Jambudweep map"
+  - "Jambudvipa India"
+  - "seven dvipas Purana"
+  - "Mount Meru Jambudvipa"
+  - "Hindu cosmology continents"
 related: [bharatavarsha, aryavarta, kailasa, manasarovara]
 misconceptions:
   - claim: "The Mahābhārata shows that Vyāsa drew an accurate map of the Earth as seen from the Moon (the 'hare and pippal leaf')."

@@ -6,6 +6,27 @@ aliases: ["Bhakti saints", "Sant tradition"]
 short: "The waves of devotional poetry and practice that spread across India from the Tamil Āḻvārs and Nāyaṉmārs (c. 6th–9th century) to north Indian saints such as Kabīr, Mīrābāī, Tulsīdās and Caitanya (15th–17th century), using regional languages and often challenging caste and ritual hierarchy."
 category: tradition
 tags: [bhakti, saints, vernacular, alvar, nayanar, sant]
+keyfacts:
+  - label: "Period"
+    value: "c. 6th–9th century (Tamil Āḻvārs and Nāyaṉmārs) to the 15th–17th century (north and east India)"
+  - label: "Key figures"
+    value: "Āḻvārs, Nāyaṉmārs, Basava, Akkā Mahādevī, Jñāneśvar, Tukārām, Kabīr, Mīrābāī, Tulsīdās, Caitanya"
+  - label: "Key texts"
+    value: "Divya Prabandham; vacanas; Rāmcaritmānas; Bhagavad Gītā 9.26–34 and ch. 12 on bhakti"
+  - label: "Languages"
+    value: "Tamil, Kannada, Marathi, Hindi dialects, Bengali, Assamese"
+  - label: "Emphasis"
+    value: "Personal love of God over ritual or learning; worship open to all castes and genders"
+  - label: "Scholarly debate"
+    value: "Hawley argues the idea of one movement travelling north was shaped in the 20th century"
+faq:
+  - q: "Did the Bhakti movement start as a reaction to Islam?"
+    a: "No. Bhakti poetry flourished in the Tamil country from about the 6th century, before Islamic rule in north India, and bhakti is taught in the Bhagavad Gītā. Later north Indian saints did interact with Sufi and Islamic ideas."
+  - q: "Did the Bhakti saints end the caste system?"
+    a: "Not fully. Many saints were women or came from low castes, criticised caste pride and opened worship to all, but caste survived and some devotional communities developed their own hierarchies."
+  - q: "Who were the main saints of the Bhakti movement?"
+    a: "They include the Tamil Āḻvārs and Nāyaṉmārs, Basava and Akkā Mahādevī in Karnataka, Jñāneśvar, Nāmdev and Tukārām in Maharashtra, and Kabīr, Ravidās, Sūrdās, Tulsīdās, Mīrābāī and Caitanya in the north and east."
+search_terms: ["Bhakti movement India", "Bhakti movement saints", "origin of Bhakti movement", "Hindu Bhakti movement", "Bhakti and caste"]
 related: [bhakti, vaishnavism, shaivism, sampradaya, untouchability]
 verses: []
 misconceptions:

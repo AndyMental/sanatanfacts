@@ -6,6 +6,29 @@ aliases: ["Andal", "Kodhai", "Goda", "Nachiyar", "Soodikodutha Sudarkodi"]
 short: "The only woman among the twelve Tamil Āḻvār saints (c. 8th–9th century), poet of the Tiruppāvai and Nācciyār Tirumoḻi. Devotees revere her as the bride of Raṅganātha at Śrīraṅgam."
 category: person
 tags: [alvar, bhakti, tamil, women, srivaishnava]
+keyfacts:
+  - label: "Era"
+    value: "c. 8th–9th century"
+  - label: "Region"
+    value: "Śrīvilliputtūr, Tamil Nadu"
+  - label: "Tradition / school"
+    value: "Śrīvaiṣṇava; the only woman among the twelve Āḻvārs"
+  - label: "Known for"
+    value: "Devotional poetry to Kṛṣṇa / Raṅganātha; revered as the bride of Raṅganātha at Śrīraṅgam"
+  - label: "Key works"
+    value: "Tiruppāvai (30 verses); Nācciyār Tirumoḻi (143 verses)"
+  - label: "Teacher(s)"
+    value: "Foster father Periyāḻvār (by tradition)"
+  - label: "Also known as"
+    value: "Kodhai, Goda, Nachiyar, Soodikodutha Sudarkodi"
+faq:
+  - q: "Who was Andal?"
+    a: "Āṇḍāḷ was the only woman among the twelve Tamil Āḻvār saints, poet of the Tiruppāvai and Nācciyār Tirumoḻi. Tradition says Periyāḻvār found her in the tulasī garden at Śrīvilliputtūr and raised her."
+  - q: "When is the Tiruppavai sung?"
+    a: "It is sung in Śrīvaiṣṇava homes and temples every Tamil month of Mārkaḻi, when the poem imagines the cowherd girls rising before dawn to wake Kṛṣṇa."
+  - q: "Was Andal a devadasi?"
+    a: "No. A 2018 remark calling her a devadāsī caused protests, but nothing in her poems or the Śrīvaiṣṇava hagiographies supports it."
+search_terms: ["Andal Tiruppavai", "Andal alvar story", "Andal Ranganatha", "who is Goda Devi", "Andal Vairamuthu controversy"]
 related: [alvars, ramanuja, srirangam, srivilliputtur, tiruppavai]
 misconceptions:
   - claim: "Āṇḍāḷ was a devadāsī (temple dancer)."

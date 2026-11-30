@@ -6,6 +6,27 @@ aliases: ["Upanayanam", "Janeu ceremony", "thread ceremony", "munja"]
 short: "The initiation saṃskāra in which a child is taken to a teacher, invested with the sacred thread (yajñopavīta) and taught the Gāyatrī mantra, marking the start of Vedic study and 'second birth' (dvija)."
 category: practice
 tags: [samskara, initiation, gayatri, yajnopavita, brahmacharya]
+keyfacts:
+  - label: "When"
+    value: "Traditionally 8th year (brāhmaṇa), 11th (kṣatriya), 12th (vaiśya)"
+  - label: "Key rites"
+    value: "Sacred thread, staff, muñja girdle, Gāyatrī mantra (ṚV 3.62.10)"
+  - label: "Textual basis"
+    value: "Āśvalāyana Gṛhyasūtra 1.19–22; Manusmṛti 2.36–38, 2.66–67"
+  - label: "Meaning"
+    value: "'Leading near' the teacher; start of brahmacarya and 'second birth' (dvija)"
+  - label: "Eligibility"
+    value: "Classically restricted to the three twice-born varṇas; women's early initiation debated"
+faq:
+  - q: "What is upanayana?"
+    a: "The initiation saṃskāra in which a child is taken to a teacher, invested with the sacred thread and taught the Gāyatrī mantra, beginning Vedic study and the brahmacarya stage."
+  - q: "Could women have upanayana?"
+    a: "The evidence is real but fragmentary: the Hārīta tradition mentions brahmavādinī women who were initiated, while Manusmṛti 2.67 declares marriage to be the woman's upanayana."
+  - q: "At what age is upanayana performed?"
+    a: "The Gṛhyasūtras set the eighth year for a brāhmaṇa, the eleventh for a kṣatriya and the twelfth for a vaiśya."
+  - q: "Was upanayana open to everyone?"
+    a: "No. Classical Dharmaśāstra restricted it to the three twice-born varṇas and excluded śūdras; reform movements such as the Ārya Samāj opened it to all."
+search_terms: ["upanayana ceremony", "sacred thread ceremony", "janeu ceremony meaning", "upanayana for girls", "dvija twice born"]
 related: [samskara, yajnopavita, guru, ashrama, varna, women-in-vedic-period]
 verses: []
 misconceptions:

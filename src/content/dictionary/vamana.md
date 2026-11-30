@@ -6,7 +6,31 @@ aliases: ["Vamana", "Trivikrama", "Upendra", "Dwarf avatar"]
 short: "The dwarf avatāra of Viṣṇu, fifth of the Daśāvatāra, who asks King Bali for three steps of land and then grows to span the universe; the story grows from the Ṛgveda's three strides of Viṣṇu."
 category: deity
 tags: [vaishnava, avatara, dashavatara, onam, bali]
-related: [dashavatara, vishnu, bali, onam, prahlada]
+keyfacts:
+  - label: "Also known as"
+    value: "Trivikrama, Upendra, the dwarf avatāra"
+  - label: "Avatāra of"
+    value: "Viṣṇu; fifth of the Daśāvatāra and the first in human form"
+  - label: "Associated texts"
+    value: "Ṛgveda 1.154; Śatapatha Brāhmaṇa 1.2.5; Bhāgavata Purāṇa 8.18–8.23"
+  - label: "Main festivals"
+    value: "Onam in Kerala, marking Bali's yearly return"
+  - label: "Key episode"
+    value: "Asks King Bali for three steps of land and grows to span earth and heaven; Bali offers his head for the third step"
+faq:
+  - q: "Did Vāmana cheat King Bali?"
+    a: "In the Bhāgavata Purāṇa Bali keeps his promise even after Śukra's warning, offers his own head for the third step, and is made ruler of Sutala with Viṣṇu guarding his door. The texts honour Bali; readings of the story as oppression are modern political interpretations."
+  - q: "How is Vāmana linked to Onam?"
+    a: "In Kerala, Onam celebrates the annual return of Bali to his people."
+  - q: "Is Vāmana in the Vedas?"
+    a: "The Ṛgveda (1.154) praises Viṣṇu's three strides, and the Śatapatha Brāhmaṇa (1.2.5) tells of Viṣṇu as a dwarf winning the earth for the devas."
+search_terms:
+  - "Vamana avatar story"
+  - "Vamana and Mahabali"
+  - "Vishnu dwarf avatar"
+  - "Trivikrama three steps"
+  - "Onam Mahabali Vamana"
+related: [dashavatara, vishnu, vamana-bali, onam, prahlada]
 verses:
   - ref: "Ṛgveda 1.154"
     translation: "Viṣṇu, who with three strides measured out the earthly realms, in whose three wide steps all beings dwell."

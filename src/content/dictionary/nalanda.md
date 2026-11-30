@@ -6,7 +6,36 @@ aliases: ["Nalanda", "Nalanda Mahavihara", "Nalanda University"]
 short: "Nālandā in Bihar was a great Buddhist monastic university (mahāvihāra) from the 5th to the 12th–13th centuries, patronised by Gupta, Harṣa and Pāla kings. It was a Buddhist institution, not a Sanatan one. Its ruin is linked to Turkic raids around 1200, though details are debated."
 category: place
 tags: [buddhist, education, history, bihar, unesco]
-related: [takshashila, gaya, kashi]
+keyfacts:
+  - label: "Region / state"
+    value: "Near Rajgir, Bihar"
+  - label: "Best known for"
+    value: "A great Buddhist monastic university (mahāvihāra), 5th to 12th–13th century"
+  - label: "Founded under"
+    value: "Gupta king Kumāragupta I (5th century); later endowed by Harṣa and the Pāla kings"
+  - label: "Tradition"
+    value: "Buddhist in governance and purpose, not a Sanatan (Vedic) institution"
+  - label: "Mentioned in"
+    value: "Accounts of Xuanzang and Yijing; biography of Dharmasvāmin (1235)"
+  - label: "Decline"
+    value: "Loss of royal patronage and Turkic raids c. 1193–1205; details debated"
+  - label: "Status today"
+    value: "UNESCO World Heritage Site since 2016; new Nalanda University campus opened nearby in 2024"
+faq:
+  - q: "Was Nalanda a Hindu university?"
+    a: "No. Nālandā was a Buddhist mahāvihāra. The Vedas, grammar and logic were also studied there, but its institutional identity was Buddhist."
+  - q: "Did Bakhtiyar Khalji burn Nalanda?"
+    a: "The Ṭabaqāt-i-Nāṣirī describes his sack of a Buddhist vihāra in Bihar usually identified with Odantapurī, and Dharmasvāmin found Nālandā damaged but still functioning in 1235. Turkic raids clearly devastated Buddhist institutions, but the popular 'three months of burning' story has no primary source."
+  - q: "Who destroyed Nalanda according to the 'Brahmanical fanatics' story?"
+    a: "That story rests on a late 17th-century Tibetan account by Tāranātha. Most historians treat it as legendary and give more weight to contemporary evidence of raids and lost patronage."
+search_terms:
+  - "Nalanda university history"
+  - "who destroyed Nalanda"
+  - "Nalanda Bakhtiyar Khilji"
+  - "was Nalanda a Hindu university"
+  - "Nalanda mahavihara"
+  - "Nalanda library burning"
+related: [takshashila, gaya, kashi, nyaya]
 misconceptions:
   - claim: "Nālandā was a Sanatan (Vedic) university."
     correction: "Nālandā was a Buddhist mahāvihāra. Xuanzang and Yijing describe Mahāyāna and other Buddhist studies at its core, alongside grammar, logic (hetuvidyā), medicine and the Vedas as secular or comparative subjects. It belongs to India's shared heritage, but its institutional identity was Buddhist."

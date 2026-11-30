@@ -6,6 +6,27 @@ aliases: ["Ganesh Chaturthi", "Vinayaka Chaturthi", "Ganeshotsav"]
 short: "The festival of Gaṇeśa's birth on the fourth day of the bright half of Bhādrapada (August–September), lasting up to ten days and ending with immersion (visarjana) of clay images. The large public form was popularised by Bal Gangadhar Tilak in 1893."
 category: festival
 tags: [festival, ganesha, maharashtra, visarjan, tilak]
+keyfacts:
+  - label: "When"
+    value: "Fourth day of the bright half of Bhādrapada (August–September), for up to ten days"
+  - label: "Where"
+    value: "Especially Maharashtra, Goa, Karnataka, Andhra Pradesh and Telangana"
+  - label: "Key rites"
+    value: "Installing and consecrating a clay image; modaka and dūrvā offerings; immersion (visarjana)"
+  - label: "Textual basis"
+    value: "Gaṇeśa Purāṇa and Mudgala Purāṇa (medieval Gāṇapatya texts)"
+  - label: "Regional names"
+    value: "Vināyaka Caturthī, Gaṇeśotsav"
+  - label: "Public form"
+    value: "Popularised by Bal Gangadhar Tilak from 1893"
+faq:
+  - q: "Who started public Ganesh Chaturthi?"
+    a: "Bal Gangadhar Tilak promoted the public, community form from 1893 in Pune. Before that it was mainly a household and court festival."
+  - q: "Why should you not look at the moon on Ganesh Chaturthi?"
+    a: "A well-known custom forbids it, linked to the moon mocking Gaṇeśa and to the Syamantaka jewel story, in which Kṛṣṇa is falsely accused."
+  - q: "Are plaster of Paris Ganesh idols traditional?"
+    a: "No. Traditional images were made of local clay and natural colours. Plaster of Paris and synthetic paints are modern and pollute water bodies."
+search_terms: ["Ganesh Chaturthi history", "Ganesh Chaturthi Tilak", "Vinayaka Chaturthi significance", "Ganesh visarjan meaning", "Hindu festival Ganesh Chaturthi"]
 related: [ganesha, murti, puja, ganapatya]
 verses: []
 misconceptions:

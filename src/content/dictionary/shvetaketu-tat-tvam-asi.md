@@ -6,6 +6,32 @@ aliases: ["Tat tvam asi", "Uddalaka and Shvetaketu", "Thou art that", "Chandogya
 short: "In Chāndogya Upaniṣad 6, the sage Uddālaka Āruṇi humbles his proud son Śvetaketu and teaches him, through images of clay, salt in water and a banyan seed, that the subtle essence of all things is the Self, ending each lesson with ‘tat tvam asi, Śvetaketu’."
 category: story
 tags: [upanishad, chandogya, mahavakya, uddalaka, shvetaketu, vedanta]
+keyfacts:
+  - label: "Source text and location"
+    value: "Chāndogya Upaniṣad 6.1–6.16 (refrain at 6.8.7 and following)"
+  - label: "Main figures"
+    value: "Uddālaka Āruṇi and his son Śvetaketu"
+  - label: "Theme"
+    value: "The one Being (sat) and the subtle essence of all things as the Self: 'tat tvam asi'"
+  - label: "Key images"
+    value: "Clay, rivers merging in the sea, honey, a banyan seed, salt dissolved in water"
+  - label: "Also told in"
+    value: "Śvetaketu also appears in Bṛhadāraṇyaka Upaniṣad 6.2 and the Mahābhārata's Ādi Parva"
+  - label: "Readings"
+    value: "Advaita: identity; Viśiṣṭādvaita: Brahman as inner Self; some Dvaita: 'atat tvam asi'; Brereton: 'that is how you are'"
+faq:
+  - q: "What does 'tat tvam asi' mean?"
+    a: "It is usually translated 'That you are'. In Chāndogya 6 it is the refrain by which Uddālaka tells Śvetaketu that the subtle essence of all things is the Self, and that he is that."
+  - q: "Where does 'tat tvam asi' come from?"
+    a: "It comes from Chāndogya Upaniṣad chapter 6, where the sage Uddālaka Āruṇi teaches his son Śvetaketu in a series of lessons, each ending 'tat tvam asi, Śvetaketu'."
+  - q: "Do all Vedānta schools interpret 'tat tvam asi' the same way?"
+    a: "No. Advaita reads it as identity of self and Brahman, Viśiṣṭādvaita as Brahman being the inner Self, and some Dvaita readers divide it as 'atat tvam asi', 'you are not that'."
+search_terms:
+  - "tat tvam asi meaning"
+  - "Uddalaka and Shvetaketu story"
+  - "thou art that Upanishad"
+  - "Chandogya Upanishad salt in water"
+  - "tat tvam asi mahavakya"
 related: [tat-tvam-asi, chandogya-upanishad, atman, brahman, vedanta, mahavakya]
 verses:
   - ref: "Chāndogya Upaniṣad 6.8.7"

@@ -6,6 +6,33 @@ aliases: ["Onam", "Thiruvonam", "Tiruvōṇam"]
 short: "Kerala's harvest festival in the Malayalam month of Chiṅṅam (August–September), celebrating the annual return of the righteous asura king Mahābali, whom Viṣṇu as Vāmana sent to the netherworld. Malayalis of all faiths celebrate it."
 category: festival
 tags: [festival, kerala, harvest, mahabali, vamana]
+keyfacts:
+  - label: "When"
+    value: "Malayalam month of Chiṅṅam (August–September), on Tiruvōṇam nakṣatra; ten days from Atham"
+  - label: "Where"
+    value: "Kerala, and Malayalis everywhere, of all faiths"
+  - label: "Key rites"
+    value: "Pūkkaḷam flower carpets, Onasadya feast, vaḷḷaṁkaḷi snake-boat races, folk dances"
+  - label: "Textual basis"
+    value: "Vāmana and Bali story, Bhāgavata Purāṇa 8.15–8.23; Kerala tradition of Mahābali's annual return"
+  - label: "Regional names"
+    value: "Thiruvonam, Tiruvōṇam"
+  - label: "Central figure"
+    value: "Mahābali (Māveli), the righteous asura king"
+faq:
+  - q: "Why is Onam celebrated?"
+    a: "Onam is Kerala's harvest festival that welcomes the annual return of the just king Mahābali, whose reign is remembered as a golden age of equality."
+  - q: "Is Onam Vamana Jayanti?"
+    a: "No. In Kerala Onam is overwhelmingly understood as the welcoming home of Mahābali. Vāmana is worshipped at Thrikkakara, and Vāmana Jayantī is a separate observance."
+  - q: "Is Mahabali a villain in the scriptures?"
+    a: "No. In the Bhāgavata Purāṇa Bali is a generous, truthful king and a great devotee; Viṣṇu rewards him with rule of Sutala and a future position as Indra."
+search_terms:
+  - "Onam festival"
+  - "why Onam is celebrated"
+  - "Mahabali Onam story"
+  - "Onam Vamana"
+  - "Onam 10 days"
+  - "Kerala harvest festival Hindu"
 related: [vamana, avatara, vaishnavism, dipavali]
 verses: []
 misconceptions:

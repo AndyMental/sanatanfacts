@@ -6,6 +6,27 @@ aliases: ["Garuda", "Vainateya", "Suparṇa", "Garutmān"]
 short: "The eagle-like king of birds and mount (vāhana) of Viṣṇu, son of Vinatā, who steals the amṛta from the devas to free his mother from slavery to the serpents; the Garuḍa Purāṇa is named after him."
 category: deity
 tags: [vaishnava, vahana, mahabharata, garuda-purana]
+keyfacts:
+  - label: "Also known as"
+    value: "Son of Vinatā; Periya Tiruvaḍi; Garutmān"
+  - label: "Role"
+    value: "King of birds and vāhana (mount) of Viṣṇu"
+  - label: "Parents"
+    value: "Sage Kaśyapa and Vinatā"
+  - label: "Associated texts"
+    value: "Mahābhārata, Ādi Parva (Āstīka Parvan); Garuḍa Purāṇa; Gītā 10.30"
+  - label: "Known for"
+    value: "Stealing the amṛta to free his mother from slavery to the serpents"
+  - label: "Emblem"
+    value: "Garuḍa-stambha in Viṣṇu temples; national emblem of Indonesia and Thailand"
+faq:
+  - q: "Who is Garuda?"
+    a: "Garuḍa is the eagle-like king of birds and the mount of Viṣṇu, son of Vinatā, who stole the amṛta from the devas to free his mother from slavery to the serpents."
+  - q: "Why did Garuda become Vishnu's vahana?"
+    a: "Garuḍa took the amṛta from heaven but did not drink it; Viṣṇu, impressed, made him his mount."
+  - q: "Can the Garuda Purana be kept at home?"
+    a: "The taboo is a custom, not a scriptural rule. It arose because the Pretakhaṇḍa, about death and funeral rites, is recited during mourning; the first part covers cosmology, Viṣṇu worship, medicine and more."
+search_terms: ["Garuda Vishnu vahana", "Garuda story amrita", "Garuda Vinata Kadru", "Garuda Purana at home", "Hindu eagle god"]
 related: [vishnu, shesha, garuda-purana, nagas, amrita]
 verses:
   - ref: "Bhagavad Gītā 10.30"

@@ -6,7 +6,28 @@ aliases: ["Sabarimala", "Ayyappa", "Sabarimala Temple", "Makaravilakku"]
 short: "Śabarimala in Kerala's Western Ghats is the hill shrine of Ayyappa (Dharmaśāstā), reached after a 41-day vow. Its bar on women aged 10–50, struck down by India's Supreme Court in 2018, is still before a larger bench."
 category: place
 tags: [tirtha, ayyappa, kerala, law, vrata]
-related: [tirtha, vrata, brahmacharya]
+keyfacts:
+  - label: "Region / state"
+    value: "Periyar Tiger Reserve, Pathanamthitta district, Kerala (Western Ghats)"
+  - label: "Associated deity"
+    value: "Ayyappa (Dharmaśāstā, Maṇikaṇṭha), a naiṣṭhika brahmacārī"
+  - label: "Key rites"
+    value: "41-day vratam, irumuḍi bundle, climbing the eighteen holy steps"
+  - label: "Best known for"
+    value: "Vow-based pilgrimage; Makaravilakku"
+  - label: "Route"
+    value: "Includes the Vāvar shrine at Erumeli"
+  - label: "Legal status"
+    value: "2018 Supreme Court verdict on entry of women aged 10–50 referred to a larger bench in 2019"
+faq:
+  - q: "Why were women aged 10–50 barred from Sabarimala?"
+    a: "The temple's stated rationale is that its deity is a naiṣṭhika brahmacārī, a lifelong celibate. The restriction is specific to Śabarimala; other Ayyappa and Śāstā temples have no such bar."
+  - q: "What did the Supreme Court decide on Sabarimala?"
+    a: "In 2018 a five-judge bench held, 4:1, that the exclusion was unconstitutional. In 2019 the Court referred the review and wider questions to a larger bench without staying the 2018 judgment."
+  - q: "Is the Makaravilakku light divine?"
+    a: "In 2011 the Travancore Devaswom Board told the Kerala High Court that the light on Ponnambalamedu is lit by people as a ritual; it is distinct from the Makara Jyoti star."
+search_terms: ["Sabarimala temple", "Sabarimala women entry verdict", "Ayyappa 41 day vratham", "Makaravilakku real or fake", "Sabarimala Supreme Court 2018"]
+related: [tirtha, vrata, brahmacharya, ayyappa, mohini]
 misconceptions:
   - claim: "The Makaravilakku light seen from Śabarimala is a self-manifesting divine flame."
     correction: "In 2011, after the Pulmedu stampede, the Travancore Devaswom Board told the Kerala High Court that the light on Ponnambalamedu is lit by people as a ritual. It is distinct from the Makara Jyoti, the star devotees also venerate. Many devotees understand it as a ritual lamp-lighting, not a miracle."

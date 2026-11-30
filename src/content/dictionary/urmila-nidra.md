@@ -6,6 +6,28 @@ aliases: ["Urmila sleeping 14 years", "Lakshmana never slept", "Nidra Devi and L
 short: "A popular tale says Lakṣmaṇa stayed awake through all fourteen years of exile because Nidrā, the goddess of sleep, let his wife Ūrmilā sleep in his place. The story is not in Vālmīki's Rāmāyaṇa; it comes from later regional and folk traditions."
 category: story
 tags: [ramayana, urmila, lakshmana, folk, retellings]
+keyfacts:
+  - label: "Source text and location"
+    value: "Later regional and folk Rāmāyaṇa traditions; not in Vālmīki"
+  - label: "Main figures"
+    value: "Ūrmilā, Lakṣmaṇa, Nidrā Devī; in some versions Indrajit"
+  - label: "Theme"
+    value: "Ūrmilā sleeps fourteen years so Lakṣmaṇa can stay awake guarding Rāma and Sītā"
+  - label: "Also told in"
+    value: "Telugu song 'Ūrmilā Devi Nidra' and other regional retellings"
+  - label: "Where popular retellings differ"
+    value: "Vālmīki only names Ūrmilā as Janaka's daughter married to Lakṣmaṇa and has no sleep exchange"
+faq:
+  - q: "Did Ūrmilā sleep for fourteen years?"
+    a: "Not in Vālmīki's Rāmāyaṇa. The story that Nidrā Devī let Ūrmilā sleep in Lakṣmaṇa's place comes from later folk and regional traditions."
+  - q: "Did Lakṣmaṇa never sleep during the exile?"
+    a: "The sleepless-exile tale, and the related claim that only someone who had not slept for fourteen years could kill Indrajit, are later additions and are not in Vālmīki."
+search_terms:
+  - "Urmila slept 14 years"
+  - "Lakshmana did not sleep 14 years"
+  - "Urmila Nidra Devi story"
+  - "Urmila Ramayana"
+  - "is Urmila sleep in Valmiki"
 related: [lakshmana-rekha, sita-svayamvara, lakshmana, urmila]
 verses: []
 misconceptions:

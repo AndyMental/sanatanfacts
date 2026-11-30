@@ -6,6 +6,32 @@ aliases: ["Jyotirlinga", "Dvadasha Jyotirlinga", "12 Jyotirlingas", "Jyotirling"
 short: "The twelve jyotirliṅgas ('liṅgas of light') are Śiva shrines listed in the Śiva Purāṇa and the popular Dvādaśa-jyotirliṅga-stotra, from Somnāth to Rāmeśvaram. Two or three of the identifications are disputed between rival sites."
 category: place
 tags: [shaiva, tirtha, pilgrimage-circuit, linga]
+keyfacts:
+  - label: "Region / state"
+    value: "Across India, from Gujarat to Jharkhand and from the Himalaya to Tamil Nadu"
+  - label: "Associated deity"
+    value: "Śiva, manifested as an infinite pillar of light"
+  - label: "Mentioned in"
+    value: "Śiva Purāṇa, Koṭirudra Saṃhitā; Dvādaśa-jyotirliṅga-stotra"
+  - label: "Pilgrimage group"
+    value: "The twelve jyotirliṅgas, from Somanātha to Rāmeśvaram"
+  - label: "Disputed sites"
+    value: "Bhīmāśaṅkara, Vaidyanātha and Nāgeśvara are each claimed by more than one place"
+  - label: "Underlying story"
+    value: "Liṅgodbhava: the fiery liṅga whose ends Brahmā and Viṣṇu could not find"
+faq:
+  - q: "What are the 12 jyotirlingas?"
+    a: "Somanātha, Mallikārjuna (Śrīśailam), Mahākāla (Ujjain), Oṃkāreśvara, Kedāranātha, Bhīmāśaṅkara, Viśvanātha (Kāśī), Tryambakeśvara, Vaidyanātha, Nāgeśvara, Rāmeśvaram and Ghṛṣṇeśvara."
+  - q: "What does jyotirlinga mean?"
+    a: "It means 'liṅga of light': a liṅga where Śiva is held to have manifested as an infinite pillar of light, as in the liṅgodbhava story."
+  - q: "Are jyotirlingas radioactive or nuclear reactors?"
+    a: "No. No measurement supports this claim; abhiṣeka is a devotional offering described in Śaiva ritual texts."
+search_terms:
+  - "12 jyotirlinga list"
+  - "jyotirlinga meaning"
+  - "12 jyotirlinga names and places"
+  - "jyotirlinga nuclear reactor claim"
+  - "Shiva jyotirlinga temples"
 related: [somnath, kashi, kedarnath, ujjayini, rameshvaram, shiva]
 verses:
   - ref: "Dvādaśa-jyotirliṅga-smaraṇa (popular stotra, traditionally attributed to Śaṅkara; attribution uncertain), opening"

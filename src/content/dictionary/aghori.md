@@ -6,6 +6,32 @@ aliases: ["Aghori", "Aughar", "Aghor"]
 short: "A small Śaiva ascetic order, associated especially with Vārāṇasī and the 18th-century saint Kinā Rām, whose members practise at cremation grounds and deliberately break purity taboos. They are a fringe minority, not representative of Sanatana Dharma."
 category: tradition
 tags: [shaiva, ascetic, tantra, varanasi, kapalika]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Aghora, 'non-terrifying', an epithet of Śiva"
+  - label: "Founder (traditional)"
+    value: "Kinā Rām of Vārāṇasī (traditionally 1601–1771 CE)"
+  - label: "Main centre"
+    value: "Krīṁ Kuṇḍ āśram, Vārāṇasī"
+  - label: "Historical antecedents"
+    value: "Scholars see them as later heirs of the medieval Kāpālikas"
+  - label: "Key texts"
+    value: "No Vedic or Purāṇic injunction; practice comes from Tantric and Śaiva ascetic lineages"
+  - label: "Aim of practice"
+    value: "To destroy aversion and attachment and realise that nothing is outside Śiva"
+faq:
+  - q: "Who are the Aghorīs?"
+    a: "A small Śaiva ascetic order centred on Vārāṇasī that practises at cremation grounds and deliberately breaks purity taboos in order to transcend them."
+  - q: "Do Aghorīs represent Sanatana Dharma?"
+    a: "No. They are a tiny, deliberately transgressive renunciant minority, and most Sanatanis never encounter them."
+  - q: "Do Aghorīs eat human flesh?"
+    a: "Reports concern rare ritual acts, not a staple. Ethnographers also describe Aghor institutions running leprosy clinics and social work."
+search_terms:
+  - "Aghori sadhu"
+  - "who are Aghoris"
+  - "Aghori Varanasi cremation ground"
+  - "Aghori Kina Ram"
+  - "Hindu Aghori ascetics"
 related: [shaivism, tantra, naga-sadhu, antyeshti]
 verses: []
 misconceptions:

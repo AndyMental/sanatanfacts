@@ -6,6 +6,31 @@ aliases: ["Garuda Purana", "Garud Puran", "Preta Khaṇḍa"]
 short: "Vaiṣṇava Mahāpurāṇa in which Viṣṇu teaches Garuḍa. Its first part is an encyclopedia (medicine, gems, grammar, astrology); its Preta Khaṇḍa on death, funeral rites and hells is read during the 13 days of mourning. Layers c. 800–1100 CE. Smṛti."
 category: text
 tags: [purana, smriti, vaishnava, death, afterlife]
+keyfacts:
+  - label: "Type"
+    value: "Purāṇa (Vaiṣṇava Mahāpurāṇa); smṛti"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "Layers c. 800–1100 CE; varies greatly between manuscripts"
+  - label: "Traditional view"
+    value: "One of the 18 Mahāpurāṇas compiled by Vyāsa"
+  - label: "Structure"
+    value: "Pūrva Khaṇḍa (encyclopaedic: worship, medicine, gems, grammar, astrology) and Uttara Khaṇḍa incl. the Preta Khaṇḍa (death and funeral rites)"
+  - label: "Frame"
+    value: "Viṣṇu instructs his eagle mount Garuḍa"
+  - label: "Use"
+    value: "The Preta Khaṇḍa is recited during the 13 days of mourning in north and west India"
+faq:
+  - q: "What is the Garuda Purana about?"
+    a: "It is a Vaiṣṇava Mahāpurāṇa in which Viṣṇu teaches Garuḍa. Its first part is an encyclopedia on worship, medicine, gems and astrology; its Preta Khaṇḍa covers death, funeral rites and the hells."
+  - q: "Is it bad to keep the Garuda Purana at home?"
+    a: "Avoiding it except after a death is a regional custom tied to its funeral use, not something the text commands."
+  - q: "Are the viral Garuda Purana punishment lists accurate?"
+    a: "Often not. The text does describe Yama's realm and torments, but viral lists mix in other texts (the 28 hells are in Bhāgavata 5.26), invent sins, and omit its teaching that dharma, charity and devotion free one from these fates."
+  - q: "Why is the Garuda Purana read after death?"
+    a: "Its Preta Khaṇḍa describes the journey of the departed and the funeral and śrāddha rites that help them, so it is recited during the 13 days of mourning."
+search_terms: ["Garuda Purana punishments", "Garuda Purana after death", "Garud Puran 13 days", "Garuda Purana hell list", "can we read Garuda Purana at home"]
 related: [mahapurana, vishnu, garuda, shraddha, bhagavata-purana, yama, karma]
 misconceptions:
   - claim: "Viral reels: 'The Garuḍa Purāṇa says if you do X you will suffer punishment Y in hell', presented as a complete, literal list."

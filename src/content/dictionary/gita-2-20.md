@@ -6,6 +6,31 @@ aliases: ["Gita 2.20", "You are not the body", "Na hanyate hanyamane sharire", "
 short: "Bhagavad Gītā 2.20: 'It is never born and never dies… unborn, eternal, everlasting, ancient, it is not slain when the body is slain.' Kṛṣṇa is consoling Arjuna's grief. The verse distinguishes the self from the body, but the Gītā does not tell people to neglect the body."
 category: verse
 tags: [bhagavad-gita, atman, body, death]
+keyfacts:
+  - label: "Source"
+    value: "Bhagavad Gītā 2.20"
+  - label: "Speaker"
+    value: "Kṛṣṇa, to the grieving Arjuna"
+  - label: "Context"
+    value: "Kṛṣṇa's first teaching (2.11–30) on the dehin, the embodied self, distinct from the perishable body"
+  - label: "Parallel"
+    value: "Closely echoes Kaṭha Upaniṣad 1.2.18"
+  - label: "Commonly misquoted as"
+    value: "'You are not the body', used to justify neglecting the body, or as a licence to kill"
+faq:
+  - q: "What does Bhagavad Gita 2.20 mean?"
+    a: "It teaches that the self is unborn, eternal and not slain when the body is slain. Kṛṣṇa says it to free Arjuna from grief at the prospect of death."
+  - q: "Does the Gita say the body does not matter?"
+    a: "No. The Gītā teaches moderation in eating, sleep and activity (6.16–17) and calls the body a field to be understood (13.1). The self–body distinction is meant to remove grief and fear, not to excuse neglect."
+  - q: "Is Gita 2.20 taken from the Katha Upanishad?"
+    a: "It closely echoes Kaṭha Upaniṣad 1.2.18, and Gītā 2.19 echoes Kaṭha 1.2.19."
+search_terms:
+  - "Gita 2.20 meaning"
+  - "na jayate mriyate va kadachin"
+  - "the soul is never born nor dies"
+  - "Bhagavad Gita soul is eternal verse"
+  - "you are not the body Gita"
+  - "Hindu verse soul never dies"
 related: [atman, bhagavad-gita, samsara, katha-upanishad]
 verses:
   - ref: "Bhagavad Gītā 2.20 (cf. Kaṭha Upaniṣad 1.2.18)"

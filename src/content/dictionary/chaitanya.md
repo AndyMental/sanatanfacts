@@ -6,7 +6,30 @@ aliases: ["Chaitanya", "Chaitanya Mahaprabhu", "Gauranga", "Nimai", "Vishvambhar
 short: "Bengali bhakti saint (1486–1534) of Navadvīpa and Purī whose ecstatic kīrtana of Kṛṣṇa's names inspired Gauḍīya Vaiṣṇavism. His followers see him as Kṛṣṇa and Rādhā in one form."
 category: person
 tags: [bhakti, vaishnava, gaudiya, kirtan, bengal]
-related: [gaudiya-vaishnavism, hare-krishna-mantra, radha, vrindavan, nimbarka, vallabha]
+keyfacts:
+  - label: "Era"
+    value: "1486–1534"
+  - label: "Region"
+    value: "Navadvīpa (Bengal); last eighteen years at Purī"
+  - label: "Tradition / school"
+    value: "Gauḍīya Vaiṣṇavism (acintya-bhedābheda theology, developed by his followers)"
+  - label: "Known for"
+    value: "Ecstatic saṅkīrtana of Kṛṣṇa's names; seen by followers as Rādhā and Kṛṣṇa in one form"
+  - label: "Key works"
+    value: "Śikṣāṣṭaka (eight verses), the only work attributed to him"
+  - label: "Appears in"
+    value: "Caitanya Caritāmṛta (Kṛṣṇadāsa Kavirāja); Caitanya Bhāgavata (Vṛndāvanadāsa)"
+  - label: "Also known as"
+    value: "Gaurāṅga, Nimāi, Viśvambhara"
+faq:
+  - q: "Who was Chaitanya Mahaprabhu?"
+    a: "Caitanya was a Bengali bhakti saint (1486–1534) whose ecstatic chanting of Kṛṣṇa's names inspired Gauḍīya Vaiṣṇavism. His followers see him as Kṛṣṇa and Rādhā in one form."
+  - q: "Did Chaitanya found ISKCON?"
+    a: "No. ISKCON was founded in New York in 1966 by A. C. Bhaktivedanta Swami Prabhupāda, in a Gauḍīya lineage that traces itself to Caitanya."
+  - q: "What did Chaitanya write?"
+    a: "Only the eight-verse Śikṣāṣṭaka is attributed to him. The systematic theology was written by his followers, the six Gosvāmīs of Vṛndāvana."
+search_terms: ["Chaitanya Mahaprabhu", "Chaitanya Mahaprabhu biography", "Gauranga", "Chaitanya and ISKCON", "Shikshashtakam"]
+related: [gaudiya-vaishnavism, hare-krishna-mantra, radha, vrindavana, nimbarka, vallabha]
 misconceptions:
   - claim: "Caitanya founded ISKCON / the Hare Krishna movement."
     correction: "ISKCON was founded in New York in 1966 by A. C. Bhaktivedanta Swami Prabhupāda, in a Gauḍīya lineage that traces itself to Caitanya. The Hare Kṛṣṇa mantra itself appears in the Kali-santaraṇa Upaniṣad. Caitanya popularised its congregational chanting four centuries before ISKCON."

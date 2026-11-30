@@ -6,6 +6,32 @@ aliases: ["Vivaha", "Hindu marriage", "eight forms of marriage", "saptapadi"]
 short: "Marriage, the central householder saṃskāra. Dharmaśāstras list eight forms, from the approved Brāhma to the condemned Paiśāca, and the rite is completed by the seven steps (saptapadī) around the sacred fire."
 category: practice
 tags: [samskara, marriage, saptapadi, grihastha, dharmashastra]
+keyfacts:
+  - label: "When"
+    value: "The householder saṃskāra that begins the gṛhastha stage of life"
+  - label: "Key rites"
+    value: "Pāṇigrahaṇa (taking the hand), circling the sacred fire, saptapadī (seven steps)"
+  - label: "Textual basis"
+    value: "Ṛgveda 10.85 (Sūryā's wedding hymn); Manusmṛti 3.20–42, 8.227; Āśvalāyana Gṛhyasūtra 1.6–1.7"
+  - label: "Eight forms"
+    value: "Brāhma, Daiva, Ārṣa, Prājāpatya, Āsura, Gāndharva, Rākṣasa, Paiśāca (the lowest)"
+  - label: "Regional additions"
+    value: "Maṅgalasūtra, sindūr and jaimālā"
+  - label: "Modern law"
+    value: "Hindu Marriage Act 1955, section 7, recognises saptapadī where customary"
+faq:
+  - q: "Is love marriage allowed in Sanatana Dharma?"
+    a: "Yes. The Gāndharva form, marriage by mutual consent and love, is one of the eight forms, as with Duṣyanta and Śakuntalā."
+  - q: "What are the eight forms of marriage?"
+    a: "Brāhma, Daiva, Ārṣa, Prājāpatya, Āsura, Gāndharva, Rākṣasa and Paiśāca, listed in Manusmṛti 3.21 and Āśvalāyana Gṛhyasūtra 1.6."
+  - q: "When is a Vedic marriage complete?"
+    a: "Manusmṛti 8.227 says the marriage is complete at the seventh step of the saptapadī."
+search_terms:
+  - "Hindu marriage rituals"
+  - "eight types of marriage Manusmriti"
+  - "saptapadi meaning"
+  - "Gandharva vivah"
+  - "Vedic wedding hymn"
 related: [samskara, ashrama, dowry, widow-remarriage, mangalasutra, sindura, gotra]
 verses:
   - ref: "Manusmṛti 3.21"

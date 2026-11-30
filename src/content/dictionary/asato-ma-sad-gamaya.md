@@ -6,6 +6,25 @@ aliases: ["Asato Ma Sadgamaya", "Pavamana Mantra", "Pavamāna abhyāroha", "Brih
 short: "A three-line prayer from the Bṛhadāraṇyaka Upaniṣad (1.3.28): 'Lead me from the unreal to the real, from darkness to light, from death to immortality.' The Upaniṣad itself explains that all three lines mean 'make me immortal'."
 category: verse
 tags: [upanishad, prayer, shanti-mantra, brihadaranyaka]
+keyfacts:
+  - label: "Source"
+    value: "Bṛhadāraṇyaka Upaniṣad 1.3.28 (Śukla Yajurveda)"
+  - label: "Context"
+    value: "Muttered by the patron during the Pavamāna chants of the soma rite (the abhyāroha)"
+  - label: "Text's own gloss"
+    value: "The unreal and darkness are death; the real and light are immortality: 'make me immortal'"
+  - label: "Commonly misquoted as"
+    value: "A Ṛgvedic prayer, or a purely moral prayer from lies to truth"
+  - label: "Also known as"
+    value: "Pavamāna mantra"
+faq:
+  - q: "What is the meaning of Asato ma sadgamaya?"
+    a: "It means 'lead me from the unreal to the real, from darkness to light, from death to immortality'. The Upaniṣad itself explains that all three lines are one request: make me immortal."
+  - q: "Where does Asato ma sadgamaya come from?"
+    a: "It comes from the Bṛhadāraṇyaka Upaniṣad 1.3.28, part of the Śukla Yajurveda, not from the Ṛgveda."
+  - q: "Is Asato ma sadgamaya a shanti mantra?"
+    a: "It is widely recited as a prayer, often with 'oṃ śāntiḥ śāntiḥ śāntiḥ' added, but in the Upaniṣad it is the formula a sacrificer mutters during the Pavamāna chants. The śānti ending is liturgical."
+search_terms: ["Asato ma sadgamaya meaning", "Asato ma sadgamaya lyrics source", "Pavamana mantra", "lead me from darkness to light mantra", "Brihadaranyaka 1.3.28"]
 related: [brihadaranyaka-upanishad, upanishad, shanti-mantras, moksha]
 verses:
   - ref: "Bṛhadāraṇyaka Upaniṣad 1.3.28"

@@ -6,6 +6,31 @@ aliases: ["Karva Chauth", "Karwa Chauth", "Karaka Chaturthi"]
 short: "A one-day fast kept by married women, mainly in north and north-west India, on the fourth day of the dark half of Kārttika (October–November), for the long life of their husbands. It is a regional custom with medieval folk stories, not a Vedic rite."
 category: festival
 tags: [festival, vrata, fasting, women, marriage, north-india]
+keyfacts:
+  - label: "When"
+    value: "Fourth day of the dark half (kṛṣṇa caturthī) of Kārttika, October–November"
+  - label: "Where"
+    value: "Mainly north and north-west India: Punjab, Haryana, Rajasthan, western Uttar Pradesh and nearby"
+  - label: "Key rites"
+    value: "Fast from before sunrise until moonrise; vrata story; exchange of karvā pots; viewing the moon through a sieve; arghya"
+  - label: "Textual basis"
+    value: "Folk vrata kathā (e.g. Queen Vīravatī); not in the Vedas or major Purāṇas"
+  - label: "Regional names"
+    value: "Karwa Chauth, Karaka Caturthī"
+faq:
+  - q: "Is Karva Chauth mentioned in the Vedas?"
+    a: "No. No Vedic text mentions Karvā Cauth; it is a regional folk vrata known from tales such as Queen Vīravatī's and later vrata collections."
+  - q: "Why do women look at the moon through a sieve on Karva Chauth?"
+    a: "Viewing the moon, often through a sieve, and offering arghya marks the end of the day-long fast, which is then broken, frequently from the husband's hand."
+  - q: "When is Karva Chauth celebrated?"
+    a: "On the fourth day of the dark half of Kārttika, which falls in October or November."
+search_terms:
+  - "Karva Chauth story"
+  - "Karwa Chauth meaning"
+  - "is Karva Chauth Vedic"
+  - "Karva Chauth vrat katha"
+  - "Karwa Chauth fast rules"
+  - "Hindu festival for husband's long life"
 related: [vrata, upavasa, vivaha, sindura]
 verses: []
 misconceptions:

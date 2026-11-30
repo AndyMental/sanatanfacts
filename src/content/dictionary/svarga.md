@@ -6,6 +6,32 @@ aliases: ["Svarga loka", "Swarg", "Indraloka", "heaven"]
 short: "The heavenly world of Indra and the devas, reached through merit (puṇya) from good deeds and ritual. Unlike the Abrahamic heaven, it is temporary: when the merit is used up, the soul is reborn."
 category: concept
 tags: [cosmology, afterlife, punya, karma, loka]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Svar, the heavenly world (as in bhūr bhuvaḥ svaḥ)"
+  - label: "Key texts"
+    value: "Bhagavad Gītā 2.42–44, 9.20–21; Muṇḍaka Upaniṣad 1.2.7–10; Chāndogya Upaniṣad 5.10.5–6"
+  - label: "Opposite or paired concept"
+    value: "Naraka; and mokṣa, which lies beyond svarga"
+  - label: "Schools that emphasise it"
+    value: "Mīmāṃsā held it the highest aim of ritual; Vedānta ranks it below liberation"
+  - label: "Ruler and features"
+    value: "Indra; the city Amarāvatī, gandharvas, apsarases and the wish-fulfilling tree"
+  - label: "Duration"
+    value: "Temporary: when merit (puṇya) is exhausted, the soul is reborn"
+faq:
+  - q: "Is svarga the same as heaven?"
+    a: "It is often translated 'heaven', but unlike an eternal heaven it is temporary: the Gītā says those who reach it return when their merit is exhausted (9.21)."
+  - q: "Is svarga the final goal of life?"
+    a: "No. For most schools the final goal is mokṣa, liberation from the whole cycle, which lies beyond svarga."
+  - q: "What is the difference between svarga and Vaikuṇṭha?"
+    a: "Vaiṣṇava traditions treat Vaikuṇṭha as Viṣṇu's eternal abode from which there is no return, unlike the temporary svarga."
+search_terms:
+  - "Svarga meaning"
+  - "Swarg lok"
+  - "Hindu heaven temporary"
+  - "svarga vs moksha"
+  - "Indraloka"
 related: [naraka, papa-punya, punarjanma, moksha, karma, samsara]
 verses:
   - ref: "Bhagavad Gītā 9.21"

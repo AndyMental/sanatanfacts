@@ -6,6 +6,29 @@ aliases: ["Black Yajurveda", "Taittirīya Saṃhitā", "Krishna Yajurveda"]
 short: "The 'Black' branch of the Yajurveda, in which mantras and prose explanation are mixed. Surviving Saṃhitās: Taittirīya, Maitrāyaṇī, Kāṭhaka, Kapiṣṭhala. Source of the Kaṭha, Taittirīya, Śvetāśvatara and Maitrī Upaniṣads."
 category: text
 tags: [veda, shruti, yajurveda]
+keyfacts:
+  - label: "Type"
+    value: "Śruti (Yajurveda branch)"
+  - label: "Language"
+    value: "Vedic Sanskrit, mantra mixed with prose"
+  - label: "Approx. date (scholarly)"
+    value: "Maitrāyaṇī and Kāṭhaka c. 1200–900 BCE; Taittirīya slightly later"
+  - label: "Traditional view"
+    value: "Eternal śruti"
+  - label: "Structure"
+    value: "Saṃhitās: Taittirīya (7 kāṇḍas), Maitrāyaṇī, Kāṭhaka, Kapiṣṭhala"
+  - label: "Upaniṣads"
+    value: "Kaṭha, Taittirīya, Śvetāśvatara, Maitrī"
+  - label: "Notable content"
+    value: "Śrī Rudram (TS 4.5) and Camakam (TS 4.7)"
+faq:
+  - q: "Why is it called the Black Yajurveda?"
+    a: "'Kṛṣṇa' (dark, mixed) refers to the mixing of mantra and Brāhmaṇa-style explanatory prose in the same text. It does not mean impure or inferior."
+  - q: "What is the difference between Krishna and Shukla Yajurveda?"
+    a: "The Kṛṣṇa Yajurveda interleaves mantras and explanation, while the Śukla (White) Yajurveda keeps the mantras in the Saṃhitā and the explanation in a separate Brāhmaṇa."
+  - q: "Where is the Sri Rudram found?"
+    a: "In the Taittirīya Saṃhitā of the Kṛṣṇa Yajurveda: the Namakam at 4.5 and the Camakam at 4.7."
+search_terms: ["Krishna Yajurveda", "Black Yajurveda meaning", "Taittiriya Samhita", "Krishna vs Shukla Yajurveda", "Sri Rudram source"]
 related: [yajurveda, shukla-yajurveda, taittiriya-upanishad, katha-upanishad, shvetashvatara-upanishad, maitri-upanishad]
 misconceptions:
   - claim: "'Black' Yajurveda means an impure or inferior Veda."

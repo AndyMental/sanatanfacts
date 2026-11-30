@@ -6,6 +6,33 @@ aliases: ["Nine planets", "Navagrahas", "Graha"]
 short: "The nine 'seizers': Sūrya, Candra, Maṅgala, Budha, Bṛhaspati, Śukra, Śani, Rāhu and Ketu, the celestial influences of Jyotiṣa, worshipped together in shrines across Sanatana Dharma."
 category: deity
 tags: [jyotisha, astrology, surya, shani, rahu, ketu]
+keyfacts:
+  - label: "Also known as"
+    value: "Nine grahas ('seizers'), the nine planets"
+  - label: "Members"
+    value: "Sūrya, Candra, Maṅgala, Budha, Bṛhaspati, Śukra, Śani, Rāhu, Ketu"
+  - label: "Rāhu and Ketu"
+    value: "Shadow-grahas: the ascending and descending lunar nodes"
+  - label: "Associated texts"
+    value: "Yājñavalkya Smṛti (graha-śānti rite); Varāhamihira's Bṛhat Saṃhitā and Bṛhat Jātaka"
+  - label: "Key rite"
+    value: "Graha-śānti, to pacify the nine"
+  - label: "Famous temples"
+    value: "Circuit of nine Navagraha temples near Kumbakonam, Tamil Nadu"
+faq:
+  - q: "Who are the Navagraha?"
+    a: "They are Sūrya, Candra, Maṅgala, Budha, Bṛhaspati, Śukra, Śani, and the shadow-grahas Rāhu and Ketu. They are the nine celestial influences of Jyotiṣa."
+  - q: "Are the Navagraha the same as the nine planets?"
+    a: "No. The list includes the Sun, the Moon and the lunar nodes Rāhu and Ketu, so it is not the nine planets of modern astronomy."
+  - q: "Where do Rahu and Ketu come from?"
+    a: "In the churning of the ocean the asura Svarbhānu drank the amṛta in disguise and Viṣṇu as Mohinī cut off his head. The immortal head (Rāhu) and body (Ketu) swallow the Sun and Moon at eclipses."
+search_terms:
+  - "Navagraha names"
+  - "nine planets Hindu astrology"
+  - "Navagraha temple"
+  - "Rahu Ketu story"
+  - "Navagraha shanti"
+  - "Navagraha temples Kumbakonam"
 related: [surya, soma, shani, rahu, ketu, jyotisha]
 misconceptions:
   - claim: "The Navagraha are the nine planets of astronomy."

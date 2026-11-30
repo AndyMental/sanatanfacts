@@ -6,6 +6,27 @@ aliases: ["Tirupati", "Tirumala", "Venkateswara", "Balaji", "Venkatachala", "Tir
 short: "The Śrī Veṅkaṭeśvara temple on the Tirumala hills in Andhra Pradesh, a Divya Deśam praised by the Ālvārs, is among the most visited and wealthiest shrines in the world. Claims that it was originally Buddhist or Jain lack evidence."
 category: place
 tags: [tirtha, divya-desam, vaishnava, andhra-pradesh]
+keyfacts:
+  - label: "Region / state"
+    value: "Tirumala hills (Veṅkaṭādri), Andhra Pradesh"
+  - label: "Associated deity"
+    value: "Veṅkaṭeśvara (Śrīnivāsa, Bālājī), with Padmāvatī"
+  - label: "Mentioned in"
+    value: "Divya Prabandham; Cilappatikāram; Veṅkaṭācala-māhātmya"
+  - label: "Pilgrimage group"
+    value: "Divya Deśam (one of 108)"
+  - label: "Best known for"
+    value: "Huge pilgrim numbers, tonsure offerings, laḍḍu prasāda, wealth"
+  - label: "History"
+    value: "Earliest dated inscriptions 9th c. (Pallava); Vijayanagara patronage; TTD since 1932"
+faq:
+  - q: "Was Tirupati Balaji originally a Buddhist temple?"
+    a: "No inscription or text describes the shrine as Buddhist or Jain. The Cilappatikāram and the Āḻvār hymns describe the Veṅkaṭam deity holding conch and discus, Viṣṇu's emblems."
+  - q: "Who is Lord Venkateswara?"
+    a: "Veṅkaṭeśvara (Śrīnivāsa, Bālājī) is Viṣṇu as worshipped on Veṅkaṭādri; Purāṇic māhātmyas tell of him coming to the hill and marrying Padmāvatī."
+  - q: "How old is the Tirupati temple?"
+    a: "Tamil devotional literature attests the shrine from about the 5th–6th century (Cilappatikāram) and the Āḻvārs; the earliest dated inscriptions are 9th-century Pallava."
+search_terms: ["Tirupati Balaji temple", "Tirumala Venkateswara history", "Tirupati Buddhist claim", "Venkateswara Padmavati story", "richest Hindu temple"]
 related: [divya-desam, srirangam, ramanuja, kishkindha]
 misconceptions:
   - claim: "Tirupati Bālājī was originally a Buddhist (Avalokiteśvara) or Jain shrine."

@@ -6,6 +6,31 @@ aliases: ["Satyakama Jabala story", "Satyakama and Gautama", "Jabala's son"]
 short: "In the Chāndogya Upaniṣad (4.4–9), a boy who does not know his father's lineage tells the teacher Hāridrumata Gautama exactly what his mother told him. Gautama accepts him, saying ‘no non-brāhmaṇa could speak thus’, and Satyakāma later becomes a great teacher."
 category: story
 tags: [upanishad, chandogya, satyakama, gautama, varna, truth, caste]
+keyfacts:
+  - label: "Source text and location"
+    value: "Chāndogya Upaniṣad 4.4–4.9"
+  - label: "Main figures"
+    value: "Satyakāma, his mother Jabālā, the teacher Hāridrumata Gautama"
+  - label: "Theme"
+    value: "Truthfulness resolving an unknown lineage; admission to Vedic study"
+  - label: "Teachers along the way"
+    value: "A bull, the fire, a swan and a diver-bird each teach him a quarter of Brahman"
+  - label: "Also told in"
+    value: "Satyakāma later appears as a teacher (of Upakosala, CU 4.10ff.) and in the Bṛhadāraṇyaka"
+  - label: "Where popular retellings differ"
+    value: "Jabālā is often called a Śūdra prostitute; the text says only she was a servant (paricāriṇī) and gives no varṇa"
+faq:
+  - q: "Why did Gautama accept Satyakāma?"
+    a: "Because Satyakāma truthfully repeated what his mother told him about his unknown lineage; Gautama said no non-brāhmaṇa could speak so frankly."
+  - q: "Does the story prove varṇa was based only on merit?"
+    a: "No. Lineage was Gautama's first question; the story shows character resolving an uncertain birth, not that birth was irrelevant."
+  - q: "Was Satyakāma's mother a prostitute?"
+    a: "The text says she moved about as a servant in her youth and gives her no varṇa; 'prostitute' and 'Śūdra' are later glosses."
+search_terms:
+  - "Satyakama Jabala story"
+  - "Satyakama Jabala caste"
+  - "Chandogya Upanishad Satyakama"
+  - "Satyakama and Gautama"
 related: [satyakama-jabala, chandogya-upanishad, varna, jati, guru, ekalavya-thumb]
 verses: []
 misconceptions:

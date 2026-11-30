@@ -6,6 +6,29 @@ aliases: ["White Yajurveda", "Vājasaneyi Saṃhitā", "Vajasaneyi Samhita"]
 short: "The 'White' branch of the Yajurveda: the Vājasaneyi Saṃhitā (40 chapters, Mādhyandina and Kāṇva recensions), linked with the sage Yājñavalkya. Its last chapter is the Īśa Upaniṣad."
 category: text
 tags: [veda, shruti, yajurveda]
+keyfacts:
+  - label: "Type"
+    value: "Śruti (Yajurveda branch)"
+  - label: "Language"
+    value: "Vedic Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 1000–700 BCE; Śatapatha somewhat later"
+  - label: "Traditional view"
+    value: "Revealed to Yājñavalkya by the Sun (Sūrya)"
+  - label: "Structure"
+    value: "Vājasaneyi Saṃhitā, 40 chapters; Mādhyandina and Kāṇva recensions"
+  - label: "Associated texts"
+    value: "Śatapatha Brāhmaṇa; Bṛhadāraṇyaka and Īśa Upaniṣads"
+  - label: "Attributed to"
+    value: "Sage Yājñavalkya"
+faq:
+  - q: "What is the Shukla Yajurveda?"
+    a: "The 'White' branch of the Yajurveda, which keeps mantras separate from their explanation; its Saṃhitā is the 40-chapter Vājasaneyi Saṃhitā, linked with Yājñavalkya."
+  - q: "Why is it called the White Yajurveda?"
+    a: "Śukla ('white' or 'clear') refers to keeping the mantras separate from the explanatory prose, which is in the Śatapatha Brāhmaṇa."
+  - q: "What is the story of Yajnavalkya and the Yajurveda?"
+    a: "The Purāṇic story says Yājñavalkya 'returned' the Yajus learned from Vaiśampāyana, which other students picked up as tittiri birds, and then received the White Yajurveda from the Sun."
+search_terms: ["Shukla Yajurveda", "White Yajurveda", "Vajasaneyi Samhita", "Yajnavalkya Surya Yajurveda", "Madhyandina Kanva shakha"]
 related: [yajurveda, krishna-yajurveda, isha-upanishad, shatapatha-brahmana, brihadaranyaka-upanishad, yajnavalkya]
 misconceptions:
   - claim: "The Śukla Yajurveda is a later 'reformed' Veda and so less authentic."

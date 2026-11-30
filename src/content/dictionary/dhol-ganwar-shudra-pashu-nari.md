@@ -6,6 +6,27 @@ aliases: ["Dhol Ganwar Shudra Pashu Nari", "Sakal tadna ke adhikari", "Ramcharit
 short: "A caupāī in the Sundarakāṇḍa of Tulsīdās's Rāmcaritmānas (before dohā 59 in Gita Press numbering): 'Drum, rustic, śūdra, animal and woman: all are fit for tāṛanā.' The speaker is the Ocean, and what tāṛanā means here is fiercely disputed."
 category: statement
 tags: [ramcharitmanas, tulsidas, caste, women, disputed]
+keyfacts:
+  - label: "Source"
+    value: "Tulsīdās, Rāmcaritmānas, Sundarakāṇḍa, caupāī before dohā 59 (Gita Press)"
+  - label: "Speaker"
+    value: "Samudra, the Ocean (not Rāma)"
+  - label: "Context"
+    value: "The Ocean begs forgiveness after Rāma threatens him with a fire-arrow"
+  - label: "Language"
+    value: "Awadhi (16th century)"
+  - label: "Disputed word"
+    value: "Tāṛanā: beating or chastisement vs. discernment, supervision or instruction"
+  - label: "Recent controversy"
+    value: "Attacked and defended by politicians in Bihar and Uttar Pradesh in 2023"
+faq:
+  - q: "Who says 'dhol ganwar shudra pashu nari' in the Ramcharitmanas?"
+    a: "Samudra, the Ocean, says it in the Sundarakāṇḍa after Rāma threatens him with an arrow for refusing passage. It is not spoken by Rāma."
+  - q: "What does tadna mean in this chaupai?"
+    a: "It is genuinely disputed. The standard Hindi meaning is to beat or chastise, while defenders cite older Awadhi senses such as discernment, supervision or instruction; both sides tend to overstate certainty."
+  - q: "Is the 'dhol ganwar' line genuine?"
+    a: "Yes. The caupāī is a genuine part of Tulsīdās's Rāmcaritmānas; what it means and whether it is the poet's view or a character's self-abasing speech are the disputed questions."
+search_terms: ["dhol ganwar shudra pashu nari meaning", "dhol ganwar chaupai explanation", "Ramcharitmanas controversial verse", "tadna ke adhikari meaning", "Tulsidas women shudra verse", "Ramcharitmanas controversy 2023"]
 related: [ramcharitmanas, tulsidas, varna, hanuman-chalisa]
 verses:
   - ref: "Rāmcaritmānas, Sundarakāṇḍa, caupāī before dohā 59 (Gita Press; numbering varies by edition)"

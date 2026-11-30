@@ -6,6 +6,32 @@ aliases: ["Srirangam", "Ranganathaswamy", "Thiruvarangam", "Bhuloka Vaikuntha"]
 short: "Śrīraṅgam, an island in the Kāverī at Tiruchirappalli, houses the Raṅganātha temple, first of the 108 Divya Deśams and centre of Śrīvaiṣṇavism. It is often called the largest functioning temple complex in the world."
 category: place
 tags: [tirtha, divya-desam, vaishnava, srivaishnava, kaveri, tamil-nadu]
+keyfacts:
+  - label: "Region / state"
+    value: "Island in the Kāverī at Tiruchirappalli, Tamil Nadu"
+  - label: "Associated deity"
+    value: "Raṅganātha (Viṣṇu reclining on Ādiśeṣa, facing south toward Laṅkā)"
+  - label: "Mentioned in"
+    value: "Nālāyira Divya Prabandham (sung by eleven of the twelve Ālvārs); Kōyil Oḻugu temple chronicle"
+  - label: "Pilgrimage group"
+    value: "First of the 108 Divya Deśams"
+  - label: "Best known for"
+    value: "Centre of Śrīvaiṣṇavism and seat of Rāmānuja; often called the largest functioning temple complex (about 156 acres)"
+  - label: "Structure"
+    value: "Seven prākāras (enclosures) and 21 gopurams; Rājagopuram completed in 1987"
+faq:
+  - q: "Is Śrīraṅgam the largest temple in the world?"
+    a: "It is often called the largest functioning temple complex, at about 156 acres in seven enclosures. Angkor Wat covers a larger area but is no longer an active place of Viṣṇu worship."
+  - q: "Why does Raṅganātha face south at Śrīraṅgam?"
+    a: "Tradition says it was a concession to Vibhīṣaṇa, who was carrying the image from Ayodhyā to Laṅkā but had to set it down here."
+  - q: "What is Śrīraṅgam's link to Rāmānuja?"
+    a: "Nāthamuni, Yāmuna and especially Rāmānuja made Śrīraṅgam the seat of Viśiṣṭādvaita teaching and temple administration."
+search_terms:
+  - "Srirangam temple"
+  - "Ranganathaswamy temple Srirangam"
+  - "largest functioning Hindu temple"
+  - "Srirangam Divya Desam"
+  - "Thiruvarangam history"
 related: [divya-desam, kaveri, ramanuja, tirupati, angkor-wat]
 misconceptions:
   - claim: "Śrīraṅgam is the largest temple in the world."

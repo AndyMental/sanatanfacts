@@ -6,6 +6,32 @@ aliases: ["Yajnavalkya", "Yagnavalkya"]
 short: "Vedic sage and the central teacher of the Bṛhadāraṇyaka Upaniṣad, who wins the great debate at King Janaka's court and teaches his wife Maitreyī that the Self (ātman) is what makes anything dear."
 category: person
 tags: [upanishad, rishi, vedanta, shukla-yajurveda]
+keyfacts:
+  - label: "Era"
+    value: "Late Vedic period"
+  - label: "Region"
+    value: "North-eastern India (Videha)"
+  - label: "Tradition / school"
+    value: "Śukla (White) Yajurveda"
+  - label: "Known for"
+    value: "Winning the debate at King Janaka's court; teaching Maitreyī and Janaka about the Self; 'neti neti'"
+  - label: "Appears in"
+    value: "Bṛhadāraṇyaka Upaniṣad 2.4, 3.1–3.9, 4.1–4.5; Śatapatha Brāhmaṇa"
+  - label: "Key works"
+    value: "Traditionally credited with the Yājñavalkya Smṛti, a much later dharmaśāstra (early centuries CE)"
+faq:
+  - q: "Who was Yājñavalkya?"
+    a: "Yājñavalkya is the central teacher of the Bṛhadāraṇyaka Upaniṣad, who wins the great debate at King Janaka's court and teaches his wife Maitreyī that the Self is what makes anything dear."
+  - q: "Did Yājñavalkya write the Yājñavalkya Smṛti?"
+    a: "The attribution is traditional, not historical. The Yājñavalkya Smṛti is usually dated to the early centuries CE, many centuries after the Bṛhadāraṇyaka."
+  - q: "Did Yājñavalkya threaten Gārgī?"
+    a: "In BU 3.6 he warns her not to over-question lest her head shatter, a stock formula he also uses against the male debater Śākalya. Gārgī returns in BU 3.8 and herself declares him unbeatable."
+search_terms:
+  - "Yajnavalkya Maitreyi dialogue"
+  - "Yajnavalkya Gargi debate"
+  - "who was Yajnavalkya"
+  - "neti neti Yajnavalkya"
+  - "Yajnavalkya Smriti author"
 related: [brihadaranyaka-upanishad, maitreyi, gargi, janaka, atman, brahman]
 verses:
   - ref: "Bṛhadāraṇyaka Upaniṣad 2.4.5 (repeated at 4.5.6)"

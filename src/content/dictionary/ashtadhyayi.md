@@ -6,6 +6,34 @@ aliases: ["Ashtadhyayi", "Panini's grammar", "Pāṇini Sūtra"]
 short: "Pāṇini's grammar of Sanskrit: about 3,995 sūtras in 8 chapters of 4 sections each, built on the 14 Śiva Sūtras. A generative rule system of extraordinary economy, c. 4th c. BCE. Vyākaraṇa Vedāṅga; smṛti."
 category: text
 tags: [vedanga, grammar, sanskrit, linguistics]
+keyfacts:
+  - label: "Type"
+    value: "Vyākaraṇa (grammar) Vedāṅga; smṛti"
+  - label: "Language"
+    value: "Sanskrit"
+  - label: "Approx. date (scholarly)"
+    value: "c. 4th c. BCE (some say 6th–5th c. BCE)"
+  - label: "Traditional view"
+    value: "Pāṇini received the Śiva Sūtras from the sound of Śiva's drum"
+  - label: "Structure"
+    value: "8 adhyāyas × 4 pādas, about 3,995 sūtras, with the 14 Śiva Sūtras, Dhātupāṭha and Gaṇapāṭha"
+  - label: "Attributed to"
+    value: "Pāṇini of Śalātura, near Gandhāra"
+  - label: "Main commentators"
+    value: "Kātyāyana (Vārttikas) and Patañjali (Mahābhāṣya, 2nd c. BCE)"
+faq:
+  - q: "How many sutras are in the Ashtadhyayi?"
+    a: "About 3,995 sūtras in eight chapters of four sections each; counts vary slightly, for example 3,959 or 3,996."
+  - q: "Did NASA say Sanskrit is the best language for computers?"
+    a: "No. The claim traces to a 1985 AI Magazine article by Rick Briggs, a researcher at NASA Ames, comparing Sanskrit grammarians' methods to knowledge representation. It was one author's paper, not a NASA finding."
+  - q: "Who wrote the Ashtadhyayi?"
+    a: "Pāṇini, from Śalātura near Gandhāra, c. 4th c. BCE. His work was extended by Kātyāyana and explained by Patañjali, the 'three sages' of grammar."
+search_terms:
+  - "Ashtadhyayi Panini"
+  - "Panini grammar Sanskrit"
+  - "Shiva Sutras Maheshvara"
+  - "how many sutras in Ashtadhyayi"
+  - "Sanskrit NASA computer claim"
 related: [vedanga, sanskrit, panini, patanjali]
 misconceptions:
   - claim: "NASA declared Sanskrit the best language for computers and AI."

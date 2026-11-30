@@ -6,6 +6,29 @@ aliases: ["Surya Siddhanta"]
 short: "Classical Sanskrit astronomical treatise: 14 chapters, about 500 verses, on planetary motion, eclipses, time and instruments, using sine tables and epicycles. An early version existed by the 6th c. CE; the extant text dates c. 8th–12th c. Tradition says the Sun revealed it to Maya."
 category: text
 tags: [jyotisha, astronomy, mathematics]
+keyfacts:
+  - label: "Type"
+    value: "Śāstra (Jyotiṣa: mathematical astronomy), not śruti"
+  - label: "Language"
+    value: "Sanskrit verse"
+  - label: "Approx. date (scholarly)"
+    value: "Earlier version known by the 6th c. CE; extant text c. 8th–12th c."
+  - label: "Traditional view"
+    value: "Revealed by the Sun's representative to the asura Maya near the end of the Kṛta Yuga"
+  - label: "Structure"
+    value: "14 chapters, about 500 verses"
+  - label: "Methods"
+    value: "Sine tables (jyā), epicycles, mahāyuga and kalpa cycles"
+  - label: "Modern use"
+    value: "Basis for many traditional pañcāṅgas; English translation by Burgess (1860)"
+faq:
+  - q: "Does the Surya Siddhanta give the speed of light?"
+    a: "No. The light-speed claim comes from a 14th-century Ṛgveda commentary attributed to Sāyaṇa, and its match with c depends on the chosen yojana; it is not in the Sūrya Siddhānta."
+  - q: "How old is the Surya Siddhanta?"
+    a: "An earlier Sūrya Siddhānta was known to Varāhamihira in the 6th century CE; the extant text dates c. 8th–12th century with later editing. Its 'two-million-year' age is a traditional frame."
+  - q: "What does the Surya Siddhanta cover?"
+    a: "Mean and true planetary positions, time, the gnomon and directions, solar and lunar eclipses, conjunctions, the nakṣatras, risings and settings, cosmography and instruments."
+search_terms: ["Surya Siddhanta", "Surya Siddhanta speed of light", "Surya Siddhanta age", "ancient Indian astronomy text", "Surya Siddhanta panchang"]
 related: [jyotisha, vedanga, yuga, aryabhata]
 misconceptions:
   - claim: "The Sūrya Siddhānta gives the speed of light."

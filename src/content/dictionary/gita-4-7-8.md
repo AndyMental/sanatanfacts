@@ -6,6 +6,32 @@ aliases: ["Yada Yada Hi Dharmasya", "Gita 4.7-8", "Paritranaya sadhunam", "Sambh
 short: "Bhagavad Gītā 4.7–8, Kṛṣṇa's statement of why he descends: 'Whenever dharma declines and adharma rises, I manifest myself; to protect the good, destroy evil-doers and establish dharma, I come into being age after age.'"
 category: verse
 tags: [bhagavad-gita, avatara, dharma, krishna]
+keyfacts:
+  - label: "Source"
+    value: "Bhagavad Gītā 4.7–8 (Mahābhārata, Bhīṣmaparvan 6.26.7–8, critical edition)"
+  - label: "Speaker"
+    value: "Kṛṣṇa, to Arjuna"
+  - label: "Context"
+    value: "Answer to Arjuna's question how Kṛṣṇa could have taught Vivasvat in ancient times (4.4–4.6)"
+  - label: "Teaching"
+    value: "The avatāra principle: the divine manifests whenever dharma declines"
+  - label: "Key words"
+    value: "Glāni (decline); sṛjāmi (I send myself forth); sambhavāmi yuge yuge (I come into being age after age)"
+  - label: "Commonly misquoted as"
+    value: "A promise that God will fix things so people need not act, or a list of ten avatāras"
+faq:
+  - q: "What does 'yadā yadā hi dharmasya' mean?"
+    a: "Kṛṣṇa says that whenever dharma declines and adharma rises he manifests himself, to protect the good, destroy wrongdoers and establish dharma, age after age."
+  - q: "Does Gītā 4.7–8 list the ten avatāras or predict Kalki?"
+    a: "No. It states a general principle; the lists of ten and the Kalki prophecy come from the Purāṇas."
+  - q: "Does this verse mean people should wait for God to act?"
+    a: "No. Kṛṣṇa says it while urging Arjuna to fight, and the Gītā consistently teaches that one must do one's own duty."
+search_terms:
+  - "yada yada hi dharmasya meaning"
+  - "Gita 4.7 4.8"
+  - "sambhavami yuge yuge"
+  - "paritranaya sadhunam meaning"
+  - "Bhagavad Gita avatar verse"
 related: [bhagavad-gita, avatara, dharma, krishna, gita-18-66]
 verses:
   - ref: "Bhagavad Gītā 4.7"

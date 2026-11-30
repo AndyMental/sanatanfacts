@@ -6,6 +6,32 @@ aliases: ["Lifting of Govardhan", "Govardhan Puja", "Giridhari", "Annakut"]
 short: "Kṛṣṇa persuades the cowherds of Vraja to worship Mount Govardhana, their cows and the brāhmaṇas instead of Indra. When Indra sends a deluge, he lifts the mountain and shelters everyone under it for seven days. Bhāgavata Purāṇa 10.24–27, Viṣṇu Purāṇa 5.10–12, Harivaṃśa."
 category: story
 tags: [purana, bhagavata, krishna, indra, vraja, govardhan-puja]
+keyfacts:
+  - label: "Source text and location"
+    value: "Bhāgavata Purāṇa 10.24–27; Viṣṇu Purāṇa 5.10–12; Harivaṃśa, Viṣṇu Parva"
+  - label: "Main figures"
+    value: "Kṛṣṇa, Indra, the cowherds of Vraja, Surabhi"
+  - label: "Theme"
+    value: "Shifting the offering from Indra to Govardhana, the cows and the brāhmaṇas; Kṛṣṇa's protection of Vraja"
+  - label: "Duration"
+    value: "Kṛṣṇa holds the hill up for seven days"
+  - label: "Legacy"
+    value: "Origin of Govardhana Pūjā (Annakūṭa) and of the names Giridhārī and Govinda"
+  - label: "Where popular retellings differ"
+    value: "The 'little finger' image is iconographic; the Bhāgavata says he lifted it with one hand like a child holding a mushroom"
+faq:
+  - q: "Why did Kṛṣṇa lift Govardhana Hill?"
+    a: "He had persuaded the cowherds to worship Govardhana instead of Indra, and when Indra sent a deluge he lifted the hill to shelter all of Vraja for seven days."
+  - q: "Did Kṛṣṇa lift Govardhana on his little finger?"
+    a: "The Bhāgavata says he lifted it with one hand as easily as a child holds up a mushroom; the little-finger image is a devotional and iconographic convention."
+  - q: "Did Kṛṣṇa reject Vedic worship?"
+    a: "No. The episode subordinates Indra to Kṛṣṇa, and Indra then bathes and crowns him as Govinda; it does not abolish worship."
+search_terms:
+  - "Govardhan lifting story"
+  - "Krishna lifts Govardhan hill"
+  - "Govardhan Puja story"
+  - "Annakut meaning"
+  - "Giridhari meaning"
 related: [krishna, indra, rasa-lila, govardhan-puja]
 verses: []
 misconceptions:

@@ -4,6 +4,32 @@ aliases: ["Vivekananda quotes fake", "Misattributed Vivekananda quotes", "Take r
 short: "Many motivational lines circulating under Swami Vivekananda's name ('Believe in yourself and all that you are…', 'Success and failure are both part of life…') are not in his Complete Works. Authentic lines include his 1893 Chicago address."
 category: statement
 tags: [vivekananda, misattribution, quotes, fact-check]
+keyfacts:
+  - label: "Source"
+    value: "Motivational lines circulating online; not found in The Complete Works of Swami Vivekananda"
+  - label: "Speaker"
+    value: "Attributed to Swami Vivekananda (1863–1902)"
+  - label: "Commonly misquoted as"
+    value: "'Believe in yourself and all that you are…' (generally traced to Christian D. Larson)"
+  - label: "Other false lines"
+    value: "'Success and failure are both part of life…', 'Words may lie, but actions will always tell the truth', 'Humbleness is the sign of maturity'"
+  - label: "Authentic examples"
+    value: "Chicago address of 11 September 1893; 'Arise, awake, and stop not till the goal is reached' (adapting Kaṭha Upaniṣad 1.3.14)"
+  - label: "How to check"
+    value: "Search the Complete Works; Belur Math and the Ramakrishna Order keep lists of misattributed quotes"
+faq:
+  - q: "Is 'Believe in yourself and all that you are' a Vivekananda quote?"
+    a: "No. It does not appear in The Complete Works of Swami Vivekananda and is generally traced to the American writer Christian D. Larson."
+  - q: "Is there a recording of Vivekananda's voice or Chicago speech?"
+    a: "No audio or film recording of Vivekananda is known. Viral clips are from films or show other people, and Belur Math has issued a clarification."
+  - q: "How can I check whether a Vivekananda quote is genuine?"
+    a: "Search The Complete Works of Swami Vivekananda, which is available online. If a line is not there and no letter or reported conversation backs it, treat the attribution as unreliable."
+search_terms:
+  - "fake Vivekananda quotes"
+  - "Swami Vivekananda authentic quotes"
+  - "believe in yourself Vivekananda quote"
+  - "Vivekananda real voice Chicago speech"
+  - "misattributed Vivekananda quotes"
 related: [vivekananda, uttishthata-jagrata, vedanta, ramakrishna-mission]
 misconceptions:
   - claim: "'Believe in yourself and all that you are. Know that there is something inside you that is greater than any obstacle' is a Vivekananda quote."

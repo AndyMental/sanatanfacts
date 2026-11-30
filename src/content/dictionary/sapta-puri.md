@@ -6,6 +6,25 @@ aliases: ["Sapta Puri", "Seven Holy Cities", "Saptapuri", "Moksha-dayini cities"
 short: "The Sapta Purī are seven cities said to grant liberation: Ayodhyā, Mathurā, Māyā (Haridvāra), Kāśī, Kāñcī, Avantikā (Ujjayinī) and Dvārāvatī (Dvārakā). Purī in Odisha is not among them."
 category: place
 tags: [tirtha, pilgrimage-circuit, moksha]
+keyfacts:
+  - label: "Region / state"
+    value: "Across India: six northern cities and Kāñcī in the south"
+  - label: "The seven"
+    value: "Ayodhyā, Mathurā, Māyā (Haridvāra), Kāśī, Kāñcī, Avantikā (Ujjayinī), Dvārāvatī (Dvārakā)"
+  - label: "Mentioned in"
+    value: "Popular śloka commonly attributed to the Garuḍa Purāṇa (exact location unverified)"
+  - label: "Pilgrimage group"
+    value: "Seven mokṣa-giving cities"
+  - label: "Best known for"
+    value: "Granting liberation to those who die or worship there"
+faq:
+  - q: "What are the Sapta Puri?"
+    a: "Seven cities said to grant liberation: Ayodhyā, Mathurā, Māyā (Haridvāra), Kāśī, Kāñcī, Avantikā (Ujjayinī) and Dvārāvatī (Dvārakā)."
+  - q: "Is Jagannath Puri one of the Sapta Puri?"
+    a: "No. In the verse 'purī' means 'city' and goes with Dvārāvatī; Jagannātha Purī belongs to the Cār Dhām."
+  - q: "Where does the Sapta Puri verse come from?"
+    a: "It is regularly attributed to the Garuḍa Purāṇa, but its exact chapter and verse have not been verified."
+search_terms: ["Sapta Puri seven holy cities", "seven moksha cities", "Ayodhya Mathura Maya Kashi Kanchi Avantika Dwarka", "is Puri in Sapta Puri", "Hindu seven sacred cities"]
 related: [ayodhya, mathura, haridvara, kashi, kanchipuram, ujjayini, dvaraka, char-dham]
 verses:
   - ref: "Popular śloka, commonly attributed to the Garuḍa Purāṇa (exact location uncertain)"

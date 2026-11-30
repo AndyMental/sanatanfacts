@@ -6,6 +6,32 @@ aliases: ["Soma Pavamāna", "Candra", "Indu"]
 short: "Both a ritual plant-drink pressed in Vedic sacrifice and the deva who is that drink; the entire ninth book of the Ṛgveda praises Soma, who in later tradition is identified with the Moon."
 category: deity
 tags: [vedic, rigveda, yajna, moon, navagraha]
+keyfacts:
+  - label: "Also known as"
+    value: "Soma Pavamāna, Candra, Indu"
+  - label: "Abode"
+    value: "Later identified with the Moon, the store of amṛta"
+  - label: "Associated texts"
+    value: "Ṛgveda Maṇḍala 9 (wholly addressed to Soma Pavamāna); ṚV 8.48; the Brāhmaṇas"
+  - label: "Role"
+    value: "The ritual plant-drink and its deity; praised as king, poet-seer and giver of immortality"
+  - label: "In ritual"
+    value: "Pressed, filtered through wool, mixed with milk and offered to Indra and the devas"
+  - label: "Later identity"
+    value: "Candra, the Moon, one of the Navagraha"
+faq:
+  - q: "What is soma in the Vedas?"
+    a: "Both a ritual drink pressed from a plant in Vedic sacrifice and the deva who is that drink; the entire ninth book of the Ṛgveda praises him."
+  - q: "Was soma a psychedelic mushroom?"
+    a: "Its botanical identity is unknown. Wasson proposed the fly agaric, many scholars favour Ephedra, and over a hundred candidates have been proposed."
+  - q: "Is Soma the Moon?"
+    a: "In later tradition Soma is identified with Candra, the Moon, and becomes one of the Navagraha."
+search_terms:
+  - "soma Vedic drink"
+  - "what plant was soma"
+  - "soma Rigveda ninth mandala"
+  - "soma mushroom theory"
+  - "Soma moon god"
 related: [indra, agni, yajna, navagraha, chandra]
 misconceptions:
   - claim: "Soma was definitely a psychedelic mushroom (or cannabis)."

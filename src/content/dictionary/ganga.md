@@ -6,7 +6,36 @@ aliases: ["Ganga", "Ganges", "Jāhnavī", "Bhāgīrathī", "Gaṅgā Mātā"]
 short: "The river Ganges as a goddess, who descends from heaven onto Śiva's hair at Bhagīratha's prayer to purify the ashes of his ancestors; mother of Bhīṣma in the Mahābhārata and the holiest river of Sanatana Dharma."
 category: deity
 tags: [river, goddess, pilgrimage, purity, kumbh-mela]
-related: [shiva, bhishma, bhagiratha, sarasvati-river, narmada, varanasi, kumbh-mela]
+keyfacts:
+  - label: "Also known as"
+    value: "Ganges, Jāhnavī, Bhāgīrathī, Gaṅgā Mātā"
+  - label: "Vāhana (mount)"
+    value: "Makara (a crocodile-like water creature)"
+  - label: "Weapon / emblem"
+    value: "Water pot"
+  - label: "Associated texts"
+    value: "Ṛgveda 10.75.5; Vālmīki Rāmāyaṇa, Bāla Kāṇḍa; Mahābhārata, Ādi Parva; Bhagavad Gītā 10.31"
+  - label: "Main festivals"
+    value: "Kumbha Melā at Prayāgarāj"
+  - label: "Abode"
+    value: "The river; pilgrimage centres at Gaṅgotrī, Haridvār, Prayāgarāj and Vārāṇasī"
+  - label: "Consort"
+    value: "King Śāṃtanu (Mahābhārata); mother of Bhīṣma"
+faq:
+  - q: "How did the Ganga come down to earth?"
+    a: "King Bhagīratha's austerities brought Gaṅgā down from heaven to purify the ashes of his 60,000 ancestors, the sons of Sagara. Śiva caught her in his matted hair to break her fall (Rāmāyaṇa, Bāla Kāṇḍa)."
+  - q: "Does bathing in the Ganga wash away all sins?"
+    a: "The texts praise her purifying power strongly, but many also say pilgrimage bears fruit for those with self-control and right conduct. The tradition holds both the power of the tīrtha and the need for inner purity."
+  - q: "Who is Ganga in the Mahabharata?"
+    a: "She marries King Śāṃtanu and is the mother of Bhīṣma (Ādi Parva)."
+search_terms:
+  - "Ganga goddess"
+  - "Ganga descent Bhagiratha story"
+  - "why Ganga is sacred"
+  - "Ganga Shiva hair"
+  - "Ganges river Hindu goddess"
+  - "Ganga mother of Bhishma"
+related: [shiva, bhishma, bhagiratha, sarasvati-river, narmada, kashi, kumbha-mela]
 verses:
   - ref: "Bhagavad Gītā 10.31"
     translation: "Of purifiers I am the wind, of wielders of weapons Rāma; of fishes I am the makara, and of rivers I am Jāhnavī (the Gaṅgā)."

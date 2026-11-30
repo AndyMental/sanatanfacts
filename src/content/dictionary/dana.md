@@ -6,6 +6,25 @@ aliases: ["Dana", "Daan", "charity", "giving"]
 short: "Giving or charity, one of the core duties in Sanatana Dharma. The Bhagavad Gītā classes it by the three guṇas: the best gift is given at the right place and time to a worthy recipient, with no expectation of return."
 category: concept
 tags: [ethics, charity, giving, gita, upanishad]
+keyfacts:
+  - label: "Root / etymology"
+    value: "Dāna, 'giving': giving or charity"
+  - label: "Key texts"
+    value: "Bhagavad Gītā 17.20–22; Bṛhadāraṇyaka Upaniṣad 5.2.1–3; Taittirīya Upaniṣad 1.11.3"
+  - label: "Types"
+    value: "Anna-dāna (food), vidyā-dāna (knowledge), abhaya-dāna (protection from fear), gifts to the poor"
+  - label: "Classification"
+    value: "Sāttvika, rājasika and tāmasika giving (Gītā 17.20–22)"
+  - label: "Paired concept"
+    value: "Dama (self-control) and dayā (compassion) in the 'da da da' teaching of BU 5.2"
+faq:
+  - q: "What is daan in Sanatana Dharma?"
+    a: "Dāna is giving or charity, a core duty of every householder. The best gift is given at the right place and time to a worthy recipient, with no expectation of return (Gītā 17.20)."
+  - q: "What are the three types of dana in the Bhagavad Gita?"
+    a: "The Gītā distinguishes sāttvika giving (given because it ought to be, without expecting return), rājasika giving (for return or reluctantly) and tāmasika giving (contemptuous or ill-timed)."
+  - q: "Does dana mean only donations to temples or brahmins?"
+    a: "No. The tradition includes giving food, knowledge, protection from fear and gifts to the poor, and the Taittirīya Upaniṣad names no particular recipient group."
+search_terms: ["dana meaning Hindu", "daan in Hindu scriptures", "types of charity Bhagavad Gita", "sattvic dana", "datta dayadhvam damyata"]
 related: [dharma, papa-punya, seva, yajna, tapas]
 verses:
   - ref: "Bhagavad Gītā 17.20"

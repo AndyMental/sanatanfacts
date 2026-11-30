@@ -6,6 +6,32 @@ aliases: ["Vayu", "Vāta", "Pavana", "Mātariśvan", "Mukhya Prāṇa"]
 short: "Vedic deva of wind and breath, first to drink soma with Indra; father of Hanumān and Bhīma, and identified with prāṇa, the life-breath, in the Upaniṣads."
 category: deity
 tags: [vedic, wind, prana, dikpala]
+keyfacts:
+  - label: "Also known as"
+    value: "Vāta, Pavana, Mātariśvan, Mukhya Prāṇa"
+  - label: "Domain"
+    value: "Wind and breath; identified with prāṇa, the life-breath, in the Upaniṣads"
+  - label: "Abode"
+    value: "Guardian (dikpāla) of the north-west in later tradition"
+  - label: "Associated texts"
+    value: "Ṛgveda 1.2 and 10.168; Bṛhadāraṇyaka Upaniṣad 1.3 and 6.1; Rāmāyaṇa; Mahābhārata"
+  - label: "Sons"
+    value: "Hanumān (Rāmāyaṇa) and Bhīma (Mahābhārata)"
+  - label: "In Mādhva tradition"
+    value: "Chief of jīvas; Hanumān, Bhīma and Madhvācārya regarded as his three incarnations"
+faq:
+  - q: "Who is Vāyu?"
+    a: "Vāyu is the Vedic deva of wind and breath, first to receive the soma offering with Indra (ṚV 1.2), and identified with prāṇa, the life-breath, in the Upaniṣads."
+  - q: "Who are the sons of Vāyu?"
+    a: "Vāyu is the father of Hanumān in the Rāmāyaṇa and of Bhīma in the Mahābhārata, who share his strength and speed."
+  - q: "Why is Vāyu important in Dvaita Vedānta?"
+    a: "The Mādhva school regards Vāyu as Mukhya Prāṇa, the foremost devotee of Viṣṇu, and holds Hanumān, Bhīma and Madhvācārya to be his three incarnations."
+search_terms:
+  - "Vayu god of wind"
+  - "Vayu deva"
+  - "Hanuman father Vayu"
+  - "Vayu prana Upanishad"
+  - "Hindu wind god"
 related: [hanuman, bhima, indra, prana, madhva]
 verses:
   - ref: "Bhagavad Gītā 11.39"

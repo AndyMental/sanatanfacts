@@ -6,6 +6,32 @@ aliases: ["Samskara", "Sanskar", "sixteen samskaras", "shodasha samskara"]
 short: "The life-cycle rites of Sanatana Dharma that sanctify a person from conception to cremation. The familiar list of sixteen (ṣoḍaśa saṃskāra) is a later standardisation; the Gṛhyasūtras give different lists and numbers."
 category: practice
 tags: [ritual, life-cycle, grihya-sutra, upanayana, vivaha, antyeshti]
+keyfacts:
+  - label: "When"
+    value: "Key moments of life, from conception to cremation"
+  - label: "Key rites"
+    value: "Garbhādhāna, nāmakaraṇa, annaprāśana, cūḍākaraṇa, upanayana, vivāha, antyeṣṭi and others"
+  - label: "Textual basis"
+    value: "Gṛhyasūtras (Āśvalāyana, Pāraskara, Āpastamba); Gautama Dharmasūtra 8.14–24; Dharmaśāstras"
+  - label: "Regional names"
+    value: "Sanskar; ṣoḍaśa saṃskāra (sixteen saṃskāras)"
+  - label: "Root / etymology"
+    value: "'Refining' or 'perfecting'"
+  - label: "Number"
+    value: "Varies: Gautama lists forty; sixteen is a later standardisation"
+faq:
+  - q: "What are the 16 samskaras?"
+    a: "The commonly cited sixteen are garbhādhāna, puṃsavana, sīmantonnayana, jātakarma, nāmakaraṇa, niṣkramaṇa, annaprāśana, cūḍākaraṇa, karṇavedha, vidyārambha, upanayana, vedārambha, keśānta, samāvartana, vivāha and antyeṣṭi. Lists differ between texts."
+  - q: "Do the Vedic texts prescribe exactly sixteen samskaras?"
+    a: "No. Gautama Dharmasūtra 8 lists forty, the Gṛhyasūtras describe varying sets, and the number sixteen became standard in later digests and modern manuals."
+  - q: "Which samskaras are most observed today?"
+    a: "Naming, first food, first haircut, marriage and funeral rites are the most widely kept today."
+search_terms:
+  - "16 samskaras"
+  - "Hindu sanskar list"
+  - "shodasha samskara"
+  - "samskara rites of passage"
+  - "Hindu life cycle rituals"
 related: [upanayana, vivaha, antyeshti, shraddha, yajnopavita, ashrama]
 verses: []
 misconceptions:

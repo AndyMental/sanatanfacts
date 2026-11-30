@@ -5,6 +5,29 @@ aliases: ["Divya Prabandham", "Divya Prabandha", "Dravida Veda", "4000 Divya Pra
 short: "The 'four thousand sacred compositions': Tamil hymns of the 12 Āḻvārs to Viṣṇu (c. 6th–9th c. CE), compiled by Nāthamuni (c. 10th c.). Called the Draviḍa (Tamil) Veda by Śrīvaiṣṇavas and recited in temples alongside the Sanskrit Veda."
 category: text
 tags: [tamil, bhakti, vaishnava, alvar]
+keyfacts:
+  - label: "Type"
+    value: "Tamil devotional canon, honoured as the Draviḍa (Tamil) Veda"
+  - label: "Language"
+    value: "Tamil"
+  - label: "Approx. date (scholarly)"
+    value: "Āḻvārs c. 6th–9th c. CE; compiled c. 10th c. CE"
+  - label: "Traditional view"
+    value: "Āḻvārs far earlier; hymns recovered by Nāthamuni through Nammāḻvār's grace"
+  - label: "Structure"
+    value: "About 4,000 verses by the 12 Āḻvārs"
+  - label: "Attributed to"
+    value: "The 12 Āḻvārs; compiled by Nāthamuni"
+  - label: "Best-known parts"
+    value: "Nammāḻvār's Tiruvāymoḻi (1,102 verses); Āṇṭāḷ's Tiruppāvai (30 verses)"
+faq:
+  - q: "What is the Nalayira Divya Prabandham?"
+    a: "A collection of about 4,000 Tamil hymns to Viṣṇu by the 12 Āḻvārs, compiled by Nāthamuni around the 10th century and honoured by Śrīvaiṣṇavas as the Tamil Veda."
+  - q: "Why is it called the Tamil Veda?"
+    a: "Śrīvaiṣṇavas give it the authority of Veda; Rāmānuja's tradition read it together with the Upaniṣads (Ubhaya Vedānta), and its hymns are recited in temple processions ahead of the Sanskrit Veda."
+  - q: "What is the Tiruppavai?"
+    a: "Āṇṭāḷ's 30-verse hymn within the Divya Prabandham, sung in the Tamil month of Mārkaḻi."
+search_terms: ["Nalayira Divya Prabandham", "4000 Divya Prabandham", "Tamil Veda Vaishnava", "Tiruvaymoli Nammalvar", "Alvar hymns collection"]
 related: [bhakti, vishnu, tevaram, bhagavata-purana, ramanuja, tirukkural]
 misconceptions:
   - claim: "Only Sanskrit texts are treated as Veda in Sanatana Dharma."

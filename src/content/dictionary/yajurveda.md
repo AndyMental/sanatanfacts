@@ -6,6 +6,34 @@ aliases: ["Yajur Veda", "Yajus"]
 short: "The Veda of sacrificial formulas (yajus) recited by the adhvaryu priest. It exists in two branches: the Śukla (White) Yajurveda and the Kṛṣṇa (Black) Yajurveda. Śruti; c. 1200–800 BCE."
 category: text
 tags: [veda, shruti, samhita, ritual]
+keyfacts:
+  - label: "Type"
+    value: "Śruti; one of the four Vedas"
+  - label: "Language"
+    value: "Vedic Sanskrit (prose formulas and verses)"
+  - label: "Approx. date (scholarly)"
+    value: "c. 1200–800 BCE, Kuru-Pañcāla region"
+  - label: "Traditional view"
+    value: "Eternal śruti"
+  - label: "Structure"
+    value: "Śukla: Vājasaneyi Saṃhitā (Mādhyandina and Kāṇva, 40 chapters); Kṛṣṇa: Taittirīya, Maitrāyaṇī, Kāṭhaka and Kapiṣṭhala Saṃhitās"
+  - label: "Priest"
+    value: "Adhvaryu, who performs the physical actions of the sacrifice"
+  - label: "Upaniṣads"
+    value: "Īśa, Bṛhadāraṇyaka (Śukla); Kaṭha, Taittirīya, Śvetāśvatara, Maitrī (Kṛṣṇa)"
+faq:
+  - q: "What is the difference between the White and Black Yajurveda?"
+    a: "In the Kṛṣṇa (Black) branch, mantras and prose explanation are mixed together. In the Śukla (White) branch the mantras are kept separate, with the explanation in the Śatapatha Brāhmaṇa."
+  - q: "Do 'black' and 'white' refer to race or morality?"
+    a: "No. The terms describe how the text is arranged, not good and bad or skin colour."
+  - q: "What is the Yajurveda used for?"
+    a: "It is the handbook of the adhvaryu priest and contains the sacrificial formulas (yajus) recited during the ritual."
+search_terms:
+  - "Yajurveda"
+  - "Shukla vs Krishna Yajurveda"
+  - "White and Black Yajurveda"
+  - "Yajurveda contents"
+  - "Sri Rudram Yajurveda"
 related: [shukla-yajurveda, krishna-yajurveda, veda, yajna, isha-upanishad, katha-upanishad, shatapatha-brahmana]
 misconceptions:
   - claim: "'Black' and 'White' Yajurveda refer to good and bad, or to the skin colour of their followers."

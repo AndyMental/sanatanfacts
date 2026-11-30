@@ -6,6 +6,34 @@ aliases: ["Ravana", "Ravan", "Dashanana", "Lankeshvara", "Dashagriva"]
 short: "Ten-headed rākṣasa king of Laṅkā in the Rāmāyaṇa, grandson of the sage Pulastya, great devotee of Śiva and scholar, who abducts Sītā and is killed by Rāma."
 category: person
 tags: [ramayana, rakshasa, lanka, shiva-bhakta, antagonist]
+keyfacts:
+  - label: "Era"
+    value: "Epic period of the Rāmāyaṇa"
+  - label: "Region"
+    value: "King of Laṅkā"
+  - label: "Lineage"
+    value: "Son of Viśravas and the rākṣasī Kaikasī; grandson of Pulastya; half-brother of Kubera"
+  - label: "Known for"
+    value: "Abducting Sītā; devotion to Śiva, including lifting Mount Kailāsa"
+  - label: "Boons"
+    value: "From Brahmā: invulnerable to gods and demons, but not to humans"
+  - label: "Appears in"
+    value: "Vālmīki Rāmāyaṇa: Araṇya, Sundara, Yuddha and Uttara Kāṇḍas"
+  - label: "Death"
+    value: "Killed by Rāma's brahmāstra in the Yuddha Kāṇḍa"
+faq:
+  - q: "Did Rāvaṇa respect Sītā and never touch her?"
+    a: "No. In Vālmīki he seizes her by the hair and thigh and later threatens her; the epic attributes his restraint to curses that would shatter his head if he forced a woman, not to respect."
+  - q: "Did Rāvaṇa write the Śiva Tāṇḍava Stotra?"
+    a: "It is traditionally attributed to him, but it is not in the Vālmīki Rāmāyaṇa and is a later devotional hymn."
+  - q: "Why is Rāvaṇa worshipped in some places?"
+    a: "In parts of Sri Lanka and in some Indian communities such as Bisrakh and Mandsaur he is honoured; other traditions recast him as a tragic or heroic figure."
+search_terms:
+  - "Ravana Ramayana"
+  - "did Ravana touch Sita"
+  - "Ravana Shiva Tandava Stotram author"
+  - "Ravana ten heads meaning"
+  - "where is Ravana worshipped"
 related: [rama, sita, vibhishana, shurpanakha, hanuman, kumbhakarna, mandodari]
 misconceptions:
   - claim: "Rāvaṇa never touched Sītā because he respected women and her consent."

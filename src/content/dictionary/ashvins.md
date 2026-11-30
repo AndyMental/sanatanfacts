@@ -6,6 +6,27 @@ aliases: ["Ashvins", "Ashwini Kumaras", "Nāsatyas", "Dasra and Nāsatya"]
 short: "Twin Vedic devas of dawn and healing who ride a golden chariot, rescue people in distress and restore youth; in the Mahābhārata they father Nakula and Sahadeva."
 category: deity
 tags: [vedic, healing, twins, rigveda]
+keyfacts:
+  - label: "Also known as"
+    value: "Nāsatyas; Dasra and Nāsatya; Aśvinī Kumāras"
+  - label: "Vāhana (mount)"
+    value: "Golden three-wheeled chariot"
+  - label: "Role"
+    value: "Twin devas of dawn and healing; physicians of the devas"
+  - label: "Associated texts"
+    value: "Ṛgveda (more than 50 hymns, e.g. 1.116–1.120); Mahābhārata"
+  - label: "Children"
+    value: "Nakula and Sahadeva, born to Mādrī (Mahābhārata)"
+  - label: "Nakṣatra"
+    value: "Aśvinī, the first lunar mansion, is named after them"
+faq:
+  - q: "Who are the Ashwini Kumaras?"
+    a: "The Aśvins are twin Vedic devas of dawn and healing who ride a golden chariot, rescue people in distress and restore youth. They are physicians of the devas."
+  - q: "Are the Ashvins borrowed from the Greek Dioscuri?"
+    a: "No. Scholars usually explain both as inherited from a shared Indo-European tradition of divine twins. The Nāsatyas are already named in the 14th-century BCE Mitanni treaty."
+  - q: "Which Pandavas are sons of the Ashvins?"
+    a: "Nakula and Sahadeva, whom Mādrī bore after invoking the Aśvins."
+search_terms: ["Ashwini Kumaras", "Ashvins twin gods", "Hindu twin gods of medicine", "Nasatya Rigveda", "Ashvins Nakula Sahadeva"]
 related: [ushas, surya, nakula, sahadeva, cyavana, ayurveda]
 misconceptions:
   - claim: "The Aśvins are a borrowing of the Greek Dioscuri."

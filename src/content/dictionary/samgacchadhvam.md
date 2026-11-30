@@ -6,7 +6,34 @@ aliases: ["Samgacchadhvam", "Sangachadhvam", "Samjnana Sukta", "Rigveda 10.191",
 short: "Ṛgveda 10.191.2–4, the last hymn of the Ṛgveda: 'Go together, speak together, may your minds be of one accord… Common be your intention, common your hearts.' It is a prayer for concord in the assembly."
 category: verse
 tags: [rigveda, unity, assembly, samjnana]
-related: [veda, a-no-bhadrah-kratavo, vasudhaiva-kutumbakam]
+keyfacts:
+  - label: "Source"
+    value: "Ṛgveda 10.191.2–4, the last hymn of the Ṛgveda"
+  - label: "Speaker"
+    value: "Addressed to the assembled people (verse 1 is to Agni)"
+  - label: "Context"
+    value: "Saṃjñāna ('concord') verses for the samiti, the Vedic assembly"
+  - label: "Key line"
+    value: "samāno mantraḥ samitiḥ samānī, 'common be the counsel, common the assembly'"
+  - label: "Use today"
+    value: "Recited at the close of Vedic recitations, in schools and at civic gatherings"
+  - label: "Commonly misquoted as"
+    value: "A demand that everyone think alike; it prays for harmony of purpose, not uniformity"
+faq:
+  - q: "What does 'Sam gacchadhvam sam vadadhvam' mean?"
+    a: "It means 'Go together, speak together, may your minds be of one accord.' It is a prayer for concord in the assembly from Ṛgveda 10.191."
+  - q: "What is the last hymn of the Rigveda?"
+    a: "Ṛgveda 10.191, whose verses 2–4 pray that people move, speak and intend together like the gods sharing the sacrifice."
+  - q: "Does the hymn ask everyone to agree on everything?"
+    a: "No. It asks for harmony of purpose in the assembly, modelled on the gods sitting together at their share of the offering, not uniformity of opinion."
+search_terms:
+  - "Sangachadhvam meaning"
+  - "Samgacchadhvam mantra"
+  - "Rigveda 10.191"
+  - "last hymn of Rigveda"
+  - "Vedic mantra for unity"
+  - "Samjnana Sukta"
+related: [veda, a-no-bhadrah-kratavo, vasudhaiva-kutumbakam, rigveda, sarve-bhavantu-sukhinah, saha-navavatu]
 verses:
   - ref: "Ṛgveda 10.191.2"
     devanagari: "सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम् । देवा भागं यथा पूर्वे संजानाना उपासते ॥"

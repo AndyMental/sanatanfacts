@@ -6,6 +6,31 @@ aliases: ["Killing of Shambuka", "Shambuka episode", "Shudra tapasvi"]
 short: "In the Uttara Kāṇḍa of Vālmīki's Rāmāyaṇa, a brāhmaṇa's son dies young. Rāma is told that a Śūdra performing tapas is the cause, finds the ascetic Śambūka and beheads him, and the boy is revived. It is one of the most debated episodes in the tradition."
 category: story
 tags: [ramayana, uttara-kanda, rama, caste, varna, interpolation]
+keyfacts:
+  - label: "Source text and location"
+    value: "Vālmīki Rāmāyaṇa, Uttara Kāṇḍa (in the Baroda critical edition)"
+  - label: "Main figures"
+    value: "Rāma, Śambūka, Nārada, a grieving brāhmaṇa"
+  - label: "Theme"
+    value: "Kingship, yuga-dharma and varṇa; one of the most debated episodes"
+  - label: "Also told in"
+    value: "Kālidāsa's Raghuvaṃśa, canto 15; Bhavabhūti's Uttararāmacarita, Act 2"
+  - label: "Where popular retellings differ"
+    value: "Bhavabhūti has Rāma strike with reluctance and Śambūka attain a divine form"
+  - label: "Modern critics"
+    value: "Phule, Ambedkar, Periyar, Kuvempu (Śūdra Tapasvi, 1944)"
+faq:
+  - q: "Why did Rāma kill Śambūka?"
+    a: "In the Uttara Kāṇḍa, Nārada says a Śūdra performing tapas, out of order for that age, caused a brāhmaṇa boy's death; Rāma finds Śambūka and beheads him, and the boy revives."
+  - q: "Is the Śambūka story a modern interpolation?"
+    a: "No. It is in the Uttara Kāṇḍa of the manuscripts and the critical edition and was retold by Kālidāsa and Bhavabhūti; many scholars think the whole Uttara Kāṇḍa is a later layer, which is a different claim."
+  - q: "How has the tradition read the episode?"
+    a: "Defenders argue for interpolation or a yuga-dharma reading, critics see caste violence, and Bhavabhūti shows Rāma reluctant and Śambūka liberated."
+search_terms:
+  - "Shambuka story Ramayana"
+  - "why Rama killed Shambuka"
+  - "Shambuka vadh Uttara Kanda"
+  - "Shudra Tapasvi Kuvempu"
 related: [shambuka, sita-tyaga, uttara-kanda, varna, ekalavya-thumb]
 verses: []
 misconceptions:

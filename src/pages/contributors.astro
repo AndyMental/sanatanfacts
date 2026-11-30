@@ -6,7 +6,7 @@ const tier = (p: number) => (p >= 500 ? 'Ṛṣi' : p >= 200 ? 'Ācārya' : p >=
 ---
 <Base title="Contributors" description="The people verifying Sanatan Facts, ranked by accepted contributions.">
   <h1>Contributors</h1>
-  <p class="lede">Every accepted change is credited here and in the Git history. Ranks go from <b>Jijñāsu</b> (seeker) → Śiṣya → Paṇḍita → Ācārya → <b>Ṛṣi</b>.</p>
+  <p class="lede">Every accepted change is credited here and on the entry itself. Ranks go from <b>Jijñāsu</b> (seeker) → Śiṣya → Paṇḍita → Ācārya → <b>Ṛṣi</b>.</p>
   {list.length === 0 ? <div class="card"><h3>Be the first contributor</h3><p>The leaderboard is empty. <a href="/contribute">Sign in and submit a correction</a>, and your name could top this page tomorrow.</p></div> :
   <table class="lb"><thead><tr><th>#</th><th>Contributor</th><th>Rank</th><th>Points</th><th>Accepted</th><th>Since</th></tr></thead><tbody>
     {list.map((c, i) => <tr id={c.id}><td>{i + 1}</td><td>{c.avatar && <img src={c.avatar} alt="" loading="lazy" referrerpolicy="no-referrer" />}{c.name}</td><td>{tier(c.points)}</td><td>{c.points}</td><td>{c.accepted}</td><td>{c.joined}</td></tr>)}

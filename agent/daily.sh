@@ -8,10 +8,11 @@ LOG="agent/logs/$(date +%F).log"
 {
   echo "=== $(date -u +%FT%TZ) start ==="
   git pull --rebase --quiet
-  OPEN=$(gh issue list --label submission --state open --json number --jq 'length')
+  vercel env pull .env.local --yes >/dev/null
+  OPEN=$(node scripts/queue.mjs list | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>console.log(JSON.parse(s).length))")
   echo "open submissions: $OPEN"
   npm ci --silent
-  TOOLS="Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(gh issue list:*),Bash(gh issue view:*),Bash(gh issue comment:*),Bash(gh issue edit:*),Bash(gh issue close:*),Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(git status:*),Bash(git diff:*),Bash(git log:*),Bash(npm run build:*),Bash(node scripts/validate-dictionary.mjs:*),Bash(curl -s -A sanatanfacts-radar/1.0:*)"
+  TOOLS="Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/queue.mjs:*),Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(git status:*),Bash(git diff:*),Bash(git log:*),Bash(npm run build:*),Bash(node scripts/validate-dictionary.mjs:*),Bash(curl -s -A sanatanfacts-radar/1.0:*)"
   if [ "$OPEN" != "0" ]; then
   claude -p "$(cat agent/VALIDATOR.md)" \
     --permission-mode acceptEdits \

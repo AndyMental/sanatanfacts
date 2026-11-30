@@ -27,7 +27,7 @@ import { SITE } from '../site.config';
     <h2>How review works</h2>
     <p>Submissions go into a public queue. Once a day a Claude agent, run by the maintainer on their own machine, reads each one, checks the cited sources, applies the editorial policy, and then either commits the change (crediting the contributor as Git co-author) or rejects it with a published reason. Seed entries were drafted by the same agent from primary sources and are marked <em>Draft</em> until the community reviews them.</p>
     <h2>Audit trail</h2>
-    <p>Content lives as plain Markdown files in a <a href={`https://github.com/${SITE.repo}`}>public Git repository</a>. Like Wikipedia's page history, every revision is permanent and inspectable, and can be reverted. See the <a href="/changelog">audit log</a>.</p>
+    <p>Every revision is permanent and inspectable, like Wikipedia's page history, and can be reverted. Developers can also browse the <a href={`https://github.com/${SITE.repo}`}>open-source repository</a>, but contributing never requires it. Like Wikipedia's page history, every revision is permanent and inspectable, and can be reverted. See the <a href="/changelog">audit log</a>.</p>
     <h2>Licence</h2>
     <p>Content: <a href={SITE.licenseUrl}>{SITE.license}</a>, the same licence as Wikipedia, so material can move between the two. Code: MIT.</p>
     <h2>Privacy</h2>

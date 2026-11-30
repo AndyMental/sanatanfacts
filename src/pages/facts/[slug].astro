@@ -4,7 +4,9 @@ import Base from '../../layouts/Base.astro';
 import Verdict from '../../components/Verdict.astro';
 import ShareBar from '../../components/ShareBar.astro';
 import Contribute from '../../components/Contribute.astro';
-import { facts, changesFor, contributorMap, historyUrl, sourceUrl, factUrl, type Fact } from '../../lib/data';
+import Vote from '../../components/Vote.astro';
+import Engage from '../../components/Engage.astro';
+import { facts, changesFor, contributorMap, factUrl, type Fact } from '../../lib/data';
 import { SITE, VERDICTS, STATUSES } from '../../site.config';
 
 export async function getStaticPaths() {
@@ -35,6 +37,7 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
       <div class="meta"><Verdict v={d.verdict} /><span>{VERDICTS[d.verdict].note}</span></div>
       <p class="claim">Popular claim: “{d.claim}”</p>
       <div class="summary"><strong>In short:</strong> {d.summary}</div>
+      <Vote item={`facts/${f.id}`} label="Is this verdict right?" />
       <div class="prose"><Content /></div>
 
       <h2 id="sources">Sources</h2>
@@ -44,14 +47,11 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
       <h2 id="share">Share the correction</h2>
       <ShareBar url={factUrl(f.id)} text={`${d.title} — ${VERDICTS[d.verdict].label}: ${d.summary.slice(0, 120)}…`} />
 
-      <h2 id="talk">Talk &amp; review history</h2>
-      {talk.length === 0 ? <p class="notice">No community submissions yet. Be the first to review this entry.</p> :
+      <Engage target={`facts/${f.id}`} />
+      <h2 id="history">Review history</h2>
+      {talk.length === 0 ? <p class="notice">Published {d.created.toISOString().slice(0, 10)}. No changes since.</p> :
         <ul class="timeline">{talk.map((c) => (
-          <li class={`dec-${c.decision}`}>
-            <span class="meta">{c.ts.slice(0, 10)} · <b>{c.decision}</b> · {c.kind} by <a href={`/contributors#${c.contributor}`}>{people.get(c.contributor)?.name ?? c.contributor}</a>
-            {c.issue && <> · <a href={`https://github.com/${SITE.repo}/issues/${c.issue}`}>#{c.issue}</a></>}</span><br />{c.note}
-          </li>))}</ul>}
-      <p class="notice">Full line-by-line revision history: <a href={historyUrl(`facts/${f.id}`)}>view on GitHub</a> · <a href={sourceUrl(`facts/${f.id}`)}>raw source</a></p>
+          <li class={`dec-${c.decision}`}><span class="meta">{c.ts.slice(0, 10)} · <b>{c.decision}</b> · {c.kind} by <a href={`/contributors#${c.contributor}`}>{people.get(c.contributor)?.name ?? c.contributor}</a></span><br />{c.note}</li>))}</ul>}
     </article>
 
     <aside>
@@ -60,7 +60,7 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
         <p class="notice" style="margin:0">{STATUSES[d.status]}<br />Confidence: {Math.round(d.confidence * 100)}%<br />Updated {d.updated.toISOString().slice(0, 10)}</p>
         <p class="notice">Credited: {d.contributors.map((c) => people.get(c)?.name ?? c).join(', ')}</p>
       </div>
-      <Contribute target={`facts/${f.id}`} heading="Is this right?" />
+      <Contribute target={`facts/${f.id}`} heading="Is this right?" kinds={['endorse', 'correction', 'insight', 'source', 'sighting']} />
       <div class="card">
         <h3>Machine-readable</h3>
         <p class="notice" style="margin:0"><a href={`/facts/${f.id}.md`}>Markdown</a> · <a href={`/api/facts/${f.id}.json`}>JSON</a> · <a href={`/embed/${f.id}`}>Embed card</a></p>

@@ -1,0 +1,9 @@
+---
+interface Props { item: string; label?: string }
+const { item, label = 'Is this accurate?' } = Astro.props;
+---
+<div class="vote" data-vote-item={item}>
+  <span class="notice">{label}</span>
+  <button class="btn" type="button" data-up aria-pressed="false" title="Yes, accurate / helpful">▲ <b>0</b></button>
+  <button class="btn" type="button" data-down aria-pressed="false" title="No, needs correction">▼ <b>0</b></button>
+</div>

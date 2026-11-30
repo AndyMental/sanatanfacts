@@ -7,13 +7,11 @@ const link = (t: string) => (t.startsWith('facts/') || t.startsWith('dictionary/
 ---
 <Base title="Audit log" description="Every review decision on Sanatan Facts: what changed, who proposed it, and why it was accepted or rejected." jsonAlt="/api/changelog.json">
   <h1>Audit log</h1>
-  <p class="lede">Nothing on this site changes silently. Every decision the review agent makes is recorded here with its reasoning. Line-by-line diffs are in the <a href={`https://github.com/${SITE.repo}/commits/main`}>Git history</a>.</p>
+  <p class="lede">Nothing on this site changes silently. Every decision the review agent makes is recorded here with its reasoning. Each decision also records exactly what changed.</p>
   <ul class="timeline">
     {log.map((c) => { const l = link(c.target); return (
       <li class={`dec-${c.decision}`}>
-        <span class="meta">{c.ts.replace('T', ' ').slice(0, 16)} UTC · <b>{c.decision}</b> · {c.kind} · {l ? <a href={l}>{c.target}</a> : c.target} · by {people.get(c.contributor)?.name ?? c.contributor}
-          {c.issue && <> · <a href={`https://github.com/${SITE.repo}/issues/${c.issue}`}>#{c.issue}</a></>}
-          {c.commit && <> · <a href={`https://github.com/${SITE.repo}/commit/${c.commit}`}>{c.commit.slice(0, 7)}</a></>}</span><br />{c.note}
+        <span class="meta">{c.ts.replace('T', ' ').slice(0, 16)} UTC · <b>{c.decision}</b> · {c.kind} · {l ? <a href={l}>{c.target}</a> : c.target} · by {people.get(c.contributor)?.name ?? c.contributor}</span><br />{c.note}
       </li>); })}
   </ul>
 </Base>

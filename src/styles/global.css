@@ -59,3 +59,5 @@ pre{background:var(--card);border:1px solid var(--line);border-radius:8px;paddin
 blockquote.verse{margin:1rem 0;padding:.8rem 1.1rem;border-left:3px solid var(--gold);background:var(--card);border-radius:0 8px 8px 0}
 blockquote.verse p{margin:.2rem 0}blockquote.verse .dev{font-family:var(--serif);font-size:1.15rem}blockquote.verse footer{color:var(--muted);font-size:.85rem}
 .card.mis{margin:.7rem 0}fieldset[hidden]{display:none}
+.vote{display:flex;gap:.4rem;align-items:center;margin:.6rem 0;flex-wrap:wrap}.vote .btn{padding:.3rem .65rem}
+.vote .btn[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}

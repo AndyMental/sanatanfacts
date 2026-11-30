@@ -40,7 +40,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
       <div><b>{dict.length}</b><span>dictionary entries</span></div>
       <div><b>{corrected}</b><span>common claims clarified</span></div>
       <div><b>{all.length}</b><span>in-depth explainers</span></div>
-      <div><b>{people.length}</b><span>contributors</span></div>
+      {people.length > 0 ? <div><b>{people.length}</b><span>contributors</span></div> : <div><b>You?</b><span><a href="/guide">be the first contributor</a></span></div>}
     </div>
   </section>
 

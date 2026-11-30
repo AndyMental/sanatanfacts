@@ -1,11 +1,13 @@
 ---
+import '@fontsource/atkinson-hyperlegible-next/400.css';
+import '@fontsource/atkinson-hyperlegible-next/700.css';
 import '../styles/global.css';
 import { SITE, SPONSOR } from '../site.config';
 interface Props { title: string; description?: string; path?: string; markdownAlt?: string; jsonAlt?: string; jsonld?: unknown; type?: string; }
 const { title, description = SITE.tagline, markdownAlt, jsonAlt, jsonld, type = 'website' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const fullTitle = title === SITE.name ? `${SITE.name} — crowd-verified facts on Sanatana Dharma` : `${title} · ${SITE.name}`;
-const nav = [['/dictionary','Dictionary'],['/facts','Fact checks'],['/radar','Radar'],['/contribute','Contribute'],['/contributors','Contributors'],['/changelog','Audit log'],['/for-llms','For LLMs'],['/about','About']];
+const nav = [['/dictionary','Dictionary'],['/radar','Myths checked'],['/how-it-works','How it works'],['/contribute','Help us']];
 const here = Astro.url.pathname;
 ---
 <!doctype html>
@@ -17,7 +19,9 @@ const here = Astro.url.pathname;
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-<meta name="theme-color" content="#b8460b" />
+<meta name="theme-color" content="#fffdf8" />
+<script is:inline>/* apply saved reading preferences before first paint; light is the default */
+try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localStorage.getItem('sf_size');if(t==='dark')d.dataset.theme='dark';if(z)d.dataset.size=z;}catch(e){}</script>
 <meta property="og:type" content={type} />
 <meta property="og:site_name" content={SITE.name} />
 <meta property="og:title" content={title} />
@@ -39,6 +43,11 @@ const here = Astro.url.pathname;
   <nav class="main" aria-label="Main">
     {nav.map(([href, label]) => <a href={href} aria-current={here.startsWith(href) ? 'page' : undefined}>{label}</a>)}
   </nav>
+  <div class="reader" role="group" aria-label="Reading settings">
+    <button type="button" data-size="-" aria-label="Smaller text" title="Smaller text">A−</button>
+    <button type="button" data-size="+" aria-label="Larger text" title="Larger text" style="font-size:1.2rem">A+</button>
+    <button type="button" data-theme-toggle aria-pressed="false" aria-label="Dark mode" title="Switch light / dark">◐</button>
+  </div>
 </div></header>
 <main id="main"><div class="wrap"><slot /></div></main>
 <footer class="site"><div class="wrap">
@@ -52,16 +61,22 @@ const here = Astro.url.pathname;
       <p>Content is licensed <a href={SITE.licenseUrl} rel="license">{SITE.license}</a>, the same licence as Wikipedia. Every change is public and credited. <a href="/changelog">See the audit log</a>.</p>
     </div>
     <div><ul>
-      <li><a href="/facts">All facts</a></li><li><a href="/dictionary">Dictionary</a></li>
-      <li><a href="/contribute">Contribute</a></li><li><a href="/about#policy">Editorial policy</a></li><li><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></li>
+      <li><a href="/dictionary">Dictionary</a></li><li><a href="/facts">Fact checks</a></li><li><a href="/radar">Myths checked</a></li>
+      <li><a href="/contribute">Help us</a></li><li><a href="/contributors">Contributors</a></li><li><a href="/changelog">Every change (audit log)</a></li><li><a href="/about">About</a></li><li><a href="/about#policy">Editorial policy</a></li><li><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></li>
       <li><a href="mailto:submit@sanatanfacts.online">Submit by email</a></li>
     </ul></div>
     <div><ul>
-      <li><a href="/llms.txt">llms.txt</a></li><li><a href="/llms-full.txt">llms-full.txt</a></li>
+      <li><b>For AI and developers</b></li><li><a href="/for-llms">How AI can use this</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="/llms-full.txt">llms-full.txt</a></li>
       <li><a href="/api/facts.json">facts.json</a></li><li><a href="/api/all.jsonl">all.jsonl</a></li>
       <li><a href="/feed.xml">RSS feed</a></li>
     </ul></div>
   </div>
 </div></footer>
+<script is:inline>
+(function(){var d=document.documentElement,S=['','l','xl'];
+function setSize(i){i=Math.max(0,Math.min(2,i));if(S[i])d.dataset.size=S[i];else delete d.dataset.size;try{localStorage.setItem('sf_size',S[i])}catch(e){}}
+document.querySelectorAll('[data-size]').forEach(function(b){b.onclick=function(){var i=S.indexOf(d.dataset.size||'');setSize(b.dataset.size==='+'?i+1:i-1)}});
+var tb=document.querySelector('[data-theme-toggle]');if(tb){tb.setAttribute('aria-pressed',String(d.dataset.theme==='dark'));tb.onclick=function(){var dark=d.dataset.theme!=='dark';if(dark)d.dataset.theme='dark';else delete d.dataset.theme;tb.setAttribute('aria-pressed',String(dark));try{localStorage.setItem('sf_theme',dark?'dark':'light')}catch(e){}}}})();
+</script>
 </body>
 </html>

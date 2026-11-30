@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
 import Verdict from '../../components/Verdict.astro';
 import QuickCheck from '../../components/QuickCheck.astro';
+import HowChecked from '../../components/HowChecked.astro';
 import Engage from '../../components/Engage.astro';
 import { terms, facts, changesFor, termUrl, contributorMap, CATEGORY_LABELS, type Term } from '../../lib/data';
 import { SITE, STATUSES } from '../../site.config';
@@ -31,6 +32,7 @@ const jsonld = [
       <p class="meta">{d.iast && <>IAST: <em>{d.iast}</em></>}{d.aliases.length > 0 && <> · Also: {d.aliases.join(', ')}</>}</p>
       <div class="summary"><strong>Definition:</strong> {d.short}</div>
       <QuickCheck target={`dictionary/${t.id}`} title={d.term} />
+      <HowChecked status={d.status} confidence={d.confidence} sources={d.sources.length} credited={d.contributors.map((c) => people.get(c)?.name ?? c)} updated={d.updated} misconceptions={d.misconceptions.length} />
 
       {d.verses.length > 0 && <section>
         <h2 id="verses">Verses</h2>

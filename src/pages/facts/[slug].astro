@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Verdict from '../../components/Verdict.astro';
 import ShareBar from '../../components/ShareBar.astro';
 import QuickCheck from '../../components/QuickCheck.astro';
+import HowChecked from '../../components/HowChecked.astro';
 import Engage from '../../components/Engage.astro';
 import { facts, changesFor, contributorMap, factUrl, type Fact } from '../../lib/data';
 import { SITE, VERDICTS, STATUSES } from '../../site.config';
@@ -37,6 +38,7 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
       <p class="claim">Popular claim: “{d.claim}”</p>
       <div class="summary"><strong>In short:</strong> {d.summary}</div>
       <QuickCheck target={`facts/${f.id}`} title={d.title} />
+      <HowChecked status={d.status} confidence={d.confidence} sources={d.sources.length} credited={d.contributors.map((c) => people.get(c)?.name ?? c)} updated={d.updated} />
       <div class="prose"><Content /></div>
 
       <h2 id="sources">Sources</h2>

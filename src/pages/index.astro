@@ -17,9 +17,13 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
 <Base title={SITE.name} jsonld={jsonld}>
   <section class="hero narrow">
     <div class="om">ॐ</div>
-    <h1>The open reference for everything Sanatan, verified at the source</h1>
-    <p class="lede">People, places, texts, stories, ślokas, concepts and the statements people make about them. Each entry is traced back to its primary sources, checked against what's being said on Reddit, YouTube, Instagram and WhatsApp, and kept open for anyone to confirm, dispute or extend. It is published as HTML, Markdown and JSON so people and AI models get the same answer.</p>
-    <p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn primary" href="/dictionary">Explore the dictionary</a><a class="btn" href="/radar">Misrepresentation radar</a><a class="btn" href="/dictionary/new">Create an entry</a><a class="btn" href="/for-llms">For AI / LLM builders</a></p>
+    <h1>What do our scriptures really say?</h1>
+    <p class="lede">Look up any word, person, place, story or verse from Sanatana Dharma. See what the original texts say, what people commonly get wrong, and help keep it right.</p>
+    <form class="bigsearch" action="/dictionary" method="get" role="search">
+      <input type="search" name="q" placeholder="Try: Karma, Gītā 2.47, Rāma Setu, Kālī…" aria-label="Search the dictionary" />
+      <button class="btn primary" type="submit">Search</button>
+    </form>
+    <p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn" href="/dictionary">📖 Browse the dictionary</a><a class="btn" href="/radar">🔍 Myths checked</a><a class="btn" href="/how-it-works">❓ How it works</a></p>
     <div class="stats">
       <div><b>{dict.length}</b><span>dictionary entries</span></div>
       <div><b>{corrected}</b><span>misconceptions corrected</span></div>

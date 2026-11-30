@@ -1,0 +1,19 @@
+---
+/** Plain-language explanation of how THIS entry was worked out. */
+interface Props { status: 'draft' | 'reviewed' | 'verified'; confidence?: number; sources: number; credited: string[]; updated: Date; misconceptions?: number }
+const { status, confidence, sources, credited, updated, misconceptions = 0 } = Astro.props;
+const pct = confidence !== undefined ? Math.round(confidence * 100) : undefined;
+const sure = pct === undefined ? '' : pct >= 90 ? 'The sources are clear.' : pct >= 80 ? 'We are fairly sure, but a second check is welcome.' : pct >= 70 ? 'The sources are thin or scholars disagree. Your help is especially welcome here.' : 'This is uncertain. Please help us check it.';
+const statusText = { draft: 'This is a draft. It was prepared from the sources by our research assistant and has not yet been checked by readers.', reviewed: 'Readers have checked this: at least three people confirmed it and there are no open objections.', verified: 'This has been checked line by line against the original texts.' }[status];
+---
+<details class="howchecked">
+  <summary>How was this checked? {status === 'draft' ? '(Draft, awaiting your check)' : status === 'reviewed' ? '(Reviewed by readers)' : '(Verified)'}</summary>
+  <p style="margin:.3rem 0">{statusText}</p>
+  <ul style="margin:.4rem 0">
+    <li><b>{sources}</b> source{sources === 1 ? '' : 's'} cited (see "Sources" below). You can look each one up yourself.</li>
+    {misconceptions > 0 && <li><b>{misconceptions}</b> common misunderstanding{misconceptions === 1 ? '' : 's'} compared against the texts.</li>}
+    {pct !== undefined && <li>How sure we are: <b>{pct}%</b>. {sure}</li>}
+    <li>Last updated {updated.toISOString().slice(0, 10)} · credited to {credited.join(', ')}.</li>
+  </ul>
+  <p class="notice" style="margin:0">If something doesn't match what you know, tap <b>❌ Something's wrong</b> above. <a href="/how-it-works">How every entry is worked out →</a></p>
+</details>

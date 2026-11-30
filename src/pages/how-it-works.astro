@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import Verdict from '../components/Verdict.astro';
+import { VERDICTS } from '../site.config';
+---
+<Base title="How it works" description="How every entry on Sanatan Facts is researched, checked and corrected, explained simply.">
+  <div class="narrow">
+    <h1>How every entry is worked out</h1>
+    <p class="lede">You don't need to be a scholar, know Sanskrit, or be good with computers. Here is exactly how we check what is written here, and how you can help in a few seconds.</p>
+
+    <div class="summary" style="font-size:1.1rem"><b>In one line:</b> we take what people commonly say about Sanatana Dharma, compare it with what the original scriptures actually say, show both side by side, and let everyone confirm or correct it, with nothing changed in secret.</div>
+
+    <h2>The seven steps</h2>
+    <ol class="steps">
+      <li><b>We start with a real question or claim.</b>Something people ask, or something going around on WhatsApp, YouTube, Facebook, in a film or a school book.</li>
+      <li><b>We go back to the original texts.</b>The Vedas, Upaniṣads, Bhagavad Gītā, Rāmāyaṇa, Mahābhārata, Purāṇas and Smṛtis, always noting the chapter and verse so anyone can check.</li>
+      <li><b>We separate the text from the interpretation.</b>"The verse says this" is kept apart from "this teacher or tradition understands it this way". When traditions differ, we show each view respectfully.</li>
+      <li><b>A research assistant writes the first draft.</b>An AI research assistant (Claude) prepares the entry with its sources. Every such entry is clearly marked <em>Draft</em> until people like you have checked it.</li>
+      <li><b>Readers check it.</b>Under every entry you'll see <b>"Is this correct?"</b> with three big buttons: <b>✅ Yes</b>, <b>❌ Something's wrong</b> and <b>➕ I know more</b>. That's all it takes.</li>
+      <li><b>Every day, every suggestion is reviewed.</b>Each suggestion is compared with the sources. If it's right, the entry is updated and <b>you are credited by name</b>. If not, we say politely why, so everyone learns.</li>
+      <li><b>Nothing changes silently.</b>Every change, who suggested it and why it was made is recorded on the entry and in the <a href="/changelog">public record of changes</a>, just like Wikipedia's history.</li>
+    </ol>
+
+    <h2>What the coloured labels mean</h2>
+    <div style="display:grid;gap:.7rem">
+      {Object.entries(VERDICTS).map(([k, v]) => <div class="card" style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap"><Verdict v={k as any} /><span>{v.note}</span></div>)}
+    </div>
+
+    <h2>How sure are we?</h2>
+    <p>Every entry shows two things in plain words:</p>
+    <ul>
+      <li><b>Draft</b>: prepared from the sources, but not yet checked by readers.</li>
+      <li><b>Community reviewed</b>: at least three different people confirmed it and nobody has an open objection.</li>
+      <li><b>Verified</b>: checked line by line against the original texts.</li>
+    </ul>
+    <p>We also show <b>how confident</b> we are. <em>90% or more</em> means the sources are clear. <em>Around 70%</em> means the sources are thin or scholars disagree, and we especially welcome your help on those.</p>
+
+    <h2>Where the sources come from</h2>
+    <ul>
+      <li>The scriptures themselves, cited by book, chapter and verse.</li>
+      <li>Careful scholarly editions, such as the Pune (BORI) critical edition of the Mahābhārata and the Baroda edition of the Rāmāyaṇa.</li>
+      <li>Traditional commentators (Śaṅkara, Rāmānuja, Madhva and others) and respected modern scholars and translators.</li>
+      <li>A cross-reference to Wikipedia where one exists, so you can compare.</li>
+    </ul>
+
+    <h2>Three easy ways to help</h2>
+    <div class="grid">
+      <div class="card"><h3>👆 Tap a button</h3><p>On any entry, tap <b>✅ Yes</b> if it matches what you know, or <b>❌</b> to tell us what's wrong. The first time, you'll sign in with your Google (Gmail) account. It takes one click.</p></div>
+      <div class="card"><h3>✉️ Send an email</h3><p>Write to <a href="mailto:submit@sanatanfacts.online">submit@sanatanfacts.online</a> in your own words. You'll get a reply confirming we received it.</p></div>
+      <div class="card"><h3>💬 WhatsApp</h3><p>Coming soon: send a message, a forward you received, or a link, and we'll check it.</p></div>
+    </div>
+
+    <h2>Reading comfortably</h2>
+    <p>At the top right of every page: <b>A+</b> makes the text larger, <b>A−</b> makes it smaller, and <b>◐</b> switches between light and dark. The site remembers your choice.</p>
+
+    <h2>Questions people ask</h2>
+    <details class="howchecked"><summary>Do I need to know Sanskrit?</summary><p>No. Everything is in plain English, and Sanskrit words are explained. If you know the scriptures from your own reading, family or a teacher, that knowledge is exactly what helps.</p></details>
+    <details class="howchecked"><summary>Is it free? Is anything sold?</summary><p>Completely free, with no ads and nothing sold. The project is self-funded by Anand Padia.</p></details>
+    <details class="howchecked"><summary>Will my email or phone number be shown?</summary><p>Never. Only the name on your Google account (or your WhatsApp name) is shown next to what you contribute, so you're credited. See our <a href="/privacy">privacy policy</a>.</p></details>
+    <details class="howchecked"><summary>What if I'm not 100% sure?</summary><p>Tell us anyway, and say you're not sure. Every suggestion is checked against the texts before anything changes, so you can't "break" anything.</p></details>
+    <details class="howchecked"><summary>Why is AI involved?</summary><p>AI helps us research quickly and writes first drafts. But AI systems also repeat the same misquotes found online, which is why every entry is open to people like you to confirm or correct. The corrected version is then published openly so future AI systems learn the right thing.</p></details>
+    <details class="howchecked"><summary>Why "Sanatan" and not "Hindu"?</summary><p>Sanātana Dharma ("the eternal way") is the tradition's own name, found in its texts. "Hindu" is a later geographic word of Persian origin. <a href="/facts/word-hindu-origin">Read the entry</a>.</p></details>
+
+    <p style="margin-top:2rem"><a class="btn primary" href="/dictionary">Start exploring the dictionary →</a></p>
+  </div>
+</Base>

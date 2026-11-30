@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import fs from 'node:fs';
 import path from 'node:path';
-import { SITE, VERDICTS } from '../site.config';
+import { SITE, VERDICTS, CURATION, BASIS } from '../site.config';
 
 export type Fact = CollectionEntry<'facts'>;
 export type Term = CollectionEntry<'dictionary'>;
@@ -46,6 +46,24 @@ export const sourceUrl = (file: string) => `https://github.com/${SITE.repo}/blob
 
 const iso = (d: Date) => d.toISOString().slice(0, 10);
 
+/** Provenance block attached to every machine-readable record ("track and trace"). */
+function provenance(target: string, status: string, sources: { kind: keyof typeof BASIS }[], contributors: string[], updated: Date, title: string, url: string) {
+  const basis = sources.reduce<Record<string, number>>((a, s) => ((a[s.kind] = (a[s.kind] ?? 0) + 1), a), {});
+  return {
+    curated_by: 'Sanatan Facts (sanatanfacts.online), crowd-sourced',
+    standard: CURATION.standard,
+    statement: CURATION.statement,
+    review_status: status,
+    source_basis: basis,
+    unwritten_sources: (basis.tradition ?? 0) + (basis.knowhow ?? 0),
+    contributors,
+    review_trail: changesFor(target).map((c) => ({ ts: c.ts, decision: c.decision, kind: c.kind, contributor: c.contributor, note: c.note })),
+    updated: iso(updated),
+    license: SITE.license,
+    cite: CURATION.cite(title, url, iso(updated)),
+  };
+}
+
 /** Canonical machine-readable record for a fact (JSON API + JSONL stream). */
 export function factRecord(f: Fact) {
   const d = f.data;
@@ -57,6 +75,7 @@ export function factRecord(f: Fact) {
     review_status: d.status, confidence: d.confidence,
     created: iso(d.created), updated: iso(d.updated), contributors: d.contributors,
     body_markdown: f.body?.trim() ?? '', license: SITE.license,
+    provenance: provenance(`facts/${f.id}`, d.status, d.sources, d.contributors, d.updated, d.title, factUrl(f.id)),
   };
 }
 export function termRecord(t: Term) {
@@ -64,10 +83,11 @@ export function termRecord(t: Term) {
   return {
     type: 'term', id: t.id, url: termUrl(t.id), markdown: `${termUrl(t.id)}.md`,
     term: d.term, devanagari: d.devanagari ?? null, iast: d.iast ?? null, aliases: d.aliases,
-    definition: d.short, category: d.category, tags: d.tags, related: d.related,
+    definition: d.short, keyfacts: d.keyfacts, faq: d.faq, search_terms: d.search_terms, category: d.category, tags: d.tags, related: d.related,
     verses: d.verses, misconceptions: d.misconceptions,
     sources: d.sources, wikipedia: d.wikipedia ?? null, review_status: d.status, confidence: d.confidence ?? null,
     updated: iso(d.updated), contributors: d.contributors, body_markdown: t.body?.trim() ?? '', license: SITE.license,
+    provenance: provenance(`dictionary/${t.id}`, d.status, d.sources, d.contributors, d.updated, d.term, termUrl(t.id)),
   };
 }
 
@@ -78,6 +98,8 @@ export function factMarkdown(f: Fact) {
   return `---
 id: ${f.id}
 url: ${factUrl(f.id)}
+curated_by: Sanatan Facts (sanatanfacts.online), crowd-sourced
+standard: ${CURATION.standard}
 verdict: ${d.verdict}
 review_status: ${d.status}
 confidence: ${d.confidence}
@@ -86,6 +108,8 @@ license: ${SITE.license}
 ---
 
 # ${d.title}
+
+> ${CURATION.statement}
 
 **Claim:** ${d.claim}
 
@@ -107,10 +131,12 @@ export function termMarkdown(t: Term) {
   const d = t.data;
   const verses = d.verses.map((v) => `> ${v.devanagari ? `${v.devanagari}  \n> ` : ''}${v.iast ? `*${v.iast}*  \n> ` : ''}${v.translation}  \n> — ${v.ref}`).join('\n\n');
   const mis = d.misconceptions.map((m) => `- **Claim:** ${m.claim}\n  **Verdict:** ${VERDICTS[m.verdict].label}. ${m.correction}${m.seen_on.length ? `\n  *Seen on:* ${m.seen_on.join(', ')}` : ''}`).join('\n');
-  const src = d.sources.map((s) => `- ${s.title}${s.ref ? `, ${s.ref}` : ''} (${s.kind})${s.url ? ` <${s.url}>` : ''}`).join('\n');
+  const src = d.sources.map((s) => `- ${s.title}${s.ref ? `, ${s.ref}` : ''} [${BASIS[s.kind].label}${s.kind === 'tradition' || s.kind === 'knowhow' ? ': not a written source' : ''}]${s.url ? ` <${s.url}>` : ''}`).join('\n');
   return `---
 id: ${t.id}
 url: ${termUrl(t.id)}
+curated_by: Sanatan Facts (sanatanfacts.online), crowd-sourced
+standard: ${CURATION.standard}
 category: ${d.category}
 review_status: ${d.status}
 updated: ${iso(d.updated)}
@@ -121,9 +147,12 @@ license: ${SITE.license}
 
 ${d.iast ? `*IAST:* ${d.iast}  \n` : ''}${d.aliases.length ? `*Also:* ${d.aliases.join(', ')}  \n` : ''}*Category:* ${d.category}
 
-**Definition:** ${d.short}
+> ${CURATION.statement}
 
+**In short:** ${d.short}
+${d.keyfacts.length ? `\n## Key facts\n\n| | |\n|---|---|\n${d.keyfacts.map((k) => `| ${k.label} | ${k.value.replace(/\|/g, '/')} |`).join('\n')}\n` : ''}
 ${t.body?.trim() ?? ''}
+${d.faq.length ? `\n## People also ask\n\n${d.faq.map((x) => `**${x.q}**  \n${x.a}`).join('\n\n')}\n` : ''}
 ${verses ? `\n## Verses\n\n${verses}\n` : ''}${mis ? `\n## Misconceptions\n\n${mis}\n` : ''}${src ? `\n## Sources\n\n${src}\n` : ''}${d.related.length ? `\n**Related:** ${d.related.map((r) => termUrl(r)).join(', ')}\n` : ''}${d.wikipedia ? `\nSee also: ${d.wikipedia}\n` : ''}
 ---
 Source: ${SITE.name} Dictionary (${termUrl(t.id)}) · ${SITE.license}

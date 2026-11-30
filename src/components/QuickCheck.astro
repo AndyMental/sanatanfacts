@@ -20,6 +20,14 @@ const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.spli
     <div data-signin></div>
     <form data-form hidden>
       <textarea name="text" rows="4" maxlength="5000" required data-ph-no="What's wrong? e.g. 'This verse is actually from chapter 3, not 2.'" data-ph-more="What else should people know? A verse, a story, where it comes from…"></textarea>
+      <fieldset class="qc-basis">
+        <legend>Where does this come from?</legend>
+        <label><input type="radio" name="basis" value="primary" checked /> 📖 A book or scripture</label>
+        <label><input type="radio" name="basis" value="tradition" /> 🧑‍🏫 My teacher or family tradition</label>
+        <label><input type="radio" name="basis" value="knowhow" /> 🙏 My own knowledge or practice</label>
+      </fieldset>
+      <input name="reference" maxlength="300" placeholder="Which book, chapter or verse? e.g. Bhagavad Gītā 2.47" data-ref />
+      <p class="qc-fine" data-basis-note hidden>That's welcome. It will be clearly labelled as <b>based on tradition or personal know-how</b> rather than a written source, so readers know.</p>
       <input name="link" type="url" inputmode="url" placeholder="Paste a link (optional): YouTube, a book, a website, a post" />
       <label class="qc-seen"><input type="checkbox" name="seen" /> I saw the wrong version online (the link shows where)</label>
       <div class="qc-row"><button class="btn primary" type="submit">Send</button><button class="btn" type="button" data-cancel>Cancel</button></div>
@@ -71,16 +79,25 @@ const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.spli
       void c;
     }));
 
+    const refInput0 = form.querySelector<HTMLInputElement>('[data-ref]')!; const note = form.querySelector<HTMLElement>('[data-basis-note]')!;
+    form.querySelectorAll<HTMLInputElement>('input[name=basis]').forEach((r) => r.addEventListener('change', () => {
+      const b = (form.querySelector('input[name=basis]:checked') as HTMLInputElement).value;
+      refInput0.placeholder = b === 'primary' ? 'Which book, chapter or verse? e.g. Bhagavad Gītā 2.47' : b === 'tradition' ? 'Which tradition or teacher? (optional) e.g. my guru in the Śrīvaiṣṇava tradition' : 'Anything that helps us check it (optional)';
+      note.hidden = b === 'primary';
+    }));
     form.querySelector('[data-cancel]')!.addEventListener('click', () => { sheet.hidden = true; form.hidden = true; });
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const c = currentUser(); if (!c) return;
       const fd = new FormData(form); const text = String(fd.get('text') || '').trim(); const link = String(fd.get('link') || '').trim();
+      const basis = String(fd.get('basis') || 'primary'); const reference = String(fd.get('reference') || '').trim();
+      const refInput = form.querySelector<HTMLInputElement>('[data-ref]')!;
+      if (basis === 'primary' && !reference && !link) { refInput.setCustomValidity('Please name the book, chapter or verse, or paste a link. If it comes from your teacher or your own knowledge, choose that option instead.'); refInput.reportValidity(); refInput.setCustomValidity(''); return; }
       if (text.length < 10) { ta.setCustomValidity('Please write at least a sentence.'); ta.reportValidity(); ta.setCustomValidity(''); return; }
       const seen = mode === 'no' && fd.get('seen') === 'on' && link;
       const kind = seen ? 'sighting' : mode === 'no' ? 'correction' : link ? 'source' : 'insight';
       const btn = form.querySelector<HTMLButtonElement>('[type=submit]')!; btn.disabled = true; btn.textContent = 'Sending…';
-      const r = await post('/api/submit', { credential: c.token, target, kind, text, links: link ? [link] : [], fields: seen ? { url: link, claim: text.slice(0, 400) } : {} });
+      const r = await post('/api/submit', { credential: c.token, target, kind, text, links: link ? [link] : [], fields: { basis, ...(reference ? { reference } : {}), ...(seen ? { url: link, claim: text.slice(0, 400) } : {}) } });
       btn.disabled = false; btn.textContent = 'Send';
       if (!r.ok) return say(r.error ?? 'Could not send. Please try again.');
       if (mode === 'no') await post('/api/vote', { credential: c.token, item, dir: -1 }).then((v) => v.ok && bump('[data-down]'));

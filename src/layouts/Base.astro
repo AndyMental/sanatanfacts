@@ -3,11 +3,11 @@ import '@fontsource/atkinson-hyperlegible-next/400.css';
 import '@fontsource/atkinson-hyperlegible-next/700.css';
 import '../styles/global.css';
 import { SITE, SPONSOR } from '../site.config';
-interface Props { title: string; description?: string; path?: string; markdownAlt?: string; jsonAlt?: string; jsonld?: unknown; type?: string; }
-const { title, description = SITE.tagline, markdownAlt, jsonAlt, jsonld, type = 'website' } = Astro.props;
+interface Props { title: string; description?: string; path?: string; markdownAlt?: string; jsonAlt?: string; jsonld?: unknown; type?: string; keywords?: string; }
+const { title, description = SITE.tagline, markdownAlt, jsonAlt, jsonld, type = 'website', keywords } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const fullTitle = title === SITE.name ? `${SITE.name} — crowd-verified facts on Sanatana Dharma` : `${title} · ${SITE.name}`;
-const nav = [['/dictionary','Dictionary'],['/clarifications','Clarifications'],['/how-it-works','How it works'],['/contribute','Help us']];
+const nav = [['/dictionary','Dictionary'],['/clarifications','Clarifications'],['/purpose','Our purpose'],['/how-it-works','How it works'],['/contribute','Help us']];
 const here = Astro.url.pathname;
 ---
 <!doctype html>
@@ -17,7 +17,8 @@ const here = Astro.url.pathname;
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
-<meta name="author" content={SPONSOR.name} />
+<meta name="author" content="Sanatan Facts contributors" />
+{keywords && <meta name="keywords" content={keywords} />}
 <link rel="canonical" href={canonical} />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <meta name="theme-color" content="#fffdf8" />
@@ -57,17 +58,17 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
       <div class="sponsor">
         <b>Self-funded. Sponsored by <a href="/author">{SPONSOR.name}</a>.</b>
         <p style="margin:.4rem 0">{SPONSOR.line1} {SPONSOR.line2}</p>
-        <p style="margin:.4rem 0;display:flex;gap:.4rem 1rem;flex-wrap:wrap"><a href={SPONSOR.site} rel="noopener">anandpadia.in</a><a href={SPONSOR.blog} rel="noopener">andymental.com</a><a href="/author">About the author</a><a href="/sponsor">Help fund this →</a></p>
+        <p style="margin:.4rem 0;display:flex;gap:.4rem 1rem;flex-wrap:wrap"><a href={SPONSOR.site} rel="noopener">anandpadia.in</a><a href={SPONSOR.blog} rel="noopener">andymental.com</a><a href="/author">About the founder</a><a href="/sponsor">Help fund this →</a></p>
       </div>
       <p>Content is licensed <a href={SITE.licenseUrl} rel="license">{SITE.license}</a>, the same licence as Wikipedia. Every change is public and credited. <a href="/changelog">See the audit log</a>.</p>
     </div>
     <div><ul>
       <li><a href="/dictionary">Dictionary</a></li><li><a href="/facts">Explainers</a></li><li><a href="/clarifications">Clarifications</a></li>
-      <li><a href="/contribute">Help us</a></li><li><a href="/contributors">Contributors</a></li><li><a href="/changelog">Every change (audit log)</a></li><li><a href="/about">About</a></li><li><a href="/about#policy">Editorial policy</a></li><li><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></li>
+      <li><a href="/contribute">Help us</a></li><li><a href="/contributors">Contributors</a></li><li><a href="/changelog">Every change (audit log)</a></li><li><a href="/purpose">Our purpose</a></li><li><a href="/about">About</a></li><li><a href="/author">Founder</a></li><li><a href="/about#policy">Editorial policy</a></li><li><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></li>
       <li><a href="mailto:submit@sanatanfacts.online">Submit by email</a></li>
     </ul></div>
     <div><ul>
-      <li><b>For AI and developers</b></li><li><a href="/for-llms">How AI can use this</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="/llms-full.txt">llms-full.txt</a></li>
+      <li><b>For AI and developers</b></li><li><a href="/for-llms">How AI can use this</a></li><li><a href="/dataset">Dataset card</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="/llms-full.txt">llms-full.txt</a></li>
       <li><a href="/api/facts.json">facts.json</a></li><li><a href="/api/all.jsonl">all.jsonl</a></li>
       <li><a href="/feed.xml">RSS feed</a></li>
     </ul></div>

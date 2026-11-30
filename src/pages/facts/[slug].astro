@@ -5,9 +5,10 @@ import Verdict from '../../components/Verdict.astro';
 import ShareBar from '../../components/ShareBar.astro';
 import QuickCheck from '../../components/QuickCheck.astro';
 import HowChecked from '../../components/HowChecked.astro';
+import Curation from '../../components/Curation.astro';
 import Engage from '../../components/Engage.astro';
 import { facts, changesFor, contributorMap, factUrl, type Fact } from '../../lib/data';
-import { SITE, VERDICTS, STATUSES } from '../../site.config';
+import { SITE, VERDICTS, STATUSES, BASIS } from '../../site.config';
 
 export async function getStaticPaths() {
   return (await facts()).map((f) => ({ params: { slug: f.id }, props: { f } }));
@@ -41,14 +42,16 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
       <HowChecked status={d.status} confidence={d.confidence} sources={d.sources.length} credited={d.contributors.map((c) => people.get(c)?.name ?? c)} updated={d.updated} />
       <div class="prose"><Content /></div>
 
-      <h2 id="sources">Sources</h2>
-      <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.ref && <>, <em>{s.ref}</em></>} <span class="pill">{s.kind}</span></li>)}</ol>
+      <h2 id="sources">References: where each part comes from</h2>
+        <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.ref && <>, <em>{s.ref}</em></>} <span class="basis-chip" title={BASIS[s.kind].note}>{BASIS[s.kind].icon} {BASIS[s.kind].label}</span>{(s.kind === 'tradition' || s.kind === 'knowhow') && <span class="notice"> · not from a written source{s.contributor ? `, shared by ${s.contributor}` : ''}</span>}</li>)}</ol>
+        <p class="notice">📖 Scripture · 🪔 Commentary · 🎓 Scholarship · 📚 Reference · 🧑‍🏫 Living tradition · 🙏 Contributor know-how. <a href="/purpose#track-and-trace">What these mean</a></p>
       {d.wikipedia && <p>Cross-reference: <a href={d.wikipedia} rel="noopener">Wikipedia</a></p>}
 
       <h2 id="share">Share this</h2>
       <ShareBar url={factUrl(f.id)} text={`${d.title} — ${VERDICTS[d.verdict].label}: ${d.summary.slice(0, 120)}…`} />
 
       <Engage target={`facts/${f.id}`} />
+      <Curation title={d.title} url={factUrl(f.id)} date={d.updated} status={d.status} />
       <h2 id="history">Review history</h2>
       {talk.length === 0 ? <p class="notice">Published {d.created.toISOString().slice(0, 10)}. No changes since.</p> :
         <ul class="timeline">{talk.map((c) => (

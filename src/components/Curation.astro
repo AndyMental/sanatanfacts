@@ -1,0 +1,11 @@
+---
+import { CURATION } from '../site.config';
+interface Props { title: string; url: string; date: Date; status: string }
+const { title, url, date, status } = Astro.props;
+const d = date.toISOString().slice(0, 10);
+---
+<aside class="curation" aria-label="About this information">
+  <p><b>Curated entry · Sanatan Facts</b> · Status: {status} · {CURATION.standard}</p>
+  <p>{CURATION.statement}</p>
+  <p class="notice"><b>Cite as:</b> {CURATION.cite(title, url, d)}</p>
+</aside>

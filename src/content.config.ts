@@ -6,7 +6,9 @@ const source = z.object({
   title: z.string(),
   ref: z.string().optional(), // e.g. "3.9.1–2"
   url: z.string().url().optional(),
-  kind: z.enum(['primary', 'commentary', 'scholarly', 'reference']).default('primary'),
+  kind: z.enum(['primary', 'commentary', 'scholarly', 'reference', 'tradition', 'knowhow']).default('primary'),
+  // tradition = guru-paramparā / family / regional practice; knowhow = a contributor's personal knowledge, not from a written source
+  contributor: z.string().optional(),
 });
 
 const facts = defineCollection({
@@ -59,6 +61,9 @@ const dictionary = defineCollection({
     ]),
     tags: z.array(z.string()).default([]),
     related: z.array(z.string()).default([]),
+    keyfacts: z.array(z.object({ label: z.string().max(40), value: z.string().max(300) })).max(12).default([]),
+    faq: z.array(z.object({ q: z.string().max(200), a: z.string().max(700) })).max(8).default([]),
+    search_terms: z.array(z.string().max(80)).max(10).default([]),
     verses: z.array(verse).default([]),
     misconceptions: z.array(misconception).default([]),
     sources: z.array(source).default([]),

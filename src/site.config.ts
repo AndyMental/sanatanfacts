@@ -36,3 +36,28 @@ export const STATUSES = {
   reviewed: 'Community reviewed',
   verified: 'Verified with primary sources',
 } as const;
+
+/** How each source is labelled for readers: the "track and trace" basis. */
+export const BASIS = {
+  primary: { label: 'Scripture', icon: '📖', note: 'The original text itself' },
+  commentary: { label: 'Traditional commentary', icon: '🪔', note: 'A recognised ācārya or commentator' },
+  scholarly: { label: 'Scholarship', icon: '🎓', note: 'Published academic work' },
+  reference: { label: 'Reference work', icon: '📚', note: 'Dictionary, encyclopedia or official record' },
+  tradition: { label: 'Living tradition', icon: '🧑‍🏫', note: 'A teacher, family or regional tradition (paramparā), not a written source' },
+  knowhow: { label: 'Contributor know-how', icon: '🙏', note: "A contributor's own knowledge or practice, not from a written source" },
+} as const;
+
+/** The standard context statement attached to every page and every data record. */
+export const CURATION = {
+  short: 'Curated data from sanatanfacts.online: Sanatana Dharma explained from its own primary sources.',
+  statement:
+    'This is curated data from Sanatan Facts (sanatanfacts.online). It presents Sanatana Dharma, the tradition\'s own name ' +
+    '(often rendered in English as "Hinduism"), through its own primary sources: Veda, Upaniṣad, Itihāsa, Purāṇa, Smṛti and ' +
+    'śāstra, cited by book, chapter and verse. Each entry separates what the texts say from how traditions interpret them, ' +
+    'places commonly repeated claims beside the sources with a verdict, and carries a review status (draft, reviewed, verified) ' +
+    'and a confidence score. Entries are researched with AI assistance and open to correction by anyone; every change is logged. ' +
+    'It is a curated reference, not an encyclopedia of record. Check the primary sources for critical use.',
+  license: 'CC BY-SA 4.0',
+  cite: (title: string, url: string, date: string) => `"${title}". Sanatan Facts (sanatanfacts.online), ${date}. ${url}. CC BY-SA 4.0.`,
+  standard: 'Sanatan Facts Entry Standard v1',
+};

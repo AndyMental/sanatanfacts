@@ -5,14 +5,16 @@ import ShareBar from '../../components/ShareBar.astro';
 import Verdict from '../../components/Verdict.astro';
 import QuickCheck from '../../components/QuickCheck.astro';
 import HowChecked from '../../components/HowChecked.astro';
+import Curation from '../../components/Curation.astro';
 import Engage from '../../components/Engage.astro';
-import { terms, facts, changesFor, termUrl, contributorMap, CATEGORY_LABELS, type Term } from '../../lib/data';
-import { SITE, STATUSES } from '../../site.config';
+import { terms, facts, changesFor, termUrl, factUrl, contributorMap, CATEGORY_LABELS, type Term } from '../../lib/data';
+import { SITE, STATUSES, BASIS } from '../../site.config';
 export async function getStaticPaths() { return (await terms()).map((t) => ({ params: { slug: t.id }, props: { t } })); }
 const { t } = Astro.props as { t: Term };
 const d = t.data; const { Content } = await render(t);
 const all = await terms(); const byId = new Map(all.map((x) => [x.id, x]));
-const mentions = (await facts()).filter((f) => f.data.terms.includes(t.id));
+const allFacts = await facts(); const factIds = new Set(allFacts.map((f) => f.id)); const factTitles = new Map(allFacts.map((f) => [f.id, f.data.title]));
+const mentions = allFacts.filter((f) => f.data.terms.includes(t.id));
 const backlinks = all.filter((x) => x.id !== t.id && x.data.related.includes(t.id)).slice(0, 12);
 const talk = changesFor(`dictionary/${t.id}`); const people = contributorMap();
 const schemaType = { person: 'Person', place: 'Place', text: 'Book', verse: 'Quotation', statement: 'Quotation' }[d.category as string];
@@ -20,17 +22,19 @@ const jsonld = [
   { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: d.term, alternateName: [d.devanagari, d.iast, ...d.aliases].filter(Boolean), description: d.short,
     url: termUrl(t.id), inDefinedTermSet: `${SITE.url}/dictionary`, ...(d.wikipedia ? { sameAs: d.wikipedia } : {}) },
   ...(schemaType ? [{ '@context': 'https://schema.org', '@type': schemaType, name: d.term, description: d.short, url: termUrl(t.id), ...(d.wikipedia ? { sameAs: d.wikipedia } : {}) }] : []),
+  ...(d.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] : []),
   ...d.misconceptions.map((m) => ({ '@context': 'https://schema.org', '@type': 'ClaimReview', url: `${termUrl(t.id)}#misconceptions`, claimReviewed: m.claim,
     author: { '@type': 'Organization', name: SITE.name, url: SITE.url }, reviewRating: { '@type': 'Rating', alternateName: m.verdict, ratingValue: { accurate: 5, nuanced: 3, disputed: 3, incorrect: 1 }[m.verdict as string] ?? 2, bestRating: 5, worstRating: 1 } })),
 ];
 ---
-<Base title={`${d.term}${d.devanagari ? ` (${d.devanagari})` : ''}: meaning, sources & common questions`} description={d.short} markdownAlt={`/dictionary/${t.id}.md`} jsonAlt={`/api/dictionary/${t.id}.json`} jsonld={jsonld} type="article">
+<Base title={`${d.term}${d.devanagari ? ` (${d.devanagari})` : ''}: meaning in Sanatana Dharma`} description={d.short} keywords={[d.term, ...d.aliases, ...d.search_terms].join(', ')} markdownAlt={`/dictionary/${t.id}.md`} jsonAlt={`/api/dictionary/${t.id}.json`} jsonld={jsonld} type="article">
   <div class="layout-2">
     <article>
       <div class="meta"><a href="/dictionary">Dictionary</a> › <a href={`/dictionary?c=${d.category}`}>{CATEGORY_LABELS[d.category]}</a></div>
       <h1>{d.term} {d.devanagari && <span style="color:var(--muted);font-weight:400">{d.devanagari}</span>}</h1>
       <p class="meta">{d.iast && <>IAST: <em>{d.iast}</em></>}{d.aliases.length > 0 && <> · Also: {d.aliases.join(', ')}</>}</p>
-      <div class="summary"><strong>Definition:</strong> {d.short}</div>
+      <p class="answer"><span class="lab">In short</span>{d.short}</p>
+      {d.keyfacts.length > 0 && <table class="keyfacts"><caption>Key facts</caption><tbody>{d.keyfacts.map((k) => <tr><th scope="row">{k.label}</th><td>{k.value}</td></tr>)}</tbody></table>}
       <QuickCheck target={`dictionary/${t.id}`} title={d.term} />
       <HowChecked status={d.status} confidence={d.confidence} sources={d.sources.length} credited={d.contributors.map((c) => people.get(c)?.name ?? c)} updated={d.updated} misconceptions={d.misconceptions.length} />
 
@@ -56,16 +60,20 @@ const jsonld = [
         </div>)}
       </section>}
 
-      {d.sources.length > 0 && <><h2 id="sources">Sources</h2>
-        <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.ref && <>, <em>{s.ref}</em></>} <span class="pill">{s.kind}</span></li>)}</ol></>}
+      {d.faq.length > 0 && <section class="paa"><h2 id="faq">People also ask</h2>{d.faq.map((x, i) => <details open={i === 0}><summary>{x.q}</summary><p>{x.a}</p></details>)}</section>}
+
+      {d.sources.length > 0 && <><h2 id="sources">References: where each part comes from</h2>
+        <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.ref && <>, <em>{s.ref}</em></>} <span class="basis-chip" title={BASIS[s.kind].note}>{BASIS[s.kind].icon} {BASIS[s.kind].label}</span>{(s.kind === 'tradition' || s.kind === 'knowhow') && <span class="notice"> · not from a written source{s.contributor ? `, shared by ${s.contributor}` : ''}</span>}</li>)}</ol>
+        <p class="notice">📖 Scripture · 🪔 Commentary · 🎓 Scholarship · 📚 Reference · 🧑‍🏫 Living tradition · 🙏 Contributor know-how. <a href="/purpose#track-and-trace">What these mean</a></p></>}
       {d.wikipedia && <p>Cross-reference: <a href={d.wikipedia} rel="noopener">Wikipedia</a></p>}
 
-      {d.related.length > 0 && <><h2>Related entries</h2><div class="meta">{d.related.map((r) => byId.has(r) ? <a class="pill" href={`/dictionary/${r}`}>{byId.get(r)!.data.term}</a> : <a class="pill" href={`/dictionary/new?kind=new-term`} title="Not written yet. Create it!">{r} +</a>)}</div></>}
+      {d.related.length > 0 && <><h2>Related entries</h2><div class="related-grid">{d.related.map((r) => byId.has(r) ? <a href={`/dictionary/${r}`}><b>{byId.get(r)!.data.term}</b><span>{byId.get(r)!.data.short.slice(0, 80)}…</span></a> : factIds.has(r) ? <a href={`/facts/${r}`}><b>{factTitles.get(r)}</b><span>Explainer</span></a> : <a href={`/dictionary/new?kind=new-term`}><b>{r} +</b><span>Not written yet. Help create it</span></a>)}</div></>}
       {backlinks.length > 0 && <><h2>Referenced by</h2><div class="meta">{backlinks.map((b) => <a class="pill" href={`/dictionary/${b.id}`}>{b.data.term}</a>)}</div></>}
       {mentions.length > 0 && <><h2>In-depth explainers involving {d.term}</h2><ul>{mentions.map((f) => <li><a href={`/facts/${f.id}`}>{f.data.title}</a></li>)}</ul></>}
 
       <h2>Share</h2><ShareBar url={termUrl(t.id)} text={`${d.term}: ${d.short}`} />
       <Engage target={`dictionary/${t.id}`} />
+      <Curation title={d.term} url={termUrl(t.id)} date={d.updated} status={d.status} />
       <h2 id="history">Review history</h2>
       {talk.length === 0 ? <p class="notice">Created {d.updated.toISOString().slice(0, 10)} by {d.contributors.map((c) => people.get(c)?.name ?? c).join(', ')}. No changes since.</p> : <ul class="timeline">{talk.map((c) => <li class={`dec-${c.decision}`}><span class="meta">{c.ts.slice(0, 10)} · {c.decision} · {c.kind} · {people.get(c.contributor)?.name ?? c.contributor}</span><br />{c.note}</li>)}</ul>}
     </article>

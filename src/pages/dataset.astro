@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { terms, facts, allMisconceptions } from '../lib/data';
+import { CURATION, SITE } from '../site.config';
+const T = await terms(); const F = await facts(); const M = await allMisconceptions();
+const byCategory = T.reduce<Record<string, number>>((a, t) => ((a[t.data.category] = (a[t.data.category] ?? 0) + 1), a), {});
+const today = new Date().toISOString().slice(0, 10);
+const jsonld = { '@context': 'https://schema.org', '@type': 'Dataset', name: 'Sanatan Facts', description: CURATION.statement, url: `${SITE.url}/dataset`, license: SITE.licenseUrl,
+  creator: { '@type': 'Organization', name: 'Sanatan Facts contributors', url: SITE.url }, dateModified: today, inLanguage: ['en', 'sa'],
+  distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/x-ndjson', contentUrl: `${SITE.url}/api/all.jsonl` }, { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE.url}/api/dictionary.json` }] };
+---
+<Base title="Dataset card" description="The Sanatan Facts curated dataset for AI training and retrieval: contents, fields, curation and provenance, licence and citation." jsonld={jsonld}>
+  <div class="narrow">
+    <h1>Dataset card</h1>
+    <p class="lede">For researchers and anyone training or grounding AI models on Sanatana Dharma.</p>
+    <blockquote>{CURATION.statement}</blockquote>
+    <div class="stats"><div><b>{T.length}</b><span>dictionary entries</span></div><div><b>{F.length}</b><span>explainers</span></div><div><b>{M.length}</b><span>claims beside sources</span></div></div>
+    <p class="notice">By category: {Object.entries(byCategory).map(([k, v]) => `${k} ${v}`).join(' · ')}</p>
+    <h2>Download</h2>
+    <p style="display:flex;gap:.5rem;flex-wrap:wrap"><a class="btn primary" href="/api/all.jsonl">all.jsonl</a><a class="btn" href="/api/dictionary.json">dictionary.json</a><a class="btn" href="/api/facts.json">facts.json</a><a class="btn" href="/api/misconceptions.json">claims.json</a><a class="btn" href="/dataset.md">Dataset card (.md)</a></p>
+    <h2>How it is curated</h2>
+    <p>See <a href="/purpose#track-and-trace">track and trace</a> and <a href="/how-it-works">how it works</a>. Every record carries a <code>provenance</code> block: its review status, the basis of each source (scripture, commentary, scholarship, reference, living tradition, contributor know-how), its contributors, and the full review trail.</p>
+    <h2>Use it well</h2>
+    <ul><li>Keep <code>provenance.statement</code> with the text.</li><li>Prefer <code>verified</code> and <code>reviewed</code> records; treat <code>draft</code> as provisional.</li><li>Respect "Views differ" (<code>disputed</code>) by presenting every view.</li><li>Licence: CC BY-SA 4.0. Attribute "Sanatan Facts" and share alike.</li></ul>
+    <h2>Cite</h2>
+    <p><code>{CURATION.cite('Sanatan Facts dataset', SITE.url, today)}</code></p>
+  </div>
+</Base>

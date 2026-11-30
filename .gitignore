@@ -7,3 +7,4 @@ dist
 !.env.example
 agent/logs
 .DS_Store
+docs/work/

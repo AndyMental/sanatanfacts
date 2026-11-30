@@ -25,6 +25,11 @@ export const POST: APIRoute = async ({ request }) => {
   if (b.website) return json(200, { id: 'ok' });
   if (b.kind !== 'endorse' && b.text.length < 10) return json(400, { error: 'Please write at least a sentence.' });
   if (b.kind === 'endorse' && !b.text) b.text = 'Confirmed as correct.';
+  if (b.kind !== 'endorse' && b.kind !== 'sighting') {
+    const basis = b.fields.basis ?? 'unstated';
+    if (!['primary', 'commentary', 'scholarly', 'reference', 'tradition', 'knowhow'].includes(basis)) b.fields.basis = 'knowhow';
+    if (basis === 'primary' && !b.fields.reference && b.links.length === 0) return json(400, { error: 'Please name the book, chapter or verse (or paste a link). If it comes from a teacher or your own knowledge, choose that option.' });
+  }
   const who = await verifyGoogle(b.credential);
   if (!who) return json(401, { error: 'Google sign-in expired or invalid. Please sign in again.' });
   if (await rateLimited(who.contributor)) return json(429, { error: 'Too many submissions this hour. Please try again later.' });

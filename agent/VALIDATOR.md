@@ -44,6 +44,13 @@ For each submission:
      Points: 5 when the claim was real and is now documented.
    - Duplicate, spam, off-topic, sectarian attack, uncited opinion → reject with a kind reason.
 
+## Basis rule (track and trace): every accepted contribution keeps its basis
+Each submission has `fields.basis`: primary (scripture), commentary, scholarly, reference, tradition (teacher/family/regional paramparā), knowhow (personal knowledge), or unstated (email/WhatsApp without a tag).
+- primary / commentary / scholarly / reference: verify the cited work and add it to `sources` with that `kind`.
+- tradition / knowhow: may be accepted when consistent with sources and clearly useful. Add a source `{title: "Shared by <name>: <short description of the tradition or practice>", kind: tradition|knowhow, contributor: "<name>"}`, and word the text so readers can see it is based on tradition or personal knowledge (e.g. "In the Śrīvaiṣṇava tradition, as shared by contributors, …"). Never present it as scripture.
+- unstated: if the text names a book or verse, treat it as primary and verify; otherwise treat it as knowhow.
+- Include `"basis":"<basis>"` in the changelog line.
+
 ## Step 3: Apply accepted changes
 - Edit the Markdown with minimal, well-cited changes. Keep the frontmatter schema valid
   (see `src/content.config.ts`); run `node scripts/validate-dictionary.mjs` on dictionary edits. Update `updated:` to today. Add the contributor id to `contributors:`.

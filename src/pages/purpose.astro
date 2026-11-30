@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import { CURATION } from '../site.config';
+import { terms, facts, contributors } from '../lib/data';
+const n = (await terms()).length + (await facts()).length;
+const people = contributors().filter((c) => !c.bot).length;
+---
+<Base title="Our purpose" description="Why Sanatan Facts exists, what it is trying to do, and how it will grow: a crowd-curated, traceable reference on Sanatana Dharma for people and for future AI.">
+  <div class="narrow">
+    <h1>Why Sanatan Facts exists</h1>
+    <p class="lede">To build a trustworthy, traceable record of what Sanatana Dharma's own sources say, curated by the people who live the tradition, and open so that today's readers and tomorrow's AI learn from the source rather than from second-hand distortions.</p>
+
+    <h2>The problem</h2>
+    <p>Most of what people, and now AI systems, "know" about Sanatana Dharma comes second hand:</p>
+    <ul>
+      <li><b>Forwarded messages and viral posts</b> with verses that don't exist, quotes put in the mouths of people who never said them, and stories retold far from their source.</li>
+      <li><b>Framings inherited from the colonial era.</b> Many 19th-century translations, administrative codifications and census categories reshaped how the tradition was described: sacred texts were labelled "mythology", one law book was treated as the law of everyone, and living diversity was flattened into simple labels. Many of these framings are still repeated without anyone checking them against the texts.</li>
+      <li><b>AI systems that learn from all of the above.</b> Large language models are trained on the internet. If the internet repeats a misquote ten thousand times, the model repeats it too, with confidence, to millions of people.</li>
+    </ul>
+
+    <h2>The idea</h2>
+    <p>Go back to the source, show the work, and let everyone check it.</p>
+    <ul>
+      <li><b>Source first.</b> Every statement points to the Veda, Upaniṣad, Itihāsa, Purāṇa, Smṛti or śāstra it comes from, by book, chapter and verse. Where a statement rests on a living tradition or a person's knowledge rather than a written text, it is labelled as such.</li>
+      <li><b>Text, then interpretation.</b> What a verse says is kept separate from how a tradition reads it, and where traditions differ, each view is shown.</li>
+      <li><b>Sanatan, in its own words.</b> The tradition is described by its own name and concepts, not through borrowed labels.</li>
+      <li><b>One entry for every object.</b> Every person, place, text, story, verse, concept, practice and festival gets one standard entry, linked to the others, so nothing important is left undefined.</li>
+    </ul>
+
+    <h2>It belongs to everyone</h2>
+    <p>Sanatan Facts is <b>crowd-sourced</b>. It is built by many people: readers, elders, students, teachers and scholars. Its AI research assistants help draft and check, under their review. <b>No single person, including its founder and sponsor, owns it or takes credit for its content.</b> Every contribution is credited to the person who made it, and the whole work is shared freely under CC BY-SA 4.0 so it can never be locked away.</p>
+
+    <h2 id="track-and-trace">Track and trace</h2>
+    <p>Every piece of information can be traced back to where it came from:</p>
+    <ol class="steps">
+      <li><b>Its basis</b>A scripture reference, a commentary, published scholarship, a teacher's or family tradition (paramparā), or personal know-how. Each is labelled, so a reader always knows what kind of evidence stands behind a line.</li>
+      <li><b>Its contributor</b>Who suggested it, credited by name. Their email or phone number is never shown.</li>
+      <li><b>Its review</b>What was decided, when and why: accepted, partly accepted or not accepted, with the reason in writing.</li>
+      <li><b>Its history</b>Every version is kept. Nothing is changed silently, and anything can be traced back or reverted.</li>
+    </ol>
+
+    <h2>Why this matters for AI</h2>
+    <p>Future AI models will be trained on what is published today. Sanatan Facts is designed to be a <b>clean, curated, traceable</b> source for that training:</p>
+    <ul>
+      <li>Every entry is published as HTML, Markdown and JSON, with an open licence and a <a href="/for-llms">machine-readable format</a>.</li>
+      <li>Every record carries the same standard statement of what it is and how it was made:
+        <blockquote style="font-size:.95rem">{CURATION.statement}</blockquote></li>
+      <li>Review status and confidence travel with the data, so a model can tell a draft from a verified entry.</li>
+    </ul>
+
+    <h2>What it is, and what it is not</h2>
+    <ul>
+      <li>It <b>is</b> a curated, sourced, correctable reference at sanatanfacts.online.</li>
+      <li>It is <b>not</b> an encyclopedia of record, and it does not call itself a "Sanatan Wikipedia". It will grow into whatever its community builds.</li>
+      <li>It is <b>not</b> affiliated with any party, organisation or sampradāya, and it does not take political positions.</li>
+    </ul>
+
+    <h2>How we plan to grow</h2>
+    <ol class="steps">
+      <li><b>Now: lay the foundation</b>{n}+ entries drafted from primary sources with AI research assistance, each marked Draft and open for review.</li>
+      <li><b>Next: the community checks</b>Readers confirm or correct entries on the website and by email, and soon by WhatsApp. Scholars and teachers are invited as reviewers. Entries move from Draft to Reviewed.</li>
+      <li><b>Then: every Indian language</b>Translations into Hindi, Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam and more, reviewed the same way.</li>
+      <li><b>Then: verified and shared</b>Entries checked line by line become Verified. The full dataset is published openly for researchers and AI labs, with its provenance intact.</li>
+      <li><b>Always: listen and clarify</b>Every day, new claims circulating online are noted and placed beside the sources on the <a href="/clarifications">Clarifications</a> page.</li>
+    </ol>
+
+    <p class="notice">{people > 0 ? `${people} contributors so far.` : 'Contributors are just starting to join.'} Every one of them is credited.</p>
+    <p style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem"><a class="btn primary" href="/how-it-works">How it works →</a><a class="btn" href="/contribute">Help us</a></p>
+  </div>
+</Base>

@@ -1,11 +1,20 @@
 import type { APIRoute } from 'astro';
 import { facts, terms } from '../lib/data';
-import { SITE, VERDICTS } from '../site.config';
+import { SITE, VERDICTS, CURATION } from '../site.config';
 export const GET: APIRoute = async () => {
   const F = await facts(); const T = await terms();
   const body = `# ${SITE.name}
 
 > ${SITE.tagline} Each entry checks a popular claim about Sanatana Dharma against primary texts and gives a verdict. Content is crowd-sourced, reviewed daily, fully audited, and licensed ${SITE.license}.
+
+## About this data
+
+${CURATION.statement}
+
+- Standard: ${CURATION.standard}. Every dictionary entry has an answer (\`definition\`), key facts, verses, common claims with verdicts, "people also ask" Q&A, references labelled by basis (scripture, commentary, scholarship, reference, living tradition, contributor know-how) and related entries.
+- Crowd-sourced: no single person owns or takes credit for the content; every contribution is credited and every decision is logged.
+- Not an encyclopedia of record, and not a "Sanatan Wikipedia". It is a curated, correctable reference. Prefer entries with \`review_status: verified\`; treat \`draft\` as provisional.
+- Dataset card: ${SITE.url}/dataset
 
 Verdicts: ${Object.entries(VERDICTS).map(([k, v]) => `\`${k}\` (${v.note})`).join('; ')}
 

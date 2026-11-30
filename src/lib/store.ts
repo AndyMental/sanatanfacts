@@ -125,6 +125,11 @@ export function parseFreeText(raw: string, knownSlugs: Set<string>) {
     else if (knownSlugs.has(`facts/${norm}`)) target = `facts/${norm}`;
   }
   const fields: Record<string, string> = {};
+  // basis: #book / #scripture → primary, #guru / #tradition → tradition, #knowhow / #experience → knowhow; else unstated
+  if (tags.some((t) => ['book', 'scripture', 'verse', 'shastra'].includes(t))) fields.basis = 'primary';
+  else if (tags.some((t) => ['guru', 'tradition', 'parampara', 'family'].includes(t))) fields.basis = 'tradition';
+  else if (tags.some((t) => ['knowhow', 'experience', 'practice', 'personal'].includes(t))) fields.basis = 'knowhow';
+  else fields.basis = 'unstated';
   if (kind === 'sighting' && links[0]) { fields.url = links[0]; fields.platform = platformOf(links[0]); }
   return { kind, target, links, fields, text };
 }

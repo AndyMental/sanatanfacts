@@ -43,6 +43,13 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
     <label>Tell us in your own words (a verse or book reference helps, but isn't required)
       <textarea name="text" required minlength="10" maxlength="5000" placeholder="e.g. Many people say this, but the Gītā actually says…"></textarea>
     </label>
+    <fieldset class="qc-basis" data-basisset>
+      <legend>Where does this come from?</legend>
+      <label><input type="radio" name="f_basis" value="primary" checked /> 📖 A book or scripture</label>
+      <label><input type="radio" name="f_basis" value="tradition" /> 🧑‍🏫 My teacher or family tradition</label>
+      <label><input type="radio" name="f_basis" value="knowhow" /> 🙏 My own knowledge or practice</label>
+    </fieldset>
+    <label>Which book, chapter or verse? (or the tradition / teacher)<input name="f_reference" maxlength="300" placeholder="e.g. Bhagavad Gītā 2.47, or 'my guru in the Śrīvaiṣṇava tradition'" /></label>
     <label>Any links? (optional: YouTube, a website, a post; one per line)
       <textarea name="links" rows="3" style="min-height:4rem" placeholder="https://…"></textarea>
     </label>
@@ -100,6 +107,7 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
       const fields: Record<string, string> = {};
       for (const [k, v] of fd.entries()) if (k.startsWith('f_') && String(v).trim()) fields[k.slice(2)] = String(v).trim();
       if (kindSel.value !== 'sighting') { delete fields.platform; delete fields.url; delete fields.claim; }
+      if (fields.basis === 'primary' && !fields.reference && links.length === 0 && kindSel.value !== 'endorse' && kindSel.value !== 'sighting') { status.textContent = 'Please name the book, chapter or verse (or add a link). If it comes from your teacher or your own knowledge, choose that option.'; return; }
       if (kindSel.value !== 'new-term') for (const k of ['term', 'devanagari', 'category', 'short', 'verse', 'misconception']) delete fields[k];
       status.textContent = 'Submitting…';
       const r = await fetch('/api/submit', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({

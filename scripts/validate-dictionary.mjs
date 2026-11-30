@@ -47,7 +47,7 @@ for (const f of files) {
         if ((d.related ?? []).length < 4) errs.push('standard: needs ≥4 related');
         if ((d.sources ?? []).length < 1) errs.push('standard: needs ≥1 source');
       }
-      if (/\bHinduism\b/.test((m[1] + m[2]).replace(/https?:\/\/\S+/g, "")) && !/word|term|etymolog|Persian/i.test(m[2])) errs.push('uses "Hinduism" (prefer Sanatana Dharma)');
+      if (/\bHinduism\b/.test((m[1].replace(/^search_terms:[\s\S]*?(?=^\w)/m, '').replace(/^\s*- title: .*$/gm, '') + m[2]).replace(/https?:\/\/\S+/g, "")) && !/word|term|etymolog|Persian/i.test(m[2])) errs.push('uses "Hinduism" (prefer Sanatana Dharma)');
     } catch (e) { errs.push('YAML: ' + e.message.split('\n')[0]); }
   }
   if (errs.length) { bad++; console.log(`✗ ${f}\n  - ${errs.join('\n  - ')}`); }

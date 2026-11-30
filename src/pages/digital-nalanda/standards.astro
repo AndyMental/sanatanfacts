@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import NalandaNav from '../../components/NalandaNav.astro';
+const rows = [
+  ['Page images', 'TIFF or lossless JP2 masters; JPEG/WebP for viewing; served through IIIF so any viewer can display and cite a page region'],
+  ['Text encoding', 'Unicode (UTF-8) throughout; no legacy fonts'],
+  ['Structure and variants', 'TEI XML, the international standard for scholarly texts, with verse numbering and variant readings marked'],
+  ['Roman transliteration', 'IAST, with ISO 15919 for non-Sanskrit Indic languages'],
+  ['Script conversion', 'Generated from the master using open, rule-based converters; never typed separately'],
+  ['Citations', 'Stable identifiers for every verse (text · edition · book.chapter.verse) and page region'],
+  ['Metadata', 'Custodian, catalogue number, date, scribe or editor, condition, licence and digitisation history for every item'],
+  ['Licence', 'Public domain stays public domain; our transcriptions, translations and summaries are CC BY-SA 4.0'],
+  ['Machine-readable', 'The same open formats as Sanatan Facts (Markdown, JSON, JSONL) with provenance on every record'],
+];
+---
+<Base title="Standards · Digital Nalanda" description="The technical and editorial standards Digital Nalanda will follow: IIIF images, Unicode and TEI text, IAST and ISO 15919, stable verse identifiers and open licences.">
+  <div class="narrow">
+    <NalandaNav />
+    <h1>Standards</h1>
+    <p class="lede">Digital Nalanda will follow open international standards, so its texts work with every library, viewer and research tool, and outlast any one website.</p>
+    <table class="keyfacts"><tbody>{rows.map(([a, b]) => <tr><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table>
+    <h2>Editorial standards</h2>
+    <ul>
+      <li><b>Transcribe, don't correct.</b> The transcription records what the page says, including scribal errors. Suggested corrections are marked as notes.</li>
+      <li><b>Name every edition.</b> Two editions of the same text are kept as separate witnesses and are never merged silently.</li>
+      <li><b>Translations are attributed.</b> Each one names its translator, its source edition and its review status.</li>
+      <li><b>AI is labelled.</b> Any machine-drafted text (OCR, translation or summary) is marked as such until a person approves it.</li>
+      <li><b>Sacred texts with restrictions.</b> Where a tradition restricts a text to initiates, the custodian's wishes are respected.</li>
+    </ul>
+    <p><a class="btn" href="/digital-nalanda/roadmap">Roadmap →</a></p>
+  </div>
+</Base>

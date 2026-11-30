@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import NalandaNav from '../../components/NalandaNav.astro';
+---
+<Base title="Digital Nalanda" description="A future project of Sanatan Facts: a free, open digital library of Sanatana Dharma's texts, scanned, transcribed, transliterated, translated and summarised in many languages, with every line traceable to its manuscript.">
+  <div class="narrow">
+    <NalandaNav />
+    <h1>Digital Nalanda</h1>
+    <p class="lede">A free, open digital library of the texts of Sanatana Dharma. Every page will be scanned, transcribed, transliterated, translated and summarised in many languages, and every line will trace back to the page it came from.</p>
+    <p class="notice">Named in honour of Nālandā, the great ancient centre of learning. <b>This is a planned, future project.</b> These pages describe how we intend to do it properly, so that libraries, scholars, maṭhas and volunteers can help shape it before work begins.</p>
+
+    <h2>Why it is needed</h2>
+    <ul>
+      <li><b>The sources are scattered.</b> Manuscripts and printed editions sit in temple collections, maṭhas, university libraries and private homes across India and abroad. Many have never been digitised, and some are slowly decaying.</li>
+      <li><b>What is online is hard to trust.</b> Many digital texts don't say which edition they come from, contain typing errors, or mix editions, so a verse quoted online often cannot be traced to any page.</li>
+      <li><b>Most people can't read the originals.</b> Few readers know Sanskrit, Tamil, Old Kannada or Braj, and good translations into Indian languages are scarce.</li>
+      <li><b>AI learns from whatever is available.</b> Without clean, traceable editions, models learn from careless copies.</li>
+    </ul>
+
+    <h2>What every text in Digital Nalanda will have</h2>
+    <ol class="steps">
+      <li><b>The page images</b>High-resolution scans of the manuscript or printed edition, with the holding library, edition and date recorded.</li>
+      <li><b>An exact transcription</b>Typed in Unicode and proofread twice by people, with every line linked to its place on the page image.</li>
+      <li><b>Transliteration</b>Devanāgarī, IAST/ISO 15919 roman, and the regional scripts (Tamil, Telugu, Kannada, Malayalam, Bengali, Gujarati, Odia, Gurmukhi…), generated automatically from one checked master copy.</li>
+      <li><b>Translation</b>Into English and Indian languages, verse by verse, with the translator named and the draft or reviewed status shown.</li>
+      <li><b>Summaries</b>Chapter-level summaries in plain language, so a reader can find their way in a long Purāṇa or epic.</li>
+      <li><b>Links into Sanatan Facts</b>Every person, place, concept and verse linked to its dictionary entry, and every Sanatan Facts citation linked back to the exact page.</li>
+    </ol>
+
+    <h2>Principles</h2>
+    <ul>
+      <li><b>Edition first.</b> We never publish "the text" without saying which manuscript or edition it is.</li>
+      <li><b>Traceable to the page.</b> Every verse can be shown on its scanned page.</li>
+      <li><b>People check, machines assist.</b> OCR and AI produce first drafts, and people proofread and approve.</li>
+      <li><b>Respect for custodians.</b> Temples, maṭhas, families and libraries decide what is shared and how, and are credited.</li>
+      <li><b>Open and free.</b> Public-domain material stays public domain, and our own work is released under CC BY-SA 4.0.</li>
+      <li><b>Crowd-built, credited, never owned by one person.</b> As with Sanatan Facts, every contribution is credited to its contributor.</li>
+    </ul>
+
+    <h2>Where to start</h2>
+    <p>The first texts would be the ones Sanatan Facts already cites most: the principal Upaniṣads, the Bhagavad Gītā, the Vālmīki Rāmāyaṇa and Mahābhārata critical editions, the Yoga Sūtra, and the Manusmṛti. That way every existing citation can link to a page image within the first year.</p>
+
+    <p style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem"><a class="btn primary" href="/digital-nalanda/workflow">How a text is digitised →</a><a class="btn" href="/digital-nalanda/join">Take part</a></p>
+  </div>
+</Base>

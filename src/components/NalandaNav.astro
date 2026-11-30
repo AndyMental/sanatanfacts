@@ -1,0 +1,8 @@
+---
+const here = Astro.url.pathname.replace(/\/$/, '');
+const items = [['/digital-nalanda', 'Overview'], ['/digital-nalanda/workflow', 'How a text is digitised'], ['/digital-nalanda/standards', 'Standards'], ['/digital-nalanda/roadmap', 'Roadmap'], ['/digital-nalanda/join', 'Take part']];
+---
+<nav class="filters" aria-label="Digital Nalanda">
+  <span class="pill" style="border-color:var(--gold);font-weight:700">📚 Digital Nalanda · future project</span>
+  {items.map(([h, l]) => <a class="pill" href={h} aria-current={here === h ? 'page' : undefined} style={here === h ? 'border-color:var(--accent);color:var(--accent);font-weight:700' : ''}>{l}</a>)}
+</nav>

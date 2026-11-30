@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import NalandaNav from '../../components/NalandaNav.astro';
+const stages = [
+  ['Select and get permission', 'Choose the edition or manuscript with scholars. Confirm it is in the public domain, or get written permission from the holder. Record the custodian, catalogue number, date and condition.'],
+  ['Scan', 'Capture each page at archival quality (at least 400 dpi, colour, with a colour target). Manuscripts are handled only by trained volunteers or library staff. Images are kept unaltered as the master.'],
+  ['Machine reading (OCR)', 'Run Indic-script OCR to produce a rough first transcription. Its accuracy score is stored, and nothing from this step is published as final.'],
+  ['First proofreading', 'A volunteer corrects the transcription line by line against the image, in a side-by-side editor. Every line stays linked to its region on the page.'],
+  ['Second proofreading', 'A different volunteer checks the same page independently. Disagreements go to a reviewer who reads the script well.'],
+  ['Mark-up', 'Divide the text into its natural units: kāṇḍa / parva / adhyāya / sarga and verse. Variant readings, damaged passages and editorial notes are marked so they are never silently "fixed".'],
+  ['Transliteration', 'Generate every script and roman form automatically from the checked master, so that all versions always agree.'],
+  ['Translation', 'Translate verse by verse, starting with English and Hindi, then other Indian languages. Each translation names its translator and carries a status: draft, reviewed or approved.'],
+  ['Summaries', 'Write plain-language chapter summaries. AI may help draft them, but a person reviews each one before publication, and it is labelled accordingly.'],
+  ['Link and publish', 'Link people, places and concepts to Sanatan Facts entries. Publish the images, the text and the translations openly, with the full provenance trail.'],
+];
+---
+<Base title="How a text is digitised · Digital Nalanda" description="The ten-stage Digital Nalanda workflow: permission, scanning, OCR, double proofreading, mark-up, transliteration, translation, summaries and publication with full provenance.">
+  <div class="narrow">
+    <NalandaNav />
+    <h1>How a text will be digitised</h1>
+    <p class="lede">Ten stages take a text from a fragile page to a searchable, translated, traceable edition. Machines help at every stage, and people approve every stage.</p>
+    <ol class="steps">{stages.map(([t, d]) => <li><b>{t}</b>{d}</li>)}</ol>
+    <h2>Quality gates</h2>
+    <ul>
+      <li>A page is "transcribed" only after two independent proofreads agree, or a reviewer has resolved the differences.</li>
+      <li>A text is "published" only when every page has passed and its metadata (edition, custodian, licence) is complete.</li>
+      <li>Every correction after publication is versioned and credited, just like Sanatan Facts entries.</li>
+    </ul>
+    <h2>Keeping costs low</h2>
+    <p>Public-domain images can be hosted on long-term open archives (for example the Internet Archive). Text and translations are small files that live in the same open repository as Sanatan Facts, and volunteers work in the browser. The goal is a library that costs almost nothing to keep online.</p>
+    <p><a class="btn" href="/digital-nalanda/standards">The standards behind it →</a></p>
+  </div>
+</Base>

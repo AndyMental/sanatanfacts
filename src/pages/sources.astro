@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import { BASIS } from '../site.config';
+const tiers = [
+  { t: 'Tier 1: The text itself (Scripture)', k: 'primary', items: [
+    'Critical editions, where they exist: the Mahābhārata (BORI, Pune, 1919–1966) and the Rāmāyaṇa (Oriental Institute, Baroda, 1960–1975).',
+    'Standard traditional editions of the Vedas, Upaniṣads, Purāṇas, Smṛtis and Āgamas, such as the Ānandāśrama, Chowkhamba, Nirṇaya Sāgara, Gita Press, Motilal Banarsidass and Venkateshwara Press editions.',
+    'Scholarly digital texts that name their source edition: GRETIL (Göttingen), TITUS, the Sanskrit Documents collection, and the Muktabodha library for Āgama and Tantra.',
+    'Cited by book, chapter and verse. When editions number verses differently, the edition is named.',
+  ] },
+  { t: 'Tier 2: Recognised traditional commentary', k: 'commentary', items: [
+    'The bhāṣyas and ṭīkās of recognised ācāryas and commentators, for example Śaṅkara, Rāmānuja, Madhva, Nimbārka, Vallabha, Abhinavagupta, Sāyaṇa, Medhātithi, Kullūka and Nīlakaṇṭha.',
+    'The view is attributed to that commentator and school; it is never presented as "what the text says".',
+  ] },
+  { t: 'Tier 3: Published scholarship', k: 'scholarly', items: [
+    'Peer-reviewed books and journals, and academic presses. Established Indian and international scholarship is treated equally.',
+    'Used to date texts, compare manuscripts and explain history, always separated from the tradition\'s own view.',
+  ] },
+  { t: 'Tier 4: Reference works', k: 'reference', items: [
+    'Standard dictionaries (e.g. Monier-Williams, Apte), encyclopedias, court judgments, and official archaeological or archival records (e.g. ASI).',
+  ] },
+  { t: 'Tier 5: Living tradition', k: 'tradition', items: [
+    'What a guru-paramparā, a family or a regional community teaches and practises.',
+    'Accepted and valued, but always labelled as "living tradition", with the tradition named where possible.',
+  ] },
+  { t: 'Tier 6: Contributor know-how', k: 'knowhow', items: [
+    'A contributor\'s own knowledge or practice, with no written or traditional source named.',
+    'Accepted where it is consistent with the sources, and always labelled, so readers know it is personal testimony.',
+  ] },
+];
+---
+<Base title="What counts as a trusted source" description="The source authority policy of Sanatan Facts: which sources are trusted, how they are ranked and labelled, and what is never accepted as evidence.">
+  <div class="narrow">
+    <h1>What counts as a trusted source</h1>
+    <p class="lede">Every line on Sanatan Facts rests on a source, and every source carries a label saying what kind it is. Here is how sources are ranked, and what is never accepted as evidence.</p>
+
+    <h2>The six kinds of source, from strongest to weakest</h2>
+    {tiers.map((x) => <div class="card" style="margin:.6rem 0">
+      <h3 style="margin-top:0">{BASIS[x.k as keyof typeof BASIS].icon} {x.t}</h3>
+      <ul>{x.items.map((i) => <li>{i}</li>)}</ul>
+    </div>)}
+
+    <h2>What is never accepted as evidence</h2>
+    <ul>
+      <li>Forwarded WhatsApp messages, viral images, or social-media posts that don't name their source. These are recorded as <em>claims</em> to be checked, never as sources.</li>
+      <li>Verses quoted without a text and location, or a "Sanskrit" line that cannot be found in any edition.</li>
+      <li>Anonymous blogs and content farms, and AI-generated text, including our own drafts until a person has checked them.</li>
+      <li>Second-hand summaries, where the original is available, are not cited in place of it.</li>
+    </ul>
+
+    <h2>How conflicts are handled</h2>
+    <ol>
+      <li><b>The text decides what the text says.</b> If a verse isn't in the critical or standard edition, it isn't "in the scripture", whatever its popularity.</li>
+      <li><b>Traditions decide what the text means to them.</b> When Advaita, Viśiṣṭādvaita, Dvaita, Śaiva or Śākta readings differ, each one is shown and attributed, and the verdict is "Views differ".</li>
+      <li><b>Scholarship explains history, not faith.</b> Dating and manuscript evidence are reported beside the traditional view, not in place of it.</li>
+      <li><b>No source is accepted or rejected for its author's nationality or era.</b> We check every source against the original text, whether it is a colonial-era translation, a modern scholar or a traditional commentary.</li>
+    </ol>
+
+    <h2>How to cite well</h2>
+    <p>Name the <b>text</b>, the <b>location</b> (book, chapter, verse; or kāṇḍa / parva and sarga / adhyāya), and if you can the <b>edition or translation</b>. For example: <code>Bṛhadāraṇyaka Upaniṣad 3.9.1–2 (Olivelle, OUP 1998)</code>. If your knowledge comes from your guru or family, say so; that's welcome, and it will be labelled as tradition.</p>
+    <p class="notice">This policy will grow as <a href="/digital-nalanda">Digital Nalanda</a> brings scanned and transcribed editions online, so that every citation can link to the page it comes from.</p>
+  </div>
+</Base>

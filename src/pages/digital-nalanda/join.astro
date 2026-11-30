@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import NalandaNav from '../../components/NalandaNav.astro';
+const roles = [
+  ['👀 Proofreader', 'Read Devanāgarī, Tamil or another script? Compare a typed line with the page image and fix any mistakes. You can do 15 minutes at a time, from your phone.'],
+  ['🌐 Translator', 'Translate verses into your mother tongue. Every translation is reviewed and credited to you.'],
+  ['🎓 Scholar or reviewer', 'Approve transcriptions and translations in your area, and advise on editions.'],
+  ['🏛️ Library, temple or maṭha', 'Hold manuscripts or rare editions? We would digitise them with care, on your terms, credit your collection, and give you a full digital copy.'],
+  ['📷 Scanning volunteer', 'Trained volunteers help partner libraries photograph their collections safely.'],
+  ['🙏 Sponsor', 'Fund scanning equipment, archival storage, or a single text.'],
+];
+---
+<Base title="Take part · Digital Nalanda" description="How to help build Digital Nalanda: proofreaders, translators, scholars, libraries, temples, scanning volunteers and sponsors.">
+  <div class="narrow">
+    <NalandaNav />
+    <h1>Take part</h1>
+    <p class="lede">Digital Nalanda will be built by the same community as Sanatan Facts, with every contribution credited. Tell us how you'd like to help and we'll be in touch as the pilot begins.</p>
+    <div class="grid">{roles.map(([t, d]) => <div class="card"><h3>{t}</h3><p>{d}</p></div>)}</div>
+    <h2>Register your interest</h2>
+    <p>Email <a href="mailto:contact@sanatanfacts.online?subject=Digital%20Nalanda%20%E2%80%94%20I%27d%20like%20to%20help">contact@sanatanfacts.online</a> and tell us which role suits you, which languages or scripts you read, and any collection you have access to.</p>
+    <h2>Common questions</h2>
+    <details class="howchecked"><summary>Is it only Sanskrit?</summary><p>No. Sanatana Dharma's texts are in Sanskrit, Tamil, Kannada, Telugu, Marathi, Bengali, Braj, Awadhi, Odia, Gujarati, Malayalam and more, and all are in scope.</p></details>
+    <details class="howchecked"><summary>What about copyright?</summary><p>We start with public-domain editions and manuscripts. Modern editions and translations are included only with the rights-holder's permission.</p></details>
+    <details class="howchecked"><summary>Will AI do the work?</summary><p>AI helps with first drafts: reading the page, suggesting a translation, drafting a summary. People check and approve everything, and anything machine-made is labelled until a person approves it.</p></details>
+    <details class="howchecked"><summary>Is it separate from Sanatan Facts?</summary><p>It is the next step of the same project. Sanatan Facts explains and clarifies; Digital Nalanda provides the original pages that every explanation can point to.</p></details>
+  </div>
+</Base>

@@ -21,6 +21,9 @@ const here = Astro.url.pathname;
 {keywords && <meta name="keywords" content={keywords} />}
 <link rel="canonical" href={canonical} />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
 <meta name="theme-color" content="#fffdf8" />
 <script is:inline>/* apply saved reading preferences before first paint; light is the default */
 try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localStorage.getItem('sf_size');if(t==='dark')d.dataset.theme='dark';if(z)d.dataset.size=z;}catch(e){}</script>
@@ -41,7 +44,7 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap">
-  <a class="brand" href="/"><span>ॐ</span> Sanatan Facts</a>
+  <a class="brand" href="/" aria-label="Sanatan Facts home"><img src="/favicon.svg" alt="" width="30" height="30" /> Sanatan Facts</a>
   <nav class="main" aria-label="Main">
     {nav.map(([href, label]) => <a href={href} aria-current={here.startsWith(href) ? 'page' : undefined}>{label}</a>)}
   </nav>
@@ -52,28 +55,43 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
   </div>
 </div></header>
 <main id="main"><div class="wrap"><slot /></div></main>
-<footer class="site"><div class="wrap">
-  <div class="cols">
-    <div>
-      <div class="sponsor">
-        <b>Self-funded. Sponsored by <a href="/author">{SPONSOR.name}</a>.</b>
-        <p style="margin:.4rem 0">{SPONSOR.line1} {SPONSOR.line2}</p>
-        <p style="margin:.4rem 0;display:flex;gap:.4rem 1rem;flex-wrap:wrap"><a href={SPONSOR.site} rel="noopener">anandpadia.in</a><a href={SPONSOR.blog} rel="noopener">andymental.com</a><a href="/author">About the founder</a><a href="/sponsor">Help fund this →</a></p>
+<footer class="site">
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <a class="brand" href="/"><img src="/favicon.svg" alt="" width="34" height="34" /> Sanatan Facts</a>
+        <p>What the sources of Sanatana Dharma actually say. Curated by everyone, credited to everyone, and open for people and AI alike.</p>
+        <p class="f-shloka" lang="sa">सत्यमेव जयते</p>
+        <p class="f-note">"Truth alone triumphs" (Muṇḍaka Upaniṣad 3.1.6)</p>
       </div>
-      <p>Content is licensed <a href={SITE.licenseUrl} rel="license">{SITE.license}</a>, the same licence as Wikipedia. Every change is public and credited. <a href="/changelog">See the audit log</a>.</p>
+      <nav class="f-cols" aria-label="Footer">
+        <div><h4>Explore</h4><ul>
+          <li><a href="/dictionary">Dictionary</a></li><li><a href="/clarifications">Clarifications</a></li>
+          <li><a href="/facts">Explainers</a></li><li><a href="/contributors">Contributors</a></li><li><a href="/changelog">Every change</a></li>
+        </ul></div>
+        <div><h4>Learn</h4><ul>
+          <li><a href="/purpose">Our purpose</a></li><li><a href="/how-it-works">How it works</a></li><li><a href="/guide">Step-by-step guide</a></li>
+          <li><a href="/sources">Trusted sources</a></li><li><a href="/digital-nalanda">Digital Nalanda</a></li>
+        </ul></div>
+        <div><h4>Help</h4><ul>
+          <li><a href="/contribute">Contribute</a></li><li><a href="/dictionary/new">Create an entry</a></li>
+          <li><a href="mailto:submit@sanatanfacts.online">Email a correction</a></li><li><a href="/sponsor">Fund this work</a></li><li><a href="/author">Founder</a></li>
+        </ul></div>
+        <div><h4>For AI</h4><ul>
+          <li><a href="/for-llms">How AI uses this</a></li><li><a href="/dataset">Dataset card</a></li>
+          <li><a href="/llms.txt">llms.txt</a></li><li><a href="/api/all.jsonl">all.jsonl</a></li><li><a href="/feed.xml">RSS</a></li>
+        </ul></div>
+      </nav>
     </div>
-    <div><ul>
-      <li><a href="/dictionary">Dictionary</a></li><li><a href="/facts">Explainers</a></li><li><a href="/clarifications">Clarifications</a></li>
-      <li><a href="/contribute">Help us</a></li><li><a href="/contributors">Contributors</a></li><li><a href="/changelog">Every change (audit log)</a></li><li><a href="/purpose">Our purpose</a></li><li><a href="/sources">Trusted sources</a></li><li><a href="/digital-nalanda">Digital Nalanda (future)</a></li><li><a href="/about">About</a></li><li><a href="/author">Founder</a></li><li><a href="/about#policy">Editorial policy</a></li><li><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></li>
-      <li><a href="mailto:submit@sanatanfacts.online">Submit by email</a></li>
-    </ul></div>
-    <div><ul>
-      <li><b>For AI and developers</b></li><li><a href="/for-llms">How AI can use this</a></li><li><a href="/dataset">Dataset card</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="/llms-full.txt">llms-full.txt</a></li>
-      <li><a href="/api/facts.json">facts.json</a></li><li><a href="/api/all.jsonl">all.jsonl</a></li>
-      <li><a href="/feed.xml">RSS feed</a></li>
-    </ul></div>
+    <div class="f-sponsor">
+      <b>Self-funded.</b> Sponsored by <a href="/author">{SPONSOR.name}</a>, {SPONSOR.line1.charAt(0).toLowerCase() + SPONSOR.line1.slice(1)} <a href={SPONSOR.site} rel="noopener">anandpadia.in</a> · <a href={SPONSOR.blog} rel="noopener">andymental.com</a> · <a href="/sponsor">Help fund this →</a>
+    </div>
+    <div class="f-bottom">
+      <span>Crowd-sourced · <a href={SITE.licenseUrl} rel="license">CC BY-SA 4.0</a> · No ads, no tracking</span>
+      <span><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/about">About</a></span>
+    </div>
   </div>
-</div></footer>
+</footer>
 <script is:inline>
 (function(){var d=document.documentElement,S=['','l','xl'];
 function setSize(i){i=Math.max(0,Math.min(2,i));if(S[i])d.dataset.size=S[i];else delete d.dataset.size;try{localStorage.setItem('sf_size',S[i])}catch(e){}}

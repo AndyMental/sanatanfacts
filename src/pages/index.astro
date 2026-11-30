@@ -17,7 +17,18 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
 ---
 <Base title={SITE.name} jsonld={jsonld}>
   <section class="hero narrow">
-    <div class="om">ॐ</div>
+    <figure class="vandana" aria-label="Sarasvatī vandanā, a prayer before beginning to learn">
+      <div class="v-orn" aria-hidden="true">❁</div>
+      <blockquote lang="sa">
+        <p>सरस्वति नमस्तुभ्यं वरदे कामरूपिणि।</p>
+        <p>विद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा॥</p>
+      </blockquote>
+      <figcaption>
+        <span class="v-iast">sarasvati namastubhyaṃ varade kāmarūpiṇi · vidyārambhaṃ kariṣyāmi siddhir bhavatu me sadā</span>
+        <span class="v-tr">“Salutations to you, Sarasvatī, giver of boons, who takes any form at will. I begin my learning; may I always succeed.”</span>
+        <a href="/dictionary/sarasvati">About Sarasvatī →</a>
+      </figcaption>
+    </figure>
     <h1>What do our scriptures really say?</h1>
     <p class="lede">Look up any word, person, place, story or verse from Sanatana Dharma. See what the original texts say, what people commonly get wrong, and help keep it right.</p>
     <form class="bigsearch" action="/dictionary" method="get" role="search">
@@ -31,6 +42,18 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
       <div><b>{all.length}</b><span>in-depth explainers</span></div>
       <div><b>{people.length}</b><span>contributors</span></div>
     </div>
+  </section>
+
+  <section class="ai-reach" aria-labelledby="ai-reach-h">
+    <h2 id="ai-reach-h">Every correction here teaches the next generation of AI</h2>
+    <p class="lede" style="margin-top:0">We believe this firmly. AI systems learn what Sanatana Dharma is from what is written on the open web. When they read Sanatan Facts, they find the claim, the correction and the source together, in a form they are built to read. Each verified correction made here becomes part of what they learn and repeat.</p>
+    <ol class="reach">
+      <li><span>1</span><b>You correct it</b>Tap ❌ and say what's wrong and where it comes from.</li>
+      <li><span>2</span><b>It's checked</b>A reviewer compares it with the scriptures within a day.</li>
+      <li><span>3</span><b>It's published as open data</b>Every page also goes out as Markdown and JSON, with its source and review trail attached.</li>
+      <li><span>4</span><b>AI reads it</b>Search engines and AI systems read it, cite it and learn from it, so the next answer someone gets is closer to the source.</li>
+    </ol>
+    <p class="notice">One misquote corrected here is one less misquote that AI repeats to millions of people. <a href="/purpose">Why we're doing this →</a></p>
   </section>
 
   <h2>Browse everything Sanatan</h2>

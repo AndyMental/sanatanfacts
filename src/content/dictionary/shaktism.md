@@ -42,7 +42,7 @@ The Ṛgveda's Vāk Sūkta (10.125), spoken by the goddess of speech, is often r
 Śrīvidyā, centred on the Śrīcakra yantra, is a sophisticated Tantric system with Advaitic philosophy. Kālī-kula lineages focus on fierce forms. Bengali poet-saints such as Rāmprasād Sen and Rāmakṛṣṇa made Kālī devotion intensely personal.
 
 ## Common misconceptions
-Western films and colonial writing tied Kālī to murder cults. In living tradition she is a loving if fierce mother.
+Western films and colonial writing tied Kālī to bands of ritual murderers. In living tradition she is a loving if fierce mother.
 
 ## Bottom line
 The Śākta tradition worships the Goddess as supreme reality. It is rooted in the Devī Māhātmya and Tantra and is a central, not marginal, part of Sanatana Dharma.

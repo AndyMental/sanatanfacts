@@ -40,4 +40,4 @@ The Yamunā rises near the Yamunotrī shrine in Uttarakhand, the westernmost of 
 Below Delhi the river carries heavy sewage and industrial load, which produces toxic foam in winter. David Haberman documents how devotees experience this as a crisis of a living goddess.
 
 ## Bottom line
-The Yamunā is a Vedic river and Kṛṣṇa's sacred stream. The Yama–Yamī myth was attached to her later. Her present pollution is a central concern of modern Braj devotion.
+The Yamunā is a Vedic river and Kṛṣṇa's sacred stream. The Yama–Yamī story was attached to her later. Her present pollution is a central concern of modern Braj devotion.

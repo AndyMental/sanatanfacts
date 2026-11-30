@@ -46,4 +46,4 @@ In the Śatapatha Brāhmaṇa, a small fish comes into Manu's hands as he washes
 - **Purāṇas (Matsya, Bhāgavata 8.24):** Matsya is Viṣṇu. The king is Satyavrata, and the fish rescues the Vedas stolen by the demon Hayagrīva.
 
 ## Bottom line
-India's flood story goes back to the Śatapatha Brāhmaṇa and later becomes Viṣṇu's Matsya avatāra. It shares the widespread flood motif with Genesis and Mesopotamian myths, but its theology differs, and no direct borrowing either way has been demonstrated.
+India's flood story goes back to the Śatapatha Brāhmaṇa and later becomes Viṣṇu's Matsya avatāra. It shares the widespread flood motif with Genesis and Mesopotamian flood narratives, but its theology differs, and no direct borrowing either way has been demonstrated.

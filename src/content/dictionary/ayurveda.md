@@ -36,7 +36,7 @@ contributors: [seed-agent]
 ---
 
 ## Overview
-Āyurveda ("knowledge of life") aims at both curing disease and preserving health. It explains the body through three doṣas, vāta, pitta and kapha, seven tissues (dhātus) and digestive fire (agni), and treats with diet, herbs, minerals, cleansing therapies (pañcakarma) and conduct. Its mythical founder is Dhanvantari.
+Āyurveda ("knowledge of life") aims at both curing disease and preserving health. It explains the body through three doṣas, vāta, pitta and kapha, seven tissues (dhātus) and digestive fire (agni), and treats with diet, herbs, minerals, cleansing therapies (pañcakarma) and conduct. Tradition names Dhanvantari as its divine founder.
 
 ## In the sources
 The *Caraka Saṃhitā* focuses on internal medicine and gives a rational method of diagnosis and debate. The *Suśruta Saṃhitā* is famous for surgery, including an early description of nasal reconstruction. Vāgbhaṭa's *Aṣṭāṅgahṛdaya* (c. 7th century) synthesised both. Mineral-mercury pharmacy (rasaśāstra) developed later in medieval times.

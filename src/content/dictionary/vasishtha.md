@@ -32,7 +32,7 @@ contributors: [seed-agent]
 Vasiṣṭha is one of the seven seers (saptarṣi), and the star Mizar in the Big Dipper is named after him. His wife Arundhatī, the faint companion star Alcor, is shown to brides in the wedding rite as a model of marital fidelity.
 
 ## In the sources
-Maṇḍala 7 of the Ṛgveda is credited to Vasiṣṭha and his family. RV 7.18 and 7.83 describe the Battle of the Ten Kings (dāśarājña), in which the Bharata king Sudās, helped by Indra and Vasiṣṭha's prayers, defeats a coalition of tribes. RV 7.33 tells of the Vasiṣṭhas' mythic birth from Mitra and Varuṇa and the apsaras Urvaśī. In the Rāmāyaṇa he is the priest of the Ikṣvāku kings who performs Daśaratha's rites and advises Rāma and Bharata. The epics also tell of his rivalry with Viśvāmitra over the wish-granting cow Nandinī or Śabalā, and of the killing of his hundred sons.
+Maṇḍala 7 of the Ṛgveda is credited to Vasiṣṭha and his family. RV 7.18 and 7.83 describe the Battle of the Ten Kings (dāśarājña), in which the Bharata king Sudās, helped by Indra and Vasiṣṭha's prayers, defeats a coalition of tribes. RV 7.33 tells of the Vasiṣṭhas' divine birth from Mitra and Varuṇa and the apsaras Urvaśī. In the Rāmāyaṇa he is the priest of the Ikṣvāku kings who performs Daśaratha's rites and advises Rāma and Bharata. The epics also tell of his rivalry with Viśvāmitra over the wish-granting cow Nandinī or Śabalā, and of the killing of his hundred sons.
 
 ## Interpretations
 Historians connect the rivalry of the Vasiṣṭha and Viśvāmitra families to the politics of the Bharata tribe, since both appear as Sudās's priests. In tradition, Vasiṣṭha stands for the calm power of brāhmaṇa learning against royal force.

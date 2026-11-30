@@ -52,7 +52,7 @@ The verse addresses **Savitṛ**, the "impeller", a solar deity. The key verb *d
 
 ## Common misconceptions
 - **The prefix.** "Oṃ bhūr bhuvaḥ svaḥ" is a liturgical addition. It is not part of the Ṛgvedic text.
-- **Pseudo-science.** Forwards about "110,000 waves per second" or NASA endorsements have no source.
+- **Unsourced scientific claims.** Forwards about "110,000 waves per second" or NASA endorsements have no source.
 - **Who may chant.** The old restriction came from the rules of initiation, not from the verse itself. Practice today varies by tradition.
 
 ## Bottom line

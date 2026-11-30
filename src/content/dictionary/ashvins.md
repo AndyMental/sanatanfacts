@@ -9,7 +9,7 @@ tags: [vedic, healing, twins, rigveda]
 related: [ushas, surya, nakula, sahadeva, cyavana, ayurveda]
 misconceptions:
   - claim: "The Aśvins are a borrowing of the Greek Dioscuri."
-    correction: "The Aśvins, the Greek Dioscuri and the Baltic 'sons of god' are usually explained as inherited from a shared Indo-European myth of divine twin horsemen, not as a borrowing in either direction. The Aśvins (as Nāsatyas) are already named in the Mitanni treaty of the 14th century BCE."
+    correction: "The Aśvins, the Greek Dioscuri and the Baltic 'sons of god' are usually explained as inherited from a shared Indo-European tradition of divine twin horsemen, not as a borrowing in either direction. The Aśvins (as Nāsatyas) are already named in the Mitanni treaty of the 14th century BCE."
     verdict: incorrect
     seen_on: [other]
     examples: []
@@ -36,7 +36,7 @@ The Aśvins ("horsemen") are twin devas, also called the Nāsatyas, who appear a
 Ṛgveda hymns such as 1.116–1.120 list their rescues: lifting Bhujyu out of the sea, giving Viśpalā an iron leg, restoring sight to Ṛjrāśva, and making the old sage Cyavana young again. In the Brāhmaṇas and the Mahābhārata, Cyavana's wife Sukanyā helps them gain a share of the soma offering, which other devas had denied them for being too close to humans as healers. In the Mahābhārata, Mādrī invokes them and gives birth to the Pāṇḍava twins Nakula and Sahadeva.
 
 ## Interpretations
-Āyurvedic tradition honours the Aśvins as divine physicians in its line of teachers. Comparative mythologists link them with other Indo-European divine twins. The first nakṣatra, Aśvinī, is named after them.
+Āyurvedic tradition honours the Aśvins as divine physicians in its line of teachers. Scholars of comparative Indo-European religion link them with other Indo-European divine twins. The first nakṣatra, Aśvinī, is named after them.
 
 ## Bottom line
-The Aśvins are the Vedic twin healers and rescuers who ride at dawn; they reflect an inherited Indo-European twin myth, not a borrowing from Greece.
+The Aśvins are the Vedic twin healers and rescuers who ride at dawn; they reflect an inherited Indo-European tradition of divine twins, not a borrowing from Greece.

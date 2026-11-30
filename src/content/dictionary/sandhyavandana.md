@@ -35,7 +35,7 @@ contributors: [seed-agent]
 Sandhyā means "junction": the meeting of night and day at dawn, the turning point at noon and the meeting of day and night at dusk. Sandhyāvandana is the core daily ritual for those who have received upanayana. Its main steps are sipping water (ācamana), breath control (prāṇāyāma), sprinkling with water and mantras (mārjana), offering water to the sun (arghya), and repeated recitation (japa) of the Gāyatrī mantra.
 
 ## In the sources
-Manusmṛti 2.101–103 enjoins twilight recitation of the Sāvitrī (Gāyatrī). Taittirīya Āraṇyaka 2.2 explains that the water offered at twilight strikes down the demons (Mandehas) who attack the sun, a myth still recited in commentaries. Procedures differ slightly by Vedic school (śākhā) and region.
+Manusmṛti 2.101–103 enjoins twilight recitation of the Sāvitrī (Gāyatrī). Taittirīya Āraṇyaka 2.2 explains that the water offered at twilight strikes down the demons (Mandehas) who attack the sun, an account still recited in commentaries. Procedures differ slightly by Vedic school (śākhā) and region.
 
 ## Interpretations
 Many teachers present sandhyāvandana as a daily discipline of mindfulness and gratitude to the sun. Reform movements, notably the Ārya Samāj, made a simplified sandhyā available to all.

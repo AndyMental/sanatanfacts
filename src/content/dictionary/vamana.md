@@ -3,7 +3,7 @@ term: "Vāmana"
 devanagari: "वामन"
 iast: "vāmana"
 aliases: ["Vamana", "Trivikrama", "Upendra", "Dwarf avatar"]
-short: "The dwarf avatāra of Viṣṇu, fifth of the Daśāvatāra, who asks King Bali for three steps of land and then grows to span the universe; the myth grows from the Ṛgveda's three strides of Viṣṇu."
+short: "The dwarf avatāra of Viṣṇu, fifth of the Daśāvatāra, who asks King Bali for three steps of land and then grows to span the universe; the story grows from the Ṛgveda's three strides of Viṣṇu."
 category: deity
 tags: [vaishnava, avatara, dashavatara, onam, bali]
 related: [dashavatara, vishnu, bali, onam, prahlada]
@@ -42,7 +42,7 @@ Vāmana, the dwarf, is the fifth avatāra of Viṣṇu and the first in human fo
 The Ṛgveda (1.154) already praises Viṣṇu's three strides through the cosmos. The Śatapatha Brāhmaṇa (1.2.5) tells how Viṣṇu, a dwarf, wins the whole earth for the devas from the asuras. In the Bhāgavata Purāṇa (8.18–23), with no space left for the third step, Bali offers his own head; Viṣṇu sends him to rule the netherworld Sutala and praises his generosity.
 
 ## Interpretations
-Bali is honoured as a great devotee. In Kerala, Onam marks his yearly visit to his people. Readings that frame the myth as caste or ethnic oppression are modern political interpretations, recorded here as such.
+Bali is honoured as a great devotee. In Kerala, Onam marks his yearly visit to his people. Readings that frame the story as caste or ethnic oppression are modern political interpretations, recorded here as such.
 
 ## Bottom line
 Vāmana is Viṣṇu's dwarf avatāra who takes the three worlds in three steps; the texts honour Bali as a devoted king rather than treating him as a villain.

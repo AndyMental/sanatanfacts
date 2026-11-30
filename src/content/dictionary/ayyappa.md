@@ -14,7 +14,7 @@ misconceptions:
     seen_on: [news]
     examples: ["https://en.wikipedia.org/wiki/Entry_of_women_to_Sabarimala"]
   - claim: "Ayyappa is an ancient Vedic or Purāṇic god."
-    correction: "Ayyappa is not found in the major Sanskrit Purāṇas. His story is told in Kerala sources (e.g. the Bhūtanātha Upākhyāna) and folk songs, and his cult merges the older Śāstā tradition of South India with local legends of a prince of Pandalam. His origins are debated by historians."
+    correction: "Ayyappa is not found in the major Sanskrit Purāṇas. His story is told in Kerala sources (e.g. the Bhūtanātha Upākhyāna) and folk songs, and his worship merges the older Śāstā tradition of South India with local legends of a prince of Pandalam. His origins are debated by historians."
     verdict: nuanced
     seen_on: [quora]
     examples: []

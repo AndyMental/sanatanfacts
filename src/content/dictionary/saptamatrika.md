@@ -36,7 +36,7 @@ The Saptamātṛkās, "Seven Mothers", are a group of goddesses who each carry t
 In the Devī Māhātmya (ch. 8) the Śaktis of the gods come forth to help the Devī fight Raktabīja. When Śumbha taunts her for relying on others, she absorbs them into herself, saying she alone exists in the world (ch. 10). In the Mahābhārata, a larger and older set of "mothers" are attendants of Skanda, sometimes dangerous to children.
 
 ## Interpretations
-The Mātṛkās are carved as a row, often flanked by Gaṇeśa and Vīrabhadra, at sites such as Ellora and Elephanta and in many South Indian temples. Scholars see in them a blending of older village mother-goddess cults with Purāṇic Śāktism.
+The Mātṛkās are carved as a row, often flanked by Gaṇeśa and Vīrabhadra, at sites such as Ellora and Elephanta and in many South Indian temples. Scholars see in them a blending of older village mother-goddess traditions with Purāṇic Śāktism.
 
 ## Bottom line
 The Saptamātṛkās are the Śaktis of the devas who fight beside the Devī and merge back into her; they are expressions of her power, not simply wives.

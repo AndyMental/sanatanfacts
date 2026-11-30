@@ -36,7 +36,7 @@ Uṣas is the Dawn, daughter of the sky (*Divo duhitā*), and one of the most vi
 In Ṛgveda 1.113 (Kutsa) and 1.48 and 1.92, and in Vasiṣṭha's hymns in book 7 (7.75–81), Uṣas arrives in a shining chariot drawn by red cows or horses, uncovers the treasures hidden by darkness, rouses people to work and worship, and drives away evil dreams. The poets also note that every dawn wears away a human life, so she is a reminder of time and mortality. She is linked with Sūrya, who follows her, and with the Aśvins, who appear at daybreak.
 
 ## Interpretations
-Uṣas has few temples or cults in later tradition, but the morning *sandhyā* and the dawn hour (*brāhma muhūrta*) keep her theme alive. Scholars treat the Uṣas hymns as some of the finest lyrical poetry of the Vedas.
+Uṣas has few temples or dedicated traditions of worship in later times, but the morning *sandhyā* and the dawn hour (*brāhma muhūrta*) keep her theme alive. Scholars treat the Uṣas hymns as some of the finest lyrical poetry of the Vedas.
 
 ## Bottom line
 Uṣas is the Vedic Dawn goddess, praised in about twenty Ṛgvedic hymns, and clear evidence that goddesses were central to Vedic poetry.

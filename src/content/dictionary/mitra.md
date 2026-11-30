@@ -12,7 +12,7 @@ verses:
     translation: "The only Ṛgvedic hymn addressed to Mitra alone, praising him as the one who brings people together and sustains earth and sky."
 misconceptions:
   - claim: "Vedic Mitra is the same god as the Roman Mithras of the mystery cult."
-    correction: "Vedic Mitra, Avestan Mithra and Roman Mithras share a name, and an Indo-Iranian Mitra is attested (e.g. the Mitanni treaty of c. 1380 BCE names Mitra, Varuṇa, Indra and the Nāsatyas). But the Roman mystery cult developed separately, and scholars debate how much it owes to Iranian Mithra. Treating them as one god is incorrect."
+    correction: "Vedic Mitra, Avestan Mithra and Roman Mithras share a name, and an Indo-Iranian Mitra is attested (e.g. the Mitanni treaty of c. 1380 BCE names Mitra, Varuṇa, Indra and the Nāsatyas). But the Roman mystery religion developed separately, and scholars debate how much it owes to Iranian Mithra. Treating them as one god is incorrect."
     verdict: nuanced
     seen_on: [other]
     examples: []
@@ -39,4 +39,4 @@ Only one Ṛgvedic hymn (3.59) is addressed to Mitra alone. Elsewhere Mitra and 
 Thieme and others argued that *mitra* in the Vedas means "contract" or "alliance" personified. The Mitanni treaty from Anatolia (14th century BCE), which invokes Mitra, Varuṇa, Indra and the Nāsatyas, is important evidence for the age of these deities.
 
 ## Bottom line
-Mitra is the Vedic deva of friendship and contract, usually paired with Varuṇa; he shares a name, but not a cult, with Roman Mithras.
+Mitra is the Vedic deva of friendship and contract, usually paired with Varuṇa; he shares a name, but not a tradition of worship, with Roman Mithras.

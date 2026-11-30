@@ -42,4 +42,4 @@ The Nāyaṉmārs Appar, Sambandar and Sundarar, and Māṇikkavācakar in the T
 The temple is run by the Podhu Dīkṣitars, a hereditary priestly community. In 2014 the Supreme Court set aside the Tamil Nadu government's takeover of its administration.
 
 ## Bottom line
-Chidambaram is the dance-temple of Śiva and the "space" shrine of the Pañca Bhūta Sthalas. Claims about magnetic equators and exact temple alignments are modern myths.
+Chidambaram is the dance-temple of Śiva and the "space" shrine of the Pañca Bhūta Sthalas. Claims about magnetic equators and exact temple alignments are modern misconceptions.

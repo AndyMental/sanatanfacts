@@ -40,10 +40,10 @@ Families and communities install a clay image of Gaṇeśa, consecrate it, worsh
 The Gaṇeśa and Mudgala Purāṇas (medieval Gāṇapatya texts) glorify Gaṇeśa and his worship on caturthī days. A well-known custom forbids looking at the moon on this night, linked to the moon mocking Gaṇeśa and to the Syamantaka jewel story, where Kṛṣṇa is falsely accused.
 
 ## Interpretations
-Paul Courtright's study analyses Gaṇeśa's mythology and the festival. Historians such as Richard Cashman describe how Tilak used the festival in Pune to build a mass nationalist movement.
+Paul Courtright's study analyses the sacred stories of Gaṇeśa and the festival. Historians such as Richard Cashman describe how Tilak used the festival in Pune to build a mass nationalist movement.
 
 ## Common misconceptions
-The public pandal form is about 130 years old, and modern plaster idols are not traditional.
+The public pandal form is about 130 years old, and modern plaster-of-Paris mūrtis are not traditional.
 
 ## Bottom line
 Gaṇeśa Caturthī celebrates Gaṇeśa's birth with worship of clay images and their immersion. Its huge public form dates from Tilak's revival in 1893.

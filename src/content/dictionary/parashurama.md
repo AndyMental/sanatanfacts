@@ -9,7 +9,7 @@ tags: [vaishnava, avatara, dashavatara, chiranjivi, mahabharata]
 related: [dashavatara, vishnu, jamadagni, kartavirya-arjuna, bhishma, karna, drona]
 misconceptions:
   - claim: "Paraśurāma's story proves brahmins committed genocide of kṣatriyas, or that he is a symbol of caste supremacy."
-    correction: "The Mahābhārata says Paraśurāma killed the kṣatriyas twenty-one times after the Haihaya king Kārtavīrya Arjuna's sons murdered his father; it also says new kṣatriya lines were reborn, so the story is mythic rather than historical. The epic itself portrays Paraśurāma ambiguously: he renounces violence, gives away the earth to Kaśyapa, and teaches kṣatriyas such as Bhīṣma and Karṇa. Modern caste readings, both celebratory and critical, are interpretations."
+    correction: "The Mahābhārata says Paraśurāma killed the kṣatriyas twenty-one times after the Haihaya king Kārtavīrya Arjuna's sons murdered his father; it also says new kṣatriya lines were reborn, so the story belongs to sacred narrative rather than to history. The epic itself portrays Paraśurāma ambiguously: he renounces violence, gives away the earth to Kaśyapa, and teaches kṣatriyas such as Bhīṣma and Karṇa. Modern caste readings, both celebratory and critical, are interpretations."
     verdict: nuanced
     seen_on: [news, x]
     examples: []

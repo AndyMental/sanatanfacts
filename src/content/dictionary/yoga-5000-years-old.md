@@ -36,7 +36,7 @@ contributors: [seed-agent]
 "5,000 years" appears in tourism brochures, International Yoga Day messaging and studio websites. The figure points to the Indus (Harappan) civilisation of about 2600–1900 BCE.
 
 ## The evidence
-- **Archaeology:** a handful of seals show seated figures. The best known is the so-called Pashupati seal. Without a deciphered script, identifying it with a yogī or with Śiva is an interpretation, not a finding. Samuel (2008) concludes that there is no clear evidence of yoga in the Indus material.
+- **Archaeology:** a handful of seals show seated figures. The best known is the seal often called the "Pashupati seal". Without a deciphered script, identifying it with a yogī or with Śiva is an interpretation, not a finding. Samuel (2008) concludes that there is no clear evidence of yoga in the Indus material.
 - **Vedic texts:** the Ṛgveda describes ecstatic ascetics (*muni*, *keśin*, RV 10.136) and *tapas*. These are precursors, not a yoga system.
 - **Upaniṣads:** the Kaṭha defines yoga as the "steady holding of the senses" (2.3.11), and the Śvetāśvatara describes posture, breath control and meditation (2.8–15). These date to roughly the 5th–3rd centuries BCE.
 - **Systematisation:** Patañjali's Yoga Sūtra is usually dated c. 400 CE. Haṭha-yoga texts with many postures come from the 11th century onward.

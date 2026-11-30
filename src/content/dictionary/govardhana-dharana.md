@@ -39,7 +39,7 @@ contributors: [seed-agent]
 The cowherds prepare their yearly offering to Indra, bringer of rain. The young Kṛṣṇa questions it. Their livelihood is cows and pasture, he says, so let them worship Govardhana, the hill that feeds them, along with the cows and the brāhmaṇas. The festival held as he proposes becomes Govardhana Pūjā, also called Annakūṭa. Indra, insulted, sends torrential rain. Kṛṣṇa lifts the hill and holds it up like an umbrella for seven days while the whole of Vraja shelters under it. Indra concedes, and Surabhi and Indra consecrate Kṛṣṇa as Govinda.
 
 ## In the sources
-The episode appears in the Harivaṃśa, the Viṣṇu Purāṇa and the Bhāgavata. Historians of religion often read it as reflecting the rise of Kṛṣṇa devotion over the older Vedic Indra cult.
+The episode appears in the Harivaṃśa, the Viṣṇu Purāṇa and the Bhāgavata. Historians of religion often read it as reflecting the rise of Kṛṣṇa devotion over the older Vedic worship of Indra.
 
 ## Bottom line
 Kṛṣṇa's lifting of Govardhana is told in the Harivaṃśa, the Viṣṇu Purāṇa and Bhāgavata 10.24–27. It is the origin of Govardhana Pūjā and of the names Giridhārī and Govinda. The "little finger" detail is iconographic convention.

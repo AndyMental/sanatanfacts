@@ -3,7 +3,7 @@ term: "Taj Mahal was 'Tejo Mahālaya'"
 aliases: ["Tejo Mahalaya", "Taj Mahal Shiva temple theory", "P. N. Oak theory"]
 short: "The claim that the Taj Mahal was originally a Śiva temple called 'Tejo Mahālaya' comes from P. N. Oak's 1989 book. Courts have dismissed related petitions, and the ASI has told a court the monument is a tomb. The verdict: unsupported."
 category: statement
-tags: [taj-mahal, history, myth, law, asi]
+tags: [taj-mahal, history, misconception, law, asi]
 related: [ayodhya, kashi]
 misconceptions:
   - claim: "The Taj Mahal was a Rajput-built Śiva temple, 'Tejo Mahālaya', which Shah Jahan only converted."
@@ -12,7 +12,7 @@ misconceptions:
     seen_on: [whatsapp, youtube, x, news]
     examples: ["https://dailypioneer.com/law-justice/allahabad-high-court-seeks-centre-asi-response-in-tejo-mahalaya-claim-over-taj-mahal"]
   - claim: "Courts have accepted, or are about to accept, that the locked rooms hide Śiva idols."
-    correction: "In May 2022 the Allahabad High Court dismissed a plea to open the 22 basement rooms, saying history is a matter for research, not writ petitions. In Oct 2022 the Supreme Court dismissed the appeal as 'publicity interest litigation'. The ASI published photographs of the cells showing conservation work, not idols. In an Agra civil suit the ASI called the temple contention 'concocted'."
+    correction: "In May 2022 the Allahabad High Court dismissed a plea to open the 22 basement rooms, saying history is a matter for research, not writ petitions. In Oct 2022 the Supreme Court dismissed the appeal as 'publicity interest litigation'. The ASI published photographs of the cells showing conservation work, not mūrtis. In an Agra civil suit the ASI called the temple contention 'concocted'."
     verdict: incorrect
     seen_on: [news, x, whatsapp]
     examples: ["https://www.deccanherald.com/india/supreme-court-dismisses-publicity-interest-litigation-on-taj-mahal-1155609.html", "https://theprint.in/india/dont-mock-pils-allahabad-high-court-dismisses-plea-to-open-locked-rooms-in-taj-mahal/952971", "https://www.thequint.com/news/india/taj-mahal-is-not-a-temple-to-shiva-but-tomb-asi"]
@@ -41,4 +41,4 @@ P. N. Oak (1917–2007), founder of an "Institute for Rewriting Indian History",
 - **Courts and the ASI.** The ASI stated in court in 2017 that the monument is a tomb, and the 2022 petitions were dismissed at both the High Court and the Supreme Court.
 
 ## Bottom line
-No primary source, excavation or architectural feature supports "Tejo Mahālaya". The Taj Mahal is a 17th-century Mughal mausoleum on land acquired from a Rajput ruler. sanatanfacts.online corrects myths in every direction, and this one is unsupported.
+No primary source, excavation or architectural feature supports "Tejo Mahālaya". The Taj Mahal is a 17th-century Mughal mausoleum on land acquired from a Rajput ruler. sanatanfacts.online corrects misconceptions in every direction, and this one is unsupported.

@@ -12,12 +12,12 @@ verses:
     translation: "Among army commanders I am Skanda."
 misconceptions:
   - claim: "Murugan is a purely Tamil god unrelated to the Sanskrit Skanda, or the reverse: Murugan is just Skanda imported into Tamil Nadu."
-    correction: "Sangam literature (e.g. Tirumurukāṟṟuppaṭai) celebrates Murugan as a Tamil god of the hills, youth and love with his own cult. Over the early centuries CE he merged with the Sanskrit Skanda-Kārttikeya of the Mahābhārata and Kumārasambhava. Both strands are real and today form one deity."
+    correction: "Sangam literature (e.g. Tirumurukāṟṟuppaṭai) celebrates Murugan as a Tamil god of the hills, youth and love with his own tradition of worship. Over the early centuries CE he merged with the Sanskrit Skanda-Kārttikeya of the Mahābhārata and Kumārasambhava. Both strands are real and today form one deity."
     verdict: nuanced
     seen_on: [reddit, x]
     examples: []
   - claim: "Kārttikeya is not worshipped in North India because of a curse that women must not see him."
-    correction: "There are local traditions (e.g. at Pehowa, Haryana) that women do not enter his shrine, connected with his celibacy in North Indian versions. But his reduced northern cult is mostly a historical shift; he was widely worshipped in the north in the Kuṣāṇa and Gupta periods. A single curse does not explain it."
+    correction: "There are local traditions (e.g. at Pehowa, Haryana) that women do not enter his shrine, connected with his celibacy in North Indian versions. But his reduced worship in the north is mostly a historical shift; he was widely worshipped in the north in the Kuṣāṇa and Gupta periods. A single curse does not explain it."
     verdict: nuanced
     seen_on: [quora]
     examples: []

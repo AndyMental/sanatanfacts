@@ -9,7 +9,7 @@ tags: [tirtha, char-dham, vaishnava, jagannatha, ratha-yatra, odisha]
 related: [char-dham, sapta-puri, konark, jagannatha]
 misconceptions:
   - claim: "The Jagannātha temple is proven to be a converted Buddhist shrine housing the Buddha's tooth relic."
-    correction: "This 19th-century theory (Cunningham, Fergusson) rests on symbolic parallels such as the triad compared to the Buddhist Triratna and the chariot festival. No inscription or excavation confirms it. Scholars also propose tribal (Śabara), Jain and Vaiṣṇava strands, and the cult is best seen as a synthesis."
+    correction: "This 19th-century theory (Cunningham, Fergusson) rests on symbolic parallels such as the triad compared to the Buddhist Triratna and the chariot festival. No inscription or excavation confirms it. Scholars also propose tribal (Śabara), Jain and Vaiṣṇava strands, and the tradition is best seen as a synthesis."
     verdict: disputed
     seen_on: [youtube, quora]
     examples: []
@@ -42,7 +42,7 @@ Purī, on the Bay of Bengal, is Puruṣottama-kṣetra or Śrī-kṣetra, the ab
 The wooden images are periodically renewed in the Navakalevara rite. Each summer the deities ride huge chariots in the Ratha Yātrā to the Guṇḍicā temple. The temple kitchen's mahāprasāda is shared across caste lines. Entry to the sanctum is restricted by temple custom to those the temple recognises as followers of Sanatana Dharma.
 
 ## Interpretations
-The Skanda Purāṇa's Puruṣottama-māhātmya gives the foundation legend of King Indradyumna and the log washed up from the sea. Historians see the cult as drawing together Śabara tribal worship, Vaiṣṇava theology and royal Gaṅga ideology, as Eschmann, Kulke and Tripathi argue. The Buddhist-origin theory remains speculative.
+The Skanda Purāṇa's Puruṣottama-māhātmya gives the foundation legend of King Indradyumna and the log washed up from the sea. Historians see the Jagannātha tradition as drawing together Śabara tribal worship, Vaiṣṇava theology and royal Gaṅga ideology, as Eschmann, Kulke and Tripathi argue. The Buddhist-origin theory remains speculative.
 
 ## Bottom line
-Purī is a Cār Dhām with a living, distinctive Jagannātha cult. Viral "miracles" about shadows, flags and birds are unverified, and it is not one of the Sapta Purī.
+Purī is a Cār Dhām with a living, distinctive Jagannātha tradition. Viral "miracles" about shadows, flags and birds are unverified, and it is not one of the Sapta Purī.

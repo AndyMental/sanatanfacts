@@ -9,7 +9,7 @@ tags: [vaishnava, avatara, dashavatara, bhudevi]
 related: [dashavatara, vishnu, bhudevi, hiranyaksha, prajapati, narasimha]
 misconceptions:
   - claim: "Varāha lifting the earth from the ocean proves the texts thought the earth was flat, or that it 'proves' the texts knew the earth is round."
-    correction: "Both claims read cosmology into a myth. The earth in the story is Bhūdevī, a goddess, rescued from the cosmic waters of dissolution; the imagery is about creation and rescue, not the planet's shape. Purāṇic cosmology elsewhere has its own complex model, and later Indian astronomers (e.g. Āryabhaṭa) wrote of a spherical earth, but the Varāha myth is not an astronomical statement."
+    correction: "Both claims read cosmology into a sacred story. The earth in the story is Bhūdevī, a goddess, rescued from the cosmic waters of dissolution; the imagery is about creation and rescue, not the planet's shape. Purāṇic cosmology elsewhere has its own complex model, and later Indian astronomers (e.g. Āryabhaṭa) wrote of a spherical earth, but the Varāha account is not an astronomical statement."
     verdict: misinterpreted
     seen_on: [reddit, whatsapp, youtube]
     examples: []
@@ -35,7 +35,7 @@ Varāha, the boar, is the third avatāra of Viṣṇu. When the earth sank into 
 In the Taittirīya Saṃhitā and the Brāhmaṇas a boar (sometimes named Emūṣa) raises the earth from the waters, and the deed is connected with Prajāpati. The Viṣṇu Purāṇa (1.4) and Bhāgavata Purāṇa (3.13 and 3.18–19) make the boar Viṣṇu and add the fight with Hiraṇyākṣa, brother of Hiraṇyakaśipu, whom Narasiṃha later kills. Varāha and Bhūdevī are the parents of Naraka in some Purāṇas.
 
 ## Interpretations
-Varāha was especially important in the Gupta period: the huge relief at Udayagiri (Madhya Pradesh, early 5th century) and the colossal boar at Eran are celebrated works. Kings used Varāha as a symbol of rescuing the earth (the kingdom). The image of the earth lifted from the waters is a creation and rescue myth, not a statement about the shape of the planet.
+Varāha was especially important in the Gupta period: the huge relief at Udayagiri (Madhya Pradesh, early 5th century) and the colossal boar at Eran are celebrated works. Kings used Varāha as a symbol of rescuing the earth (the kingdom). The image of the earth lifted from the waters is a creation and rescue narrative, not a statement about the shape of the planet.
 
 ## Bottom line
 Varāha is Viṣṇu's boar avatāra who rescues the earth goddess from the cosmic waters; reading it as proof of a flat or round earth goes beyond the text.

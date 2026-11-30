@@ -37,7 +37,7 @@ Hiraṇyakaśipu hates Viṣṇu, who killed his brother Hiraṇyākṣa. Throug
 The Bhāgavata's Book 7 is the classic version, and Prahlāda's hymn (7.9) is one of the great devotional poems. The Viṣṇu Purāṇa gives the fullest list of persecutions. The figure of Holikā does not appear in either.
 
 ## Interpretations
-Vaiṣṇava tradition makes Prahlāda the exemplar of bhakti. Narasiṃha shows that the Lord's protection reaches past every loophole. Soifer and other scholars trace the myth's development from older Vedic references to Viṣṇu's victories.
+Vaiṣṇava tradition makes Prahlāda the exemplar of bhakti. Narasiṃha shows that the Lord's protection reaches past every loophole. Soifer and other scholars trace the story's development from older Vedic references to Viṣṇu's victories.
 
 ## Bottom line
 Prahlāda's devotion and Narasiṃha's appearance from the pillar are Purāṇic (Viṣṇu Purāṇa, Bhāgavata Book 7). Holikā's burning is a later festival tradition, not part of those texts.

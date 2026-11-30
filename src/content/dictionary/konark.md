@@ -3,13 +3,13 @@ term: "Konārk Sun Temple"
 devanagari: "कोणार्क"
 iast: "koṇārka"
 aliases: ["Konark", "Konarak", "Black Pagoda", "Surya Temple Konark", "Arka Kshetra"]
-short: "The Konārk Sun temple in Odisha, built around 1250 by the Eastern Gaṅga king Narasiṃhadeva I, is conceived as Sūrya's chariot with 24 carved wheels and seven horses. The 'floating idol held by a giant magnet' story is legend."
+short: "The Konārk Sun temple in Odisha, built around 1250 by the Eastern Gaṅga king Narasiṃhadeva I, is conceived as Sūrya's chariot with 24 carved wheels and seven horses. The story of a mūrti floating in the air, held by a giant magnet, is legend."
 category: place
 tags: [surya, temple, odisha, eastern-ganga, unesco]
 related: [puri, khajuraho, ellora-kailasa]
 misconceptions:
   - claim: "A 52-ton magnet at the top of the temple made the idol float and pulled ships ashore until the Portuguese removed it, which caused the temple to collapse."
-    correction: "No contemporary text or archaeological find supports a magnet. Historians attribute the collapse of the main tower to structural failure, foundation problems and possibly deliberate damage. A similar floating-idol trope is told of Somnāth, which suggests a wandering legend."
+    correction: "No contemporary text or archaeological find supports a magnet. Historians attribute the collapse of the main tower to structural failure, foundation problems and possibly deliberate damage. A similar floating-image trope is told of Somnāth, which suggests a wandering legend."
     verdict: incorrect
     seen_on: [youtube, instagram, news]
     examples: ["https://www.orissapost.com/this-sea-side-indian-temple-could-pull-ships-towards-its-shores/amp/", "https://www.savaari.com/blog/mystery-of-the-konark-sun-temple/"]
@@ -40,4 +40,4 @@ The walls show musicians, dancers, kings, animals, daily life and amorous couple
 The Sāmba Purāṇa links Sun worship at Koṇārka (Mitravana) to Kṛṣṇa's son Sāmba, who was cured of leprosy by Sūrya. The temple itself is historical, of the 13th century.
 
 ## Bottom line
-Konārk is a 13th-century marvel of Sun-temple architecture, a UNESCO site since 1984. Its "magnet" and "floating idol" stories are folklore, not history.
+Konārk is a 13th-century marvel of Sun-temple architecture, a UNESCO site since 1984. Its stories of a magnet and a floating mūrti are folklore, not history.

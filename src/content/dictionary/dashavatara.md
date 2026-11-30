@@ -43,7 +43,7 @@ contributors: [seed-agent]
 The Daśāvatāra are the ten best-known "descents" of Viṣṇu. The most common list today is: Matsya (fish), Kūrma (tortoise), Varāha (boar), Narasiṃha (man-lion), Vāmana (dwarf), Paraśurāma, Rāma, Kṛṣṇa or Balarāma, Buddha, and Kalki (still to come).
 
 ## In the sources
-The avatāra principle is stated in Gītā 4.7–8. The Bhāgavata Purāṇa (1.3) gives twenty-two avatāras, including Kapila, Ṛṣabha, Dhanvantari, Mohinī and Vyāsa, and adds that they are innumerable. Fixed lists of ten appear in several Purāṇas and became popular through Jayadeva's 12th-century Gītagovinda hymn "Pralaya payodhi jale". Several early avatāras (fish, tortoise, boar, dwarf) grow out of Vedic and Brāhmaṇa myths about Prajāpati or Viṣṇu.
+The avatāra principle is stated in Gītā 4.7–8. The Bhāgavata Purāṇa (1.3) gives twenty-two avatāras, including Kapila, Ṛṣabha, Dhanvantari, Mohinī and Vyāsa, and adds that they are innumerable. Fixed lists of ten appear in several Purāṇas and became popular through Jayadeva's 12th-century Gītagovinda hymn "Pralaya payodhi jale". Several early avatāras (fish, tortoise, boar, dwarf) grow out of Vedic and Brāhmaṇa accounts about Prajāpati or Viṣṇu.
 
 ## Interpretations
 Temples and paintings often show the ten in a row, as at Deogarh, Ellora and countless South Indian gateways. Lists vary by region: some substitute Viṭṭhala or Jagannātha for Buddha. Modern writers sometimes compare the sequence to biological evolution; this is an analogy, not a claim the Purāṇas make.

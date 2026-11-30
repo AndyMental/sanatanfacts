@@ -36,7 +36,7 @@ contributors: [seed-agent]
 Prajāpati, "lord of offspring/creatures", is the creator deva who rises to prominence at the end of the Vedic period. The Hiraṇyagarbha hymn (RV 10.121) asks, verse after verse, "to which god (*kasmai devāya*) shall we offer?", and the final verse answers: Prajāpati.
 
 ## In the sources
-In the Brāhmaṇas, especially the Śatapatha Brāhmaṇa, Prajāpati creates the worlds by *tapas* (heat, austerity), becomes exhausted and falls apart after creation, and is restored through the fire altar (*agnicayana*), which is identified with his body and with the year. The question-word *ka* ("who?") itself became a name for him. Some Brāhmaṇa myths of a boar and a tortoise associated with Prajāpati later fed into the Varāha and Kūrma avatāras of Viṣṇu.
+In the Brāhmaṇas, especially the Śatapatha Brāhmaṇa, Prajāpati creates the worlds by *tapas* (heat, austerity), becomes exhausted and falls apart after creation, and is restored through the fire altar (*agnicayana*), which is identified with his body and with the year. The question-word *ka* ("who?") itself became a name for him. Some Brāhmaṇa accounts of a boar and a tortoise associated with Prajāpati later fed into the Varāha and Kūrma avatāras of Viṣṇu.
 
 ## Interpretations
 In the epics and Purāṇas the creator function passes to Brahmā, who is often called Prajāpati, while the plural *prajāpatis* are the sages who generate living beings. Scholars see Prajāpati as a bridge from the Vedic pantheon to the later idea of a single creator.

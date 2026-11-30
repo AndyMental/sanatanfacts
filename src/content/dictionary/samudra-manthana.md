@@ -15,7 +15,7 @@ misconceptions:
     seen_on: [youtube, instagram]
     examples: []
   - claim: "The Bhāgavata or Viṣṇu Purāṇa says drops of amṛta fell at Prayāga, Haridvāra, Ujjain and Nāsik, founding the Kumbha Melā."
-    correction: "The classical manthana narratives do not contain the four-drops story. The link between the churning and the Kumbha Melā sites is a later tradition attached to the festival; historians of the Melā treat it as a comparatively late charter myth."
+    correction: "The classical manthana narratives do not contain the four-drops story. The link between the churning and the Kumbha Melā sites is a later tradition attached to the festival; historians of the Melā treat it as a comparatively late founding legend (what scholars call a 'charter myth')."
     verdict: misattributed
     seen_on: [news, youtube]
     examples: []

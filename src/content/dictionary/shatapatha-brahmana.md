@@ -40,4 +40,4 @@ The Śatapatha Brāhmaṇa is the largest and most important Brāhmaṇa. The **
 The beef passage (ŚB 3.1.2) is real but sits in a rule about the consecrated sacrificer; it is quoted on both sides of modern debates. The exact verse number within 3.1.2 is not given here and should be checked.
 
 ## Bottom line
-The Śatapatha is the White Yajurveda's great ritual commentary, c. 800–600 BCE, a source for the flood myth, the Agnicayana and the Bṛhadāraṇyaka Upaniṣad.
+The Śatapatha is the White Yajurveda's great ritual commentary, c. 800–600 BCE, a source for the flood narrative, the Agnicayana and the Bṛhadāraṇyaka Upaniṣad.

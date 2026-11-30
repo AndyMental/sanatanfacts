@@ -35,7 +35,7 @@ contributors: [seed-agent]
 ---
 
 ## Overview
-In the developed myth, Satī, daughter of Dakṣa, immolates herself after her father insults Śiva at his sacrifice. Grief-stricken, Śiva wanders carrying her body, and Viṣṇu cuts it apart with his discus to end the cosmic disturbance. Each place where a part fell became a pīṭha, where the Goddess is worshipped with a Bhairava (a form of Śiva) as guardian.
+In the developed Purāṇic account, Satī, daughter of Dakṣa, immolates herself after her father insults Śiva at his sacrifice. Grief-stricken, Śiva wanders carrying her body, and Viṣṇu cuts it apart with his discus to end the cosmic disturbance. Each place where a part fell became a pīṭha, where the Goddess is worshipped with a Bhairava (a form of Śiva) as guardian.
 
 ## In the sources
 D. C. Sircar's classic study traces the evolution of the lists. Early Tantric texts such as the Kubjikāmata and the Buddhist Hevajra Tantra name four principal pīṭhas (Oḍḍiyāna, Jālandhara, Pūrṇagiri, Kāmarūpa). Later Purāṇic and Tantric works expand the list to 51 or 108. The Pīṭhanirṇaya's 51 pairs each pīṭha with a letter of the alphabet, giving the network a mantric logic.
@@ -44,4 +44,4 @@ D. C. Sircar's classic study traces the evolution of the lists. Early Tantric te
 Well-known pīṭhas include Kāmākhyā (Assam), Kālīghāṭ (Kolkata), Hiṅglāj (Balochistan, Pakistan), Jessoreśvarī (Bangladesh), Guhyeśvarī (Kathmandu) and Jvālāmukhī (Himachal Pradesh), plus Mānasa (Tibet) and Laṅkā in some lists.
 
 ## Bottom line
-The Śakti Pīṭhas form a pan-South-Asian network of Goddess shrines. Their number and identities vary by text, and their founding myth is a later Purāṇic-Tantric elaboration of the Dakṣa story.
+The Śakti Pīṭhas form a pan-South-Asian network of Goddess shrines. Their number and identities vary by text, and their founding story is a later Purāṇic-Tantric elaboration of the Dakṣa story.

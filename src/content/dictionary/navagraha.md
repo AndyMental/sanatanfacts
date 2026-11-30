@@ -37,7 +37,7 @@ contributors: [seed-agent]
 The Navagraha are nine celestial deities of Jyotiṣa (Indian astronomy-astrology): Sūrya (Sun), Candra (Moon), Maṅgala (Mars), Budha (Mercury), Bṛhaspati (Jupiter), Śukra (Venus), Śani (Saturn), and the shadow-grahas Rāhu and Ketu (the ascending and descending lunar nodes). Many temples, especially in the south, have a Navagraha shrine where the nine images face different directions.
 
 ## In the sources
-The full list of nine is post-Vedic. The Yājñavalkya Smṛti describes a *graha-śānti* rite to pacify the nine. Varāhamihira (6th century) systematised Jyotiṣa. The myth of Rāhu and Ketu comes from the churning of the ocean (e.g. Viṣṇu Purāṇa, Bhāgavata 8.9): the asura Svarbhānu drinks the amṛta in disguise, Viṣṇu as Mohinī cuts off his head, and the immortal head (Rāhu) and body (Ketu) swallow the Sun and Moon at eclipses.
+The full list of nine is post-Vedic. The Yājñavalkya Smṛti describes a *graha-śānti* rite to pacify the nine. Varāhamihira (6th century) systematised Jyotiṣa. The story of Rāhu and Ketu comes from the churning of the ocean (e.g. Viṣṇu Purāṇa, Bhāgavata 8.9): the asura Svarbhānu drinks the amṛta in disguise, Viṣṇu as Mohinī cuts off his head, and the immortal head (Rāhu) and body (Ketu) swallow the Sun and Moon at eclipses.
 
 ## Interpretations
 The Navagraha are worshipped to soften difficult planetary periods. Tamil Nadu has a famous circuit of nine Navagraha temples near Kumbakonam. Scholars such as Pingree trace Greek influence on later Indian horoscopic astrology. Whether the grahas affect human lives is a matter of belief.

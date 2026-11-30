@@ -3,19 +3,19 @@ term: "Dakṣa Yajña and Satī"
 devanagari: "दक्ष यज्ञ"
 iast: "dakṣa yajña"
 aliases: ["Daksha yagya", "Sati's self-immolation", "Destruction of Daksha's sacrifice", "Virabhadra"]
-short: "Dakṣa holds a great sacrifice and excludes his son-in-law Śiva. His daughter Satī, insulted, gives up her body through yogic fire, and Śiva's Vīrabhadra destroys the rite. Satī was not a widow, and the myth is not the textual origin of the practice later called ‘sati’."
+short: "Dakṣa holds a great sacrifice and excludes his son-in-law Śiva. His daughter Satī, insulted, gives up her body through yogic fire, and Śiva's Vīrabhadra destroys the rite. Satī was not a widow, and the story is not the textual origin of the practice later called ‘sati’."
 category: story
 tags: [purana, shiva, sati, daksha, virabhadra, shakti-pitha, women]
 related: [sati, shiva, parvati, shakti-pitha, sati-practice]
 verses: []
 misconceptions:
   - claim: "Widow-burning (sati) originates in, or is sanctioned by, the story of Goddess Satī."
-    correction: "Satī dies while her husband Śiva is alive. In the Bhāgavata she gives up her body through yogic fire in protest at her father's insult, not on a husband's pyre. Śiva then mourns and avenges her. The practice later took her name, ‘satī’ meaning a virtuous woman, but the myth describes no widow and no funeral pyre. The historical origins of widow-burning are separate and debated."
+    correction: "Satī dies while her husband Śiva is alive. In the Bhāgavata she gives up her body through yogic fire in protest at her father's insult, not on a husband's pyre. Śiva then mourns and avenges her. The practice later took her name, ‘satī’ meaning a virtuous woman, but the story describes no widow and no funeral pyre. The historical origins of widow-burning are separate and debated."
     verdict: incorrect
     seen_on: [news, textbook, reddit]
     examples: []
   - claim: "Śiva was excluded from Vedic sacrifice from the start, so the story records a ‘Vedic versus non-Vedic’ war."
-    correction: "Rudra's uneasy share in the sacrifice is an old theme, and some scholars do read the myth as reflecting tension between Vedic ritualists and Śaiva devotion. But this is an interpretation. The texts themselves present a family insult, and the story ends with Dakṣa restored and Śiva's share affirmed."
+    correction: "Rudra's uneasy share in the sacrifice is an old theme, and some scholars do read the story as reflecting tension between Vedic ritualists and Śaiva devotion. But this is an interpretation. The texts themselves present a family insult, and the story ends with Dakṣa restored and Śiva's share affirmed."
     verdict: disputed
     seen_on: [academia]
     examples: []
@@ -43,4 +43,4 @@ Dakṣa Prajāpati resents Śiva, who did not rise to greet him in an assembly. 
 The Mahābhārata's Śānti Parva has the destruction of Dakṣa's sacrifice by Śiva's forces. The Purāṇas, notably Bhāgavata 4.2–7 and the Śiva Purāṇa, add Satī's death. The Śakti Pīṭha dismemberment comes from later Purāṇic and Tantric layers.
 
 ## Bottom line
-Satī's death in the Dakṣa story is a protest against her father's insult to her living husband. It is not widow-burning, and the myth does not command or describe the later practice that borrowed her name.
+Satī's death in the Dakṣa story is a protest against her father's insult to her living husband. It is not widow-burning, and the story does not command or describe the later practice that borrowed her name.

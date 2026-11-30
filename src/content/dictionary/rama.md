@@ -12,7 +12,7 @@ verses:
     translation: "Of purifiers I am the wind; of wielders of weapons I am Rāma."
 misconceptions:
   - claim: "Rāma is only a mythical figure; there is nothing more to say."
-    correction: "Two different questions are often mixed. As a matter of faith, hundreds of millions worship Rāma as God incarnate. As a matter of history, there is no independent archaeological or inscriptional proof of the events of the Rāmāyaṇa, and scholars differ on whether a historical prince lies behind the epic. In 2007 an Archaeological Survey of India affidavit in the Ram Setu case was widely reported as calling Rāma mythical; it was withdrawn. A neutral statement keeps faith and historicity apart."
+    correction: "Two different questions are often mixed. As a matter of faith, hundreds of millions worship Rāma as God incarnate. As a matter of history, there is no independent archaeological or inscriptional proof of the events of the Rāmāyaṇa, and scholars differ on whether a historical prince lies behind the epic. In 2007 an Archaeological Survey of India affidavit in the Ram Setu case was widely reported as calling Rāma 'mythical'; it was withdrawn. A neutral statement keeps faith and historicity apart."
     verdict: nuanced
     seen_on: [news, reddit]
     examples: ["https://www.dnaindia.com/india/report-centre-denies-existence-of-rama-or-ramayana-1120996/amp"]

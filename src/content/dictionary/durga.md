@@ -17,7 +17,7 @@ misconceptions:
     seen_on: [textbook, film-tv]
     examples: []
   - claim: "Durgā Pūjā celebrates the killing of an indigenous (Asura) king."
-    correction: "This is a modern counter-reading by some Asur, Santhal and Bahujan groups who honour Mahiṣāsura as an ancestor; their view deserves to be recorded. The textual tradition (Devī Māhātmya, c. 5th–6th century CE) presents Mahiṣa as a cosmic demon, not a historical king, and there is no historical evidence for a real king behind the myth."
+    correction: "This is a modern counter-reading by some Asur, Santhal and Bahujan groups who honour Mahiṣāsura as an ancestor; their view deserves to be recorded. The textual tradition (Devī Māhātmya, c. 5th–6th century CE) presents Mahiṣa as a cosmic demon, not a historical king, and there is no historical evidence for a real king behind the story."
     verdict: disputed
     seen_on: [news]
     examples: ["https://m.thewire.in/article/labour/why-the-asur-community-in-bengal-mourns-during-durga-puja/amp", "https://www.forwardpress.in/2016/10/mahisha-durga-controversy-as-it-appeared-in-the-media/"]

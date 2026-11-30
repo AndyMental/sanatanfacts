@@ -39,7 +39,7 @@ Mahiṣa, the buffalo-demon, defeats Indra and the gods and takes over heaven. T
 This is the middle episode (madhyama carita) of the Devī Māhātmya, a 5th–6th-century CE text within the Mārkaṇḍeya Purāṇa. The Mahiṣāsuramardinī image is much older in art.
 
 ## Interpretations
-Śākta tradition reads the victory as the Goddess's power over ignorance and ego. Some Adivasi and anti-caste activists have turned the myth around. Scholars treat both as part of the story's living history.
+Śākta tradition reads the victory as the Goddess's power over ignorance and ego. Some Adivasi and anti-caste activists have turned the story around. Scholars treat both as part of the story's living history.
 
 ## Bottom line
 In the Devī Māhātmya, the Goddess born of the gods' combined power defeats Mahiṣa in open battle. The "seduction" counter-story and the attribution of "Ayi giri nandini" to the Devī Māhātmya do not come from the text.

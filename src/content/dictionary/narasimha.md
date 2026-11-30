@@ -36,7 +36,7 @@ Narasiṃha, "man-lion", is the fourth avatāra of Viṣṇu. The asura king Hir
 The Bhāgavata Purāṇa (book 7) tells the full story: Prahlāda survives attempts to poison, trample and burn him. When his father strikes a pillar and asks whether Viṣṇu is in it, Narasiṃha appears (7.8), seizes him at twilight on the threshold of the hall, places him on his lap and tears him open with his claws, fulfilling each condition of the boon. The Viṣṇu Purāṇa (1.16–20) gives Prahlāda's devotion in detail. The burning of Holikā, Prahlāda's aunt, is linked with the festival of Holī.
 
 ## Interpretations
-Narasiṃha is a protector deity, especially in Andhra Pradesh and Karnataka (Ahobilam, Simhachalam, Melkote). The story teaches that God is present everywhere, even in a pillar, and that devotion cannot be crushed by power. Soifer studied the myth's development.
+Narasiṃha is a protector deity, especially in Andhra Pradesh and Karnataka (Ahobilam, Simhachalam, Melkote). The story teaches that God is present everywhere, even in a pillar, and that devotion cannot be crushed by power. Soifer studied the development of the story.
 
 ## Bottom line
 Narasiṃha is the man-lion avatāra who protects Prahlāda; his fierce form is aimed at tyranny and he is worshipped as the protector of devotees.

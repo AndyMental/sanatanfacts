@@ -35,7 +35,7 @@ contributors: [seed-agent]
 ---
 
 ## Overview
-A jyotirliṅga is a liṅga where Śiva is held to have manifested as an infinite pillar of light. The myth of the fiery liṅga (liṅgodbhava), whose top and bottom Brahmā and Viṣṇu could not find, underlies the idea. The Śiva Purāṇa lists twelve.
+A jyotirliṅga is a liṅga where Śiva is held to have manifested as an infinite pillar of light. The sacred story of the fiery liṅga (liṅgodbhava), whose top and bottom Brahmā and Viṣṇu could not find, underlies the idea. The Śiva Purāṇa lists twelve.
 
 ## The twelve
 1. Somanātha (Gujarat)

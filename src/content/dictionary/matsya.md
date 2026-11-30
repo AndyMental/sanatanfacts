@@ -36,7 +36,7 @@ Matsya, the fish, is the first avatāra of Viṣṇu in the standard list. He sa
 The oldest version is in the Śatapatha Brāhmaṇa (1.8.1): a small fish asks Manu to protect it, grows huge, warns him of the coming flood, and tows his ship to a northern mountain. There the fish is not yet identified with Viṣṇu. In the Mahābhārata (Āraṇyaka Parva) the fish reveals himself as Brahmā. In the Matsya Purāṇa and Bhāgavata Purāṇa (8.24) he is Viṣṇu, the king is Satyavrata (later Manu Vaivasvata), and the fish also kills the demon Hayagrīva, who had stolen the Vedas.
 
 ## Interpretations
-The story shows the growth of the avatāra idea: a Vedic myth later attributed to Viṣṇu. Devotional readings see Matsya as the protector of knowledge (the Vedas) and of life through the dissolution of a cosmic cycle.
+The story shows the growth of the avatāra idea: a Vedic narrative later attributed to Viṣṇu. Devotional readings see Matsya as the protector of knowledge (the Vedas) and of life through the dissolution of a cosmic cycle.
 
 ## Bottom line
-Matsya is Viṣṇu's fish avatāra who saves Manu from the flood, a story first told in the Śatapatha Brāhmaṇa; its relation to other world flood myths is debated, not settled.
+Matsya is Viṣṇu's fish avatāra who saves Manu from the flood, a story first told in the Śatapatha Brāhmaṇa; its relation to other world flood stories is debated, not settled.

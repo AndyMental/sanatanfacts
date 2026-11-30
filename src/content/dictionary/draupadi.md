@@ -45,7 +45,7 @@ Draupadī (also Pāñcālī, Kṛṣṇā, Yājñasenī) is born from Drupada's 
 After Yudhiṣṭhira gambles away his brothers, himself and then her, Duḥśāsana drags her, menstruating and in a single garment, into the hall by her hair. She asks the assembly a legal question that no one can answer: had Yudhiṣṭhira lost himself before staking her, and if so, did he still own her? Bhīṣma replies that dharma is subtle and he cannot decide. Vikarṇa alone protests. Karṇa calls her a whore and orders her stripped. When garments keep appearing, the elders are shaken, and Dhṛtarāṣṭra grants her boons, which she uses to free her husbands. In the forest she reproaches Yudhiṣṭhira's passivity (Āraṇyaka Parva), and she later demands that Kṛṣṇa remember her loose hair.
 
 ## Interpretations
-Devotional tradition celebrates Kṛṣṇa's rescue. Feminist and legal readers focus on her question and her voice. A living goddess cult of Draupadī Amman flourishes in Tamil Nadu.
+Devotional tradition celebrates Kṛṣṇa's rescue. Feminist and legal readers focus on her question and her voice. A living goddess tradition of Draupadī Amman flourishes in Tamil Nadu.
 
 ## Bottom line
 Draupadī's ordeal in the dice-hall is in the oldest reconstructed text. Kṛṣṇa's explicit sari miracle and the "blind man's son" taunt are later additions.

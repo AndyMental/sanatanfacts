@@ -12,7 +12,7 @@ verses:
     translation: "Rudra is truly one; they do not admit a second. He rules these worlds with his ruling powers."
 misconceptions:
   - claim: "The liṅga is simply a phallic symbol."
-    correction: "The word liṅga means 'mark' or 'sign'. Some texts and some scholars (e.g. Doniger) stress phallic symbolism; Śaiva theologians and Purāṇic myths such as the pillar of fire in Liṅga Purāṇa 1.17 present it as the formless, infinite Śiva. Both readings exist; reducing it to only one is a simplification."
+    correction: "The word liṅga means 'mark' or 'sign'. Some texts and some scholars (e.g. Doniger) stress phallic symbolism; Śaiva theologians and Purāṇic accounts such as the pillar of fire in Liṅga Purāṇa 1.17 present it as the formless, infinite Śiva. Both readings exist; reducing it to only one is a simplification."
     verdict: disputed
     seen_on: [reddit, academia, youtube]
     examples: []

@@ -3,7 +3,7 @@ term: "Brāhmaṇa (texts)"
 devanagari: "ब्राह्मण"
 iast: "brāhmaṇa"
 aliases: ["Brahmana texts", "Brāhmaṇas"]
-short: "Vedic prose texts that explain and justify the sacrificial ritual, with myths and etymologies, e.g. Aitareya, Śatapatha, Taittirīya, Jaiminīya, Gopatha. Second layer of śruti, c. 900–600 BCE. Not to be confused with the brāhmaṇa varṇa."
+short: "Vedic prose texts that explain and justify the sacrificial ritual, with narratives and etymologies, e.g. Aitareya, Śatapatha, Taittirīya, Jaiminīya, Gopatha. Second layer of śruti, c. 900–600 BCE. Not to be confused with the brāhmaṇa varṇa."
 category: text
 tags: [veda, shruti, vedic-layers, ritual]
 related: [samhita, aranyaka, shatapatha-brahmana, veda, yajna, varna]
@@ -30,7 +30,7 @@ contributors: [seed-agent]
 ---
 
 ## Overview
-The Brāhmaṇas are the second layer of each Veda: long prose works that state how a rite is done and, above all, why. They connect ritual acts to cosmic events (bandhu, "equivalences"), tell myths to justify rules, and give etymologies.
+The Brāhmaṇas are the second layer of each Veda: long prose works that state how a rite is done and, above all, why. They connect ritual acts to cosmic events (bandhu, "equivalences"), tell stories to justify rules, and give etymologies.
 
 Main Brāhmaṇas: **Aitareya** and **Kauṣītaki** (Ṛgveda); **Pañcaviṃśa (Tāṇḍya)** and **Jaiminīya** (Sāmaveda); **Taittirīya** (Kṛṣṇa Yajurveda); **Śatapatha** (Śukla Yajurveda); **Gopatha** (Atharvaveda).
 

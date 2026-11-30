@@ -12,7 +12,7 @@ verses:
     translation: "Let him not eat the flesh of cow or ox… Yājñavalkya, however, said: 'I, for one, eat it, provided that it is tender.'"
 misconceptions:
   - claim: "The Vedas command (or encourage) eating beef."
-    correction: "No Vedic text commands everyday beef-eating. The passages concern sacrificial animals, Indra's mythic feasts, or the guest-offering (madhuparka) in the Gṛhyasūtras, where the cow could also be released. The same Brāhmaṇa that records Yājñavalkya's quip first states the rule against eating cow and ox."
+    correction: "No Vedic text commands everyday beef-eating. The passages concern sacrificial animals, the feasts of Indra described in the hymns, or the guest-offering (madhuparka) in the Gṛhyasūtras, where the cow could also be released. The same Brāhmaṇa that records Yājñavalkya's quip first states the rule against eating cow and ox."
     verdict: misinterpreted
     seen_on: [reddit, x, news]
     examples:
@@ -48,7 +48,7 @@ contributors: [seed-agent]
 Few questions about Sanatana Dharma get as heated as this one. One side posts "the Vedas say eat beef". The other answers "the Vedas never mention it". Each picks passages that suit it. An honest answer has to set out all of them.
 
 ## In the sources
-- **Sacrificial and mythic contexts:** in RV 10.86.14 Indra boasts that bulls are cooked for him. RV 10.85.13 mentions cows slain in the month Aghā during the wedding procession, a reading that is debated. Brāhmaṇas list animals for various rites.
+- **Sacrificial and narrative contexts:** in RV 10.86.14 Indra boasts that bulls are cooked for him. RV 10.85.13 mentions cows slain in the month Aghā during the wedding procession, a reading that is debated. Brāhmaṇas list animals for various rites.
 - **Guest offering:** the Gṛhyasūtras describe the madhuparka, in which a cow is offered to an honoured guest, who may choose to let it go. Pāṇini's term *goghna* for a guest is cited by both sides.
 - **Restriction:** Śatapatha Brāhmaṇa 3.1.2.21 first prohibits cow and ox meat, then reports Yājñavalkya's dissent. The epithet *aghnyā* marks the cow as inviolable. Manu (5.30–56) allows meat only in ritual and praises abstention.
 - **Later development:** Dharmaśāstra and the *kalivarjya* lists ban cow-slaughter in the present age. Vegetarianism and cow-veneration, shaped by ahiṃsā and by Jain and Buddhist influence, became the dominant norms (Alsdorf).

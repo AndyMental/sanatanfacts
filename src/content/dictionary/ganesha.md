@@ -9,7 +9,7 @@ tags: [ganapatya, shaiva, beginnings, ganesh-chaturthi]
 related: [shiva, parvati, kartikeya, mahabharata, ganesh-chaturthi]
 misconceptions:
   - claim: "Gaṇeśa's elephant head proves that ancient India practised plastic surgery."
-    correction: "In 2014 the Indian Prime Minister cited Gaṇeśa as evidence of ancient plastic surgery. The Purāṇas describe the head as placed by divine power (Śiva Purāṇa) or as a result of Śani's gaze (Brahmavaivarta Purāṇa); they do not describe a surgical procedure. Ancient Indian surgery is real (the Suśruta Saṃhitā describes rhinoplasty), but Gaṇeśa's story is myth, not medical history."
+    correction: "In 2014 the Indian Prime Minister cited Gaṇeśa as evidence of ancient plastic surgery. The Purāṇas describe the head as placed by divine power (Śiva Purāṇa) or as a result of Śani's gaze (Brahmavaivarta Purāṇa); they do not describe a surgical procedure. Ancient Indian surgery is real (the Suśruta Saṃhitā describes rhinoplasty), but Gaṇeśa's story is sacred narrative, not medical history."
     verdict: incorrect
     seen_on: [news]
     examples: ["https://www.newslaundry.com/2014/10/28/how-modis-ancient-science-could-rewrite-history"]
@@ -24,7 +24,7 @@ misconceptions:
     seen_on: [film-tv, youtube]
     examples: []
   - claim: "Gaṇeśa's elephant head was borrowed from another culture's animal god."
-    correction: "Some scholars suggest Gaṇeśa absorbed older Indian elephant or yakṣa cults, and early texts such as the Mānava Gṛhyasūtra mention troublesome Vināyakas who must be pacified. These are hypotheses about internal Indian development; there is no evidence of borrowing from a foreign culture, and Gaṇeśa's origin is still debated."
+    correction: "Some scholars suggest Gaṇeśa absorbed older Indian traditions of elephant or yakṣa worship, and early texts such as the Mānava Gṛhyasūtra mention troublesome Vināyakas who must be pacified. These are hypotheses about internal Indian development; there is no evidence of borrowing from a foreign culture, and Gaṇeśa's origin is still debated."
     verdict: disputed
     seen_on: [reddit, other]
     examples: []

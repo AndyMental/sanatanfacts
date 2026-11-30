@@ -9,7 +9,7 @@ tags: [bhakti, sant, nirguna, poet, varanasi]
 related: [ramananda, raidas, nirguna-bhakti, guru-granth-sahib, mirabai]
 misconceptions:
   - claim: "Kabīr preached that Hindus and Muslims are one and should unite in a blended religion."
-    correction: "Kabīr is often presented as a harmoniser. His verses more often mock both the pandit and the mullah, idol and mosque, fast and pilgrimage, and point instead to inner devotion to a formless Lord he calls Rām, Hari or Allāh. Scholars such as Linda Hess and Charlotte Vaudeville read him as standing outside both, not as merging them."
+    correction: "Kabīr is often presented as a harmoniser. His verses more often mock both the pandit and the mullah, mūrti and mosque, fast and pilgrimage, and point instead to inner devotion to a formless Lord he calls Rām, Hari or Allāh. Scholars such as Linda Hess and Charlotte Vaudeville read him as standing outside both, not as merging them."
     verdict: nuanced
     seen_on: [textbook, film-tv]
     examples: []

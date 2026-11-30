@@ -49,7 +49,7 @@ Brahmā is the creator in the Trimūrti. He is shown with four faces (from which
 In Vaiṣṇava Purāṇas Brahmā is born on a lotus from the navel of Viṣṇu lying on Śeṣa (Bhāgavata 3.8). He creates the worlds and the mind-born sages, and lives for one hundred of his own years, after which the cosmos dissolves. In the Bhāgavata (10.13–14) he hides Kṛṣṇa's cowherd friends and calves to test him, then praises Kṛṣṇa. Śaiva Purāṇas tell how Brahmā and Viṣṇu sought the ends of an endless pillar of fire (the liṅga), and Brahmā falsely claimed success.
 
 ## Interpretations
-Brahmā's limited temple cult has many explanations in story: curses by Śiva, by Sāvitrī or Sarasvatī, or by Bhṛgu. Historians add that personal devotion in the Purāṇic age focused on Viṣṇu, Śiva and the Devī, while Brahmā was honoured mainly as creator and in ritual. He remains present in temple iconography and in ritual, e.g. the *brahmasthāna* of temple plans.
+Brahmā's limited temple worship has many explanations in story: curses by Śiva, by Sāvitrī or Sarasvatī, or by Bhṛgu. Historians add that personal devotion in the Purāṇic age focused on Viṣṇu, Śiva and the Devī, while Brahmā was honoured mainly as creator and in ritual. He remains present in temple iconography and in ritual, e.g. the *brahmasthāna* of temple plans.
 
 ## Bottom line
-Brahmā is the Purāṇic creator deva; why he has few temples is explained by several differing curse stories and by history, not by one fixed myth; he is distinct from the impersonal Brahman.
+Brahmā is the Purāṇic creator deva; why he has few temples is explained by several differing curse stories and by history, not by one fixed story; he is distinct from the impersonal Brahman.

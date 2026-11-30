@@ -9,7 +9,7 @@ tags: [purana, smriti]
 related: [purana, bhagavata-purana, vishnu-purana, shiva-purana, markandeya-purana, garuda-purana, bhavishya-purana, itihasa]
 misconceptions:
   - claim: "The Purāṇas are just fiction, made-up stories."
-    correction: "They are religious texts that mix myth, genealogy, cosmology, ritual, law, geography and devotional theology. Their genealogies of kings (e.g. Magadha's dynasties) partly match historical records. Tradition counts them as smṛti and as a means to understand the Veda."
+    correction: "They are religious texts that mix sacred narrative, genealogy, cosmology, ritual, law, geography and devotional theology. Their genealogies of kings (e.g. Magadha's dynasties) partly match historical records. Tradition counts them as smṛti and as a means to understand the Veda."
     verdict: nuanced
     seen_on: [reddit, quora]
     examples: []

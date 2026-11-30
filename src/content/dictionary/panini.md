@@ -44,7 +44,7 @@ The Aṣṭādhyāyī has about 3,959 short rules (sūtras). It relies on the Ś
 Linguists from Bloomfield to Kiparsky have called it one of the greatest achievements of descriptive grammar. Its generative, rule-ordered structure is often compared with modern formal language theory.
 
 ## Common misconceptions
-The real achievement is impressive enough without the NASA myth. Pāṇini also did not invent Sanskrit; he codified it.
+The real achievement is impressive enough without the NASA claim. Pāṇini also did not invent Sanskrit; he codified it.
 
 ## Bottom line
 Pāṇini is the grammarian whose Aṣṭādhyāyī defined classical Sanskrit and anticipated formal grammars. Claims that NASA endorsed Sanskrit for computing are false.

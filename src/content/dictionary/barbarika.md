@@ -10,7 +10,7 @@ related: [krishna, ghatotkacha, bhima]
 verses: []
 misconceptions:
   - claim: "Barbarīka's story is part of the Mahābhārata."
-    correction: "The critical edition and the vulgate of the Mahābhārata do not mention Barbarīka. Ghaṭotkaca's son there is Añjanaparvan. The main literary source is the Skanda Purāṇa (Māheśvara Khaṇḍa, Kaumārikā Khaṇḍa), and the cult grew through Rajasthani and Gujarati folk tradition."
+    correction: "The critical edition and the vulgate of the Mahābhārata do not mention Barbarīka. Ghaṭotkaca's son there is Añjanaparvan. The main literary source is the Skanda Purāṇa (Māheśvara Khaṇḍa, Kaumārikā Khaṇḍa), and his worship grew through Rajasthani and Gujarati folk tradition."
     verdict: misattributed
     seen_on: [youtube, instagram, film-tv]
     examples: ["https://www.boldsky.com/yoga-spirituality/faith-mysticism/2018/the-incredible-warrior-shyam-baba-122983.html"]

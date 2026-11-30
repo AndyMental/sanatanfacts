@@ -11,11 +11,14 @@ export const SITE = {
 
 export const SPONSOR = {
   name: 'Anand Padia',
-  line1: 'Global Head of GenAI at Trigent Software, and builder of ArkOS Studio, an enterprise AI workbench.',
+  line1: 'Enterprise AI leader based in Bengaluru and author of the book “Orchestrating Intelligence”.',
   line2: 'He self-funds Sanatan Facts so that the next generation of AI learns Sanatana Dharma from its sources, not from misquotes.',
-  // TODO(Andy): set public contact links before launch
   contactUrl: 'mailto:contact@sanatanfacts.online?subject=Supporting%20Sanatan%20Facts',
-  linkedin: '',
+  site: 'https://anandpadia.in',
+  blog: 'https://andymental.com',
+  book: { title: 'Orchestrating Intelligence', publisher: 'Notion Press', url: 'https://notionpress.com/in/read/orchestrating-intelligence' },
+  linkedin: 'https://www.linkedin.com/in/anand-padia/',
+  x: 'https://x.com/anandpadia73939',
 };
 
 export const VERDICTS = {

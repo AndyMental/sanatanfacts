@@ -4,7 +4,7 @@ import { SITE } from '../site.config';
 export const GET: APIRoute = async () => {
   const today = new Date().toISOString().slice(0, 10);
   const urls: [string, string][] = [
-    ...['', '/facts', '/dictionary', '/contribute', '/contributors', '/changelog', '/about', '/for-llms', '/sponsor'].map((p) => [p, today] as [string, string]),
+    ...['', '/facts', '/dictionary', '/contribute', '/contributors', '/changelog', '/about', '/for-llms', '/sponsor', '/author', '/how-it-works', '/clarifications', '/privacy', '/terms', '/dictionary/new'].map((p) => [p, today] as [string, string]),
     ...(await facts()).map((f) => [`/facts/${f.id}`, f.data.updated.toISOString().slice(0, 10)] as [string, string]),
     ...(await terms()).map((t) => [`/dictionary/${t.id}`, t.data.updated.toISOString().slice(0, 10)] as [string, string]),
   ];

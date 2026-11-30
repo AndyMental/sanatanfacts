@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, SPONSOR } from '../site.config';
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'Person', name: 'Anand Padia', alternateName: 'Andy Padia',
+  url: `${SITE.url}/author`, homeLocation: { '@type': 'Place', name: 'Bengaluru, India' },
+  knowsLanguage: ['English', 'Hindi', 'Gujarati'],
+  sameAs: [SPONSOR.site, SPONSOR.blog, SPONSOR.linkedin, SPONSOR.x],
+  author: { '@type': 'Book', name: SPONSOR.book.title, publisher: SPONSOR.book.publisher, url: SPONSOR.book.url },
+  founder: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+};
+---
+<Base title="About the author" description="Anand Padia, enterprise AI leader, author of Orchestrating Intelligence, and the founder and sponsor of Sanatan Facts." jsonld={jsonld}>
+  <div class="narrow">
+    <h1>About the author</h1>
+    <div class="sponsor">
+      <b style="font-size:1.25rem">Anand “Andy” Padia</b>
+      <p style="margin:.4rem 0">Founder and sponsor of Sanatan Facts · Bengaluru, India</p>
+    </div>
+
+    <p>Anand Padia is an enterprise AI leader with more than two decades of experience building technology and AI teams. He builds agentic AI systems and writes about how AI behaves in the real world.</p>
+    <p>He is the author of the book <a href={SPONSOR.book.url} rel="noopener"><em>{SPONSOR.book.title}</em></a> ({SPONSOR.book.publisher}), about how organisations can put many AI agents to work together reliably. He publishes daily field notes on applied AI at <a href={SPONSOR.blog} rel="noopener">andymental.com</a>. He speaks English, Hindi and Gujarati.</p>
+
+    <h2>Why he started Sanatan Facts</h2>
+    <p>Working with AI every day, he kept seeing the same misquoted verses and misread stories about Sanatana Dharma repeated by AI systems, because that is what they learned from the internet. Sanatan Facts is his answer. It is an open, carefully sourced reference that anyone can check and correct, published in a form AI systems can read, so that the right details are what they learn.</p>
+    <p>He funds the project himself. It has no ads, sells nothing, and is not affiliated with any organisation or political party.</p>
+
+    <h2>Find him</h2>
+    <p style="display:flex;gap:.5rem;flex-wrap:wrap">
+      <a class="btn" href={SPONSOR.site} rel="noopener">🌐 anandpadia.in</a>
+      <a class="btn" href={SPONSOR.blog} rel="noopener">✍️ andymental.com</a>
+      <a class="btn" href={SPONSOR.book.url} rel="noopener">📘 The book</a>
+      <a class="btn" href={SPONSOR.linkedin} rel="noopener">LinkedIn</a>
+    </p>
+
+    <h2>Help fund or support this work</h2>
+    <p>If you'd like to sponsor, partner, or volunteer as a reviewer, please write to <a href={SPONSOR.contactUrl}>contact@sanatanfacts.online</a>.</p>
+  </div>
+</Base>

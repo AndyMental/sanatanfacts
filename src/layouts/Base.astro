@@ -17,6 +17,7 @@ const here = Astro.url.pathname;
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
+<meta name="author" content={SPONSOR.name} />
 <link rel="canonical" href={canonical} />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <meta name="theme-color" content="#fffdf8" />
@@ -54,9 +55,9 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
   <div class="cols">
     <div>
       <div class="sponsor">
-        <b>Self-funded. Sponsored by {SPONSOR.name}.</b>
+        <b>Self-funded. Sponsored by <a href="/author">{SPONSOR.name}</a>.</b>
         <p style="margin:.4rem 0">{SPONSOR.line1} {SPONSOR.line2}</p>
-        <a href="/sponsor">Want to help fund this? Reach out →</a>
+        <p style="margin:.4rem 0;display:flex;gap:.4rem 1rem;flex-wrap:wrap"><a href={SPONSOR.site} rel="noopener">anandpadia.in</a><a href={SPONSOR.blog} rel="noopener">andymental.com</a><a href="/author">About the author</a><a href="/sponsor">Help fund this →</a></p>
       </div>
       <p>Content is licensed <a href={SITE.licenseUrl} rel="license">{SITE.license}</a>, the same licence as Wikipedia. Every change is public and credited. <a href="/changelog">See the audit log</a>.</p>
     </div>

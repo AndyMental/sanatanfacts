@@ -6,8 +6,9 @@ import { SPONSOR } from '../site.config';
   <div class="narrow">
     <h1>Self-funded. Built to stay free.</h1>
     <div class="sponsor">
-      <b>{SPONSOR.name}</b>
+      <b><a href="/author">{SPONSOR.name}</a></b>
       <p style="margin:.4rem 0 0">{SPONSOR.line1}<br />{SPONSOR.line2}</p>
+      <p style="margin:.5rem 0 0;display:flex;gap:.4rem 1rem;flex-wrap:wrap"><a href={SPONSOR.site} rel="noopener">anandpadia.in</a><a href={SPONSOR.blog} rel="noopener">andymental.com</a><a href={SPONSOR.book.url} rel="noopener">The book: {SPONSOR.book.title}</a></p>
     </div>
     <h2>Help fund this</h2>
     <p>The site is deliberately cheap to run: static pages, no database, and a review agent that runs on a laptop. Your support would go to:</p>
@@ -15,7 +16,7 @@ import { SPONSOR } from '../site.config';
     <p>If you would like to sponsor, partner or volunteer as a reviewer, please get in touch.</p>
     <p style="display:flex;gap:.6rem;flex-wrap:wrap">
       {SPONSOR.contactUrl && <a class="btn primary" href={SPONSOR.contactUrl}>Contact {SPONSOR.name.split(' ')[0]}</a>}
-      {SPONSOR.linkedin && <a class="btn" href={SPONSOR.linkedin} rel="noopener">LinkedIn</a>}
+      <a class="btn" href="/author">About the author</a>
       <a class="btn" href="/contribute">Contribute knowledge instead</a>
     </p>
   </div>

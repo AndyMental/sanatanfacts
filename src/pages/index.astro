@@ -12,6 +12,7 @@ const corrected = mis.length;
 const catCounts = dict.reduce<Record<string, number>>((a, t) => ((a[t.data.category] = (a[t.data.category] ?? 0) + 1), a), {});
 const sightings = mis.filter((m) => m.seen_on.length > 0).slice(0, 6);
 const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.tagline, license: SITE.licenseUrl,
+  founder: { '@type': 'Person', name: 'Anand Padia', url: `${SITE.url}/author`, sameAs: ['https://anandpadia.in', 'https://andymental.com'] },
   potentialAction: { '@type': 'SearchAction', target: `${SITE.url}/facts?q={q}`, 'query-input': 'required name=q' } };
 ---
 <Base title={SITE.name} jsonld={jsonld}>

@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Contribute from '../../components/Contribute.astro';
+import Walkthrough from '../../components/Walkthrough.astro';
 import { CATEGORY_LABELS } from '../../lib/data';
 ---
 <Base title="Create a dictionary entry" description="Start a new entry in the Sanatan Dictionary: a concept, person, place, text, story, śloka or statement. It will be researched, verified and credited to you.">
@@ -8,6 +9,7 @@ import { CATEGORY_LABELS } from '../../lib/data';
     <div class="narrow">
       <h1>Create a new entry</h1>
       <p class="lede">Found a concept, person, place, text, story, śloka or popular statement that's missing, or often misunderstood? Start its entry here. The review agent researches it against primary sources, drafts the full entry, and credits you as its creator. After that, the community can confirm, dispute or extend it.</p>
+      <Walkthrough heading="Watch: how contributing works (2½ min)" />
       <h2>What can be an entry?</h2>
       <div class="meta">{Object.values(CATEGORY_LABELS).map((l) => <span class="pill">{l}</span>)}</div>
       <h2>The life of an entry</h2>

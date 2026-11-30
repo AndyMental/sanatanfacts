@@ -217,3 +217,7 @@ footer.site{background:color-mix(in srgb,var(--gold) 7%,var(--bg));border-top:3p
   .hero p[style*="flex"]{justify-content:center}
   .hero .stats{justify-content:center}
 }
+/* Centre reading columns on every page */
+.wrap{margin-left:auto;margin-right:auto}
+.narrow{margin-left:auto;margin-right:auto}
+@media (min-width:1600px){.wrap{max-width:80rem}}

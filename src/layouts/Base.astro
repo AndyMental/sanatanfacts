@@ -39,6 +39,26 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
 {markdownAlt && <link rel="alternate" type="text/markdown" href={markdownAlt} />}
 {jsonAlt && <link rel="alternate" type="application/json" href={jsonAlt} />}
 <link rel="license" href={SITE.licenseUrl} />
+{SITE.gaId && <>
+<link rel="preconnect" href="https://www.googletagmanager.com" />
+<script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.gaId}`}></script>
+<script is:inline define:vars={{ gaId: SITE.gaId }}>
+  window.dataLayer = window.dataLayer || []; function gtag(){ dataLayer.push(arguments); } window.gtag = gtag;
+  gtag('js', new Date()); gtag('config', gaId, { anonymize_ip: true });
+  /* Usage events: what people do on the platform */
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('[data-act],.sh,[data-size],[data-theme-toggle],a[href^="mailto:submit"]'); if (!t) return;
+    var page = location.pathname;
+    if (t.dataset.act) gtag('event', 'entry_check', { action: t.dataset.act, page: page, item: (t.closest('[data-qc]') || {}).dataset ? t.closest('[data-qc]').dataset.qc : '' });
+    else if (t.classList.contains('sh')) gtag('event', 'share', { method: (t.getAttribute('aria-label') || '').replace('Share on ', '').replace('Share by ', ''), page: page });
+    else if (t.dataset.size) gtag('event', 'text_size', { direction: t.dataset.size });
+    else if (t.hasAttribute('data-theme-toggle')) gtag('event', 'theme_toggle', {});
+    else gtag('event', 'email_submit_click', { page: page });
+  }, { capture: true });
+  document.addEventListener('sf:submitted', function () { gtag('event', 'submission', { page: location.pathname }); });
+  document.addEventListener('submit', function (e) { var f = e.target; if (f && f.matches && f.matches('.bigsearch')) gtag('event', 'search', { search_term: (f.querySelector('input') || {}).value || '' }); }, { capture: true });
+</script>
+</>}
 {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
 </head>
 <body>
@@ -87,7 +107,7 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
       <b>Self-funded.</b> Sponsored by <a href="/author">{SPONSOR.name}</a>, {SPONSOR.line1.charAt(0).toLowerCase() + SPONSOR.line1.slice(1)} <a href={SPONSOR.site} rel="noopener">anandpadia.in</a> · <a href={SPONSOR.blog} rel="noopener">andymental.com</a> · <a href="/sponsor">Help fund this →</a>
     </div>
     <div class="f-bottom">
-      <span>Crowd-sourced · <a href={SITE.licenseUrl} rel="license">CC BY-SA 4.0</a> · No ads, no tracking</span>
+      <span>Crowd-sourced · <a href={SITE.licenseUrl} rel="license">CC BY-SA 4.0</a> · Free to read</span>
       <span><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/about">About</a></span>
     </div>
   </div>

@@ -7,6 +7,7 @@ export const SITE = {
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
   repo: import.meta.env.PUBLIC_GITHUB_REPO || 'AndyMental/sanatanfacts',
   googleClientId: import.meta.env.PUBLIC_GOOGLE_CLIENT_ID || '',
+  gaId: import.meta.env.PUBLIC_GA_ID || 'G-YENFN9FWGJ',
 };
 
 export const SPONSOR = {

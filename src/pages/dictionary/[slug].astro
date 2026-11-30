@@ -1,0 +1,37 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import Contribute from '../../components/Contribute.astro';
+import { terms, facts, changesFor, historyUrl, termUrl, contributorMap, type Term } from '../../lib/data';
+import { SITE, STATUSES } from '../../site.config';
+export async function getStaticPaths() { return (await terms()).map((t) => ({ params: { slug: t.id }, props: { t } })); }
+const { t } = Astro.props as { t: Term };
+const d = t.data; const { Content } = await render(t);
+const all = await terms(); const byId = new Map(all.map((x) => [x.id, x]));
+const mentions = (await facts()).filter((f) => f.data.terms.includes(t.id));
+const talk = changesFor(`dictionary/${t.id}`); const people = contributorMap();
+const jsonld = { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: d.term, alternateName: [d.devanagari, d.iast].filter(Boolean), description: d.short,
+  url: termUrl(t.id), inDefinedTermSet: `${SITE.url}/dictionary`, ...(d.wikipedia ? { sameAs: d.wikipedia } : {}) };
+---
+<Base title={`${d.term}${d.devanagari ? ` (${d.devanagari})` : ''} — meaning`} description={d.short} markdownAlt={`/dictionary/${t.id}.md`} jsonAlt="/api/dictionary.json" jsonld={jsonld} type="article">
+  <div class="layout-2">
+    <article>
+      <div class="meta"><a href="/dictionary">Dictionary</a> › <span>{d.category}</span></div>
+      <h1>{d.term} {d.devanagari && <span style="color:var(--muted);font-weight:400">{d.devanagari}</span>}</h1>
+      {d.iast && <p class="meta">IAST: <em>{d.iast}</em></p>}
+      <div class="prose summary"><Content /></div>
+      {d.related.length > 0 && <><h2>Related terms</h2><div class="meta">{d.related.map((r) => <a class="pill" href={`/dictionary/${r}`}>{byId.get(r)?.data.term ?? r}</a>)}</div></>}
+      {mentions.length > 0 && <><h2>Common misconceptions involving {d.term}</h2><ul>{mentions.map((f) => <li><a href={`/facts/${f.id}`}>{f.data.title}</a></li>)}</ul></>}
+      {d.wikipedia && <p>Cross-reference: <a href={d.wikipedia} rel="noopener">Wikipedia</a></p>}
+      <h2>Share</h2><ShareBar url={termUrl(t.id)} text={`${d.term}: ${d.short}`} />
+      <h2>Talk &amp; history</h2>
+      {talk.length === 0 ? <p class="notice">No submissions yet.</p> : <ul class="timeline">{talk.map((c) => <li class={`dec-${c.decision}`}><span class="meta">{c.ts.slice(0, 10)} · {c.decision} · {people.get(c.contributor)?.name ?? c.contributor}</span><br />{c.note}</li>)}</ul>}
+      <p class="notice"><a href={historyUrl(`dictionary/${t.id}`)}>Full revision history on GitHub</a></p>
+    </article>
+    <aside>
+      <div class="card"><h3>Status</h3><p class="notice" style="margin:0">{STATUSES[d.status]}<br />Updated {d.updated.toISOString().slice(0, 10)}</p></div>
+      <Contribute target={`dictionary/${t.id}`} heading="Improve this definition" />
+    </aside>
+  </div>
+</Base>

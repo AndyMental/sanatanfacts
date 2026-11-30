@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Install: cp agent/online.sanatanfacts.validator.plist ~/Library/LaunchAgents/ && launchctl load ~/Library/LaunchAgents/online.sanatanfacts.validator.plist -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>online.sanatanfacts.validator</string>
+  <key>ProgramArguments</key><array><string>/bin/zsh</string><string>-lc</string><string>"/Users/Andy/sanatan facts/agent/daily.sh"</string></array>
+  <key>StartCalendarInterval</key><dict><key>Hour</key><integer>6</integer><key>Minute</key><integer>0</integer></dict>
+  <key>StandardErrorPath</key><string>/tmp/sanatanfacts-validator.err</string>
+</dict></plist>

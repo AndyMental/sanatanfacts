@@ -1,0 +1,85 @@
+---
+import { SITE } from '../site.config';
+interface Props { target: string; heading?: string; kinds?: string[] }
+const { target, heading = 'Improve this entry', kinds = ['correction', 'insight', 'source', 'endorse'] } = Astro.props;
+const labels: Record<string, string> = {
+  correction: 'This is wrong — here is the correction',
+  insight: 'Add context or insight',
+  source: 'Add a source / reference link',
+  endorse: 'I verified this against the source ✓',
+  'new-fact': 'Propose a new fact / misconception',
+  'new-term': 'Propose a new dictionary term',
+};
+---
+<section class="card" id="contribute" data-contribute data-client-id={SITE.googleClientId} data-target={target}>
+  <h3 style="margin-top:0">{heading}</h3>
+  <p class="notice">Anyone can read. To contribute, sign in with Google so your work is credited. A Claude agent checks every submission against primary sources once a day, and every decision is published in the <a href="/changelog">audit log</a>.</p>
+  <div data-signin>
+    {SITE.googleClientId ? <div data-gbtn></div> : <p class="notice"><em>Google sign-in is not configured on this deployment yet.</em></p>}
+  </div>
+  <form class="contribute" data-form hidden>
+    <div class="meta" data-who></div>
+    <label>What kind of contribution?
+      <select name="kind">{kinds.map((k) => <option value={k}>{labels[k] ?? k}</option>)}</select>
+    </label>
+    <label>Your explanation (cite verse numbers and editions where you can)
+      <textarea name="text" required minlength="20" maxlength="5000" placeholder="e.g. The verse is BU 3.9.2, not 3.9.1 — see the Olivelle edition, p. 85…"></textarea>
+    </label>
+    <label>Links to sources (one per line, up to 5)
+      <textarea name="links" rows="3" style="min-height:4rem" placeholder="https://…"></textarea>
+    </label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <label style="display:flex;gap:.5rem;align-items:flex-start;flex-direction:row"><input type="checkbox" name="agree" required style="width:auto;margin-top:.3rem" /> <span>I release my contribution under CC BY-SA 4.0, and my display name will be shown publicly with it.</span></label>
+    <div style="display:flex;gap:.5rem"><button class="btn primary" type="submit">Submit for review</button><button class="btn" type="button" data-signout>Sign out</button></div>
+    <p class="notice" data-status role="status"></p>
+  </form>
+</section>
+<script>
+  type Cred = { token: string; name: string; picture?: string; exp: number };
+  const KEY = 'sf_cred';
+  const decode = (t: string) => JSON.parse(decodeURIComponent(escape(atob(t.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')))));
+  const load = (): Cred | null => { try { const c = JSON.parse(sessionStorage.getItem(KEY) || 'null'); return c && c.exp * 1000 > Date.now() + 60_000 ? c : null; } catch { return null; } };
+  let gsi: Promise<void> | null = null;
+  const loadGsi = () => (gsi ??= new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.async = true; s.onload = () => res(); s.onerror = rej; document.head.appendChild(s); }));
+
+  document.querySelectorAll<HTMLElement>('[data-contribute]').forEach(async (box) => {
+    const form = box.querySelector<HTMLFormElement>('[data-form]')!;
+    const signin = box.querySelector<HTMLElement>('[data-signin]')!;
+    const status = box.querySelector<HTMLElement>('[data-status]')!;
+    const show = (c: Cred) => {
+      signin.hidden = true; form.hidden = false;
+      box.querySelector('[data-who]')!.innerHTML = `${c.picture ? `<img src="${c.picture}" alt="" width="24" height="24" style="border-radius:50%" referrerpolicy="no-referrer">` : ''} Signed in as <b></b>`;
+      box.querySelector('[data-who] b')!.textContent = c.name;
+    };
+    const existing = load(); if (existing) show(existing);
+    const clientId = box.dataset.clientId;
+    if (!clientId) return;
+    // Lazy-load Google script only when the box scrolls into view (keeps pages light).
+    new IntersectionObserver(async (entries, obs) => {
+      if (!entries.some((e) => e.isIntersecting)) return; obs.disconnect();
+      if (load()) return;
+      await loadGsi();
+      // @ts-ignore
+      const g = window.google.accounts.id;
+      g.initialize({ client_id: clientId, callback: (r: { credential: string }) => {
+        const p = decode(r.credential); const c = { token: r.credential, name: p.name, picture: p.picture, exp: p.exp };
+        sessionStorage.setItem(KEY, JSON.stringify(c)); location.reload();
+      } });
+      g.renderButton(box.querySelector('[data-gbtn]'), { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill' });
+    }).observe(box);
+
+    box.querySelector<HTMLButtonElement>('[data-signout]')!.onclick = () => { sessionStorage.removeItem(KEY); location.reload(); };
+    form.onsubmit = async (e) => {
+      e.preventDefault(); const c = load(); if (!c) { sessionStorage.removeItem(KEY); location.reload(); return; }
+      const fd = new FormData(form);
+      const links = String(fd.get('links') || '').split(/\s+/).filter(Boolean).slice(0, 5);
+      status.textContent = 'Submitting…';
+      const r = await fetch('/api/submit', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
+        credential: c.token, target: box.dataset.target, kind: fd.get('kind'), text: fd.get('text'), links, website: fd.get('website'),
+      }) });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok) { form.reset(); status.innerHTML = `Thank you! Queued for review as <a href="${j.url}" target="_blank" rel="noopener">#${j.number}</a>. The daily review agent will credit you if it is accepted.`; }
+      else status.textContent = `Could not submit: ${j.error || r.status}`;
+    };
+  });
+</script>

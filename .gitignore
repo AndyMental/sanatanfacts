@@ -1,0 +1,9 @@
+node_modules
+dist
+.astro
+.vercel
+.env
+.env.*
+!.env.example
+agent/logs
+.DS_Store

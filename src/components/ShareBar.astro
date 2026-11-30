@@ -1,0 +1,27 @@
+---
+interface Props { url: string; text: string }
+const { url, text } = Astro.props;
+const u = encodeURIComponent(url); const t = encodeURIComponent(text);
+const links = [
+  ['WhatsApp', `https://wa.me/?text=${t}%20${u}`],
+  ['X', `https://x.com/intent/post?text=${t}&url=${u}`],
+  ['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`],
+  ['Telegram', `https://t.me/share/url?url=${u}&text=${t}`],
+  ['LinkedIn', `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
+  ['Reddit', `https://www.reddit.com/submit?url=${u}&title=${t}`],
+];
+---
+<div class="share" data-share-url={url} data-share-text={text}>
+  <button class="btn primary" type="button" data-native hidden>Share</button>
+  {links.map(([n, href]) => <a class="btn" href={href} target="_blank" rel="noopener nofollow">{n}</a>)}
+  <button class="btn" type="button" data-copy>Copy link</button>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-share-url]').forEach((el) => {
+    const url = el.dataset.shareUrl!, text = el.dataset.shareText!;
+    const nat = el.querySelector<HTMLButtonElement>('[data-native]')!;
+    if (navigator.share) { nat.hidden = false; nat.onclick = () => navigator.share({ url, text }).catch(() => {}); }
+    const cp = el.querySelector<HTMLButtonElement>('[data-copy]')!;
+    cp.onclick = async () => { await navigator.clipboard.writeText(url); cp.textContent = 'Copied ✓'; setTimeout(() => (cp.textContent = 'Copy link'), 1500); };
+  });
+</script>

@@ -1,0 +1,6 @@
+---
+import { VERDICTS } from '../site.config';
+const { v } = Astro.props as { v: keyof typeof VERDICTS };
+const x = VERDICTS[v];
+---
+<span class="badge" style={`--c:${x.color}`} title={x.note}>{x.label}</span>

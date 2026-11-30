@@ -1,0 +1,18 @@
+---
+import '../../styles/global.css';
+import Verdict from '../../components/Verdict.astro';
+import { facts, factUrl, type Fact } from '../../lib/data';
+import { SITE } from '../../site.config';
+export async function getStaticPaths() { return (await facts()).map((f) => ({ params: { slug: f.id }, props: { f } })); }
+const { f } = Astro.props as { f: Fact };
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><meta name="robots" content="noindex" /><link rel="canonical" href={factUrl(f.id)} /><title>{f.data.title}</title></head>
+<body style="margin:0;background:transparent">
+  <a class="card" href={factUrl(f.id)} target="_blank" rel="noopener" style="margin:4px">
+    <div class="meta"><Verdict v={f.data.verdict} /><span>ॐ {SITE.name}</span></div>
+    <h3>{f.data.title}</h3>
+    <p>{f.data.summary}</p>
+    <p class="notice" style="margin-top:.5rem">Read sources &amp; contribute → {SITE.domain}</p>
+  </a>
+</body></html>

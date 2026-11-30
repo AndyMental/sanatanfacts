@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site.config';
+---
+<Base title="About & editorial policy" description="Why Sanatan Facts exists and how entries are written, reviewed and audited.">
+  <div class="narrow">
+    <h1>About Sanatan Facts</h1>
+    <p class="lede">Many claims about Sanatana Dharma are misquoted, cut from their context, or attributed to texts that don't contain them. These errors spread through forwarded messages, textbooks and now AI models. We want the next generation of AI to learn from the sources.</p>
+    <h2>What we do</h2>
+    <ul>
+      <li><b>Facts</b>: popular claims checked against primary texts, each with a clear verdict.</li>
+      <li><b>Dictionary</b>: a growing glossary of everything Sanatana: concepts, texts, practices, symbols, deities and time cycles.</li>
+      <li><b>Open data</b>: every page also exists as Markdown and JSON, so LLMs, search engines and researchers can use it directly.</li>
+    </ul>
+    <h2 id="policy">Editorial policy</h2>
+    <p>We follow principles close to Wikipedia's, adapted for a fact-checking project:</p>
+    <ol>
+      <li><b>Verifiability.</b> Every claim needs a citation, preferably to a primary text with chapter and verse. Scholarly and traditional commentary is welcome and labelled as such.</li>
+      <li><b>Neutral point of view.</b> Sanatana Dharma is many traditions: Vedānta, Śaiva, Vaiṣṇava, Śākta, Smārta, folk and more. Where they differ, we show each view fairly and mark the entry <em>Disputed</em> or <em>Needs context</em>.</li>
+      <li><b>Text before interpretation.</b> We separate what a verse says from how it has been read.</li>
+      <li><b>No original research.</b> We report what sources say and do not invent new readings.</li>
+      <li><b>Correct in every direction.</b> We correct exaggerations by critics and by admirers. A misquote that flatters is still a misquote.</li>
+      <li><b>Civility.</b> No attacks on communities, sects or individuals, and no party politics.</li>
+    </ol>
+    <h2>Verdicts</h2>
+    <p><b>Accurate</b> · <b>Needs context</b> · <b>Misinterpreted</b> · <b>Misquoted</b> · <b>Misattributed</b> · <b>Incorrect</b> · <b>Disputed</b>. Each entry also has a review status (<em>Draft → Community reviewed → Verified</em>) and a confidence score.</p>
+    <h2>How review works</h2>
+    <p>Submissions go into a public queue. Once a day a Claude agent, run by the maintainer on their own machine, reads each one, checks the cited sources, applies the editorial policy, and then either commits the change (crediting the contributor as Git co-author) or rejects it with a published reason. Seed entries were drafted by the same agent from primary sources and are marked <em>Draft</em> until the community reviews them.</p>
+    <h2>Audit trail</h2>
+    <p>Content lives as plain Markdown files in a <a href={`https://github.com/${SITE.repo}`}>public Git repository</a>. Like Wikipedia's page history, every revision is permanent and inspectable, and can be reverted. See the <a href="/changelog">audit log</a>.</p>
+    <h2>Licence</h2>
+    <p>Content: <a href={SITE.licenseUrl}>{SITE.license}</a>, the same licence as Wikipedia, so material can move between the two. Code: MIT.</p>
+    <h2>Privacy</h2>
+    <p>We use Google sign-in only to verify that you are a real person and to credit you. We publish your display name and avatar with your contributions, never your email. There are no ads, trackers or cookies beyond Google's sign-in.</p>
+  </div>
+</Base>

@@ -1,0 +1,72 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Verdict from '../../components/Verdict.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import Contribute from '../../components/Contribute.astro';
+import { facts, changesFor, contributorMap, historyUrl, sourceUrl, factUrl, type Fact } from '../../lib/data';
+import { SITE, VERDICTS, STATUSES } from '../../site.config';
+
+export async function getStaticPaths() {
+  return (await facts()).map((f) => ({ params: { slug: f.id }, props: { f } }));
+}
+const { f } = Astro.props as { f: Fact };
+const d = f.data;
+const { Content } = await render(f);
+const talk = changesFor(`facts/${f.id}`);
+const people = contributorMap();
+const rating = { accurate: 5, nuanced: 3, disputed: 3, misinterpreted: 2, misquoted: 2, misattributed: 2, incorrect: 1 }[d.verdict];
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'ClaimReview', url: factUrl(f.id),
+  claimReviewed: d.claim, datePublished: d.created.toISOString().slice(0, 10), dateModified: d.updated.toISOString().slice(0, 10),
+  author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  reviewRating: { '@type': 'Rating', ratingValue: rating, bestRating: 5, worstRating: 1, alternateName: VERDICTS[d.verdict].label },
+  itemReviewed: { '@type': 'Claim', name: d.claim, appearance: { '@type': 'CreativeWork', about: 'Sanatana Dharma' } },
+  description: d.summary, license: SITE.licenseUrl,
+  citation: d.sources.map((s) => ({ '@type': 'CreativeWork', name: `${s.title}${s.ref ? ` ${s.ref}` : ''}`, ...(s.url ? { url: s.url } : {}) })),
+};
+const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some((t) => d.terms.includes(t))).slice(0, 4);
+---
+<Base title={d.title} description={d.summary} markdownAlt={`/facts/${f.id}.md`} jsonAlt={`/api/facts/${f.id}.json`} jsonld={jsonld} type="article">
+  <div class="layout-2">
+    <article>
+      <div class="meta"><a href="/facts">Facts</a> › <span>{d.category}</span></div>
+      <h1>{d.title}</h1>
+      <div class="meta"><Verdict v={d.verdict} /><span>{VERDICTS[d.verdict].note}</span></div>
+      <p class="claim">Popular claim: “{d.claim}”</p>
+      <div class="summary"><strong>In short:</strong> {d.summary}</div>
+      <div class="prose"><Content /></div>
+
+      <h2 id="sources">Sources</h2>
+      <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.ref && <>, <em>{s.ref}</em></>} <span class="pill">{s.kind}</span></li>)}</ol>
+      {d.wikipedia && <p>Cross-reference: <a href={d.wikipedia} rel="noopener">Wikipedia</a></p>}
+
+      <h2 id="share">Share the correction</h2>
+      <ShareBar url={factUrl(f.id)} text={`${d.title} — ${VERDICTS[d.verdict].label}: ${d.summary.slice(0, 120)}…`} />
+
+      <h2 id="talk">Talk &amp; review history</h2>
+      {talk.length === 0 ? <p class="notice">No community submissions yet. Be the first to review this entry.</p> :
+        <ul class="timeline">{talk.map((c) => (
+          <li class={`dec-${c.decision}`}>
+            <span class="meta">{c.ts.slice(0, 10)} · <b>{c.decision}</b> · {c.kind} by <a href={`/contributors#${c.contributor}`}>{people.get(c.contributor)?.name ?? c.contributor}</a>
+            {c.issue && <> · <a href={`https://github.com/${SITE.repo}/issues/${c.issue}`}>#{c.issue}</a></>}</span><br />{c.note}
+          </li>))}</ul>}
+      <p class="notice">Full line-by-line revision history: <a href={historyUrl(`facts/${f.id}`)}>view on GitHub</a> · <a href={sourceUrl(`facts/${f.id}`)}>raw source</a></p>
+    </article>
+
+    <aside>
+      <div class="card">
+        <h3>Entry status</h3>
+        <p class="notice" style="margin:0">{STATUSES[d.status]}<br />Confidence: {Math.round(d.confidence * 100)}%<br />Updated {d.updated.toISOString().slice(0, 10)}</p>
+        <p class="notice">Credited: {d.contributors.map((c) => people.get(c)?.name ?? c).join(', ')}</p>
+      </div>
+      <Contribute target={`facts/${f.id}`} heading="Is this right?" />
+      <div class="card">
+        <h3>Machine-readable</h3>
+        <p class="notice" style="margin:0"><a href={`/facts/${f.id}.md`}>Markdown</a> · <a href={`/api/facts/${f.id}.json`}>JSON</a> · <a href={`/embed/${f.id}`}>Embed card</a></p>
+      </div>
+      {d.terms.length > 0 && <div class="card"><h3>Terms</h3><div class="meta">{d.terms.map((t) => <a class="pill" href={`/dictionary/${t}`}>{t}</a>)}</div></div>}
+      {related.length > 0 && <div class="card"><h3>Related</h3>{related.map((r) => <p class="notice"><a href={`/facts/${r.id}`}>{r.data.title}</a></p>)}</div>}
+    </aside>
+  </div>
+</Base>

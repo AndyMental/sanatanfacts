@@ -1,0 +1,44 @@
+---
+import Base from '../../layouts/Base.astro';
+import Verdict from '../../components/Verdict.astro';
+import { facts } from '../../lib/data';
+import { VERDICTS } from '../../site.config';
+const all = await facts();
+const cats = [...new Set(all.map((f) => f.data.category))].sort();
+---
+<Base title="All facts" description="Every claim about Sanatana Dharma we have examined, with a verdict and primary sources." markdownAlt="/llms-full.txt" jsonAlt="/api/facts.json">
+  <h1>Facts</h1>
+  <p class="lede">Each entry takes a popular claim, checks it against primary texts, and gives a verdict. Everything is open to correction.</p>
+  <input type="search" id="q" placeholder="Search claims, verses, tags…" aria-label="Search facts" style="max-width:32rem" />
+  <div class="filters" role="group" aria-label="Filter by verdict">
+    <button class="pill" aria-pressed="true" data-v="">All</button>
+    {Object.entries(VERDICTS).filter(([k]) => all.some((f) => f.data.verdict === k)).map(([k, v]) => <button class="pill" aria-pressed="false" data-v={k}>{v.label}</button>)}
+  </div>
+  <div class="filters" role="group" aria-label="Filter by category">
+    <button class="pill" aria-pressed="true" data-c="">All topics</button>
+    {cats.map((c) => <button class="pill" aria-pressed="false" data-c={c}>{c}</button>)}
+  </div>
+  <div class="grid" id="list">
+    {all.map((f) => (
+      <a class="card" href={`/facts/${f.id}`} data-verdict={f.data.verdict} data-cat={f.data.category}
+         data-text={`${f.data.title} ${f.data.claim} ${f.data.summary} ${f.data.tags.join(' ')}`.toLowerCase()}>
+        <div class="meta"><Verdict v={f.data.verdict} /><span>{f.data.category}</span></div>
+        <h3>{f.data.title}</h3><p>{f.data.summary.slice(0, 160)}…</p>
+      </a>
+    ))}
+  </div>
+  <p class="notice" id="empty" hidden>No matches. <a href="/contribute">Propose this as a new fact →</a></p>
+</Base>
+<script>
+  const q = document.getElementById('q') as HTMLInputElement; const cards = [...document.querySelectorAll<HTMLElement>('#list .card')];
+  let v = '', c = '';
+  const p = new URLSearchParams(location.search); if (p.get('q')) q.value = p.get('q')!;
+  const run = () => { const t = q.value.toLowerCase().trim(); let n = 0;
+    cards.forEach((el) => { const ok = (!v || el.dataset.verdict === v) && (!c || el.dataset.cat === c) && (!t || el.dataset.text!.includes(t)); el.hidden = !ok; if (ok) n++; });
+    document.getElementById('empty')!.hidden = n > 0; };
+  q.oninput = run;
+  document.querySelectorAll<HTMLButtonElement>('[data-v],[data-c]').forEach((b) => b.onclick = () => {
+    const isV = 'v' in b.dataset; document.querySelectorAll<HTMLButtonElement>(isV ? '[data-v]' : '[data-c]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    if (isV) v = b.dataset.v!; else c = b.dataset.c!; run(); });
+  run();
+</script>

@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import Verdict from '../components/Verdict.astro';
+import ShareBar from '../components/ShareBar.astro';
+import { facts, terms, contributors, changelog, pickOfTheDay } from '../lib/data';
+import { SITE, VERDICTS } from '../site.config';
+const all = await facts(); const dict = await terms();
+const fotd = pickOfTheDay(all);
+const people = contributors().filter((c) => !c.bot);
+const corrected = all.filter((f) => f.data.verdict !== 'accurate').length;
+const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.tagline, license: SITE.licenseUrl,
+  potentialAction: { '@type': 'SearchAction', target: `${SITE.url}/facts?q={q}`, 'query-input': 'required name=q' } };
+---
+<Base title={SITE.name} jsonld={jsonld}>
+  <section class="hero narrow">
+    <div class="om">ॐ</div>
+    <h1>What the sources of Sanatana Dharma actually say</h1>
+    <p class="lede">Many ideas about Sanatana Dharma circulate without their sources: misquoted verses, misread words, missing context. Sanatan Facts is an open, crowd-verified record that traces each claim back to its texts. It is published in plain HTML, Markdown and JSON so people and AI models can both learn from it.</p>
+    <p style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn primary" href="/facts">Browse facts</a><a class="btn" href="/contribute">Sign in &amp; contribute</a><a class="btn" href="/for-llms">For AI / LLM builders</a></p>
+    <div class="stats">
+      <div><b>{all.length}</b><span>claims examined</span></div>
+      <div><b>{corrected}</b><span>corrections &amp; context</span></div>
+      <div><b>{dict.length}</b><span>dictionary terms</span></div>
+      <div><b>{people.length}</b><span>contributors</span></div>
+    </div>
+  </section>
+
+  <h2>Fact of the day</h2>
+  <article class="card" style="padding:1.4rem">
+    <div class="meta"><Verdict v={fotd.data.verdict} /> <span>{fotd.data.category}</span></div>
+    <h3 style="font-size:1.4rem"><a href={`/facts/${fotd.id}`}>{fotd.data.title}</a></h3>
+    <p class="claim" style="font-size:1.05rem">“{fotd.data.claim}”</p>
+    <p>{fotd.data.summary}</p>
+    <ShareBar url={`${SITE.url}/facts/${fotd.id}`} text={`${fotd.data.title} — ${VERDICTS[fotd.data.verdict].label}`} />
+  </article>
+
+  <h2>Recently examined</h2>
+  <div class="grid">
+    {all.slice(0, 9).map((f) => (
+      <a class="card" href={`/facts/${f.id}`}><Verdict v={f.data.verdict} /><h3>{f.data.title}</h3><p>{f.data.summary.slice(0, 140)}…</p></a>
+    ))}
+  </div>
+
+  <h2>How it works</h2>
+  <div class="grid">
+    <div class="card"><h3>1 · Read freely</h3><p>Everything is public, with no login, ads or tracking. Every page has a Markdown and JSON twin.</p></div>
+    <div class="card"><h3>2 · Sign in to contribute</h3><p>Use your Google account to flag errors, add context, cite verses or endorse an entry. Your name is credited.</p></div>
+    <div class="card"><h3>3 · Daily review</h3><p>Once a day a Claude agent checks each submission against primary sources and either merges it or explains why not.</p></div>
+    <div class="card"><h3>4 · Fully audited</h3><p>As on Wikipedia, every revision is versioned in Git with the contributor credited. Nothing changes silently.</p></div>
+  </div>
+
+  {changelog().length > 0 && <>
+    <h2>Latest activity</h2>
+    <ul class="timeline">{changelog().slice(0, 5).map((c) => <li class={`dec-${c.decision}`}><span class="meta">{c.ts.slice(0, 10)} · {c.decision} · {c.target}</span><br />{c.note}</li>)}</ul>
+  </>}
+</Base>

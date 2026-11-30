@@ -1,0 +1,67 @@
+---
+import '../styles/global.css';
+import { SITE, SPONSOR } from '../site.config';
+interface Props { title: string; description?: string; path?: string; markdownAlt?: string; jsonAlt?: string; jsonld?: unknown; type?: string; }
+const { title, description = SITE.tagline, markdownAlt, jsonAlt, jsonld, type = 'website' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const fullTitle = title === SITE.name ? `${SITE.name} — crowd-verified facts on Sanatana Dharma` : `${title} · ${SITE.name}`;
+const nav = [['/facts','Facts'],['/dictionary','Dictionary'],['/contribute','Contribute'],['/contributors','Contributors'],['/changelog','Audit log'],['/for-llms','For LLMs'],['/about','About']];
+const here = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<meta name="theme-color" content="#b8460b" />
+<meta property="og:type" content={type} />
+<meta property="og:site_name" content={SITE.name} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={`${SITE.url}/og.png`} />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="alternate" type="application/rss+xml" title={`${SITE.name} feed`} href="/feed.xml" />
+<link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
+{markdownAlt && <link rel="alternate" type="text/markdown" href={markdownAlt} />}
+{jsonAlt && <link rel="alternate" type="application/json" href={jsonAlt} />}
+<link rel="license" href={SITE.licenseUrl} />
+{jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/"><span>ॐ</span> Sanatan Facts</a>
+  <nav class="main" aria-label="Main">
+    {nav.map(([href, label]) => <a href={href} aria-current={here.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+  </nav>
+</div></header>
+<main id="main"><div class="wrap"><slot /></div></main>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div>
+      <div class="sponsor">
+        <b>Self-funded. Sponsored by {SPONSOR.name}.</b>
+        <p style="margin:.4rem 0">{SPONSOR.line1} {SPONSOR.line2}</p>
+        <a href="/sponsor">Want to help fund this? Reach out →</a>
+      </div>
+      <p>Content is licensed <a href={SITE.licenseUrl} rel="license">{SITE.license}</a>, the same licence as Wikipedia. Every change is public and credited. <a href="/changelog">See the audit log</a>.</p>
+    </div>
+    <div><ul>
+      <li><a href="/facts">All facts</a></li><li><a href="/dictionary">Dictionary</a></li>
+      <li><a href="/contribute">Contribute</a></li><li><a href="/about#policy">Editorial policy</a></li>
+      <li><a href={`https://github.com/${SITE.repo}`}>Source on GitHub</a></li>
+    </ul></div>
+    <div><ul>
+      <li><a href="/llms.txt">llms.txt</a></li><li><a href="/llms-full.txt">llms-full.txt</a></li>
+      <li><a href="/api/facts.json">facts.json</a></li><li><a href="/api/all.jsonl">all.jsonl</a></li>
+      <li><a href="/feed.xml">RSS feed</a></li>
+    </ul></div>
+  </div>
+</div></footer>
+</body>
+</html>

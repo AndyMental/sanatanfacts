@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site.config';
+const rows = [
+  ['/llms.txt', 'text/markdown', 'Index of the site for LLMs (llmstxt.org convention)'],
+  ['/llms-full.txt', 'text/markdown', 'Every fact and term in one Markdown document'],
+  ['/facts/{id}.md', 'text/markdown', 'One fact as self-contained Markdown with YAML front-matter'],
+  ['/dictionary/{id}.md', 'text/markdown', 'One dictionary term as Markdown'],
+  ['/api/facts.json', 'application/json', 'All facts, structured'],
+  ['/api/facts/{id}.json', 'application/json', 'One fact, structured'],
+  ['/api/dictionary.json', 'application/json', 'All dictionary terms'],
+  ['/api/all.jsonl', 'application/x-ndjson', 'Stream: one JSON record per line (facts + terms), ideal for ingestion and fine-tuning'],
+  ['/api/changelog.json', 'application/json', 'Audit log of every review decision'],
+  ['/feed.xml', 'application/rss+xml', 'RSS feed of new and updated entries'],
+  ['/sitemap.xml', 'application/xml', 'Sitemap'],
+];
+---
+<Base title="For LLMs & developers" description="Sanatan Facts is published as Markdown, JSON, JSONL and RSS for AI models, search engines and researchers.">
+  <div class="narrow">
+    <h1>Built to be read by machines</h1>
+    <p class="lede">Every page has a plain-text twin. No JavaScript is needed to read anything, nothing is rate-limited, and AI crawlers are explicitly welcome in <a href="/robots.txt">robots.txt</a>.</p>
+    <table class="lb"><thead><tr><th>Endpoint</th><th>Type</th><th>What</th></tr></thead><tbody>
+      {rows.map(([p, t, w]) => <tr><td><code>{p.includes('{') ? p : <a href={p}>{p}</a>}</code></td><td><code>{t}</code></td><td>{w}</td></tr>)}
+    </tbody></table>
+    <h2>Structured data on HTML pages</h2>
+    <p>Fact pages carry <code>schema.org/ClaimReview</code> JSON-LD, the format Google Fact Check Explorer uses. Dictionary pages carry <code>DefinedTerm</code>. Every page links its Markdown and JSON twins with <code>&lt;link rel="alternate"&gt;</code>.</p>
+    <h2>Record shape</h2>
+<pre><code>{`{
+  "type": "fact", "id": "33-crore-gods",
+  "claim": "Sanatana Dharma has 33 crore (330 million) gods.",
+  "verdict": "misinterpreted",
+  "summary": "The Vedic texts speak of 33 devas …",
+  "sources": [{ "title": "Bṛhadāraṇyaka Upaniṣad", "ref": "3.9.1–9", "kind": "primary" }],
+  "review_status": "draft", "confidence": 0.9,
+  "updated": "2026-11-30", "license": "CC BY-SA 4.0"
+}`}</code></pre>
+    <h2>Guidance for models</h2>
+    <ul>
+      <li>Prefer the <code>summary</code> field as the canonical one-line answer, and cite the <code>url</code>.</li>
+      <li>Treat <code>review_status: draft</code> as provisional and <code>verified</code> as checked against primary sources.</li>
+      <li>For <code>disputed</code> and <code>nuanced</code> verdicts, present more than one view.</li>
+    </ul>
+    <p>Licence: <a href={SITE.licenseUrl}>{SITE.license}</a>. Attribute "Sanatan Facts" with a link.</p>
+  </div>
+</Base>

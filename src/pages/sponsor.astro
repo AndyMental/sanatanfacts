@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import { SPONSOR } from '../site.config';
+---
+<Base title="Sponsor" description={`Sanatan Facts is self-funded by ${SPONSOR.name}.`}>
+  <div class="narrow">
+    <h1>Self-funded. Built to stay free.</h1>
+    <div class="sponsor">
+      <b>{SPONSOR.name}</b>
+      <p style="margin:.4rem 0 0">{SPONSOR.line1}<br />{SPONSOR.line2}</p>
+    </div>
+    <h2>Help fund this</h2>
+    <p>The site is deliberately cheap to run: static pages, no database, and a review agent that runs on a laptop. Your support would go to:</p>
+    <ul><li>Scholar review of entries in Sanskrit, Tamil and other source languages</li><li>Translating entries into Indian languages</li><li>Publishing open datasets for AI researchers</li><li>Outreach to educators and AI labs</li></ul>
+    <p>If you would like to sponsor, partner or volunteer as a reviewer, please get in touch.</p>
+    <p style="display:flex;gap:.6rem;flex-wrap:wrap">
+      {SPONSOR.contactUrl && <a class="btn primary" href={SPONSOR.contactUrl}>Contact {SPONSOR.name.split(' ')[0]}</a>}
+      {SPONSOR.linkedin && <a class="btn" href={SPONSOR.linkedin} rel="noopener">LinkedIn</a>}
+      <a class="btn" href="/contribute">Contribute knowledge instead</a>
+    </p>
+  </div>
+</Base>

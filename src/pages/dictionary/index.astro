@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import { terms } from '../../lib/data';
+import { SITE } from '../../site.config';
+const all = await terms();
+const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '')[0].toUpperCase();
+const groups = Object.entries(all.reduce<Record<string, typeof all>>((a, t) => ((a[norm(t.data.term)] ??= []).push(t), a), {})).sort();
+const jsonld = { '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: `${SITE.name} Dictionary`, url: `${SITE.url}/dictionary`,
+  hasDefinedTerm: all.map((t) => ({ '@type': 'DefinedTerm', name: t.data.term, alternateName: t.data.devanagari, description: t.data.short, url: `${SITE.url}/dictionary/${t.id}` })) };
+---
+<Base title="Dictionary of Sanatana Dharma" description="An open, crowd-verified dictionary of Sanatana Dharma terms, texts, practices and symbols." jsonAlt="/api/dictionary.json" jsonld={jsonld}>
+  <h1>Dictionary</h1>
+  <p class="lede">An open glossary of the concepts, texts, practices and symbols of Sanatana Dharma, with Devanāgarī and IAST spellings. <a href="/contribute?kind=new-term">Propose a term →</a></p>
+  <nav class="az">{groups.map(([l]) => <a class="pill" href={`#${l}`}>{l}</a>)}</nav>
+  {groups.map(([l, ts]) => <>
+    <h2 id={l}>{l}</h2>
+    <div class="grid">{ts.map((t) => <a class="card" href={`/dictionary/${t.id}`}><div class="meta"><span>{t.data.category}</span></div><h3>{t.data.term} <span style="font-weight:400;color:var(--muted)">{t.data.devanagari}</span></h3><p>{t.data.short}</p></a>)}</div>
+  </>)}
+</Base>

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Verdict from '../components/Verdict.astro';
+import Walkthrough from '../components/Walkthrough.astro';
 import { VERDICTS } from '../site.config';
 ---
 <Base title="How it works" description="How every entry on Sanatan Facts is researched, checked and corrected, explained simply.">
@@ -9,6 +10,8 @@ import { VERDICTS } from '../site.config';
     <p class="lede">You don't need to be a scholar, know Sanskrit, or be good with computers. Here is exactly how we check what is written here, and how you can help in a few seconds.</p>
 
     <div class="summary" style="font-size:1.1rem"><b>In one line:</b> we take what people commonly say about Sanatana Dharma, compare it with what the original scriptures actually say, show both side by side, and let everyone confirm or correct it, with nothing changed in secret.</div>
+
+    <Walkthrough />
 
     <h2>Our approach</h2>
     <ul>

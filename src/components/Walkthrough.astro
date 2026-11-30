@@ -1,0 +1,19 @@
+---
+/** The narrated 2½-minute walkthrough of the site, with captions on by default. */
+interface Props { heading?: string; note?: string }
+const { heading = 'Watch the 2½-minute tour', note = 'Narrated, with captions. It shows how to look something up, check it, and send a correction.' } = Astro.props;
+---
+<section class="vid" aria-label={heading}>
+  <h2>{heading}</h2>
+  <p class="notice">{note}</p>
+  <video controls playsinline preload="none" poster="/media/walkthrough-poster.jpg" width="1280" height="720">
+    <source src="/media/walkthrough.mp4" type="video/mp4" />
+    <track kind="captions" src="/media/walkthrough-en.vtt" srclang="en" label="English" default />
+    Your browser can't play this video. <a href="/media/walkthrough.mp4">Download it</a>.
+  </video>
+</section>
+<style>
+  .vid { margin: 1.4rem 0; }
+  .vid h2 { margin-top: .4rem; }
+  .vid video { width: 100%; height: auto; border-radius: 14px; border: 2px solid var(--line); background: #000; box-shadow: 0 10px 28px -18px rgb(0 0 0 / .45); }
+</style>

@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Walkthrough from '../components/Walkthrough.astro';
 const steps = [
   { img: '01-home', t: 'Open sanatanfacts.online', d: 'It works on any phone or computer, and you can read everything without signing in. At the top right, A+ makes the text bigger and ◐ switches to dark mode.' },
   { img: '02-search', t: 'Type what you want to know', d: 'A word, a name, a place, a story or a verse, such as "karma", "Gītā 2.47", "Rāma Setu" or "Kālī". Then tap Search.' },
@@ -21,6 +22,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'HowTo', name: 'How 
     <h1>Step-by-step guide</h1>
     <p class="lede">How to read an entry, check it, and send a correction. It takes about two minutes, and you can't break anything: every suggestion is checked before anything changes.</p>
     <p class="notice">Prefer not to use the website? Email <a href="mailto:submit@sanatanfacts.online">submit@sanatanfacts.online</a> in your own words. That works too.</p>
+    <Walkthrough heading="Prefer to watch? The whole guide in 2½ minutes" />
     <ol class="guide">
       {steps.map((s, i) => (
         <li>

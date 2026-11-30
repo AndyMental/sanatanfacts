@@ -1,0 +1,92 @@
+---
+/**
+ * The one-question review bar for everyday readers:
+ *   "Is this correct?"  [✅ Yes] [❌ Something's wrong] [➕ I know more]
+ * ✅ = one tap (vote + confirmation). ❌/➕ = one text box + optional link.
+ */
+interface Props { target: string; title: string; compact?: boolean }
+const { target, title, compact = false } = Astro.props;
+const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.split('/')[1]} `)}`;
+---
+<div class={`qc${compact ? ' compact' : ''}`} data-qc={target} data-vote-item={target}>
+  <p class="qc-q">{compact ? 'Is this correction right?' : 'Is this correct?'}</p>
+  <div class="qc-btns">
+    <button type="button" class="qc-b yes" data-act="yes" data-up aria-pressed="false">✅ Yes{!compact && ", it's correct"} <b>0</b></button>
+    <button type="button" class="qc-b no" data-act="no" data-down aria-pressed="false">❌ {compact ? 'No' : "Something's wrong"} <b>0</b></button>
+    {!compact && <button type="button" class="qc-b more" data-act="more">➕ I know more</button>}
+  </div>
+  <div class="qc-sheet" hidden>
+    <p class="qc-title" data-sheet-title></p>
+    <div data-signin></div>
+    <form data-form hidden>
+      <textarea name="text" rows="4" maxlength="5000" required data-ph-no="What's wrong? e.g. 'This verse is actually from chapter 3, not 2.'" data-ph-more="What else should people know? A verse, a story, where it comes from…"></textarea>
+      <input name="link" type="url" inputmode="url" placeholder="Paste a link (optional): YouTube, a book, a website, a post" />
+      <label class="qc-seen"><input type="checkbox" name="seen" /> I saw the wrong version online (the link shows where)</label>
+      <div class="qc-row"><button class="btn primary" type="submit">Send</button><button class="btn" type="button" data-cancel>Cancel</button></div>
+      <p class="qc-fine">You'll be credited by your Google name. What you write is shared openly (CC BY-SA) so everyone can benefit.</p>
+    </form>
+    <p class="qc-alt">Prefer WhatsApp or email? <a href={wa} target="_blank" rel="noopener">💬 WhatsApp</a> · <a href={`mailto:submit@sanatanfacts.online?subject=${encodeURIComponent(`#correction #${target.split('/')[1]}`)}&body=${encodeURIComponent(`About: ${title}\n\n`)}`}>✉️ Email</a></p>
+  </div>
+  <p class="qc-done" role="status" hidden></p>
+</div>
+
+<script>
+  import { currentUser, requireSignIn, post } from '../lib/client-auth';
+  document.querySelectorAll<HTMLElement>('[data-qc]').forEach((box) => {
+    const target = box.dataset.qc!.split('#')[0];
+    const item = box.dataset.qc!;
+    const sheet = box.querySelector<HTMLElement>('.qc-sheet')!;
+    const form = box.querySelector<HTMLFormElement>('[data-form]')!;
+    const signin = box.querySelector<HTMLElement>('[data-signin]')!;
+    const done = box.querySelector<HTMLElement>('.qc-done')!;
+    const ta = form.querySelector('textarea')!;
+    let mode: 'no' | 'more' = 'no';
+    const say = (msg: string) => { done.hidden = false; done.textContent = msg; };
+    const bump = (sel: string) => { const b = box.querySelector(`${sel} b`)!; b.textContent = String(Number(b.textContent) + 1); box.querySelector(sel)!.setAttribute('aria-pressed', 'true'); };
+
+    async function signedIn(title: string) {
+      sheet.hidden = false; box.querySelector('[data-sheet-title]')!.textContent = title;
+      if (!currentUser()) box.querySelector<HTMLElement>('[data-sheet-title]')!.textContent = `${title} Sign in once with Google so we can credit you:`;
+      return requireSignIn(signin);
+    }
+
+    box.querySelectorAll<HTMLButtonElement>('[data-act]').forEach((btn) => btn.addEventListener('click', async (e) => {
+      e.stopImmediatePropagation();
+      const act = btn.dataset.act!;
+      if (act === 'yes') {
+        if (btn.getAttribute('aria-pressed') === 'true') return;
+        const c = await signedIn('Thanks for checking!');
+        sheet.hidden = true;
+        const v = await post('/api/vote', { credential: c.token, item, dir: 1 });
+        if (!v.ok) return say(v.error ?? 'Could not record that. Please try again.');
+        if (item === target) await post('/api/submit', { credential: c.token, target, kind: 'endorse', text: '', links: [] });
+        bump('[data-up]'); say(`🙏 Thank you, ${c.name.split(' ')[0]}. Your confirmation is counted.`);
+        return;
+      }
+      mode = act as 'no' | 'more';
+      const c = await signedIn(act === 'no' ? 'What did we get wrong?' : 'What do you know about this?');
+      ta.placeholder = ta.dataset[mode === 'no' ? 'phNo' : 'phMore']!;
+      form.querySelector<HTMLElement>('.qc-seen')!.hidden = mode !== 'no';
+      form.hidden = false; ta.focus();
+      void c;
+    }));
+
+    form.querySelector('[data-cancel]')!.addEventListener('click', () => { sheet.hidden = true; form.hidden = true; });
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const c = currentUser(); if (!c) return;
+      const fd = new FormData(form); const text = String(fd.get('text') || '').trim(); const link = String(fd.get('link') || '').trim();
+      if (text.length < 10) { ta.setCustomValidity('Please write at least a sentence.'); ta.reportValidity(); ta.setCustomValidity(''); return; }
+      const seen = mode === 'no' && fd.get('seen') === 'on' && link;
+      const kind = seen ? 'sighting' : mode === 'no' ? 'correction' : link ? 'source' : 'insight';
+      const btn = form.querySelector<HTMLButtonElement>('[type=submit]')!; btn.disabled = true; btn.textContent = 'Sending…';
+      const r = await post('/api/submit', { credential: c.token, target, kind, text, links: link ? [link] : [], fields: seen ? { url: link, claim: text.slice(0, 400) } : {} });
+      btn.disabled = false; btn.textContent = 'Send';
+      if (!r.ok) return say(r.error ?? 'Could not send. Please try again.');
+      if (mode === 'no') await post('/api/vote', { credential: c.token, item, dir: -1 }).then((v) => v.ok && bump('[data-down]'));
+      form.reset(); form.hidden = true; sheet.hidden = true;
+      say(`🙏 Thank you, ${c.name.split(' ')[0]}! It's now in the discussion below, and our reviewer will check it against the sources within a day.`);
+      document.dispatchEvent(new CustomEvent('sf:submitted'));
+    });
+  });
+</script>

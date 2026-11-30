@@ -10,7 +10,7 @@ const Body = z.object({
   credential: z.string().min(100).max(4096),
   target: z.string().regex(/^(new|(facts|dictionary)\/[a-z0-9-]{1,80})$/),
   kind: z.enum(KINDS),
-  text: z.string().trim().min(20).max(5000),
+  text: z.string().trim().max(5000),
   links: z.array(z.string().url().max(500)).max(5).default([]),
   fields: z.record(z.string().regex(/^[a-z_]{1,20}$/), z.string().max(500)).refine((o) => Object.keys(o).length <= 12).default({}),
   website: z.string().max(0).optional().or(z.literal('')).nullable(), // honeypot
@@ -23,6 +23,8 @@ export const POST: APIRoute = async ({ request }) => {
   if (!parsed.success) return json(400, { error: 'Invalid submission', issues: parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`) });
   const b = parsed.data;
   if (b.website) return json(200, { id: 'ok' });
+  if (b.kind !== 'endorse' && b.text.length < 10) return json(400, { error: 'Please write at least a sentence.' });
+  if (b.kind === 'endorse' && !b.text) b.text = 'Confirmed as correct.';
   const who = await verifyGoogle(b.credential);
   if (!who) return json(401, { error: 'Google sign-in expired or invalid. Please sign in again.' });
   if (await rateLimited(who.contributor)) return json(429, { error: 'Too many submissions this hour. Please try again later.' });

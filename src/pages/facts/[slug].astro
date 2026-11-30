@@ -3,8 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Verdict from '../../components/Verdict.astro';
 import ShareBar from '../../components/ShareBar.astro';
-import Contribute from '../../components/Contribute.astro';
-import Vote from '../../components/Vote.astro';
+import QuickCheck from '../../components/QuickCheck.astro';
 import Engage from '../../components/Engage.astro';
 import { facts, changesFor, contributorMap, factUrl, type Fact } from '../../lib/data';
 import { SITE, VERDICTS, STATUSES } from '../../site.config';
@@ -37,7 +36,7 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
       <div class="meta"><Verdict v={d.verdict} /><span>{VERDICTS[d.verdict].note}</span></div>
       <p class="claim">Popular claim: “{d.claim}”</p>
       <div class="summary"><strong>In short:</strong> {d.summary}</div>
-      <Vote item={`facts/${f.id}`} label="Is this verdict right?" />
+      <QuickCheck target={`facts/${f.id}`} title={d.title} />
       <div class="prose"><Content /></div>
 
       <h2 id="sources">Sources</h2>
@@ -60,7 +59,7 @@ const related = (await facts()).filter((x) => x.id !== f.id && x.data.terms.some
         <p class="notice" style="margin:0">{STATUSES[d.status]}<br />Confidence: {Math.round(d.confidence * 100)}%<br />Updated {d.updated.toISOString().slice(0, 10)}</p>
         <p class="notice">Credited: {d.contributors.map((c) => people.get(c)?.name ?? c).join(', ')}</p>
       </div>
-      <Contribute target={`facts/${f.id}`} heading="Is this right?" kinds={['endorse', 'correction', 'insight', 'source', 'sighting']} />
+      <div class="card help"><h3>Help keep this right</h3><p class="notice" style="margin:0">Tap <b>✅ Yes</b> if it matches what you know, or <b>❌</b> to tell us what's wrong. It takes 10 seconds.</p><p style="margin:.6rem 0 0;display:grid;gap:.4rem"><a class="btn" href="mailto:submit@sanatanfacts.online">✉️ Email a correction</a><a class="btn" href="/contribute">How contributing works</a></p></div>
       <div class="card">
         <h3>Machine-readable</h3>
         <p class="notice" style="margin:0"><a href={`/facts/${f.id}.md`}>Markdown</a> · <a href={`/api/facts/${f.id}.json`}>JSON</a> · <a href={`/embed/${f.id}`}>Embed card</a></p>

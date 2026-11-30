@@ -4,51 +4,51 @@ import { CATEGORY_LABELS } from '../lib/data';
 interface Props { target: string; heading?: string; kinds?: string[]; structured?: boolean }
 const { target, heading = 'Improve this entry', kinds = ['correction', 'insight', 'source', 'endorse'], structured = false } = Astro.props;
 const labels: Record<string, string> = {
-  correction: 'This is wrong — here is the correction',
-  insight: 'Add context or insight',
-  source: 'Add a source / reference link',
-  endorse: 'I verified this against the source ✓',
-  'new-fact': 'Propose a new fact / misconception',
-  'new-term': 'Create a new dictionary entry',
-  sighting: 'Report a misrepresentation I saw online',
+  correction: '❌ Something here is wrong',
+  insight: '➕ I know more about this',
+  source: '🔗 I have a source or link',
+  endorse: '✅ I checked: it is correct',
+  'new-fact': '💡 A common myth that needs checking',
+  'new-term': '📖 Something missing from the dictionary',
+  sighting: '👀 I saw something wrong online',
 };
 const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp', 'quora', 'news', 'textbook', 'film-tv', 'academia', 'other'];
 ---
 <section class="card" id="contribute" data-contribute data-client-id={SITE.googleClientId} data-target={target}>
   <h3 style="margin-top:0">{heading}</h3>
-  <p class="notice">Anyone can read. To contribute, sign in with Google so your work is credited. A Claude agent checks every submission against primary sources once a day, and every decision is published in the <a href="/changelog">audit log</a>.</p>
+  <p class="notice">Anyone can help. Sign in with Google so we can thank and credit you. Our reviewer checks everything against the sources within a day. Prefer WhatsApp or <a href="mailto:submit@sanatanfacts.online">email</a>? That works too.</p>
   <div data-signin>
     {SITE.googleClientId ? <div data-gbtn></div> : <p class="notice"><em>Google sign-in is not configured on this deployment yet.</em></p>}
   </div>
   <form class="contribute" data-form hidden>
     <div class="meta" data-who></div>
-    <label>What kind of contribution?
+    <label>What would you like to do?
       <select name="kind">{kinds.map((k) => <option value={k}>{labels[k] ?? k}</option>)}</select>
     </label>
     {structured && <fieldset data-structured style="border:1px solid var(--line);border-radius:8px;display:grid;gap:.6rem;padding:.8rem">
-      <legend class="notice">New entry details</legend>
-      <label>Term (with diacritics if you know them)<input name="f_term" maxlength="120" placeholder="e.g. Yājñavalkya" /></label>
+      <legend class="notice">About the missing entry (fill what you know)</legend>
+      <label>Name or word<input name="f_term" maxlength="120" placeholder="e.g. Yājñavalkya" /></label>
       <label>Devanāgarī (optional)<input name="f_devanagari" maxlength="120" placeholder="याज्ञवल्क्य" /></label>
       <label>Category<select name="f_category">{Object.entries(CATEGORY_LABELS).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
-      <label>One-line definition<input name="f_short" maxlength="320" placeholder="Who or what it is, in one sentence" /></label>
-      <label>Key verse or reference (optional)<input name="f_verse" maxlength="300" placeholder="e.g. Bṛhadāraṇyaka Upaniṣad 3.6" /></label>
-      <label>A misconception you've seen about it (optional)<input name="f_misconception" maxlength="400" placeholder="What people wrongly claim" /></label>
+      <label>What is it, in one line?<input name="f_short" maxlength="320" placeholder="Who or what it is, in one sentence" /></label>
+      <label>Where is it mentioned? (optional)<input name="f_verse" maxlength="300" placeholder="e.g. Bṛhadāraṇyaka Upaniṣad 3.6" /></label>
+      <label>Something people get wrong about it (optional)<input name="f_misconception" maxlength="400" placeholder="What people wrongly claim" /></label>
     </fieldset>}
     <fieldset data-sighting hidden style="border:1px solid var(--line);border-radius:8px;display:grid;gap:.6rem;padding:.8rem">
       <legend class="notice">Where did you see it?</legend>
       <label>Platform<select name="f_platform">{platforms.map((p) => <option value={p}>{p}</option>)}</select></label>
       <label>Link to the post / video / article<input name="f_url" type="url" maxlength="500" placeholder="https://www.reddit.com/r/…" /></label>
-      <label>What exactly was claimed?<input name="f_claim" maxlength="400" placeholder="Quote or paraphrase the claim" /></label>
+      <label>What did it say?<input name="f_claim" maxlength="400" placeholder="Quote or paraphrase the claim" /></label>
     </fieldset>
-    <label>Your explanation (cite verse numbers and editions where you can)
-      <textarea name="text" required minlength="20" maxlength="5000" placeholder="e.g. The verse is BU 3.9.2, not 3.9.1 — see the Olivelle edition, p. 85…"></textarea>
+    <label>Tell us in your own words (a verse or book reference helps, but isn't required)
+      <textarea name="text" required minlength="10" maxlength="5000" placeholder="e.g. Many people say this, but the Gītā actually says…"></textarea>
     </label>
-    <label>Links to sources (one per line, up to 5)
+    <label>Any links? (optional: YouTube, a website, a post; one per line)
       <textarea name="links" rows="3" style="min-height:4rem" placeholder="https://…"></textarea>
     </label>
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
-    <label style="display:flex;gap:.5rem;align-items:flex-start;flex-direction:row"><input type="checkbox" name="agree" required style="width:auto;margin-top:.3rem" /> <span>I release my contribution under CC BY-SA 4.0, and my display name will be shown publicly with it.</span></label>
-    <div style="display:flex;gap:.5rem"><button class="btn primary" type="submit">Submit for review</button><button class="btn" type="button" data-signout>Sign out</button></div>
+    <p class="qc-fine">You'll be credited by your Google name. What you write is shared openly (CC BY-SA) so everyone benefits.</p>
+    <div style="display:flex;gap:.5rem"><button class="btn primary" type="submit" style="min-height:44px;font-size:1rem">Send</button><button class="btn" type="button" data-signout>Sign out</button></div>
     <p class="notice" data-status role="status"></p>
   </form>
 </section>

@@ -61,3 +61,21 @@ blockquote.verse p{margin:.2rem 0}blockquote.verse .dev{font-family:var(--serif)
 .card.mis{margin:.7rem 0}fieldset[hidden]{display:none}
 .vote{display:flex;gap:.4rem;align-items:center;margin:.6rem 0;flex-wrap:wrap}.vote .btn{padding:.3rem .65rem}
 .vote .btn[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+/* QuickCheck: the one-question review bar */
+.qc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1rem 0}
+.qc.compact{background:transparent;border:0;padding:.4rem 0 0;margin:.4rem 0 0}
+.qc-q{margin:0 0 .6rem;font:600 1.05rem var(--serif)}.qc.compact .qc-q{font:500 .85rem var(--sans);color:var(--muted);margin-bottom:.35rem}
+.qc-btns{display:flex;gap:.5rem;flex-wrap:wrap}
+.qc-b{flex:1 1 9rem;min-height:48px;font:600 1rem var(--sans);border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer;padding:.55rem 1rem;display:inline-flex;gap:.45rem;align-items:center;justify-content:center}
+.qc.compact .qc-b{flex:0 0 auto;min-height:38px;font-size:.9rem;padding:.35rem .9rem}
+.qc-b b{font-weight:500;color:var(--muted);font-size:.85em}
+.qc-b.yes:hover,.qc-b.yes[aria-pressed=true]{border-color:#2f7d4f;background:color-mix(in srgb,#2f7d4f 12%,var(--bg))}
+.qc-b.no:hover,.qc-b.no[aria-pressed=true]{border-color:#a33b2b;background:color-mix(in srgb,#a33b2b 10%,var(--bg))}
+.qc-b.more:hover{border-color:var(--gold)}
+.qc-sheet{margin-top:.9rem;display:grid;gap:.6rem}.qc-title{margin:0;font-weight:600}
+.qc-sheet form{display:grid;gap:.6rem}.qc-sheet textarea{min-height:6rem;font-size:1rem}
+.qc-row{display:flex;gap:.5rem}.qc-row .btn{min-height:44px;padding:.5rem 1.2rem;font-size:1rem}
+.qc-seen{display:flex;gap:.5rem;align-items:center;flex-direction:row;font-size:.9rem}.qc-seen input{width:auto}
+.qc-fine,.qc-alt{font-size:.8rem;color:var(--muted);margin:0}
+.qc-done{margin:.7rem 0 0;padding:.6rem .8rem;border-radius:8px;background:color-mix(in srgb,#2f7d4f 12%,var(--card));font-weight:500}
+@media (max-width:600px){.qc-b{flex-basis:100%}}

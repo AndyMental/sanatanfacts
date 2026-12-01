@@ -74,10 +74,20 @@ const { placeholder = 'Search: karma, Gītā 2.47, who killed Rāvaṇa, कर�
       if (q.length < 1) { pop.hidden = true; return; }
       const docs = idx ?? (await load()); if (my !== seq) return;
       const lex = lexical(q, docs);
+      // A question (3+ words) with no strong name match → meaning results lead; word matches follow.
+      const isQuestion = q.split(/\s+/).length >= 3 && !(lex[0] && lex[0].s >= 85);
       const render = (sem: Doc[] | null) => {
+        if (isQuestion && sem && sem.length) {
+          const semIds = new Set(sem.map((d) => d.i));
+          const words = lex.filter((x) => !semIds.has(x.d.i) && x.s >= 55).slice(0, 3);
+          pop.innerHTML = `<div class="sbox-head sbox-head-top">Best matches</div>${sem.slice(0, 7).map((d) => row(d)).join('')}` +
+            (words.length ? `<div class="sbox-head">Also matching your words</div>${words.map((x) => row(x.d)).join('')}` : '') +
+            `<a class="sbox-all" href="/dictionary?q=${encodeURIComponent(q)}">See all results for “${esc(q)}” →</a>`;
+          pop.hidden = false; active = -1; return;
+        }
         const shown = new Set(lex.map((x) => x.d.i));
         const extra = (sem ?? []).filter((d) => !shown.has(d.i)).slice(0, 6);
-        pop.innerHTML = (lex.length ? lex.map((x) => row(x.d)).join('') : (sem === null ? '' : '')) +
+        pop.innerHTML = (lex.length && !(isQuestion && sem === null) ? lex.map((x) => row(x.d)).join('') : '') +
           (sem === null && q.length >= 3 ? '<div class="sbox-note">Finding entries related by meaning…</div>' : '') +
           (extra.length ? `<div class="sbox-head">Related by meaning</div>${extra.map((d) => row(d)).join('')}` : '') +
           (!lex.length && sem !== null && !extra.length ? `<div class="sbox-note">Nothing found yet. <a href="/dictionary/new?kind=new-term">Suggest “${esc(q)}” as a new entry →</a></div>` : '') +
@@ -121,6 +131,7 @@ const { placeholder = 'Search: karma, Gītā 2.47, who killed Rāvaṇa, कर�
   .sbox-t { font-weight: 700; } .sbox-d { font-weight: 400; color: var(--muted); font-family: var(--deva); }
   .sbox-c { font-size: .8rem; color: var(--muted); align-self: center; white-space: nowrap; }
   .sbox-x { grid-column: 1 / -1; font-size: .88rem; color: var(--muted); line-height: 1.4; }
+  .sbox-head-top { border-top: 0 !important; margin-top: 0 !important; }
   .sbox-head { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--accent); padding: .55rem .75rem .2rem; border-top: 1px solid var(--line); margin-top: .25rem; }
   .sbox-note { padding: .55rem .75rem; font-size: .9rem; color: var(--muted); }
   .sbox-all { display: block; padding: .6rem .75rem; font-weight: 600; border-top: 1px solid var(--line); margin-top: .25rem; text-decoration: none; }

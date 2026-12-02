@@ -5,7 +5,7 @@ export const GET: APIRoute = async () => {
   const F = await facts(); const T = await terms();
   const body = `# ${SITE.name}
 
-> ${SITE.tagline} Each entry checks a popular claim about Sanatana Dharma against primary texts and gives a verdict. Content is crowd-sourced, reviewed daily, fully audited, and licensed ${SITE.license}.
+> ${SITE.tagline} Each entry checks a popular claim about Sanatana Dharma against primary texts and gives a verdict. Content is crowd-sourced, decided by volunteer reviewers at periodic review drives, fully audited, and licensed ${SITE.license}.
 
 ## About this data
 

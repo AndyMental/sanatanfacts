@@ -103,7 +103,7 @@ const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.spli
       if (!r.ok) return say(r.error ?? 'Could not send. Please try again.');
       if (mode === 'no') await post('/api/vote', { credential: c.token, item, dir: -1 }).then((v) => v.ok && bump('[data-down]'));
       form.reset(); form.hidden = true; sheet.hidden = true;
-      say(`🙏 Thank you, ${c.name.split(' ')[0]}! It's now in the discussion below, and our reviewer will check it against the sources within a day.`);
+      say(`🙏 Thank you, ${c.name.split(' ')[0]}! It's now in the discussion below; reviewers will check it against the sources at the next review drive.`);
       document.dispatchEvent(new CustomEvent('sf:submitted'));
     });
   });

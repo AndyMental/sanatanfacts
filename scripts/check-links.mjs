@@ -4,9 +4,11 @@ const ROOT = fs.existsSync('.vercel/output/static') ? '.vercel/output/static' : 
 const cfg = fs.existsSync('.vercel/output/config.json') ? JSON.parse(fs.readFileSync('.vercel/output/config.json', 'utf8')) : { routes: [] };
 const redirects = new Set((cfg.routes ?? []).filter((r) => r.status >= 300 && r.status < 400).map((r) => r.src.replace(/^\^|\$$/g, '')));
 const dynamic = ['/api/submit', '/api/vote', '/api/talk', '/api/inbound', '/api/whatsapp'];
+// TEMPORARY: /me is built in a parallel branch (nomination form). Remove once it is merged.
+const pending = ['/me'];
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
 const exists = (p) => { const clean = decodeURI(p.split('#')[0].split('?')[0]).replace(/\/$/, '') || '/';
-  if (redirects.has(clean) || dynamic.some((x) => clean.startsWith(x))) return true;
+  if (redirects.has(clean) || dynamic.some((x) => clean.startsWith(x)) || pending.includes(clean)) return true;
   const f = path.join(ROOT, clean); return fs.existsSync(path.join(f, 'index.html')) || (fs.existsSync(f) && fs.statSync(f).isFile()); };
 const broken = new Map();
 for (const file of walk(ROOT).filter((f) => f.endsWith('.html'))) {

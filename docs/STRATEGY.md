@@ -23,9 +23,10 @@
 ## 3. Contributor flywheel
 * Google sign-in → instant credit. ✅
 * Points and ranks (Jijñāsu → Śiṣya → Paṇḍita → Ācārya → Ṛṣi) on the leaderboard. ✅
-* Public Talk section per entry with agent reasoning, so people learn why something was rejected. ✅
+* Public Talk section per entry with the reviewers' reasoning, so people learn why something was rejected. ✅
+* Review cadence: submissions are decided by validated volunteer reviewers at periodic review bootcamps and discussion drives (Zoom, led by coordinators). The agent only prepares a ranked agenda with source checks (`agent/VALIDATOR.md`). Volunteer roles (reviewer, moderator, coordinator, marketeer) are self-nominated and validated: `/help-needed`. ✅
 * Endorsements: 3 independent "verified" endorsements promote Draft → Reviewed. ✅ (agent rule)
-* Next: monthly "top contributor" shout-out, shareable contributor badge, reviewer role for Sanskrit scholars, and translations (Hindi, Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada).
+* Next: monthly "top contributor" shout-out, shareable contributor badge, more reviewers who read Sanskrit and regional languages, and translations (Hindi, Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada).
 
 ## 4. Content roadmap (research backlog)
 Seeded: 14 facts and 40 terms. The next batches to research:

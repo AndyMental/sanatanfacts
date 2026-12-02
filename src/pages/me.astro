@@ -128,7 +128,7 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
   .post-form{display:grid;gap:.6rem;margin-top:.6rem;border-top:1px solid var(--line);padding-top:.6rem}.post-form textarea{width:100%}
   .thumbs{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0}.thumbs img{width:96px;height:96px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
   .revs,.hist{margin:.3rem 0;padding-left:1.3rem;font-size:.95rem}.keep{flex-direction:row;gap:.4rem;font-weight:400}
-  .prefs{border:0;padding:0;margin:0 0 .6rem;display:grid;gap:.3rem}.prefs label,.prefs-news{display:flex;flex-direction:row;gap:.5rem;align-items:center;font-weight:400;min-height:40px}
+  .prefs{border:0;padding:0;margin:0 0 .6rem;display:grid;gap:.3rem}.prefs label,.prefs-news{display:flex;flex-direction:row;gap:.6rem;align-items:center;justify-content:flex-start;font-weight:400;min-height:44px;cursor:pointer}
   .contrib-stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin:.4rem 0}.contrib-stats b{font-size:1.4rem;display:block}
   .my-posts{list-style:none;padding:0}.my-posts li{padding:.5rem 0;border-bottom:1px solid var(--line)}
   .nominate{margin-top:2rem;scroll-margin-top:5rem}
@@ -165,7 +165,7 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
   type MyPost = { id: string; target: string; kind: string; channel: string; text: string; links: string[]; submitted: string; status: string; note: string | null; hidden: boolean; hiddenNote: string | null;
     files: F[]; duplicateOf: string | null; applied: string | null; place: number | null; queueLength: number; signoffs: { v: string; note: string; at: string }[];
     appeal: { at: string; text: string; files: F[] } | null; canEdit: boolean; canAppeal: boolean; votes: { up: number; down: number }; history: { at: string; action: string; note: string | null; by: string }[] };
-  type Me = { profile: { name: string; avatar: string; contributor: string }; roles: Role[]; staff: string[]; contributions: { submitted: number; accepted: number; partial: number; points: number; posts: Post[] }; nominations: Nom[]; deletionRequest: { at: string; status: string; note: string | null } | null };
+  type Me = { profile: { name: string; avatar: string; contributor: string }; roles: Role[]; staff: string[]; superAdmin?: boolean; contributions: { submitted: number; accepted: number; partial: number; points: number; posts: Post[] }; nominations: Nom[]; deletionRequest: { at: string; status: string; note: string | null } | null };
 
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
   const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
@@ -186,7 +186,8 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
     const img = $<HTMLImageElement>('[data-me-avatar]'); const src = me.profile.avatar || c.picture || '';
     if (src) img.src = src; else img.hidden = true;
     $('[data-me-name]').textContent = me.profile.name || c.name;
-    $('[data-me-roles]').innerHTML = me.roles.length ? me.roles.map((r) => `<span class="role-badge">${esc(label(r))}</span>`).join('') : '<span class="notice">Contributor</span>';
+    const badges = [...(me.superAdmin ? ['Super admin'] : []), ...(me.staff ?? []).map((r) => r === 'platform-admin' ? 'Administrator' : r === 'data-steward' ? 'Data steward' : r), ...me.roles.map((r) => label(r))];
+    $('[data-me-roles]').innerHTML = badges.length ? badges.map((b) => `<span class="role-badge">${esc(b)}</span>`).join(' ') : '<span class="notice">Contributor</span>';
 
     const noms = me.nominations;
     if (noms.length) $('[data-me-noms]').innerHTML = noms.map((n) => `
@@ -201,7 +202,7 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
 
       const k = me.contributions;
     $('[data-me-contrib]').innerHTML = `<div class="contrib-stats"><div><b>${k.submitted}</b>sent</div><div><b>${k.accepted}</b>accepted</div>${k.partial ? `<div><b>${k.partial}</b>partly accepted</div>` : ''}<div><b>${k.points}</b>points</div><div><b>${(k as unknown as { votes?: number }).votes ?? 0}</b>votes cast</div></div>`;
-    const desk = !!(me.roles.length || me.staff?.length);
+    const desk = !!(me.superAdmin || me.roles.length || me.staff?.length);
     $('[data-me-desk]').hidden = !desk;
     setHint({ name: me.profile.name || c.name, picture: me.profile.avatar || c.picture, desk });
     MY.contributor = me.profile.contributor;

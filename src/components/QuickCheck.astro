@@ -32,7 +32,7 @@ const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.spli
       <input name="link" type="url" inputmode="url" placeholder="Paste a link (optional): YouTube, a book, a website, a post" />
       <label class="qc-seen"><input type="checkbox" name="seen" /> I saw the wrong version online (the link shows where)</label>
       <div class="qc-row"><button class="btn primary" type="submit">Send</button><button class="btn" type="button" data-cancel>Cancel</button></div>
-      <p class="qc-fine">You'll be credited by your Google name. What you write is shared openly (CC BY-SA) so everyone can benefit.</p>
+      <p class="qc-fine">You'll be credited by the name on your account. What you write is shared openly (CC BY-SA) so everyone can benefit.</p>
     </form>
     <p class="qc-alt">New here? <a href="/guide">See the guide</a> or <a href="/#tour">watch the 2-minute tour</a>. Prefer WhatsApp or email? <a href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" size={16} /> WhatsApp</a> · <a href={`mailto:submit@sanatanfacts.online?subject=${encodeURIComponent(`#correction #${target.split('/')[1]}`)}&body=${encodeURIComponent(`About: ${title}\n\n`)}`}><Icon name="mail" size={16} /> Email</a></p>
   </div>

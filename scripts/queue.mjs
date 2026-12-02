@@ -1,4 +1,4 @@
-// Review-queue CLI for the daily agent. Reads Upstash creds from env (.env.local via `vercel env pull`).
+// Review-queue CLI for the review-drive agent (agent/VALIDATOR.md). Reads Upstash creds from env (.env.local via `vercel env pull`).
 //   node scripts/queue.mjs list                      → pending submissions as JSON
 //   node scripts/queue.mjs decide <id> <accepted|partial|rejected> "<note>"
 import fs from 'node:fs';

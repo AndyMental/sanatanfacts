@@ -1,0 +1,140 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { ROLES, ROLE_INFO, type Role } from '../lib/roles';
+import { SITE } from '../site.config';
+
+const icon: Record<Role, string> = { reviewer: 'scripture', moderator: 'verified', marketeer: 'chat' };
+const time: Record<Role, string> = {
+  reviewer: 'About 2 hours a month: a few sign-offs from home, and the weekly session when you can.',
+  moderator: 'About 2 hours a week: hosting the weekly review session, plus quick checks for spam.',
+  marketeer: 'As little or as much as you like. Ten minutes a week of sharing helps.',
+};
+const mostNeeded = [
+  { role: 'reviewer' as Role, t: 'Reviewers who read Sanskrit or a regional language', d: 'Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Odia, Gujarati, Braj or Awadhi. Many questions turn on what a verse says in its own language.' },
+  { role: 'moderator' as Role, t: 'Moderators for the weekly review session', d: 'Saturday and Sunday calls suit most volunteers. We need people to host them and see each item through to 3 sign-offs.' },
+  { role: 'marketeer' as Role, t: 'Marketeers for WhatsApp and YouTube', d: 'That is where most misquotes travel. Share clear entries with family groups, satsangs and study circles.' },
+];
+
+const url = `${SITE.url}/help-needed`;
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'WebPage', url, name: 'Help needed: volunteer with Sanatan Facts',
+  potentialAction: ROLES.map((r) => ({
+    '@type': 'VolunteerAction', name: `Volunteer as a ${ROLE_INFO[r].label.toLowerCase()}`, description: ROLE_INFO[r].short,
+    target: { '@type': 'EntryPoint', urlTemplate: `${SITE.url}/me#nominate`, actionPlatform: ['https://schema.org/DesktopWebPlatform', 'https://schema.org/MobileWebPlatform'] },
+    agent: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  })),
+};
+---
+<Base title="Help needed" description="Volunteer with Sanatan Facts as a reviewer, moderator or marketeer. See what each role does, how much time it takes, and where help is needed right now." jsonld={jsonld}>
+  <div class="narrow hn">
+    <h1>Help needed</h1>
+    <p class="lede">Sanatan Facts is built by the people who use it. We are looking for volunteers in three roles. You choose the role, and an administrator confirms it. No one needs to be a scholar to start. See who is already taking part on the <a href="/members">Members</a> page.</p>
+
+    <section class="summary live" aria-labelledby="now">
+      <h2 id="now">Where help is needed now</h2>
+      <div class="stats" id="hn-stats" aria-live="polite">
+        <div><b data-k="pending">…</b><span>suggestions waiting for review</span></div>
+        <div><b data-k="nextDrive">…</b><span>next review session</span></div>
+        <div><b data-k="nominations">…</b><span>volunteer nominations being checked</span></div>
+      </div>
+      <p class="notice" id="hn-roles">Counting volunteers in each role…</p>
+    </section>
+
+    <h2>Most needed</h2>
+    <ul class="needed">
+      {mostNeeded.map((n) => <li><Icon name={icon[n.role]} size={22} /><div><b>{n.t}</b><span>{n.d}</span></div></li>)}
+    </ul>
+
+    <h2 id="how-review-works">How review works now</h2>
+    <p>Suggestions are not decided by one person. They wait in the review queue until three reviewers agree:</p>
+    <ol class="steps">
+      <li><b>Your suggestion goes into the review queue.</b>You can follow it on <a href="/me">My profile</a>. It appears under "Discussion" on the entry once it is decided.</li>
+      <li><b>A research assistant prepares the agenda.</b>Before each session, an AI research assistant sorts the queue, reads the cited sources and notes what checks out. It does not make the decision.</li>
+      <li><b>3 reviewers sign off.</b>Reviewers check each suggestion against the texts, on their own time or at the <strong>weekly review session</strong> a moderator hosts on Zoom. When 3 reviewers agree, it is decided.</li>
+      <li><b>The decision is recorded.</b>Each suggestion is accepted, partly accepted or not accepted, with the reason in writing on the entry and in the <a href="/changelog">public record of changes</a>. Whoever suggested it is credited by name.</li>
+    </ol>
+
+    <h2>The three roles</h2>
+    <div class="roles">
+      {ROLES.map((r) => {
+        const info = ROLE_INFO[r];
+        return (
+          <article class="card role" id={r}>
+            <h3><Icon name={icon[r]} size={24} /> {info.label}</h3>
+            <p class="short">{info.short}</p>
+            <h4>What you do</h4>
+            <ul>{info.does.map((x) => <li>{x}</li>)}</ul>
+            <h4>What it needs</h4>
+            <ul>{info.needs.map((x) => <li>{x}</li>)}</ul>
+            <p class="time"><b>Time:</b> {time[r]}</p>
+            <p class="count" data-role={r} hidden></p>
+            <a class="btn primary" href="/me#nominate">Nominate yourself</a>
+          </article>
+        );
+      })}
+    </div>
+
+    <h2>How to volunteer</h2>
+    <ol class="steps">
+      <li><b>Sign in with Google and nominate yourself.</b>Choose one or more roles and tell us a little about yourself: the languages you read, and how much time you have. Your email and phone number are never shown.</li>
+      <li><b>An administrator checks it.</b>They may ask a question first. You will see the answer on your page.</li>
+      <li><b>Join your first call.</b>New reviewers start at a weekly review session, where we practise together on real suggestions.</li>
+    </ol>
+    <p><a class="btn primary" href="/me#nominate">Nominate yourself</a> <a class="btn" href="/how-it-works">How every entry is checked</a></p>
+
+    <h2>Questions people ask</h2>
+    <details class="howchecked"><summary>Do I have to read Sanskrit to be a reviewer?</summary><p>No. A reliable translation and the habit of citing book, chapter and verse are enough to start. Readers of Sanskrit and regional languages are especially welcome, because they can check the original wording.</p></details>
+    <details class="howchecked"><summary>Is this paid?</summary><p>No. Everyone who helps is a volunteer, and every contribution is credited to the person who made it.</p></details>
+    <details class="howchecked"><summary>Will my phone number or email be shown?</summary><p>Never. Only your display name and the roles you hold are public. See our <a href="/privacy">privacy policy</a>.</p></details>
+    <details class="howchecked"><summary>What if I can only help now and then?</summary><p>That is fine. Drives are planned ahead, so you can join the ones that suit you. Moderators and marketeers can help in a few spare minutes.</p></details>
+  </div>
+</Base>
+
+<style>
+  .hn .live h2 { margin-top: 0 }
+  .hn .live .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)) }
+  .needed { list-style: none; padding: 0; display: grid; gap: .8rem }
+  .needed li { display: flex; gap: .8rem; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1rem }
+  .needed li :global(.ic) { color: var(--accent); flex: none; margin-top: .15rem }
+  .needed b { display: block; font-size: 1.1rem }
+  .needed span { color: var(--muted) }
+  .roles { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)) }
+  .role { display: flex; flex-direction: column }
+  .role h3 { display: flex; align-items: center; gap: .5rem; font-size: 1.3rem }
+  .role h3 :global(.ic) { color: var(--accent) }
+  .role h4 { margin: .9rem 0 .2rem; font-size: 1rem }
+  .role ul { margin: 0; padding-left: 1.2rem }
+  .role li { font-size: 1rem }
+  .role p.short { color: var(--fg); font-size: 1.05rem }
+  .role p.time { margin-top: .9rem; color: var(--fg) }
+  .role p.count { margin-top: .3rem }
+  .role .btn { margin-top: auto; align-self: flex-start }
+  .role .count + .btn, .role .time + .count[hidden] + .btn { margin-top: 1rem }
+</style>
+
+<script>
+  type Stats = { pending: number; nominations: number; roles: Record<string, number>; nextDrive: { date: string; kind: string } | null };
+  const set = (k: string, v: string) => { const el = document.querySelector(`#hn-stats [data-k="${k}"]`); if (el) el.textContent = v; };
+  const labels: Record<string, string> = { reviewer: 'reviewers', moderator: 'moderators', marketeer: 'marketeers' };
+  fetch('/api/help-stats').then((r) => (r.ok ? r.json() : Promise.reject())).then((s: Stats) => {
+    set('pending', String(s.pending));
+    set('nominations', String(s.nominations));
+    if (s.nextDrive) {
+      const d = new Date(`${s.nextDrive.date}T12:00:00`);
+      set('nextDrive', d.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' }));
+    } else set('nextDrive', 'To be set');
+    const parts = Object.entries(s.roles).map(([r, n]) => `${n} ${n === 1 ? labels[r].slice(0, -1) : labels[r]}`);
+    const roles = document.getElementById('hn-roles');
+    if (roles) roles.textContent = `Volunteers so far: ${parts.join(', ')}.`;
+    for (const el of document.querySelectorAll<HTMLElement>('.role .count')) {
+      const n = s.roles[el.dataset.role ?? ''] ?? 0;
+      el.textContent = n === 0 ? 'No one has taken this role yet. You could be the first.' : `${n} ${n === 1 ? 'person holds' : 'people hold'} this role.`;
+      el.hidden = false;
+    }
+  }).catch(() => {
+    for (const k of ['pending', 'nominations', 'nextDrive']) set(k, '–');
+    const roles = document.getElementById('hn-roles');
+    if (roles) roles.textContent = 'Live numbers are not available just now. Every role is open.';
+  });
+</script>

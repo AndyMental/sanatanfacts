@@ -43,7 +43,7 @@ and \`provenance\` {curated_by, standard, statement, review_status, source_basis
 2. Anyone can confirm or correct them on the web, by email or by WhatsApp. Every submission must state its **basis**:
    scripture, commentary, scholarship, reference work, **living tradition** (teacher or family paramparā), or **contributor know-how**.
    Tradition and know-how are accepted but always **labelled as not coming from a written source**.
-3. A reviewer checks each submission against the sources daily and records the decision and its reason.
+3. Volunteer reviewers check queued submissions against the sources, on their own or at a weekly review session hosted by a moderator on Zoom; a submission is decided when 3 reviewers agree. An AI research assistant prepares the agenda and source checks; people decide. Each decision is recorded on the entry with its reason, and the contributor is credited.
 4. Every change is versioned and credited. Three independent confirmations promote an entry to **reviewed**; a line-by-line check makes it **verified**.
 
 ## Intended use

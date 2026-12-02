@@ -1,0 +1,51 @@
+# Keeps the review desk in step with the apply pull requests.
+# The pull requests themselves are opened every midnight (IST) by a Claude scheduled task ("Apply review decisions"),
+# which reads https://sanatanfacts.online/api/apply, edits the content per agent/VALIDATOR.md and opens a pull request
+# from a branch named apply/<date>. A person merges it; nothing is published without that.
+#
+# Secret (repository → Settings → Secrets and variables → Actions):
+#   APPLY_KEY   same value as the APPLY_KEY env var on Vercel
+name: Apply review decisions
+on:
+  pull_request:
+    types: [opened, reopened]
+  push:
+    branches: [main]
+    paths: ['src/content/**', 'src/data/**']
+permissions:
+  contents: read
+concurrency: { group: apply-decisions, cancel-in-progress: false }
+env:
+  SITE: https://sanatanfacts.online
+
+jobs:
+  # An apply pull request was opened: its body lists "(sub <id>)" for every submission in it.
+  mark-in-pr:
+    if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'apply/')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mark submissions as in a pull request
+        env:
+          APPLY_KEY: ${{ secrets.APPLY_KEY }}
+          BODY: ${{ github.event.pull_request.body }}
+          PR: ${{ github.event.pull_request.html_url }}
+        run: |
+          ids=$(printf '%s' "$BODY" | grep -oE '\(sub [A-Za-z0-9_-]{1,40}\)' | sed -E 's/\(sub (.*)\)/\1/' | sort -u | jq -R . | jq -sc .)
+          [ "$ids" = "[]" ] && { echo "nothing to mark"; exit 0; }
+          jq -nc --argjson ids "$ids" --arg pr "$PR" '{op:"mark",state:"pr",pr:$pr,ids:$ids}' |
+            curl -sf -X POST "$SITE/api/apply" -H "x-apply-key: $APPLY_KEY" -H 'content-type: application/json' -d @-
+
+  # After an apply pull request is merged: commit messages carry "(sub <id>)".
+  mark-applied:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mark merged submissions as applied
+        env:
+          APPLY_KEY: ${{ secrets.APPLY_KEY }}
+          COMMITS: ${{ toJson(github.event.commits.*.message) }}
+        run: |
+          ids=$(printf '%s' "$COMMITS" | grep -oE '\(sub [A-Za-z0-9_-]{1,40}\)' | sed -E 's/\(sub (.*)\)/\1/' | sort -u | jq -R . | jq -sc .)
+          [ "$ids" = "[]" ] && { echo "nothing to mark"; exit 0; }
+          jq -nc --argjson ids "$ids" '{op:"mark",state:"applied",ids:$ids}' |
+            curl -sf -X POST "$SITE/api/apply" -H "x-apply-key: $APPLY_KEY" -H 'content-type: application/json' -d @-

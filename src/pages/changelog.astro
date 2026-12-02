@@ -7,7 +7,7 @@ const link = (t: string) => (t.startsWith('facts/') || t.startsWith('dictionary/
 ---
 <Base title="Audit log" description="Every review decision on Sanatan Facts: what changed, who proposed it, and why it was accepted or rejected." jsonAlt="/api/changelog.json">
   <h1>Audit log</h1>
-  <p class="lede">Nothing on this site changes silently. Every decision the review agent makes is recorded here with its reasoning. Each decision also records exactly what changed.</p>
+  <p class="lede">Nothing on this site changes silently. Every decision reviewers make at a review drive is recorded here with its reasoning. Each decision also records exactly what changed.</p>
   <ul class="timeline">
     {log.map((c) => { const l = link(c.target); return (
       <li class={`dec-${c.decision}`}>

@@ -5,12 +5,45 @@ const { target } = Astro.props;
 ---
 <section data-engage={target}>
   <h2 id="talk">Discussion</h2>
-  <p class="notice">Submissions from the web, email (<a href="mailto:submit@sanatanfacts.online">submit@sanatanfacts.online</a>) and WhatsApp appear here as soon as they're sent. The review agent records its decision on each one daily.</p>
+  <p class="notice">Suggestions from the web, email (<a href="mailto:submit@sanatanfacts.online">submit@sanatanfacts.online</a>) and WhatsApp are checked by 3 volunteer reviewers, oldest first. Decided ones show here with the reason. <a href="/help-needed#how-review-works">How review works</a>.</p>
+  <div data-pending hidden>
+    <h3>Waiting for review</h3>
+    <p class="notice">Only signed-in people see these. Vote ▲ if you think a suggestion is right, ▼ if not. Votes help reviewers; 3 reviewers still decide.</p>
+    <ul class="timeline" data-pending-list></ul>
+  </div>
+  <p class="notice" data-pending-signin hidden><a href="/me#signin">Sign in</a> to see suggestions waiting for review and vote on them.</p>
   <ul class="timeline" data-talk><li class="notice">Loading discussion…</li></ul>
+  <dialog class="report-dlg" data-report-dlg>
+    <form method="dialog" data-report-form>
+      <h3 style="margin-top:0">Report this post</h3>
+      <p class="notice">A moderator will look at it. Three reports hide a post until then.</p>
+      <fieldset style="border:0;padding:0;display:grid;gap:.3rem">
+        <label><input type="radio" name="reason" value="spam" required> Spam or advertising</label>
+        <label><input type="radio" name="reason" value="abuse"> Abusive or hateful</label>
+        <label><input type="radio" name="reason" value="disrespectful"> Disrespectful to a tradition or people</label>
+        <label><input type="radio" name="reason" value="personal-info"> Shows someone's private details</label>
+        <label><input type="radio" name="reason" value="wrong-picture"> Picture is wrong or offensive</label>
+        <label><input type="radio" name="reason" value="other"> Something else</label>
+      </fieldset>
+      <label>Anything to add? (optional)<textarea name="text" rows="3" maxlength="1000" style="width:100%"></textarea></label>
+      <p style="display:flex;gap:.5rem"><button class="btn primary" value="send">Send report</button><button class="btn" value="cancel" formnovalidate>Cancel</button></p>
+      <p class="notice" data-report-msg role="status"></p>
+    </form>
+  </dialog>
 </section>
+<style is:global>
+  .timeline .pics{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0}.timeline .pics img{width:110px;height:110px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+  .timeline .row-acts{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin-top:.4rem}
+  .timeline .row-acts .btn{min-height:40px;font-size:.95rem}.timeline .linkbtn{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font:inherit;font-size:.9rem;min-height:40px}
+  .timeline .pill.await{background:#fff4d6;color:#6b4a00}
+  .report-dlg{max-width:30rem;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--fg)}
+  .report-dlg label{display:flex;gap:.5rem;align-items:center;font-weight:400;min-height:36px}
+</style>
 <script>
-  type Sub = { id: string; channel: string; name: string; avatar: string; kind: string; text: string; links: string[]; submitted: string; status: string; note: string | null };
-  const cred = () => { try { const c = JSON.parse(sessionStorage.getItem('sf_cred') || 'null'); return c && c.exp * 1000 > Date.now() + 60_000 ? c.token : null; } catch { return null; } };
+  import { currentUser } from '../lib/client-auth';
+  import { post } from '../lib/client-auth';
+  type Sub = { id: string; channel: string; contributor: string; name: string; avatar: string; kind: string; text: string; links: string[]; submitted: string; status: string; note: string | null; files?: { name: string; type: string; url: string }[]; votes?: { up: number; down: number }; reviews?: number };
+  const pics = (s: Sub) => (s.files?.length ? `<div class="pics">${s.files.map((f) => `<a href="${esc(f.url)}" target="_blank" rel="noopener"><img src="${esc(f.url)}" alt="${esc(f.name)}" loading="lazy"></a>`).join('')}</div>` : '');
   const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
   const icon: Record<string, string> = { web: '🌐', email: '✉️', whatsapp: '💬' };
 
@@ -30,13 +63,48 @@ const { target } = Astro.props;
       const r = await fetch(`/api/talk?target=${encodeURIComponent(target)}&items=${encodeURIComponent(items.join(','))}${fresh ? `&fresh=${Date.now()}` : ''}`, fresh ? { cache: 'no-store' } : undefined).then((x) => x.json());
       tallies = r.tallies ?? {};
       list.innerHTML = !r.ready ? '<li class="notice">Discussion opens soon.</li>' : r.talk.length === 0 ? '<li class="notice">No discussion yet. Use the buttons above to confirm, correct or add to this entry.</li>'
-        : (r.talk as Sub[]).map((s) => `<li class="dec-${s.status === 'pending' ? 'partial' : s.status}"><span class="meta">${icon[s.channel] ?? ''} <b>${esc(s.name)}</b> · ${esc(s.kind)}${(s as any).fields?.basis ? ` · ${({primary:'📖 scripture',commentary:'🪔 commentary',scholarly:'🎓 scholarship',reference:'📚 reference',tradition:'🧑‍🏫 tradition',knowhow:'🙏 know-how',unstated:'basis not stated'} as Record<string,string>)[(s as any).fields.basis] ?? ''}` : ''}${(s as any).fields?.reference ? ` (${esc((s as any).fields.reference)})` : ''} · ${s.submitted.slice(0, 10)} · <span class="pill">${s.status}</span></span><br>${esc(s.text).slice(0, 1200).replace(/\n/g, '<br>')}${s.links.length ? `<br>${s.links.map((l, i) => `<a href="${esc(l)}" rel="nofollow noopener ugc" target="_blank">link ${i + 1}</a>`).join(' ')}` : ''}${s.note ? `<br><em class="notice">Reviewer: ${esc(s.note)}</em>` : ''}</li>`).join('');
+        : (r.talk as Sub[]).map((s) => `<li class="dec-${s.status === 'pending' ? 'partial' : s.status}"><span class="meta">${icon[s.channel] ?? ''} <b>${esc(s.name)}</b> · ${esc(s.kind)}${(s as any).fields?.basis ? ` · ${({primary:'📖 scripture',commentary:'🪔 commentary',scholarly:'🎓 scholarship',reference:'📚 reference',tradition:'🧑‍🏫 tradition',knowhow:'🙏 know-how',unstated:'basis not stated'} as Record<string,string>)[(s as any).fields.basis] ?? ''}` : ''}${(s as any).fields?.reference ? ` (${esc((s as any).fields.reference)})` : ''} · ${s.submitted.slice(0, 10)} · <span class="pill">${s.status}</span></span><br>${esc(s.text).slice(0, 1200).replace(/\n/g, '<br>')}${s.links.length ? `<br>${s.links.map((l, i) => `<a href="${esc(l)}" rel="nofollow noopener ugc" target="_blank">link ${i + 1}</a>`).join(' ')}` : ''}${pics(s)}${s.note ? `<br><em class="notice">Reviewers: ${esc(s.note)}</em>` : ''}<span class="row-acts"><button type="button" class="linkbtn" data-report="${esc(s.id)}">Report</button></span></li>`).join('');
     } catch { list.innerHTML = '<li class="notice">Could not load discussion.</li>'; } };
     await load();
     document.addEventListener('sf:submitted', () => setTimeout(() => load(true), 600));
-    const tok = cred();
-    if (tok) mine = (await fetch('/api/talk', { method: 'POST', body: JSON.stringify({ credential: tok, items: [target, ...items] }) }).then((x) => x.json()).catch(() => ({ mine: {} }))).mine;
+    const me = await currentUser();
+    const pend = box.querySelector<HTMLElement>('[data-pending]')!; const plist = box.querySelector<HTMLElement>('[data-pending-list]')!;
+    let myId = '';
+    const paintPending = (rows: Sub[]) => {
+      pend.hidden = !rows.length;
+      plist.innerHTML = rows.map((s) => {
+        const m = mine[`sub/${s.id}`] ?? 0; const v = s.votes ?? { up: 0, down: 0 }; const own = s.contributor === myId;
+        return `<li class="dec-partial"><span class="meta">${icon[s.channel] ?? ''} <b>${esc(s.name)}</b> · ${esc(s.kind)} · ${s.submitted.slice(0, 10)} · <span class="pill await">awaiting review (${s.reviews ?? 0} of 3)</span></span><br>${esc(s.text).slice(0, 1200).replace(/\n/g, '<br>')}${s.links.length ? `<br>${s.links.map((l, i) => `<a href="${esc(l)}" rel="nofollow noopener ugc" target="_blank">link ${i + 1}</a>`).join(' ')}` : ''}${pics(s)}
+          <span class="row-acts">${own ? '<span class="notice">Your suggestion</span>' : `<button type="button" class="btn" data-sv="${esc(s.id)}" data-dir="1" aria-pressed="${m === 1}" title="I think this is right">▲ ${v.up || ''}</button><button type="button" class="btn" data-sv="${esc(s.id)}" data-dir="-1" aria-pressed="${m === -1}" title="I think this is not right">▼ ${v.down || ''}</button><button type="button" class="linkbtn" data-report="${esc(s.id)}">Report</button>`}</span></li>`;
+      }).join('');
+    };
+    let pendingRows: Sub[] = [];
+    if (me) {
+      const r = await fetch('/api/talk', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ target, items: [target, ...items] }) }).then((x) => x.json()).catch(() => ({ mine: {}, pending: [] }));
+      mine = r.mine ?? {}; myId = r.me ?? ''; pendingRows = r.pending ?? []; paintPending(pendingRows);
+    } else box.querySelector<HTMLElement>('[data-pending-signin]')!.hidden = false;
     paint(tallies, mine);
+    plist.addEventListener('click', async (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-sv]'); if (!b) return;
+      const id = b.dataset.sv!; const want = Number(b.dataset.dir); const dir = mine[`sub/${id}`] === want ? 0 : want;
+      const r = await post('/api/vote', { item: `sub/${id}`, dir });
+      if (!r.ok) { alert(r.error ?? 'Could not vote.'); return; }
+      mine[`sub/${id}`] = dir; const row = pendingRows.find((x) => x.id === id); if (row) row.votes = r.tally as { up: number; down: number };
+      paintPending(pendingRows);
+    });
+    const dlg = box.querySelector<HTMLDialogElement>('[data-report-dlg]')!; const rf = box.querySelector<HTMLFormElement>('[data-report-form]')!; let reporting = '';
+    box.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-report]'); if (!b) return;
+      if (!me) { location.href = '/me#signin'; return; }
+      reporting = b.dataset.report!; rf.reset(); rf.querySelector('[data-report-msg]')!.textContent = ''; dlg.showModal();
+    });
+    rf.addEventListener('submit', async (e) => {
+      const sub = (e as SubmitEvent).submitter as HTMLButtonElement | null; if (sub?.value !== 'send') return;
+      e.preventDefault(); const fd = new FormData(rf);
+      const r = await post('/api/report', { sub: reporting, reason: fd.get('reason'), text: fd.get('text') ?? '' });
+      rf.querySelector('[data-report-msg]')!.textContent = r.ok ? 'Thank you. A moderator will look at it.' : r.error ?? 'Could not send.';
+      if (r.ok) setTimeout(() => dlg.close(), 1200);
+    });
 
   });
 </script>

@@ -1,0 +1,159 @@
+---
+/**
+ * /admin — the Volunteer desk for admins, moderators, reviewers and marketeers. A static shell: every read and write goes
+ * through /api/admin/* with the sign-in session cookie, where roles are checked server-side.
+ */
+import '@fontsource/atkinson-hyperlegible-next/400.css';
+import '@fontsource/atkinson-hyperlegible-next/700.css';
+import '../../styles/global.css';
+import AdminStyles from '../../components/admin/AdminStyles.astro';
+import Icon from '../../components/Icon.astro';
+import { SITE } from '../../site.config';
+const views = [
+  ['overview', 'Overview', 'info', 'manage'], ['submissions', 'Submissions', 'chat', 'any'], ['nominations', 'Nominations', 'verified', 'manage'],
+  ['people', 'People & roles', 'tradition', 'manage'], ['drives', 'Review sessions', 'scripture', 'any'], ['promote', 'Promote', 'megaphone', 'market'],
+  ['flags', 'Reported posts', 'info', 'manage'],
+  ['ideas', 'Ideas', 'lightbulb', 'market'], ['requests', 'Data requests', 'trash', 'purge'], ['reports', 'Reports', 'academia', 'manage'],
+  ['audit', 'Audit log', 'reference', 'manage'],
+] as const;
+---
+<!doctype html>
+<html lang="en" data-gcid={SITE.googleClientId}>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Admin · {SITE.name}</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<script is:inline>try{if(localStorage.getItem('sf_theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<AdminStyles />
+</head>
+<body class="adm">
+<div class="adm-app">
+  <aside class="adm-side" aria-label="Admin sections">
+    <a class="adm-brand" href="/"><img src="/favicon.svg" alt="" width="26" height="26" /> <span>Sanatan Facts<small>Volunteer desk</small></span></a>
+    <nav class="adm-nav" data-nav hidden>
+      {views.map(([id, label, icon, need]) => <a href={`#${id}`} data-view-link={id} data-need={need}><Icon name={icon} size={18} /> <span>{label}</span><em data-badge={id}></em></a>)}
+    </nav>
+    <div class="adm-me" data-me hidden></div>
+  </aside>
+
+  <main class="adm-main" id="main">
+    <section data-gate class="adm-gate">
+      <h1>Volunteer desk</h1>
+      <p class="muted">For the volunteers and admins of Sanatan Facts: reviewers, moderators, marketeers and administrators. Sign in with the Google account or email address you volunteered with.</p>
+      <div data-signin class="adm-signin"></div>
+      <p data-gate-msg class="muted"></p>
+    </section>
+
+    <section data-view="overview" hidden>
+      <header class="vh"><h1>Overview</h1><button class="b" data-refresh>Refresh</button></header>
+      <div class="cards" data-ov-cards></div>
+      <div class="two">
+        <div class="panel"><h2>Weekly trend <small>last 12 weeks</small></h2><div data-ov-trend></div></div>
+        <div class="panel"><h2>Upcoming drives</h2><div data-ov-drives></div></div>
+      </div>
+    </section>
+
+    <section data-view="submissions" hidden>
+      <header class="vh"><h1 data-sub-title>Submissions queue</h1>
+        <div class="seg" data-manage-only><button class="b" data-scope="pending" aria-pressed="true">Pending</button><button class="b" data-scope="all" aria-pressed="false">All</button></div>
+      </header>
+      <form class="filters-row" data-sub-filters>
+        <label>Kind<select name="kind"><option value="">All</option></select></label>
+        <label>Basis<select name="basis"><option value="">All</option></select></label>
+        <label>Entry<input name="entry" list="dl-entries" placeholder="facts/… or dictionary/…" /></label>
+        <label>Channel<select name="channel"><option value="">All</option><option>web</option><option>email</option><option>whatsapp</option></select></label>
+        <label>Age<select name="age"><option value="">Any</option><option value="7">Under 7 days</option><option value="30">7–30 days</option><option value="31">Over 30 days</option></select></label>
+        <label>Status<select name="status"><option value="">Any</option><option value="turn">My turn (oldest first)</option><option value="mine">Mine to moderate</option><option value="escalated">Escalated</option><option value="dups">Possible duplicates</option><option value="appeal">Second look</option><option>pending</option><option>accepted</option><option>partial</option><option>rejected</option><option>duplicate</option><option>withdrawn</option><option value="hidden">hidden</option></select></label>
+        <label>Session<select name="drive"><option value="">Any</option><option value="-">Not assigned</option></select></label>
+        <label class="grow">Search<input name="q" placeholder="Text, contributor, id" /></label>
+        <datalist id="dl-entries"></datalist>
+      </form>
+      <div class="bulk" data-bulk hidden>
+        <b data-bulk-n></b>
+        <span data-manage-only class="bulk-g"><select data-bulk-drive aria-label="Review session"></select><button class="b" data-bulk-assign>Add to session</button></span>
+        <span class="bulk-g" data-signoff-only><select data-bulk-vote aria-label="Your sign-off"><option value="approve">Approve</option><option value="partial">Partly approve</option><option value="reject">Not accepted</option></select>
+        <input data-bulk-note placeholder="Your reason (shown publicly once decided)" aria-label="Reason" /><button class="b primary" data-bulk-signoff>Sign off selected</button></span>
+        <span class="bulk-g" data-manage-only><button class="b danger" data-bulk-hide>Hide selected</button></span>
+      </div>
+      <p class="muted small">First in, first out: items are numbered by arrival. Reviewers sign off the oldest ones first (● marks your turn); moderators can take any item in a review session. Duplicates need one confirmation, not three.</p>
+      <div class="table-wrap"><table class="t" data-sub-table></table></div>
+      <p class="muted small" data-sub-count></p>
+    </section>
+
+    <section data-view="flags" hidden>
+      <header class="vh"><h1>Reported posts</h1>
+        <div class="seg"><button class="b" data-flag-scope="open" aria-pressed="true">Open</button><button class="b" data-flag-scope="all" aria-pressed="false">Done</button></div></header>
+      <p class="muted small">Signed-in people report posts and pictures here. Three reports hide a post until a moderator decides. Every action is logged and the reporter is told the outcome.</p>
+      <div data-flags></div>
+    </section>
+
+    <section data-view="nominations" hidden>
+      <header class="vh"><h1>Nominations</h1>
+        <div class="seg"><button class="b" data-nom-scope="open" aria-pressed="true">Open</button><button class="b" data-nom-scope="all" aria-pressed="false">All</button></div>
+      </header>
+      <p class="muted small" data-nom-hint></p>
+      <p><button class="b primary" data-invite>Invite someone by email</button></p>
+      <div data-nom-list class="nom-list"></div>
+    </section>
+
+    <section data-view="people" hidden>
+      <header class="vh"><h1>People &amp; roles</h1><input class="search" data-people-q placeholder="Search name, language or id" aria-label="Search people" /><button class="b primary" data-add-padmin data-super-only hidden>Add administrator or data steward</button></header>
+      <div class="seg wrap" data-people-roles></div>
+      <div class="table-wrap"><table class="t" data-people-table></table></div>
+      <div class="panel" data-blocked data-super-only hidden></div>
+    </section>
+
+    <section data-view="drives" hidden>
+      <header class="vh"><h1 data-drive-title>Review sessions</h1><button class="b primary" data-new-drive data-manage-only>New session</button></header>
+      <div class="table-wrap"><table class="t" data-drive-table></table></div>
+      <div class="panel" data-agenda hidden></div>
+    </section>
+
+    <section data-view="promote" hidden>
+      <header class="vh"><h1>Promote</h1><button class="b primary" data-report-promo>Report a promotion</button><button class="b" data-add-kit hidden>Add to the kit</button></header>
+      <p class="muted small">Ready-to-use reels, images and messages. Share them, then report where you shared with a screenshot as proof.</p>
+      <div class="kit" data-kit></div>
+      <div class="panel"><h2 data-proofs-title>My promotions</h2><div class="table-wrap"><table class="t" data-proofs></table></div></div>
+    </section>
+
+    <section data-view="ideas" hidden>
+      <header class="vh"><h1 data-ideas-title>Ideas</h1><button class="b primary" data-new-idea>Share an idea</button></header>
+      <p class="muted small" data-ideas-hint>Ideas go to the administrators' queue. Add screenshots if they help.</p>
+      <div class="table-wrap"><table class="t" data-ideas></table></div>
+    </section>
+
+    <section data-view="requests" hidden>
+      <header class="vh"><h1>Data requests</h1></header>
+      <p class="muted small">People who asked for their data to be deleted. Purging removes their account, submissions, nominations, roles and profile. It cannot be undone.</p>
+      <div class="table-wrap"><table class="t" data-requests></table></div>
+    </section>
+
+    <section data-view="reports" hidden>
+      <header class="vh"><h1>Reports</h1><label class="inline">Weeks <select data-rep-weeks><option>8</option><option selected>12</option><option>26</option><option>52</option></select></label></header>
+      <div class="reports" data-reports></div>
+    </section>
+
+    <section data-view="audit" hidden>
+      <header class="vh"><h1>Audit log</h1></header>
+      <form class="filters-row" data-audit-filters>
+        <label>Action<select name="action"><option value="">All</option></select></label>
+        <label>Who<select name="actor"><option value="">Anyone</option></select></label>
+        <label class="grow">Search<input name="q" placeholder="Subject or note" /></label>
+      </form>
+      <div class="table-wrap"><table class="t" data-audit-table></table></div>
+      <p class="muted small" data-audit-count></p>
+    </section>
+  </main>
+</div>
+
+<dialog class="drawer" data-drawer><form method="dialog" class="drawer-x"><button class="b" aria-label="Close">✕</button></form><div data-drawer-body></div></dialog>
+<div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+
+<script>
+  import { start } from '../../components/admin/app';
+  start();
+</script>
+</body>
+</html>

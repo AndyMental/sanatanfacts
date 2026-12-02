@@ -79,6 +79,7 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
       <a class="acct-btn primary acct-join" href="/me?join=1#signin">Join</a>
     </span>
     <span data-acct-in hidden>
+      <a class="acct-btn acct-desk" href="/admin" data-acct-desk-top hidden aria-current={here.startsWith('/admin') ? 'page' : undefined}><span class="desk-long">Volunteer desk</span><span class="desk-short" aria-hidden="true">Desk</span></a>
       <button type="button" class="acct-me" data-acct-toggle aria-haspopup="menu" aria-expanded="false"><img data-acct-img alt="" width="32" height="32" referrerpolicy="no-referrer" hidden /><span class="acct-initial" data-acct-initial aria-hidden="true"></span><span class="sr-only">My account</span></button>
       <span class="acct-menu" role="menu" data-acct-menu hidden>
         <b class="acct-name" data-acct-name></b>
@@ -136,6 +137,7 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
 <style is:global>
   header.site .wrap{flex-wrap:wrap}
   .acct{display:flex;align-items:center;gap:.4rem;position:relative}
+  .acct-desk .desk-short{display:none}@media (max-width:900px){.acct-desk .desk-long{display:none}.acct-desk .desk-short{display:inline}}
   .acct-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);text-decoration:none;font-weight:700;font-size:.98rem}
   .acct-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
   .acct-me{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);padding:0;cursor:pointer;overflow:hidden}
@@ -164,7 +166,7 @@ document.querySelectorAll('[data-size]').forEach(function(b){b.onclick=function(
 var tb=document.querySelector('[data-theme-toggle]');if(tb){tb.setAttribute('aria-pressed',String(d.dataset.theme==='dark'));tb.onclick=function(){var dark=d.dataset.theme!=='dark';if(dark)d.dataset.theme='dark';else delete d.dataset.theme;tb.setAttribute('aria-pressed',String(dark));try{localStorage.setItem('sf_theme',dark?'dark':'light')}catch(e){}}}})();
 </script>
 <script>
-  import { currentUser, getHint, signOut, type Hint } from '../lib/client-auth';
+  import { currentUser, getHint, setHint, signOut, type Hint } from '../lib/client-auth';
   const out = document.querySelector<HTMLElement>('[data-acct-out]')!; const inn = document.querySelector<HTMLElement>('[data-acct-in]')!;
   const menu = document.querySelector<HTMLElement>('[data-acct-menu]')!; const tog = document.querySelector<HTMLButtonElement>('[data-acct-toggle]')!;
   function paint(h: Hint | null) {
@@ -174,11 +176,22 @@ var tb=document.querySelector('[data-theme-toggle]');if(tb){tb.setAttribute('ari
     document.querySelector('[data-acct-initial]')!.textContent = h.picture ? '' : (h.name || '?').trim().charAt(0).toUpperCase();
     document.querySelector('[data-acct-name]')!.textContent = h.name;
     document.querySelector<HTMLElement>('[data-acct-desk]')!.hidden = !h.desk;
+    document.querySelector<HTMLElement>('[data-acct-desk-top]')!.hidden = !h.desk;
+  }
+  // Team members (any role, or the super admin) get a Volunteer desk link in the header; checked once per browser session.
+  async function checkDesk() {
+    try { if (sessionStorage.getItem('sf_desk_checked')) return; } catch { /* private mode */ }
+    const r = await fetch('/api/me', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: '{}' }).catch(() => null);
+    if (!r?.ok) return;
+    const me = await r.json().catch(() => null) as { roles?: string[]; staff?: string[]; superAdmin?: boolean } | null;
+    if (!me) return;
+    try { sessionStorage.setItem('sf_desk_checked', '1'); } catch { /* private mode */ }
+    setHint({ ...(getHint() ?? { name: '' }), desk: !!(me.superAdmin || me.roles?.length || me.staff?.length) });
   }
   // Signed-out visitors never call the server: only a saved hint triggers a check that the session is still valid.
   paint(getHint());
-  if (getHint()) currentUser().then(() => paint(getHint()));
-  document.addEventListener('sf:auth', (e) => paint((e as CustomEvent<Hint | null>).detail ? getHint() : null));
+  if (getHint()) currentUser().then(() => { paint(getHint()); if (getHint()) checkDesk(); });
+  document.addEventListener('sf:auth', (e) => { const h = (e as CustomEvent<Hint | null>).detail ? getHint() : null; paint(h); if (!h) { try { sessionStorage.removeItem('sf_desk_checked'); } catch { /* private mode */ } } });
   tog.addEventListener('click', () => { menu.hidden = !menu.hidden; tog.setAttribute('aria-expanded', String(!menu.hidden)); });
   document.addEventListener('click', (e) => { if (!menu.hidden && !(e.target as Element).closest('[data-acct-in]')) { menu.hidden = true; tog.setAttribute('aria-expanded', 'false'); } });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { menu.hidden = true; tog.focus(); } });

@@ -3,7 +3,10 @@ import { currentUser, requireSignIn, signOut } from '../../lib/client-auth';
 import { groupedBars, stackedBars, hbars } from './charts';
 
 type Any = Record<string, any>;
-type Me = { contributor: string; name: string; avatar: string; isAdmin: boolean; isPlatformAdmin: boolean; canGrantCoordinator: boolean; isCoordinator: boolean; isReviewer: boolean; canManage: boolean; roles: string[] };
+type Me = { contributor: string; name: string; avatar: string; roles: string[];
+  isAdmin: boolean; isPlatformAdmin: boolean; isSteward: boolean; isModerator: boolean; isReviewer: boolean; isMarketeer: boolean;
+  canManage: boolean; canReview: boolean; canSignOff: boolean; canOverride: boolean; canNominate: boolean; canMarket: boolean;
+  canRunMarketing: boolean; canPurge: boolean; canBlock: boolean; canAppoint: boolean; canSeePrivate: boolean };
 
 const $ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => r.querySelector(s) as T;
 const $$ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => [...r.querySelectorAll(s)] as T[];
@@ -60,12 +63,17 @@ function showGate(msg = '') {
 }
 
 const VIEWS: Record<string, () => Promise<void>> = {
-  overview: loadOverview, submissions: loadSubs, nominations: loadNoms, people: loadPeople, drives: loadDrives, reports: loadReports, audit: loadAudit,
+  overview: loadOverview, submissions: loadSubs, nominations: loadNoms, people: loadPeople, drives: loadDrives,
+  promote: loadPromote, ideas: loadIdeas, requests: loadRequests, reports: loadReports, audit: loadAudit,
 };
-const allowedView = (v: string) => me.canManage || v === 'submissions' || v === 'drives';
+const allowedView = (v: string) => ({
+  overview: me.canManage, submissions: me.canReview, nominations: me.canNominate, people: me.canManage || me.canNominate,
+  drives: me.canReview, promote: me.canMarket, ideas: me.canMarket, requests: me.canPurge, reports: me.canManage, audit: me.canManage,
+} as Record<string, boolean>)[v] ?? false;
+const firstView = () => Object.keys(VIEWS).find(allowedView) ?? 'submissions';
 function route() {
-  let v = location.hash.slice(1) || (me.canManage ? 'overview' : 'drives');
-  if (!VIEWS[v] || !allowedView(v)) v = me.canManage ? 'overview' : 'drives';
+  let v = location.hash.slice(1) || firstView();
+  if (!VIEWS[v] || !allowedView(v)) v = firstView();
   $$('[data-view]').forEach((s) => (s.hidden = s.dataset.view !== v));
   $$('[data-view-link]').forEach((a) => { if (a.dataset.viewLink !== v) a.removeAttribute('aria-current'); else a.setAttribute('aria-current', 'page'); });
   VIEWS[v]().catch(fail);
@@ -80,9 +88,10 @@ async function boot() {
   $('[data-gate]').hidden = true;
   const nav = $('[data-nav]'); nav.hidden = false;
   $$('[data-view-link]', nav).forEach((a) => (a.hidden = !allowedView(a.dataset.viewLink!)));
-  if (!me.canManage) { $('[data-view-link="drives"] span:not(.ic)').textContent = 'My drives'; $('[data-view-link="submissions"] span:not(.ic)').textContent = 'My queue'; }
+  if (!me.canManage) $('[data-view-link="drives"] span:not(.ic)').textContent = 'My sessions';
   $$('[data-manage-only]').forEach((x) => (x.hidden = !me.canManage));
-  const role = me.isAdmin ? 'Super admin' : me.isPlatformAdmin ? 'Platform admin' : me.isCoordinator ? 'Coordinator' : 'Reviewer';
+  $$('[data-signoff-only]').forEach((x) => (x.hidden = !me.canSignOff));
+  const role = me.isAdmin ? 'Super admin' : [me.isPlatformAdmin && 'Administrator', me.isSteward && 'Data steward', me.isModerator && 'Moderator', me.isReviewer && 'Reviewer', me.isMarketeer && 'Marketeer'].filter(Boolean).join(' · ');
   $$('[data-super-only]').forEach((x) => (x.hidden = !me.isAdmin));
   const m = $('[data-me]'); m.hidden = false;
   m.innerHTML = `<div class="who">${me.avatar ? `<img src="${esc(me.avatar)}" alt="" referrerpolicy="no-referrer">` : ''}<span><b>${esc(me.name)}</b><br><span class="role muted">${role}</span></span></div><button class="b sm" data-signout>Sign out</button>`;
@@ -118,11 +127,13 @@ async function loadOverview() {
 $('[data-refresh]')?.addEventListener('click', () => loadOverview().catch(fail));
 
 /* ---------------- submissions ---------------- */
-const S = { items: [] as Any[], drives: [] as Any[], scope: 'pending', sel: new Set<string>(), sort: 'submitted', dir: 1, deciders: {} as Any };
+const S = { items: [] as Any[], drives: [] as Any[], scope: 'pending', sel: new Set<string>(), sort: 'submitted', dir: 1, deciders: {} as Any, needed: 3 };
+const tallyLabel = (s: Any) => { const c = (v: string) => s.signoffs.filter((x: Any) => x.v === v).length; return `${c('approve')}✓ ${c('partial')}½ ${c('reject')}✕`; };
+const VOTE: Record<string, string> = { approve: 'Approve', partial: 'Partly approve', reject: 'Not accepted' };
 async function loadSubs() {
-  $('[data-sub-title]').textContent = me.canManage ? 'Submissions queue' : 'My queue';
+  $('[data-sub-title]').textContent = 'Review queue';
   const r = await api('submissions', { op: 'list', scope: me.canManage ? S.scope : 'pending' });
-  S.items = r.items; S.drives = r.drives; S.deciders = r.deciders; S.sel.clear();
+  S.items = r.items; S.drives = r.drives; S.deciders = r.deciders; S.needed = r.needed ?? 3; S.sel.clear();
   const f = $<HTMLFormElement>('[data-sub-filters]');
   const fill = (name: string, vals: string[], label = (v: string) => v) => {
     const sel = f.elements.namedItem(name) as HTMLSelectElement; const cur = sel.value;
@@ -133,7 +144,7 @@ async function loadSubs() {
   fill('basis', [...new Set(S.items.map((s) => s.fields?.basis ?? 'unstated'))].sort(), (v) => BASIS[v] ?? v);
   fill('drive', S.drives.map((d) => d.id), (id) => S.drives.find((d) => d.id === id)?.title ?? id);
   $('#dl-entries').innerHTML = [...new Set(S.items.map((s) => s.target))].sort().map((t) => `<option value="${esc(t)}">`).join('');
-  $<HTMLSelectElement>('[data-bulk-drive]').innerHTML = S.drives.filter((d) => d.status === 'planned').map((d) => `<option value="${esc(d.id)}">${esc(d.title)} · ${day(d.start)}</option>`).join('') || '<option value="">No planned drives</option>';
+  $<HTMLSelectElement>('[data-bulk-drive]').innerHTML = S.drives.filter((d) => d.status === 'planned').map((d) => `<option value="${esc(d.id)}">${esc(d.title)} · ${day(d.start)}</option>`).join('') || '<option value="">No planned sessions</option>';
   renderSubs();
   if (me.canManage) api('overview').then(setBadges).catch(() => {});
 }
@@ -145,7 +156,7 @@ function filteredSubs() {
     if (f.basis && (s.fields?.basis ?? 'unstated') !== f.basis) return false;
     if (f.entry && !s.target.includes(f.entry.trim())) return false;
     if (f.channel && s.channel !== f.channel) return false;
-    if (f.status && s.status !== f.status) return false;
+    if (f.status && (f.status === 'hidden' ? !s.hidden : s.status !== f.status)) return false;
     if (f.drive === '-' && s.drive) return false;
     if (f.drive && f.drive !== '-' && s.drive !== f.drive) return false;
     const a = ageDays(s.submitted);
@@ -159,13 +170,15 @@ function renderSubs() {
   const driveName = (id: string) => S.drives.find((d) => d.id === id)?.title ?? id;
   const th = (k: string, l: string) => `<th data-sort="${k}">${l}${S.sort === k ? (S.dir > 0 ? ' ↑' : ' ↓') : ''}</th>`;
   const allSel = rows.length > 0 && rows.every((s) => S.sel.has(s.id));
-  $('[data-sub-table]').innerHTML = `<thead><tr><th><input type="checkbox" data-sel-all ${allSel ? 'checked' : ''} aria-label="Select all shown"></th>${th('submitted', 'Age')}${th('kind', 'Kind')}<th>Basis</th>${th('target', 'Entry')}${th('channel', 'Via')}${th('name', 'From')}<th>Text</th>${th('status', 'Status')}${th('drive', 'Drive')}<th></th></tr></thead><tbody>${
+  $('[data-sub-table]').innerHTML = `<thead><tr><th><input type="checkbox" data-sel-all ${allSel ? 'checked' : ''} aria-label="Select all shown"></th>${th('submitted', 'Age')}${th('kind', 'Kind')}<th>Basis</th>${th('target', 'Entry')}${th('channel', 'Via')}${th('name', 'From')}<th>Text</th>${th('status', 'Status')}<th>Sign-offs</th>${th('drive', 'Session')}<th></th></tr></thead><tbody>${
     rows.map((s) => `<tr class="${S.sel.has(s.id) ? 'sel' : ''}"><td><input type="checkbox" data-sel="${esc(s.id)}" ${S.sel.has(s.id) ? 'checked' : ''} aria-label="Select ${esc(s.id)}"></td>
       <td class="nowrap" title="${esc(s.submitted)}">${ageLabel(s.submitted)}</td><td>${esc(s.kind)}</td><td>${esc(BASIS[s.fields?.basis] ?? s.fields?.basis ?? '—')}</td>
       <td>${entryUrl(s.target) ? `<a href="${entryUrl(s.target)}" target="_blank" rel="noopener">${esc(s.target)}</a>` : esc(s.target)}</td><td>${esc(s.channel)}</td><td>${esc(s.name)}</td>
       <td class="ex">${esc(s.text.slice(0, 160))}${s.text.length > 160 ? '…' : ''}${s.note ? `<small>Note: ${esc(s.note)}</small>` : ''}</td>
-      <td>${st(s.status)}</td><td>${s.drive ? esc(driveName(s.drive)) : '<span class="muted">—</span>'}</td><td><button class="b sm" data-open="${esc(s.id)}">${s.status === 'pending' ? 'Decide' : 'Open'}</button></td></tr>`).join('')
-    || `<tr><td colspan="11" class="empty">${me.canManage ? 'Nothing matches these filters.' : 'Nothing assigned to you yet. Items appear here when a coordinator adds you to a drive.'}</td></tr>`}</tbody>`;
+      <td>${s.hidden ? st('hidden') : st(s.status)}${s.applied ? `<br><small class="muted">${s.applied.state === 'applied' ? 'applied' : 'in pull request'}</small>` : ''}</td>
+      <td class="nowrap" title="${s.signoffs.length} of ${S.needed} needed">${tallyLabel(s)}${s.mine ? `<br><small class="muted">you: ${esc(VOTE[s.mine])}</small>` : ''}</td>
+      <td>${s.drive ? esc(driveName(s.drive)) : '<span class="muted">—</span>'}</td><td><button class="b sm" data-open="${esc(s.id)}">${s.status === 'pending' && me.canSignOff && !s.mine ? 'Review' : 'Open'}</button></td></tr>`).join('')
+    || `<tr><td colspan="12" class="empty">Nothing matches these filters.</td></tr>`}</tbody>`;
   $('[data-sub-count]').textContent = `${rows.length} shown of ${S.items.length}`;
   const bulk = $('[data-bulk]'); bulk.hidden = S.sel.size === 0; $('[data-bulk-n]').textContent = `${S.sel.size} selected`;
 }
@@ -177,16 +190,47 @@ function subDrawer(s: Any) {
     ${Object.keys(f).length ? `<dl class="muted small">${Object.entries(f).map(([k, v]) => `<div><b>${esc(k)}:</b> ${esc(k === 'basis' ? BASIS[v as string] ?? v : v)}</div>`).join('')}</dl>` : ''}
     ${(s.links ?? []).length ? `<p>${s.links.map((l: string, i: number) => `<a href="${esc(l)}" target="_blank" rel="noopener nofollow">Link ${i + 1}</a>`).join(' · ')}</p>` : ''}
     ${s.decidedAt ? `<p class="muted small">Decided ${when(s.decidedAt)}${s.decidedBy ? ` by ${esc(S.deciders[s.decidedBy]?.name ?? s.decidedBy)}` : ''}</p>` : ''}
-    <form data-decide>
+    ${s.hidden ? `<p class="notice">Hidden${s.hiddenNote ? `: ${esc(s.hiddenNote)}` : ''}</p>` : ''}
+    <h3>Reviewer sign-offs <small class="muted">${s.signoffs.length} so far · ${S.needed} agreeing decide it</small></h3>
+    ${s.signoffs.length ? `<ul class="signoffs">${s.signoffs.map((x: Any) => `<li><b>${esc(S.deciders[x.by]?.name ?? x.by)}</b>: ${esc(VOTE[x.v])} · <span class="muted">${esc(x.note)}</span></li>`).join('')}</ul>` : '<p class="muted small">No sign-offs yet.</p>'}
+    ${s.status === 'pending' && !s.hidden && me.canSignOff ? `<form data-signoff>
+      <div class="radio">${Object.entries(VOTE).map(([v, l]) => `<label><input type="radio" name="vote" value="${v}" ${s.mine === v ? 'checked' : ''} required> ${l}</label>`).join('')}</div>
+      <label>Your reason (shown publicly with the decision)<textarea name="note" required minlength="3" maxlength="1000" placeholder="e.g. Checked against Bhagavad Gita 2.47; the wording is corrected."></textarea></label>
+      ${S.drives.length ? `<label>In review session (optional)<select name="drive"><option value="">—</option>${S.drives.map((d) => `<option value="${esc(d.id)}" ${s.drive === d.id ? 'selected' : ''}>${esc(d.title)} · ${day(d.start)}</option>`).join('')}</select></label>` : ''}
+      <div><button class="b primary">${s.mine ? 'Change my sign-off' : 'Sign off'}</button></div></form>` : ''}
+    ${me.canOverride ? `<details class="panel"><summary><b>Super admin override</b> <span class="muted small">decide now, without ${S.needed} sign-offs</span></summary><form data-override>
       <div class="radio">${[['accepted', 'Accept'], ['partial', 'Partly accept'], ['rejected', 'Not accepted']].map(([v, l]) => `<label><input type="radio" name="status" value="${v}" ${s.status === v ? 'checked' : ''} required> ${l}</label>`).join('')}</div>
-      <label>Public note (shown with the submission in the entry's Discussion)<textarea name="note" required minlength="3" maxlength="1000" placeholder="e.g. Checked against Bhagavad Gita 2.47; the wording is corrected.">${esc(s.note ?? '')}</textarea></label>
-      ${S.drives.length ? `<label>Decided in drive (optional)<select name="drive"><option value="">—</option>${S.drives.map((d) => `<option value="${esc(d.id)}" ${s.drive === d.id ? 'selected' : ''}>${esc(d.title)} · ${day(d.start)}</option>`).join('')}</select></label>` : ''}
-      <div><button class="b primary">Save decision</button></div>
-    </form>`);
-  $('[data-decide]', body).addEventListener('submit', async (e) => {
+      <label>Public note<textarea name="note" required minlength="3" maxlength="1000">${esc(s.note ?? '')}</textarea></label>
+      <div><button class="b primary">Save decision</button></div></form></details>` : ''}
+    <div class="btns">
+      ${me.canManage ? `<button class="b ${s.hidden ? '' : 'danger'}" data-hide="${s.hidden ? '0' : '1'}">${s.hidden ? 'Unhide' : 'Hide (spam or abuse)'}</button>` : ''}
+      ${me.canBlock ? `<button class="b danger" data-block>Block this person</button>` : ''}
+      ${me.canPurge ? `<button class="b danger" data-purge>Purge this person</button>` : ''}
+    </div>`);
+  const done = async (msg: string) => { toast(msg); closeDrawer(); await afterDecide(); };
+  $('[data-signoff]', body)?.addEventListener('submit', async (e) => {
     e.preventDefault(); const fd = Object.fromEntries(new FormData(e.target as HTMLFormElement)) as Record<string, string>;
-    try { await api('submissions', { op: 'decide', ids: [s.id], status: fd.status, note: fd.note, ...(fd.drive ? { drive: fd.drive } : {}) }); toast('Decision saved'); closeDrawer(); await afterDecide(); } catch (err) { fail(err); }
+    try { const r = await api('submissions', { op: 'signoff', ids: [s.id], vote: fd.vote, note: fd.note, ...(fd.drive ? { drive: fd.drive } : {}) }); await done(r.decided.length ? `Signed off. That was the ${S.needed}th: decided as ${r.decided[0].status}.` : 'Signed off'); } catch (err) { fail(err); }
   });
+  $('[data-override]', body)?.addEventListener('submit', async (e) => {
+    e.preventDefault(); const fd = Object.fromEntries(new FormData(e.target as HTMLFormElement)) as Record<string, string>;
+    try { await api('submissions', { op: 'decide', ids: [s.id], status: fd.status, note: fd.note }); await done('Decision saved'); } catch (err) { fail(err); }
+  });
+  $('[data-hide]', body)?.addEventListener('click', async (e) => {
+    const hide = (e.currentTarget as HTMLElement).dataset.hide === '1'; const note = prompt(hide ? 'Why hide it? (logged)' : 'Why unhide it? (logged)'); if (!note || note.trim().length < 3) return;
+    try { await api('submissions', { op: 'hide', ids: [s.id], hidden: hide, note }); await done(hide ? 'Hidden' : 'Unhidden'); } catch (err) { fail(err); }
+  });
+  $('[data-block]', body)?.addEventListener('click', () => personAction('block', s.contributor, s.name).catch(fail));
+  $('[data-purge]', body)?.addEventListener('click', () => personAction('purge', s.contributor, s.name).catch(fail));
+}
+/** Block or purge a person, after a reason and (for purge) a typed confirmation. */
+async function personAction(op: 'block' | 'unblock' | 'purge', contributor: string, name: string) {
+  const what = { block: `Block ${name}? They are signed out and cannot sign in, submit or vote until unblocked.`, unblock: `Unblock ${name}?`, purge: `Purge ${name}? This deletes their account, every submission, nomination, role and profile. It cannot be undone.` }[op];
+  const note = prompt(`${what}\n\nReason (logged):`); if (!note || note.trim().length < 3) return;
+  if (op === 'purge' && prompt('Type PURGE to confirm') !== 'PURGE') return;
+  const r = await api('people', { op, contributor, note });
+  toast(op === 'purge' ? `Purged: ${r.submissions} submission(s) removed` : op === 'block' ? 'Blocked' : 'Unblocked'); closeDrawer();
+  if (location.hash === '#people') await loadPeople(); else if (location.hash === '#submissions' || !location.hash) await loadSubs();
 }
 let afterDecide = async () => { await loadSubs(); };
 function wireSubs() {
@@ -206,25 +250,29 @@ function wireSubs() {
     renderSubs();
   });
   $('[data-bulk-assign]').addEventListener('click', async () => {
-    const drive = $<HTMLSelectElement>('[data-bulk-drive]').value; if (!drive) return toast('Plan a drive first', true);
-    try { const r = await api('submissions', { op: 'assign', ids: [...S.sel], drive }); toast(`${r.assigned.length} added to the drive agenda`); await loadSubs(); } catch (e) { fail(e); }
+    const drive = $<HTMLSelectElement>('[data-bulk-drive]').value; if (!drive) return toast('Plan a review session first', true);
+    try { const r = await api('submissions', { op: 'assign', ids: [...S.sel], drive }); toast(`${r.assigned.length} added to the session agenda`); await loadSubs(); } catch (e) { fail(e); }
   });
-  $('[data-bulk-decide]').addEventListener('click', async () => {
-    const status = $<HTMLSelectElement>('[data-bulk-status]').value; const note = $<HTMLInputElement>('[data-bulk-note]').value.trim();
-    if (note.length < 3) return toast('Write a public note for the decision', true);
-    if (!confirm(`Mark ${S.sel.size} submission(s) as "${status}" with this note?\n\n${note}`)) return;
-    const drive = $<HTMLSelectElement>('[data-bulk-drive]').value;
-    try { const r = await api('submissions', { op: 'decide', ids: [...S.sel], status, note, ...(me.canManage && drive ? { drive } : {}) }); toast(`${r.decided.length} decided`); $<HTMLInputElement>('[data-bulk-note]').value = ''; await loadSubs(); } catch (e) { fail(e); }
+  $('[data-bulk-signoff]').addEventListener('click', async () => {
+    const vote = $<HTMLSelectElement>('[data-bulk-vote]').value; const note = $<HTMLInputElement>('[data-bulk-note]').value.trim();
+    if (note.length < 3) return toast('Write your reason', true);
+    if (!confirm(`Sign off ${S.sel.size} submission(s) as "${VOTE[vote]}" with this reason?\n\n${note}`)) return;
+    try { const r = await api('submissions', { op: 'signoff', ids: [...S.sel], vote, note }); toast(`${r.signed.length} signed off${r.decided.length ? `, ${r.decided.length} now decided` : ''}`); $<HTMLInputElement>('[data-bulk-note]').value = ''; await loadSubs(); } catch (e) { fail(e); }
+  });
+  $('[data-bulk-hide]').addEventListener('click', async () => {
+    const note = prompt(`Hide ${S.sel.size} submission(s)? Reason (logged):`); if (!note || note.trim().length < 3) return;
+    try { const r = await api('submissions', { op: 'hide', ids: [...S.sel], hidden: true, note }); toast(`${r.done.length} hidden`); await loadSubs(); } catch (e) { fail(e); }
   });
 }
 
 /* ---------------- nominations ---------------- */
-const N = { scope: 'open', items: [] as Any[], isAdmin: false, canCoord: false };
+const N = { scope: 'open', items: [] as Any[], priv: false };
+const VROLES = ['reviewer', 'moderator', 'marketeer'];
 async function loadNoms() {
-  const r = await api('nominations', { op: 'list', status: N.scope }); N.items = r.items; N.isAdmin = r.isAdmin; N.canCoord = !!r.canGrantCoordinator;
-  $('[data-nom-hint]').textContent = N.isAdmin ? 'Private email and phone are shown to the super admin only. Never paste them into public notes.'
-    : N.canCoord ? 'As a platform admin you can grant any volunteer role, including coordinator.' : 'Coordinators can grant reviewer, moderator and marketeer. Platform admins grant coordinator.';
-  const ROLES = ['reviewer', 'moderator', 'coordinator', 'marketeer'];
+  const r = await api('nominations', { op: 'list', status: N.scope }); N.items = r.items; N.priv = !!r.canSeePrivate;
+  $('[data-nom-hint]').textContent = N.priv ? 'Private email and phone are shown to the super admin only. Never paste them into public notes.'
+    : 'Approve, ask for more information, or decline. The nominee gets an email with your note.';
+  const ROLES = VROLES;
   $('[data-nom-list]').innerHTML = N.items.map((n) => `<article class="nom" data-nom="${esc(n.id)}">
     <div><header>${n.avatar ? `<img src="${esc(n.avatar)}" alt="" referrerpolicy="no-referrer">` : ''}<div><b>${esc(n.name)}</b> ${st(n.status)}<br><small class="muted">${esc(n.contributor)} · nominated ${day(n.submitted)}</small></div></header>
       <div>${n.roles.map((r: string) => `<span class="chip">${esc(r)}</span>`).join('')}</div>
@@ -232,14 +280,25 @@ async function loadNoms() {
       <dl><dt>Languages</dt><dd>${esc((n.languages ?? []).join(', ') || '—')}</dd><dt>Availability</dt><dd>${esc(n.availability || '—')}</dd>
       <dt>Links</dt><dd>${(n.links ?? []).map((l: string) => `<a href="${esc(l)}" target="_blank" rel="noopener nofollow">${esc(l)}</a>`).join('<br>') || '—'}</dd>
       ${n.granted?.length ? `<dt>Granted</dt><dd>${esc(n.granted.join(', '))}</dd>` : ''}${n.note ? `<dt>Note sent</dt><dd>${esc(n.note)}</dd>` : ''}</dl>
-      ${N.isAdmin ? `<div class="priv"><b>Private (super admin only)</b><br>Email: ${n.email ? `<a href="mailto:${esc(n.email)}">${esc(n.email)}</a>` : '—'} · Phone: ${esc(n.phone ?? '—')}</div>` : ''}</div>
+      ${N.priv ? `<div class="priv"><b>Private (super admin only)</b><br>Email: ${n.email ? `<a href="mailto:${esc(n.email)}">${esc(n.email)}</a>` : '—'} · Phone: ${esc(n.phone ?? '—')}</div>` : ''}</div>
     <form class="act"><b>Decide</b>
-      <div class="roles">${ROLES.map((r) => `<label><input type="checkbox" name="granted" value="${r}" ${n.roles.includes(r) && (N.canCoord || r !== 'coordinator') ? 'checked' : ''} ${!N.canCoord && r === 'coordinator' ? 'disabled' : ''}> ${r}</label>`).join('')}</div>
-      <label>Note to the nominee<textarea name="note" maxlength="1000" placeholder="Welcome! Your first bootcamp is…  /  Could you add a link to…">${''}</textarea></label>
+      <div class="roles">${ROLES.map((r) => `<label><input type="checkbox" name="granted" value="${r}" ${n.roles.includes(r) || (r === 'moderator' && n.roles.includes('coordinator')) ? 'checked' : ''}> ${r}</label>`).join('')}</div>
+      <label>Note to the nominee<textarea name="note" maxlength="1000" placeholder="Welcome! The next review session is…  /  Could you add a link to…">${''}</textarea></label>
       <div class="btns"><button class="b primary" value="approve">Approve</button><button class="b" value="needs-info">Needs info</button><button class="b danger" value="reject">Reject</button></div>
     </form></article>`).join('') || '<p class="muted panel">No nominations here.</p>';
 }
 function wireNoms() {
+  $('[data-invite]').addEventListener('click', () => {
+    const body = openDrawer(`<h2>Invite someone</h2><p class="muted">They get an email with a link. When they sign in with that email address, the roles are theirs. The invite lasts 30 days.</p>
+      <form data-invite-form><label>Their email<input name="email" type="email" required autocomplete="off"></label>
+      <div class="roles">${VROLES.map((r) => `<label><input type="checkbox" name="roles" value="${r}"> ${r}</label>`).join('')}</div>
+      <label>Personal note (in the email)<textarea name="note" maxlength="500"></textarea></label><div><button class="b primary">Send invite</button></div></form>`);
+    $('[data-invite-form]', body).addEventListener('submit', async (ev) => {
+      ev.preventDefault(); const fd = new FormData(ev.target as HTMLFormElement); const roles = fd.getAll('roles');
+      if (!roles.length) return toast('Tick at least one role', true);
+      try { const r = await api('nominations', { op: 'invite', email: String(fd.get('email')), roles, note: String(fd.get('note') ?? '') }); toast(r.alreadySignedUp ? 'Roles granted and email sent' : 'Invite sent'); closeDrawer(); } catch (err) { fail(err); }
+    });
+  });
   $$('[data-nom-scope]').forEach((b) => b.addEventListener('click', () => { N.scope = b.dataset.nomScope!; $$('[data-nom-scope]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); loadNoms().catch(fail); }));
   $('[data-nom-list]').addEventListener('submit', async (e) => {
     e.preventDefault(); const form = e.target as HTMLFormElement; const action = ((e as SubmitEvent).submitter as HTMLButtonElement)?.value;
@@ -252,33 +311,40 @@ function wireNoms() {
 }
 
 /* ---------------- people ---------------- */
-const roleLabel = (r: string) => (r === 'platform-admin' ? 'Platform admin' : r[0].toUpperCase() + r.slice(1));
-const P = { people: [] as Any[], isAdmin: false, role: '' };
-async function peopleList() { const r = await api('people', { op: 'list' }); P.people = r.people; P.isAdmin = r.isAdmin; return P.people; }
+const roleLabel = (r: string) => (r === 'platform-admin' ? 'Administrator' : r === 'data-steward' ? 'Data steward' : r[0].toUpperCase() + r.slice(1));
+const P = { people: [] as Any[], isAdmin: false, canPurge: false, blocked: [] as Any[], role: '' };
+async function peopleList() { const r = await api('people', { op: 'list' }); P.people = r.people; P.isAdmin = r.isAdmin; P.canPurge = r.canPurge; P.blocked = r.blocked ?? []; return P.people; }
 async function loadPeople() { await peopleList(); renderPeople(); }
 function renderPeople() {
-  const counts = ['platform-admin', 'coordinator', 'reviewer', 'moderator', 'marketeer'].map((r) => [r, P.people.filter((p) => p.roles.includes(r)).length] as const);
+  const box = $('[data-blocked]');
+  if (box && P.isAdmin) box.innerHTML = `<h2>Blocked</h2>${P.blocked.length ? `<table class="t">${P.blocked.map((b) => `<tr><td>${esc(b.name)} <small class="muted">${esc(b.contributor)}</small></td><td><button class="b sm" data-unblock="${esc(b.contributor)}" data-name="${esc(b.name)}">Unblock</button></td></tr>`).join('')}</table>` : '<p class="muted">No one is blocked.</p>'}`;
+  const counts = ['platform-admin', 'data-steward', 'moderator', 'reviewer', 'marketeer'].map((r) => [r, P.people.filter((p) => p.roles.includes(r)).length] as const);
   $('[data-people-roles]').innerHTML = `<button class="b" data-prole="" aria-pressed="${!P.role}">Everyone (${P.people.length})</button>` + counts.map(([r, n]) => `<button class="b" data-prole="${r}" aria-pressed="${P.role === r}">${roleLabel(r)}s (${n})</button>`).join('');
   const q = $<HTMLInputElement>('[data-people-q]').value.toLowerCase().trim();
   const rows = P.people.filter((p) => (!P.role || p.roles.includes(P.role)) && (!q || `${p.name} ${p.contributor} ${(p.languages ?? []).join(' ')}`.toLowerCase().includes(q)));
-  $('[data-people-table]').innerHTML = `<thead><tr><th>Name</th><th>Roles</th><th>Languages</th><th>Joined</th><th class="num">Submissions</th><th class="num">Accepted</th></tr></thead><tbody>${
+  $('[data-people-table]').innerHTML = `<thead><tr><th>Name</th><th>Roles</th><th>Languages</th><th>Joined</th><th class="num">Submissions</th><th class="num">Accepted</th><th class="num">Points</th><th></th></tr></thead><tbody>${
     rows.map((p) => `<tr><td><b>${esc(p.name)}</b><br><small class="muted">${esc(p.contributor)}</small></td>
       <td>${p.roles.map((r: string) => `<span class="chip">${esc(roleLabel(r))}${P.isAdmin ? ` <button class="b sm danger" style="min-height:0;padding:0 .3em" data-revoke="${esc(p.contributor)}" data-role="${esc(r)}" aria-label="Revoke ${esc(r)} from ${esc(p.name)}" title="Revoke">✕</button>` : ''}</span>`).join('')}</td>
-      <td>${esc((p.languages ?? []).join(', '))}</td><td class="nowrap">${day(p.joined)}</td><td class="num">${p.submitted}</td><td class="num">${p.accepted}</td></tr>`).join('')
-    || '<tr><td colspan="6" class="empty">No one yet.</td></tr>'}</tbody>`;
+      <td>${esc((p.languages ?? []).join(', '))}</td><td class="nowrap">${day(p.joined)}</td><td class="num">${p.submitted}</td><td class="num">${p.accepted}</td><td class="num">${p.points ?? 0}</td>
+      <td class="nowrap">${P.isAdmin ? `<button class="b sm" data-pact="block" data-c="${esc(p.contributor)}" data-name="${esc(p.name)}">Block</button>` : ''}${P.canPurge ? ` <button class="b sm danger" data-pact="purge" data-c="${esc(p.contributor)}" data-name="${esc(p.name)}">Purge</button>` : ''}</td></tr>`).join('')
+    || '<tr><td colspan="8" class="empty">No one yet.</td></tr>'}</tbody>`;
 }
 function wirePeople() {
   $('[data-add-padmin]').addEventListener('click', () => {
-    const body = openDrawer(`<h2>Add a platform admin</h2><p class="muted">Platform admins can do everything a coordinator can and can also grant the coordinator role. They cannot see private email or phone numbers, and only you can add or remove them. The person must have signed in to Sanatan Facts once.</p>
-      <form data-padmin-form><label>Their Google sign-in email<input name="email" type="email" required autocomplete="off" /></label><label>Reason (logged, without the email)<textarea name="note" required minlength="3" maxlength="500"></textarea></label><div><button class="b primary">Make platform admin</button></div></form>`);
+    const body = openDrawer(`<h2>Add staff</h2>
+      <p class="muted"><b>Administrators</b> handle nominations and invites, grant volunteer roles, run review sessions and the marketing queue. <b>Data stewards</b> may purge people and handle deletion requests. Neither sees private email or phone numbers; only you can add or remove them. The person must have signed in once.</p>
+      <form data-padmin-form><label>Role<select name="role"><option value="platform-admin">Administrator</option><option value="data-steward">Data steward</option></select></label>
+      <label>Their sign-in email<input name="email" type="email" required autocomplete="off" /></label><label>Reason (logged, without the email)<textarea name="note" required minlength="3" maxlength="500"></textarea></label><div><button class="b primary">Add</button></div></form>`);
     $('[data-padmin-form]', body).addEventListener('submit', async (ev) => {
       ev.preventDefault(); const fd = new FormData(ev.target as HTMLFormElement);
-      try { const r = await api('people', { op: 'grant-platform-admin', email: String(fd.get('email')), note: String(fd.get('note')) }); toast(`${r.name} is now a platform admin`); closeDrawer(); await loadPeople(); } catch (err) { fail(err); }
+      try { const r = await api('people', { op: 'grant-staff', role: String(fd.get('role')), email: String(fd.get('email')), note: String(fd.get('note')) }); toast(`${r.name} is now ${r.as}`); closeDrawer(); await loadPeople(); } catch (err) { fail(err); }
     });
   });
   $('[data-people-q]').addEventListener('input', renderPeople);
   $('[data-people-roles]').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-prole]'); if (b) { P.role = b.dataset.prole!; renderPeople(); } });
+  $('[data-blocked]')?.addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-unblock]'); if (b) personAction('unblock', b.dataset.unblock!, b.dataset.name!).catch(fail); });
   $('[data-people-table]').addEventListener('click', (e) => {
+    const pa = (e.target as HTMLElement).closest<HTMLElement>('[data-pact]'); if (pa) { personAction(pa.dataset.pact as 'block' | 'purge', pa.dataset.c!, pa.dataset.name!).catch(fail); return; }
     const b = (e.target as HTMLElement).closest<HTMLElement>('[data-revoke]'); if (!b) return;
     const p = P.people.find((x) => x.contributor === b.dataset.revoke);
     const body = openDrawer(`<h2>Revoke ${esc(b.dataset.role)} from ${esc(p?.name)}</h2><p class="muted">The change is written to the audit log with your reason.</p>
@@ -295,37 +361,37 @@ const D = { drives: [] as Any[], names: {} as Any };
 let pendingAgenda = '';
 const localInput = (iso: string) => { const d = new Date(iso); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 16); };
 async function loadDrives() {
-  $('[data-drive-title]').textContent = me.canManage ? 'Bootcamps & drives' : 'My drives';
+  $('[data-drive-title]').textContent = me.canManage ? 'Review sessions' : 'My review sessions';
   const r = await api('drives', { op: 'list' }); D.drives = r.drives; D.names = r.names;
   const nm = (c: string) => esc(D.names[c]?.name ?? c);
-  $('[data-drive-table]').innerHTML = `<thead><tr><th>Start</th><th>Title</th><th>Kind</th><th>Coordinator</th><th class="num">Reviewers</th><th class="num">On agenda</th><th>Status</th><th></th></tr></thead><tbody>${
+  $('[data-drive-table]').innerHTML = `<thead><tr><th>Start</th><th>Title</th><th>Kind</th><th>Moderator</th><th class="num">Reviewers</th><th class="num">On agenda</th><th>Status</th><th></th></tr></thead><tbody>${
     D.drives.map((d) => `<tr><td class="nowrap">${when(d.start)}<br><small class="muted">${d.durationMin} min</small></td><td><b>${esc(d.title)}</b>${d.zoomUrl ? `<br><a href="${esc(d.zoomUrl)}" target="_blank" rel="noopener">Zoom link</a>` : ''}</td>
       <td>${esc(d.kind)}</td><td>${nm(d.coordinator)}</td><td class="num">${d.reviewers.length}</td><td class="num">${d.targets.length}</td><td>${st(d.status)}</td>
       <td class="nowrap"><button class="b sm" data-agenda-id="${esc(d.id)}">Agenda</button>${me.canManage ? ` <button class="b sm" data-edit="${esc(d.id)}">Edit</button>${d.status === 'planned' ? ` <button class="b sm" data-done="${esc(d.id)}">Mark done</button>` : ''}` : ''}</td></tr>`).join('')
-    || `<tr><td colspan="8" class="empty">${me.canManage ? 'No drives yet. Plan a bootcamp or discussion drive.' : 'You have not been invited to a drive yet.'}</td></tr>`}</tbody>`;
+    || `<tr><td colspan="8" class="empty">${me.canManage ? 'No sessions yet. Plan the weekly review session.' : 'You have not been invited to a review session yet. You can still review from the queue.'}</td></tr>`}</tbody>`;
   const want = pendingAgenda || (!me.canManage && D.drives.find((d) => d.status === 'planned')?.id) || '';
   pendingAgenda = '';
   if (want) await showAgenda(want); else $('[data-agenda]').hidden = true;
 }
 async function driveForm(d?: Any) {
   const people = me.canManage ? await peopleList().catch(() => [] as Any[]) : [];
-  const coords = people.filter((p) => p.roles.includes('coordinator'));
+  const coords = people.filter((p) => p.roles.includes('moderator'));
   if (!coords.some((p) => p.contributor === me.contributor)) coords.unshift({ contributor: me.contributor, name: `${me.name} (you)` });
   const reviewers = people.filter((p) => p.roles.includes('reviewer'));
   const start = d ? localInput(d.start) : localInput(new Date(Date.now() + 7 * 86_400_000).toISOString().slice(0, 11) + '13:30:00.000Z');
-  const body = openDrawer(`<h2>${d ? 'Edit drive' : 'New drive'}</h2>
+  const body = openDrawer(`<h2>${d ? 'Edit review session' : 'New review session'}</h2>
     <form data-drive-form>
-      <div class="row"><label>Kind<select name="kind"><option value="bootcamp" ${d?.kind === 'bootcamp' ? 'selected' : ''}>Bootcamp</option><option value="discussion-drive" ${d?.kind === 'discussion-drive' ? 'selected' : ''}>Discussion drive</option></select></label>
+      <div class="row"><label>Kind<select name="kind"><option value="discussion-drive" ${d?.kind !== 'bootcamp' ? 'selected' : ''}>Weekly review session</option><option value="bootcamp" ${d?.kind === 'bootcamp' ? 'selected' : ''}>Bootcamp (training)</option></select></label>
       <label>Status<select name="status">${['planned', 'done', 'cancelled'].map((s) => `<option ${d?.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></label></div>
-      <label>Title<input name="title" required minlength="3" maxlength="120" value="${esc(d?.title ?? '')}" placeholder="Bhagavad Gita corrections, December drive"></label>
+      <label>Title<input name="title" required minlength="3" maxlength="120" value="${esc(d?.title ?? '')}" placeholder="Weekly review session, 6 December"></label>
       <div class="row"><label>Start (your time zone)<input type="datetime-local" name="start" required value="${start}"></label>
       <label>Duration (minutes)<input type="number" name="durationMin" min="15" max="600" step="15" value="${d?.durationMin ?? 90}"></label></div>
       <label>Zoom link<input type="url" name="zoomUrl" value="${esc(d?.zoomUrl ?? '')}" placeholder="https://zoom.us/j/…"></label>
-      <label>Coordinator<select name="coordinator">${coords.map((p) => `<option value="${esc(p.contributor)}" ${(d?.coordinator ?? me.contributor) === p.contributor ? 'selected' : ''}>${esc(p.name)}</option>`).join('')}</select></label>
-      <fieldset style="border:0;padding:0;margin:0"><legend class="small muted"><b>Invited reviewers</b></legend><div class="pick">${reviewers.map((p) => `<label><input type="checkbox" name="reviewers" value="${esc(p.contributor)}" ${d?.reviewers?.includes(p.contributor) ? 'checked' : ''}> ${esc(p.name)}</label>`).join('') || '<span class="muted">No reviewers yet. Approve nominations first.</span>'}</div></fieldset>
+      <label>Moderator<select name="coordinator">${coords.map((p) => `<option value="${esc(p.contributor)}" ${(d?.coordinator ?? me.contributor) === p.contributor ? 'selected' : ''}>${esc(p.name)}</option>`).join('')}</select></label>
+      <fieldset style="border:0;padding:0;margin:0"><legend class="small muted"><b>Invited reviewers</b></legend><div class="pick">${reviewers.map((p) => `<label><input type="checkbox" name="reviewers" value="${esc(p.contributor)}" ${d?.reviewers?.includes(p.contributor) ? 'checked' : ''}> ${esc(p.name)}</label>`).join('') || '<span class="muted">No reviewers yet. Approve nominations or invite people first.</span>'}</div></fieldset>
       <label>Agenda: submission ids or entry slugs, one per line<textarea name="targets" rows="5" placeholder="a1b2c3d4&#10;dictionary/dharma&#10;facts/aryan-invasion">${esc((d?.targets ?? []).join('\n'))}</textarea></label>
       <label>Notes<textarea name="notes" maxlength="2000">${esc(d?.notes ?? '')}</textarea></label>
-      <div><button class="b primary">${d ? 'Save changes' : 'Create drive'}</button></div>
+      <div><button class="b primary">${d ? 'Save changes' : 'Create session'}</button></div>
     </form>`);
   $('[data-drive-form]', body).addEventListener('submit', async (e) => {
     e.preventDefault(); const fd = new FormData(e.target as HTMLFormElement);
@@ -345,7 +411,7 @@ async function showAgenda(id: string) {
   const open = items.filter((i) => i.status === 'pending' || i.status === 'open').length;
   box.innerHTML = `<header class="vh" style="margin-bottom:.4em"><h2 style="margin:0 auto 0 0">Agenda: ${esc(d.title)}</h2>
       <div class="agenda-x"><button class="b sm" data-x="md">Copy Markdown</button><button class="b sm" data-x="wa">Copy for WhatsApp</button><button class="b sm" data-x="csv">Download CSV</button></div></header>
-    <p class="muted">${when(d.start)} · ${d.durationMin} min · ${esc(d.kind)} · coordinator ${esc(nm(d.coordinator))} · ${d.reviewers.length} reviewers · ${open} open of ${items.length}${d.zoomUrl ? ` · <a href="${esc(d.zoomUrl)}" target="_blank" rel="noopener">Join Zoom</a>` : ''}</p>
+    <p class="muted">${when(d.start)} · ${d.durationMin} min · ${esc(d.kind)} · moderator ${esc(nm(d.coordinator))} · ${d.reviewers.length} reviewers · ${open} open of ${items.length}${d.zoomUrl ? ` · <a href="${esc(d.zoomUrl)}" target="_blank" rel="noopener">Join Zoom</a>` : ''}</p>
     ${d.notes ? `<p class="full">${esc(d.notes)}</p>` : ''}
     <div class="table-wrap"><table class="t"><thead><tr><th>#</th><th>Item</th><th>Kind</th><th>Basis</th><th>Summary</th><th>Status</th><th></th></tr></thead><tbody>${
       items.map((it, i) => `<tr><td class="num">${i + 1}</td><td>${it.type === 'entry' ? `<a href="/${esc(it.id)}#talk" target="_blank" rel="noopener">${esc(it.id)}</a>` : `<b>${esc(it.id)}</b><br><small class="muted">${esc(it.target)}</small>`}</td>
@@ -442,7 +508,116 @@ function wireAudit() {
 }
 
 /* ---------------- start ---------------- */
+/* ---------------- files (private Blob store) ---------------- */
+type FileRef = { path: string; name: string; type: string; size: number };
+async function uploadFiles(input: HTMLInputElement | null, area: 'ideas' | 'proofs' | 'kit'): Promise<FileRef[]> {
+  const files = [...(input?.files ?? [])];
+  if (!files.length) return [];
+  const { upload } = await import('@vercel/blob/client');
+  const out: FileRef[] = [];
+  for (const f of files) {
+    toast(`Uploading ${f.name}…`);
+    const safe = f.name.replace(/[^A-Za-z0-9._-]+/g, '-').slice(-80);
+    const b = await upload(`${area}/${area === 'kit' ? 'items' : me.contributor}/${safe}`, f, { access: 'private', handleUploadUrl: '/api/admin/upload', multipart: f.size > 20 * 1024 * 1024 });
+    out.push({ path: b.pathname, name: f.name, type: f.type || 'application/octet-stream', size: f.size });
+  }
+  return out;
+}
+const fileUrl = (f: FileRef, dl = false) => `/api/admin/file?p=${encodeURIComponent(f.path)}${dl ? '&dl=1' : ''}`;
+const fileList = (fs: FileRef[] = []) => fs.map((f) => f.type.startsWith('image/')
+  ? `<a href="${fileUrl(f)}" target="_blank" rel="noopener"><img class="thumb" src="${fileUrl(f)}" alt="${esc(f.name)}" loading="lazy"></a>`
+  : `<a class="b sm" href="${fileUrl(f, true)}">${esc(f.name)}</a>`).join(' ');
+const FILE_INPUT = (name = 'files', required = false) => `<label>Screenshots or files<input type="file" name="${name}" multiple accept="image/*,video/*,application/pdf" ${required ? 'required' : ''}></label>`;
+
+/* ---------------- promote (marketeers) ---------------- */
+const K = { items: [] as Any[], canEdit: false };
+async function loadPromote() {
+  const [k, pr] = await Promise.all([api('marketing', { op: 'kit.list' }), api('marketing', { op: 'proof.list' })]);
+  K.items = k.items; K.canEdit = k.canEdit; $('[data-add-kit]').hidden = !k.canEdit;
+  $('[data-kit]').innerHTML = K.items.map((it) => `<article class="panel kit-item"><header><h2>${esc(it.title)}</h2><span class="chip">${esc(it.kind)}</span></header>
+      ${it.text ? `<p class="full">${esc(it.text)}</p><button class="b sm" data-copy-kit="${esc(it.id)}">Copy text</button>` : ''}
+      <div>${fileList(it.files)}</div>${K.canEdit ? `<button class="b sm danger" data-rm-kit="${esc(it.id)}">Remove</button>` : ''}</article>`).join('')
+    || '<p class="muted panel">The promo kit is empty for now.</p>';
+  $('[data-proofs-title]').textContent = pr.all ? 'Promotions reported by marketeers' : 'My promotions';
+  $('[data-proofs]').innerHTML = `<thead><tr><th>When</th>${pr.all ? '<th>Who</th>' : ''}<th>Where</th><th>What</th><th>Proof</th></tr></thead><tbody>${
+    pr.items.map((p: Any) => `<tr><td class="nowrap">${day(p.at)}</td>${pr.all ? `<td>${esc(p.name)}</td>` : ''}<td>${esc(p.where)}${p.url ? `<br><a href="${esc(p.url)}" target="_blank" rel="noopener nofollow">link</a>` : ''}</td><td class="ex">${esc(p.text)}</td><td>${fileList(p.files)}</td></tr>`).join('')
+    || `<tr><td colspan="5" class="empty">Nothing reported yet.</td></tr>`}</tbody>`;
+}
+function wirePromote() {
+  $('[data-kit]').addEventListener('click', async (e) => {
+    const t = e.target as HTMLElement;
+    const c = t.closest<HTMLElement>('[data-copy-kit]'); if (c) { const it = K.items.find((x) => x.id === c.dataset.copyKit); if (it) await copy(it.text); return; }
+    const r = t.closest<HTMLElement>('[data-rm-kit]'); if (r && confirm('Remove this from the kit?')) { try { await api('marketing', { op: 'kit.remove', id: r.dataset.rmKit }); await loadPromote(); } catch (err) { fail(err); } }
+  });
+  $('[data-report-promo]').addEventListener('click', () => {
+    const body = openDrawer(`<h2>Report a promotion</h2><p class="muted">Where did you share Sanatan Facts? A screenshot is needed as proof.</p>
+      <form data-proof-form><label>Where<input name="where" required maxlength="80" placeholder="WhatsApp group of our satsang, Instagram reel, YouTube comment…"></label>
+      <label>Link (if public)<input name="url" type="url" placeholder="https://"></label>
+      <label>What you shared<select name="kit"><option value="">Something of my own</option>${K.items.map((it) => `<option value="${esc(it.id)}">${esc(it.title)}</option>`).join('')}</select></label>
+      <label>Notes<textarea name="text" maxlength="2000"></textarea></label>${FILE_INPUT('files', true)}<div><button class="b primary">Send report</button></div></form>`);
+    $('[data-proof-form]', body).addEventListener('submit', async (ev) => {
+      ev.preventDefault(); const form = ev.target as HTMLFormElement; const fd = new FormData(form);
+      try {
+        const files = await uploadFiles(form.querySelector('input[type=file]'), 'proofs');
+        await api('marketing', { op: 'proof.add', where: String(fd.get('where')), url: String(fd.get('url') ?? ''), text: String(fd.get('text') ?? ''), ...(fd.get('kit') ? { kit: String(fd.get('kit')) } : {}), files });
+        toast('Thank you! Reported.'); closeDrawer(); await loadPromote();
+      } catch (err) { fail(err); }
+    });
+  });
+  $('[data-add-kit]').addEventListener('click', () => {
+    const body = openDrawer(`<h2>Add to the promo kit</h2><form data-kit-form><label>Title<input name="title" required minlength="3" maxlength="120"></label>
+      <label>Kind<select name="kind"><option value="reel">Reel / video</option><option value="image">Image</option><option value="message">Ready message</option><option value="other">Other</option></select></label>
+      <label>Text (a ready-to-paste message or caption)<textarea name="text" rows="6" maxlength="4000"></textarea></label>${FILE_INPUT()}<div><button class="b primary">Add</button></div></form>`);
+    $('[data-kit-form]', body).addEventListener('submit', async (ev) => {
+      ev.preventDefault(); const form = ev.target as HTMLFormElement; const fd = new FormData(form);
+      try { const files = await uploadFiles(form.querySelector('input[type=file]'), 'kit'); await api('marketing', { op: 'kit.save', title: String(fd.get('title')), kind: String(fd.get('kind')), text: String(fd.get('text') ?? ''), files }); toast('Added'); closeDrawer(); await loadPromote(); } catch (err) { fail(err); }
+    });
+  });
+}
+
+/* ---------------- ideas ---------------- */
+async function loadIdeas() {
+  const r = await api('marketing', { op: 'idea.list' });
+  $('[data-ideas-title]').textContent = r.all ? 'Ideas queue' : 'My ideas';
+  $('[data-ideas-hint]').textContent = r.all ? 'Ideas from marketeers. Set a status and a note; the marketeer sees both.' : 'Ideas go to the administrators. Add screenshots if they help.';
+  $('[data-ideas]').innerHTML = `<thead><tr><th>When</th>${r.all ? '<th>Who</th>' : ''}<th>Idea</th><th>Files</th><th>Status</th></tr></thead><tbody>${
+    r.items.map((i: Any) => `<tr><td class="nowrap">${day(i.at)}</td>${r.all ? `<td>${esc(i.name)}</td>` : ''}<td class="ex">${esc(i.text)}${i.note ? `<small>Note: ${esc(i.note)}</small>` : ''}</td><td>${fileList(i.files)}</td>
+      <td>${r.all ? `<select data-idea-status="${esc(i.id)}">${['new', 'planned', 'done', 'declined'].map((s) => `<option ${i.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select>` : st(i.status)}</td></tr>`).join('')
+    || `<tr><td colspan="5" class="empty">No ideas yet.</td></tr>`}</tbody>`;
+}
+function wireIdeas() {
+  $('[data-new-idea]').addEventListener('click', () => {
+    const body = openDrawer(`<h2>Share an idea</h2><form data-idea-form><label>Your idea<textarea name="text" rows="6" required minlength="10" maxlength="4000" placeholder="e.g. A 30-second reel on what the Gita really says about karma, for Instagram"></textarea></label>${FILE_INPUT()}<div><button class="b primary">Send</button></div></form>`);
+    $('[data-idea-form]', body).addEventListener('submit', async (ev) => {
+      ev.preventDefault(); const form = ev.target as HTMLFormElement;
+      try { const files = await uploadFiles(form.querySelector('input[type=file]'), 'ideas'); await api('marketing', { op: 'idea.add', text: String(new FormData(form).get('text')), files }); toast('Thank you! Sent to the team.'); closeDrawer(); await loadIdeas(); } catch (err) { fail(err); }
+    });
+  });
+  $('[data-ideas]').addEventListener('change', async (e) => {
+    const sel = (e.target as HTMLElement).closest<HTMLSelectElement>('[data-idea-status]'); if (!sel) return;
+    const note = prompt('Note to the marketeer (optional):') ?? '';
+    try { await api('marketing', { op: 'idea.status', id: sel.dataset.ideaStatus, status: sel.value, note }); toast('Updated'); await loadIdeas(); } catch (err) { fail(err); }
+  });
+}
+
+/* ---------------- data requests ---------------- */
+async function loadRequests() {
+  const r = await api('requests', { op: 'list' });
+  $('[data-requests]').innerHTML = `<thead><tr><th>Asked</th><th>Who</th><th>Reason</th><th class="num">Submissions</th><th>Status</th><th></th></tr></thead><tbody>${
+    r.items.map((q: Any) => `<tr><td class="nowrap">${day(q.at)}</td><td>${esc(q.name)}<br><small class="muted">${esc(q.contributor)}</small></td><td class="ex">${esc(q.reason ?? '')}${q.note ? `<small>Note: ${esc(q.note)}</small>` : ''}</td><td class="num">${q.submitted}</td><td>${st(q.status)}</td>
+      <td class="nowrap">${q.status === 'open' ? `<button class="b sm danger" data-req="purge" data-c="${esc(q.contributor)}">Purge</button> <button class="b sm" data-req="decline" data-c="${esc(q.contributor)}">Decline</button>` : ''}</td></tr>`).join('')
+    || '<tr><td colspan="6" class="empty">No requests.</td></tr>'}</tbody>`;
+}
+function wireRequests() {
+  $('[data-requests]').addEventListener('click', async (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-req]'); if (!b) return;
+    const op = b.dataset.req!; const note = prompt(op === 'purge' ? 'Purge everything about this person? It cannot be undone. Reason (logged):' : 'Why keep the data? (emailed to them)'); if (!note || note.trim().length < 3) return;
+    if (op === 'purge' && prompt('Type PURGE to confirm') !== 'PURGE') return;
+    try { await api('requests', { op, contributor: b.dataset.c, note }); toast(op === 'purge' ? 'Purged' : 'Declined'); await loadRequests(); } catch (err) { fail(err); }
+  });
+}
+
 export function start() {
-  wireSubs(); wireNoms(); wirePeople(); wireDrives(); wireReports(); wireAudit();
+  wireSubs(); wireNoms(); wirePeople(); wireDrives(); wirePromote(); wireIdeas(); wireRequests(); wireReports(); wireAudit();
   currentUser().then((c) => (c ? boot() : showGate()));
 }

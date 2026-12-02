@@ -1,77 +1,98 @@
 /**
- * Community roles — the shared contract for nominations, validation, the admin dashboard and help-needed pages.
+ * Community roles — the shared contract for nominations, review, the volunteer desk and help-needed pages.
  * Every session building on roles imports from here; change this file deliberately.
  *
- * Model
- * - Anyone signed in with Google can NOMINATE themselves for one or more roles.
- * - Super admin: emails in ADMIN_EMAILS (env, comma-separated, checked server-side). Everything, incl. private contact details.
- * - Platform admin: staff role (PLATFORM_ADMIN), never nominated. Granted/revoked by the super admin only.
- *   Can do everything a coordinator can, and also grant the coordinator role. Does not see private email/phone.
- * - Coordinators VALIDATE nominations for reviewer, moderator and marketeer.
- * - Reviews are NOT daily: they happen in bootcamps and discussion drives (Zoom calls) run by coordinators,
- *   where reviewers decide queued submissions together. Decisions are still recorded per submission.
+ * Model (agreed with Andy, 2026-12-02)
+ * - Anyone signed in (Google or an emailed code) can contribute, nominate themselves, and ask for their data to be deleted.
+ * - Reviewer: signs off submissions (approve / partly / not accepted), alone or in the weekly review session.
+ *   A submission is decided when 3 reviewers agree, or when the super admin overrides.
+ * - Moderator (the old "coordinator" is the same role): runs the weekly review sessions, sees the whole queue,
+ *   hides spam and abuse, and watches the 3 sign-offs. New posts stay hidden from the public until decided.
+ * - Marketeer: registers ideas (to the admins' queue), uses the promo kit, reports what they promoted with proof.
+ * - Administrator (staff, never nominated; stored as PLATFORM_ADMIN): handles nominations and direct invites,
+ *   grants any volunteer role, sees the marketing ideas and proofs.
+ * - Data steward (staff, granted by the super admin only): may purge people and handle deletion requests.
+ * - Super admin: emails in ADMIN_EMAILS. Everything, plus private contact details, block, purge, overrides,
+ *   appointing administrators and data stewards.
  *
  * Redis keys (Upstash, via `redis()` in ./store)
- *   nom:{id}                 JSON Nomination
- *   noms:pending             ZSET  id → submitted epoch ms   (open queue)
- *   noms:all                 ZSET  id → submitted epoch ms
- *   noms:by:{contributor}    SET   nomination ids for that person
- *   profile:{contributor}    JSON  Profile (public fields only; email kept separately below)
- *   email:{contributor}      STRING private email (admin-only reads)
- *   roles:{contributor}      SET   granted Role values (plus PLATFORM_ADMIN for staff)
- *   role:{role}              SET   contributor ids holding that role (also role:platform-admin)
- *   event:{id}               JSON  Drive (bootcamp / discussion drive)
- *   events                   ZSET  id → start epoch ms
- *   audit                    LIST  JSON AuditEntry, newest first (LPUSH, LTRIM 0 4999)
+ *   nom:{id} / noms:pending / noms:all / noms:by:{c}   nominations
+ *   invite:{sha256(email)}   JSON Invite (direct invite by an administrator; claimed at first sign-in)
+ *   profile:{c}              JSON Profile (public fields only)
+ *   email:{c}                STRING private email (super admin reads only)
+ *   roles:{c} / role:{role}  granted roles (volunteer + staff), both directions
+ *   blocked                  SET contributor ids that may not sign in or contribute
+ *   delreq:{c} / delreqs     deletion requests (JSON / ZSET by time)
+ *   idea:{id} / ideas        marketeer ideas;  proof:{id} / proofs  promotion reports;  kit:{id} / kit  promo kit
+ *   apply:queue              ZSET decided submissions waiting to be applied to the content (pull request)
+ *   event:{id} / events      review sessions (drives)
+ *   audit                    LIST JSON AuditEntry, newest first
  */
-export const ROLES = ['reviewer', 'moderator', 'coordinator', 'marketeer'] as const;
+export const ROLES = ['reviewer', 'moderator', 'marketeer'] as const;
 export type Role = (typeof ROLES)[number];
 
-/** Staff role: not a volunteer role, never on nomination forms or public pages. */
+/** Staff roles: never on nomination forms or public pages. Granted by the super admin only. */
 export const PLATFORM_ADMIN = 'platform-admin' as const;
-export type StaffRole = typeof PLATFORM_ADMIN;
+export const DATA_STEWARD = 'data-steward' as const;
+export const STAFF = [PLATFORM_ADMIN, DATA_STEWARD] as const;
+export type StaffRole = (typeof STAFF)[number];
 export type AnyRole = Role | StaffRole;
+/** Signed-off approvals needed to decide a submission (the super admin can override). */
+export const SIGNOFFS_NEEDED = 3;
 
 /**
  * Permission rules for the volunteer desk (pure; unit-tested in roles.test.ts).
  * Returns null when the person may not open the desk at all.
  */
 export function permissions(isSuperAdmin: boolean, held: readonly string[]) {
-  const roles = held.filter((x): x is Role => (ROLES as readonly string[]).includes(x));
-  const isPlatformAdmin = held.includes(PLATFORM_ADMIN);
-  const isCoordinator = roles.includes('coordinator');
-  const isReviewer = roles.includes('reviewer');
-  if (!isSuperAdmin && !isPlatformAdmin && !isCoordinator && !isReviewer) return null;
+  const has = (r: string) => held.includes(r);
+  const isPlatformAdmin = has(PLATFORM_ADMIN);
+  const isSteward = has(DATA_STEWARD);
+  const isModerator = has('moderator') || has('coordinator'); // coordinator merged into moderator
+  const isReviewer = has('reviewer');
+  const isMarketeer = has('marketeer');
+  const roles = ROLES.filter((r) => r === 'moderator' ? isModerator : has(r));
+  if (!isSuperAdmin && !isPlatformAdmin && !isSteward && !isModerator && !isReviewer && !isMarketeer) return null;
   return {
-    roles, isAdmin: isSuperAdmin, isPlatformAdmin, isCoordinator, isReviewer,
-    /** run drives, decide any submission, validate nominations */
-    canManage: isSuperAdmin || isPlatformAdmin || isCoordinator,
-    /** grant the coordinator role when approving a nomination */
-    canGrantCoordinator: isSuperAdmin || isPlatformAdmin,
-    /** see nominees' private email and phone; appoint/revoke platform admins; revoke roles */
+    roles, isAdmin: isSuperAdmin, isPlatformAdmin, isSteward, isModerator, isReviewer, isMarketeer,
+    /** run review sessions, see the whole queue, hide posts, assign to sessions, reports */
+    canManage: isSuperAdmin || isPlatformAdmin || isModerator,
+    /** review: see the queue and sign off */
+    canReview: isSuperAdmin || isReviewer || isModerator || isPlatformAdmin,
+    canSignOff: isReviewer,
+    /** decide a submission alone, without 3 sign-offs */
+    canOverride: isSuperAdmin,
+    /** nominations and direct invites; grant any volunteer role */
+    canNominate: isSuperAdmin || isPlatformAdmin,
+    /** promo kit, own ideas and proofs */
+    canMarket: isSuperAdmin || isPlatformAdmin || isMarketeer,
+    /** see everyone's ideas and proofs, edit the kit */
+    canRunMarketing: isSuperAdmin || isPlatformAdmin,
+    /** purge people, handle deletion requests */
+    canPurge: isSuperAdmin || isSteward,
+    canBlock: isSuperAdmin,
+    /** appoint/remove administrators and data stewards, revoke roles */
+    canAppoint: isSuperAdmin,
+    /** see nominees' private email and phone */
     canSeePrivate: isSuperAdmin,
   };
 }
+export type Permissions = NonNullable<ReturnType<typeof permissions>>;
 
 export const ROLE_INFO: Record<Role, { label: string; short: string; does: string[]; needs: string[] }> = {
   reviewer: {
-    label: 'Reviewer', short: 'Check submissions against the texts in bootcamps and discussion drives.',
-    does: ['Join review bootcamps and discussion drives (Zoom)', 'Check corrections against the cited book, chapter and verse', 'Record a decision with a reason'],
+    label: 'Reviewer', short: 'Check submissions against the texts, on your own time or in the weekly review session.',
+    does: ['Check corrections against the cited book, chapter and verse', 'Sign off each item: approve, partly approve or not accepted, with a reason', 'Join the weekly review session (Zoom) run by a moderator; 3 sign-offs decide an item'],
     needs: ['Reads at least one source language or a reliable translation', 'Can cite book, chapter and verse', 'About 2 hours a month'],
   },
   moderator: {
-    label: 'Moderator', short: 'Keep discussions respectful, neutral and on-topic.',
-    does: ['Watch new discussion posts', 'Hide spam and abuse, flag disputes for reviewers', 'Keep the tone neutral: clarify claims, never judge people'],
-    needs: ['Calm, fair temperament', 'A few minutes most weeks'],
-  },
-  coordinator: {
-    label: 'Coordinator', short: 'Plan bootcamps and drives, assign queues, validate new volunteers.',
-    does: ['Schedule bootcamps and discussion drives', 'Assign queued submissions to sessions', 'Validate nominations for reviewer, moderator and marketeer'],
-    needs: ['Organised, reliable on dates', 'Comfortable running a Zoom call'],
+    label: 'Moderator', short: 'Run the weekly review session, keep discussions clean, and see each item through to 3 sign-offs.',
+    does: ['Run the weekly review session (Zoom) where reviewers go through the queue together', 'Watch that every item gets 3 reviewer sign-offs before it is decided', 'Hide spam and abuse; keep the tone neutral: clarify claims, never judge people'],
+    needs: ['Calm, fair temperament', 'Comfortable running a Zoom call', 'About 2 hours a week'],
   },
   marketeer: {
-    label: 'Marketeer', short: 'Spread the word: share entries, run drives on social media and WhatsApp.',
-    does: ['Share entries and clarifications where misquotes spread', 'Invite families, satsangs and study groups', 'Help plan outreach drives'],
+    label: 'Marketeer', short: 'Spread the word with the ready-made promo kit, suggest ideas, and report what you shared.',
+    does: ['Share ready-made reels, messages and images from the promo kit', 'Suggest outreach ideas (with screenshots) to the team', 'Report where you shared, with a screenshot as proof'],
     needs: ['Active on WhatsApp, YouTube, Instagram, X or LinkedIn', 'Writes simply and kindly'],
   },
 };
@@ -111,3 +132,38 @@ export type AuditEntry = { ts: string; actor: string; action: string; subject: s
 /** Admin check: email in ADMIN_EMAILS (server-side only). */
 export const isAdminEmail = (email?: string) =>
   !!email && (process.env.ADMIN_EMAILS ?? '').toLowerCase().split(',').map((s) => s.trim()).filter(Boolean).includes(email.toLowerCase());
+
+/** One reviewer's sign-off on a submission. */
+export type Vote = 'approve' | 'partial' | 'reject';
+export type Signoff = { v: Vote; note: string; at: string; drive?: string };
+
+/** Direct invite by an administrator; the roles are granted when that email first signs in. */
+export type Invite = { roles: Role[]; by: string; at: string; note?: string };
+
+export type DeletionRequest = { contributor: string; name: string; at: string; reason?: string; status: 'open' | 'done' | 'declined'; note?: string; by?: string; decidedAt?: string };
+
+/** Uploaded file kept in the private Blob store; served through /api/admin/file. */
+export type FileRef = { path: string; name: string; type: string; size: number };
+export type IdeaStatus = 'new' | 'planned' | 'done' | 'declined';
+export type Idea = { id: string; contributor: string; name: string; text: string; files: FileRef[]; at: string; status: IdeaStatus; note?: string; by?: string };
+export type Proof = { id: string; contributor: string; name: string; where: string; url?: string; text: string; kit?: string; files: FileRef[]; at: string };
+export type KitKind = 'reel' | 'image' | 'message' | 'other';
+export type KitItem = { id: string; title: string; kind: KitKind; text: string; files: FileRef[]; at: string; by: string };
+
+/** Points per decided submission (partial = half, rounded down; not accepted = 0). Shown on /contributors. */
+export const POINTS: Record<string, number> = { 'new-fact': 25, correction: 15, 'new-term': 10, source: 8, insight: 8, sighting: 5, endorse: 2 };
+export const pointsFor = (kind: string, status: string) => {
+  const p = POINTS[kind] ?? 5;
+  return status === 'accepted' ? p : status === 'partial' ? Math.floor(p / 2) : 0;
+};
+
+/** The outcome once enough reviewers agree, else null. Pure; unit-tested. */
+export function tally(signoffs: Record<string, Signoff> | undefined, needed = SIGNOFFS_NEEDED): 'accepted' | 'partial' | 'rejected' | null {
+  const vs = Object.values(signoffs ?? {});
+  const n = (v: Vote) => vs.filter((x) => x.v === v).length;
+  if (n('reject') >= needed) return 'rejected';
+  if (n('approve') >= needed) return 'accepted';
+  // approve + partial together reach the bar, with at least one partial → partly accepted
+  if (n('partial') > 0 && n('approve') + n('partial') >= needed) return 'partial';
+  return null;
+}

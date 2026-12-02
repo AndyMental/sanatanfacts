@@ -1,14 +1,26 @@
 ---
 import Base from '../layouts/Base.astro';
-import { contributors } from '../lib/data';
-const list = contributors().filter((c) => !c.bot).sort((a, b) => b.points - a.points);
+import { redis, storeReady } from '../lib/store';
+export const prerender = false;
+type Row = { id: string; name: string; avatar: string; points: number; accepted: number; partial: number };
+let list: Row[] = [];
+if (storeReady()) {
+  try {
+    const [flat] = await redis<string[]>(['ZREVRANGE', 'leaderboard', 0, 199, 'WITHSCORES']);
+    const ids: string[] = []; const pts: number[] = [];
+    for (let i = 0; i < (flat ?? []).length; i += 2) { ids.push(flat[i]); pts.push(Number(flat[i + 1])); }
+    const users = ids.length ? await redis<(string | null)[]>(...ids.map((c) => ['HMGET', `user:${c}`, 'name', 'avatar', 'accepted', 'partial'])) : [];
+    list = ids.map((id, i) => ({ id, name: users[i]?.[0] ?? 'Seeker', avatar: users[i]?.[1] ?? '', points: pts[i], accepted: Number(users[i]?.[2] ?? 0), partial: Number(users[i]?.[3] ?? 0) })).filter((r) => r.points > 0);
+  } catch { /* show the empty state */ }
+}
+Astro.response.headers.set('cache-control', 'public, s-maxage=300, stale-while-revalidate=3600');
 const tier = (p: number) => (p >= 500 ? 'Ṛṣi' : p >= 200 ? 'Ācārya' : p >= 75 ? 'Paṇḍita' : p >= 20 ? 'Śiṣya' : 'Jijñāsu');
 ---
-<Base title="Contributors" description="The people verifying Sanatan Facts, ranked by accepted contributions.">
+<Base title="Contributors" description="The people verifying Sanatan Facts, ranked by points for accepted contributions.">
   <h1>Contributors</h1>
-  <p class="lede">Every accepted change is credited here and on the entry itself. Ranks go from <b>Jijñāsu</b> (seeker) → Śiṣya → Paṇḍita → Ācārya → <b>Ṛṣi</b>. Volunteers in each role are listed on the <a href="/members">Members</a> page.</p>
-  {list.length === 0 ? <div class="card"><h3>Be the first contributor</h3><p>The leaderboard is empty. <a href="/contribute">Sign in and submit a correction</a>, and your name could top this page tomorrow.</p></div> :
-  <table class="lb"><thead><tr><th>#</th><th>Contributor</th><th>Rank</th><th>Points</th><th>Accepted</th><th>Since</th></tr></thead><tbody>
-    {list.map((c, i) => <tr id={c.id}><td>{i + 1}</td><td>{c.avatar && <img src={c.avatar} alt="" loading="lazy" referrerpolicy="no-referrer" />}{c.name}</td><td>{tier(c.points)}</td><td>{c.points}</td><td>{c.accepted}</td><td>{c.joined}</td></tr>)}
+  <p class="lede">Points are earned when reviewers accept a contribution: a new explainer 25, a correction 15, a new dictionary term 10, a source or insight 8, a sighting 5, a confirmation 2 (half when partly accepted). Ranks go from <b>Jijñāsu</b> (seeker) → Śiṣya → Paṇḍita → Ācārya → <b>Ṛṣi</b>. Volunteers in each role are listed on the <a href="/members">Members</a> page.</p>
+  {list.length === 0 ? <div class="card"><h3>Be the first contributor</h3><p>The leaderboard is empty. <a href="/contribute">Sign in and submit a correction</a>, and your name could top this page.</p></div> :
+  <table class="lb"><thead><tr><th>#</th><th>Contributor</th><th>Rank</th><th>Points</th><th>Accepted</th></tr></thead><tbody>
+    {list.map((c, i) => <tr id={c.id}><td>{i + 1}</td><td>{c.avatar && <img src={c.avatar} alt="" loading="lazy" referrerpolicy="no-referrer" />}{c.name}</td><td>{tier(c.points)}</td><td>{c.points}</td><td>{c.accepted}{c.partial ? ` + ${c.partial} partly` : ''}</td></tr>)}
   </tbody></table>}
 </Base>

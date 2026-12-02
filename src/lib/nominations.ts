@@ -69,11 +69,12 @@ export const ownNomination = (n: Nomination) => ({
 });
 
 export async function myOverview(who: Who) {
-  const [rawProfile, roles, user, talkIds] = await redis<unknown>(
+  const [rawProfile, roles, user, talkIds, delreq] = await redis<unknown>(
     ['GET', `profile:${who.contributor}`],
     ['SMEMBERS', `roles:${who.contributor}`],
     ['HGETALL', `user:${who.contributor}`],
     ['LRANGE', 'recent', 0, 199],
+    ['GET', `delreq:${who.contributor}`],
   );
   const noms = await getNominations(who.contributor);
   const prof = rawProfile ? (JSON.parse(rawProfile as string) as Profile) : null;
@@ -81,12 +82,17 @@ export async function myOverview(who: Who) {
   const arr = (user as string[]) ?? [];
   for (let i = 0; i < arr.length; i += 2) u[arr[i]] = arr[i + 1];
   // Own recent posts: the global `recent` list holds the last 200 submissions; keep the caller's.
-  const posts = (await getSubs((talkIds as string[]) ?? [])).filter((s) => s.contributor === who.contributor).slice(0, 20).map(publicSub);
-  const held = ((roles as string[]) ?? []).filter((r): r is Role => (ROLES as readonly string[]).includes(r));
+  const posts = (await getSubs((talkIds as string[]) ?? [])).filter((s) => s.contributor === who.contributor && !s.hidden).slice(0, 20)
+    .map((s) => ({ ...publicSub(s), signoffs: Object.keys(s.signoffs ?? {}).length, applied: s.applied?.state ?? null }));
+  const raw = (roles as string[]) ?? [];
+  const held = [...new Set(raw.map((r) => (r === 'coordinator' ? 'moderator' : r)))].filter((r): r is Role => (ROLES as readonly string[]).includes(r));
+  const staff = raw.filter((r) => r === 'platform-admin' || r === 'data-steward');
+  const dr = delreq ? (JSON.parse(delreq as string) as { at: string; status: string; note?: string }) : null;
   return {
     profile: { contributor: who.contributor, name: who.name, avatar: who.avatar, joined: prof?.joined ?? null, languages: prof?.languages ?? [] },
-    roles: held,
-    contributions: { submitted: Number(u.submitted ?? 0), accepted: Number(u.accepted ?? 0), partial: Number(u.partial ?? 0), posts },
+    roles: held, staff,
+    contributions: { submitted: Number(u.submitted ?? 0), accepted: Number(u.accepted ?? 0), partial: Number(u.partial ?? 0), points: Number(u.points ?? 0), posts },
+    deletionRequest: dr ? { at: dr.at, status: dr.status, note: dr.note ?? null } : null,
     nominations: noms.map(ownNomination),
   };
 }

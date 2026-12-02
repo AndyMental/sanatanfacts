@@ -5,10 +5,10 @@ import { ROLES, ROLE_INFO, type Role } from '../lib/roles';
 import { contributors } from '../lib/data';
 import { SITE } from '../site.config';
 
-const icon: Record<Role, string> = { reviewer: 'scripture', moderator: 'verified', coordinator: 'tradition', marketeer: 'chat' };
-const plural: Record<Role, string> = { reviewer: 'Reviewers', moderator: 'Moderators', coordinator: 'Coordinators', marketeer: 'Marketeers' };
-// Order on the page: the people who run drives first, then those who decide, keep discussion fair, and spread the word.
-const order: Role[] = ['coordinator', 'reviewer', 'moderator', 'marketeer'];
+const icon: Record<Role, string> = { reviewer: 'scripture', moderator: 'verified', marketeer: 'chat' };
+const plural: Record<Role, string> = { reviewer: 'Reviewers', moderator: 'Moderators', marketeer: 'Marketeers' };
+// Order on the page: the people who run review sessions first, then those who decide, then those who spread the word.
+const order: Role[] = ['moderator', 'reviewer', 'marketeer'];
 const people = contributors().filter((c) => !c.bot).sort((a, b) => b.accepted - a.accepted || a.joined.localeCompare(b.joined));
 
 const jsonld = {
@@ -16,7 +16,7 @@ const jsonld = {
   about: { '@type': 'Organization', name: SITE.name, url: SITE.url },
 };
 ---
-<Base title="Members" description="The people who make Sanatan Facts: coordinators, reviewers, moderators, marketeers and everyone whose corrections have been accepted." jsonld={jsonld}>
+<Base title="Members" description="The people who make Sanatan Facts: moderators, reviewers, marketeers and everyone whose corrections have been accepted." jsonld={jsonld}>
   <div class="narrow mem">
     <h1>Members</h1>
     <p class="lede">Sanatan Facts belongs to the people who build it. Here is everyone who has taken on a role, and everyone whose suggestions have been accepted. No one person owns this work.</p>
@@ -30,7 +30,7 @@ const jsonld = {
     </section>
 
     <h2>Volunteers</h2>
-    <p>Volunteers nominate themselves, and a coordinator or admin confirms the role. Only display names and roles are shown here.</p>
+    <p>Volunteers nominate themselves (or are invited), and an administrator confirms the role. Only display names and roles are shown here.</p>
     <p class="notice" id="mem-status">Loading the list of volunteers…</p>
     {order.map((r) => (
       <section class="group" id={r} data-group={r} hidden>

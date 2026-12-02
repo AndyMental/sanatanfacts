@@ -16,7 +16,7 @@ import { betterAuth } from 'better-auth';
 import { oauthPopup, emailOTP } from 'better-auth/plugins';
 import { Resend } from 'resend';
 import { Pool } from 'pg';
-import { contributorId } from './store';
+import { contributorId, redis, storeReady } from './store';
 import type { Who } from './auth';
 
 const env = (k: string): string | undefined => process.env[k] ?? (import.meta.env as Record<string, string | undefined> | undefined)?.[k];
@@ -82,6 +82,20 @@ export const auth = betterAuth({
     cookieCache: { enabled: true, maxAge: 5 * 60 },
   },
   databaseHooks: {
+    session: {
+      create: {
+        // blocked people (super admin's block list, by contributor id) cannot sign in
+        before: async (session) => {
+          if (!storeReady()) return;
+          const r = await db().query<{ contributor: string | null; email: string }>('SELECT "contributor", "email" FROM "user" WHERE "id" = $1', [session.userId]);
+          const u = r.rows[0];
+          const c = u?.contributor || (u?.email ? emailContributor(u.email) : '');
+          if (!c) return;
+          const [b] = await redis<number>(['SISMEMBER', 'blocked', c]);
+          if (b === 1) return false;
+        },
+      },
+    },
     account: {
       create: {
         after: async (account) => {
@@ -97,7 +111,9 @@ export const auth = betterAuth({
     emailOTP({
       otpLength: 6, expiresIn: 600, allowedAttempts: 5, storeOTP: 'hashed',
       rateLimit: { window: 60, max: 3 },
-      sendVerificationOTP: async ({ email, otp, type }) => { if (type === 'sign-in') await sendCode(email, otp); },
+      sendVerificationOTP: async ({ email, otp, type }) => {
+        if (type === 'sign-in') await sendCode(email, otp);
+      },
     }),
   ],
 });
@@ -110,6 +126,7 @@ export async function whoFrom(request: Request): Promise<Who | null> {
   if (!u || !u.emailVerified) return null;
   const contributor = u.contributor || (await ensureContributor(u.id, u.email));
   if (!contributor) return null;
+  if (storeReady()) { const [b] = await redis<number>(['SISMEMBER', 'blocked', contributor]); if (b === 1) return null; }
   return { contributor, name: (u.name || 'Seeker').slice(0, 80), avatar: u.image ?? '', email: u.email?.toLowerCase() };
 }
 

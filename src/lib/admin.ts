@@ -1,32 +1,21 @@
 /**
- * Admin / coordinator / reviewer helpers for /admin and /api/admin/*.
- * Server-only. Builds on the shared contract in ./roles and the Redis model in ./store.
+ * Volunteer desk helpers for /admin and /api/admin/*. Server-only.
+ * Builds on the shared contract in ./roles and the Redis model in ./store.
  *
  * Extra keys owned here (in addition to the ones listed in ./roles):
  *   decided         ZSET  submission id → decided epoch ms (for reports)
  * Extra fields written onto a Submission JSON (publicSub never exposes them):
- *   decidedAt, decidedBy, drive (the drive it was assigned to / decided in)
+ *   decidedAt, decidedBy, drive, signoffs, hidden, hiddenBy, hiddenNote, applied
  */
 import { randomUUID } from 'node:crypto';
 import { z } from 'zod';
 import { whoFrom, type Who } from './auth';
 import { redis, storeReady, type Submission } from './store';
-import { permissions, isAdminEmail, type AnyRole, type AuditEntry, type Drive, type Nomination, type Profile, type Role } from './roles';
+import { claimInvite } from './people';
+import { permissions, isAdminEmail, pointsFor, tally, type AnyRole, type AuditEntry, type Drive, type Nomination, type Permissions, type Profile, type Role, type Signoff, type Vote } from './roles';
 
 export type AdminSub = Submission & { decidedAt?: string; decidedBy?: string; drive?: string };
-export type Access = {
-  who: Who;
-  /** super admin (ADMIN_EMAILS) */
-  isAdmin: boolean;
-  /** staff role granted by the super admin: manager powers + may grant coordinator */
-  isPlatformAdmin: boolean;
-  roles: Role[];
-  isCoordinator: boolean; isReviewer: boolean;
-  /** admin or coordinator: may run drives, decide any submission, validate nominations */
-  canManage: boolean;
-  /** may grant the coordinator role (super admin or platform admin) */
-  canGrantCoordinator: boolean;
-};
+export type Access = { who: Who } & Omit<Permissions, 'canSeePrivate'> & { canSeePrivate: boolean };
 
 export const json = (status: number, data: unknown) =>
   Response.json(data, { status, headers: { 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
@@ -52,17 +41,18 @@ export const Cred = z.string().max(4096).optional();
 export async function access(request: Request, credential?: unknown): Promise<Access | null> {
   const who = await identify(request, credential);
   if (!who) return null;
+  await claimInvite(who).catch(() => {});
   const [held] = await redis<string[]>(['SMEMBERS', `roles:${who.contributor}`]);
   const p = permissions(isAdminEmail(who.email), held ?? []);
   if (!p) return null;
   // keep a display name for staff (admins have no profile) so tables show names, not ids
   await redis(['HSETNX', `user:${who.contributor}`, 'name', who.name], ['HSETNX', `user:${who.contributor}`, 'avatar', who.avatar]);
-  const { canSeePrivate: _private, ...rest } = p;
-  return { who, ...rest };
+  return { who, ...p };
 }
 
 /** Common route preamble: parse with Zod, check store and caller. */
-export async function guard<T extends z.ZodTypeAny>(request: Request, schema: T, need: 'any' | 'manage' | 'admin' = 'any') {
+export type Need = 'any' | 'manage' | 'admin' | 'review' | 'nominate' | 'market' | 'purge';
+export async function guard<T extends z.ZodTypeAny>(request: Request, schema: T, need: Need = 'any') {
   if (!storeReady()) return { error: json(503, { error: 'Store not configured' }) } as const;
   const raw = await request.json().catch(() => null);
   const parsed = schema.safeParse(raw);
@@ -70,9 +60,13 @@ export async function guard<T extends z.ZodTypeAny>(request: Request, schema: T,
   const cred = (raw as { credential?: unknown }).credential;
   const a = await access(request, cred).catch(() => undefined);
   if (a === undefined) return { error: json(503, { error: 'The store is not reachable right now. Please try again.' }) } as const;
-  if (!a) return { error: json(403, { error: 'Not authorised. Sign in with an admin, coordinator or reviewer account.' }) } as const;
-  if (need === 'manage' && !a.canManage) return { error: json(403, { error: 'Coordinators and admins only.' }) } as const;
-  if (need === 'admin' && !a.isAdmin) return { error: json(403, { error: 'Admins only.' }) } as const;
+  if (!a) return { error: json(403, { error: 'Not authorised. Sign in with a volunteer or admin account.' }) } as const;
+  const deny: Record<Need, [boolean, string]> = {
+    any: [false, ''], manage: [!a.canManage, 'Moderators and administrators only.'], admin: [!a.isAdmin, 'Super admin only.'],
+    review: [!a.canReview, 'Reviewers, moderators and administrators only.'], nominate: [!a.canNominate, 'Administrators only.'],
+    market: [!a.canMarket, 'Marketeers and administrators only.'], purge: [!a.canPurge, 'Super admin or a data steward only.'],
+  };
+  if (deny[need][0]) return { error: json(403, { error: deny[need][1] }) } as const;
   return { a, body: parsed.data as z.infer<T> } as const;
 }
 
@@ -170,16 +164,56 @@ export async function reviewerSubIds(drives: Drive[]): Promise<Map<string, strin
 export const DECISIONS = ['accepted', 'partial', 'rejected'] as const;
 export type Decision = (typeof DECISIONS)[number];
 
-/** Decide submissions: updates status + public note (shown in the entry's Discussion), dequeues, audits. */
-export async function decideSubs(a: Access, ids: string[], status: Decision, note: string, drive?: string) {
+/** Final decision on submissions (3 sign-offs reached, or the super admin's override): public note, dequeue,
+ *  points, the apply queue (accepted / partial changes go to a pull request), audit. */
+export async function decideSubs(a: Access, ids: string[], status: Decision, note: string, drive?: string, how: 'override' | 'signoffs' = 'override') {
   const subs = await subsById(ids);
   const now = new Date();
   const cmds: (string | number)[][] = [];
   for (const s of subs) {
     const next: AdminSub = { ...s, status, note, decidedAt: now.toISOString(), decidedBy: a.who.contributor, ...(drive ? { drive } : {}) };
     cmds.push(['SET', `sub:${s.id}`, JSON.stringify(next)], ['LREM', 'queue:pending', 0, s.id], ['ZADD', 'decided', now.getTime(), s.id]);
-    if (s.status !== status) cmds.push(['HINCRBY', `user:${s.contributor}`, status, 1]);
-    cmds.push(...auditCmds(a, `submission.${status}`, `sub:${s.id}`, note));
+    if (s.status !== status) {
+      cmds.push(['HINCRBY', `user:${s.contributor}`, status, 1]);
+      if (s.status !== 'pending') cmds.push(['HINCRBY', `user:${s.contributor}`, s.status, -1]);
+      const dp = pointsFor(s.kind, status) - (s.status === 'pending' ? 0 : pointsFor(s.kind, s.status));
+      if (dp) cmds.push(['HINCRBY', `user:${s.contributor}`, 'points', dp], ['ZINCRBY', 'leaderboard', dp, s.contributor]);
+    }
+    if (status !== 'rejected' && s.kind !== 'endorse') cmds.push(['ZADD', 'apply:queue', now.getTime(), s.id]); else cmds.push(['ZREM', 'apply:queue', s.id]);
+    cmds.push(...auditCmds(a, `submission.${status}`, `sub:${s.id}`, `${how === 'override' ? 'super admin override' : '3 sign-offs'}: ${note}`));
+  }
+  if (cmds.length) await redis(...cmds);
+  return subs.map((s) => s.id);
+}
+
+/** A reviewer's sign-off. Decides the submission when enough reviewers agree. */
+export async function signOff(a: Access, ids: string[], v: Vote, note: string, drive?: string) {
+  const subs = (await subsById(ids)).filter((s) => s.status === 'pending' && !s.hidden);
+  const at = new Date().toISOString();
+  const decided: { id: string; status: Decision }[] = [];
+  for (const s of subs) {
+    const signoffs: Record<string, Signoff> = { ...(s.signoffs ?? {}), [a.who.contributor]: { v, note, at, ...(drive ? { drive } : {}) } };
+    await redis(['SET', `sub:${s.id}`, JSON.stringify({ ...s, signoffs })], ...auditCmds(a, `signoff.${v}`, `sub:${s.id}`, note));
+    const out = tally(signoffs);
+    if (out) {
+      const want = out === 'rejected' ? 'reject' : out === 'partial' ? ['approve', 'partial'] : 'approve';
+      const notes = Object.values(signoffs).filter((x) => (Array.isArray(want) ? want.includes(x.v) : x.v === want)).map((x) => x.note).filter(Boolean);
+      await decideSubs(a, [s.id], out, [...new Set(notes)].join(' · ').slice(0, 1000), drive, 'signoffs');
+      decided.push({ id: s.id, status: out });
+    }
+  }
+  return { signed: subs.map((s) => s.id), decided };
+}
+
+/** Hide (spam, abuse) or unhide submissions. Hidden items never show publicly and leave the review queue. */
+export async function hideSubs(a: Access, ids: string[], hidden: boolean, note: string) {
+  const subs = await subsById(ids);
+  const cmds: (string | number)[][] = [];
+  for (const s of subs) {
+    cmds.push(['SET', `sub:${s.id}`, JSON.stringify({ ...s, hidden, hiddenBy: a.who.contributor, hiddenNote: note })]);
+    if (hidden) cmds.push(['LREM', 'queue:pending', 0, s.id]);
+    else if (s.status === 'pending') cmds.push(['LREM', 'queue:pending', 0, s.id], ['RPUSH', 'queue:pending', s.id]);
+    cmds.push(...auditCmds(a, hidden ? 'submission.hide' : 'submission.unhide', `sub:${s.id}`, note));
   }
   if (cmds.length) await redis(...cmds);
   return subs.map((s) => s.id);

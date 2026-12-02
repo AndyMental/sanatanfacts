@@ -84,8 +84,9 @@ git add docs/agendas && git commit -m "review(agenda): drive agenda <date> (<n> 
 Finish with a short summary for the coordinator: items by group, and which languages are needed.
 
 ## Step 3b (apply mode): Read the decisions
-Read the decisions file. Each line gives a submission id, the reviewers' decision and their reason. Apply only
-those. If a decision cannot be applied cleanly (the entry changed since, or the edit breaks the schema), skip it
+Read the decisions file (`queue.json` in the GitHub workflow: `items[]` with id, target, kind, text, links, fields,
+status = accepted | partial, note = the reviewers' combined reason, reviewers = who signed off). Each was decided on the
+review desk by 3 reviewer sign-offs or the super admin. Apply only those. If a decision cannot be applied cleanly (the entry changed since, or the edit breaks the schema), skip it
 and list it in your summary for the coordinator.
 
 ## Step 4 (apply mode): Apply accepted changes
@@ -97,8 +98,7 @@ and list it in your summary for the coordinator.
 
 ## Step 5 (apply mode): Credit and log (for every decided submission, including rejected ones)
 - Use the decision and reason exactly as the reviewers gave them.
-- `src/data/contributors.json`: upsert `{id, name, avatar, points, accepted, rejected, joined}`.
-  Points: new-fact 25, correction 15, new-term 10, source/insight 8, sighting 5, endorse 2; partial = half (rounded down); rejected = 0.
+- Points and counts are credited live by the review desk when the item is decided (the /contributors leaderboard reads them). In `src/data/contributors.json` only upsert `{id, name, avatar, joined}` (points 0) so the entry can show the contributor's name.
 - Append ONE line to `src/data/changelog.jsonl`:
   `{"ts":"<ISO now>","target":"<target>","kind":"<kind>","decision":"<decision>","contributor":"<id>","issue":null,"submission":"<id>","note":"<one or two neutral sentences explaining what changed and why>"}`
 
@@ -107,17 +107,15 @@ and list it in your summary for the coordinator.
 git add -A src/content src/data
 git commit -m "content(<target>): <short description> (sub <id>)" -m "Review drive <date>: <decision>. <reviewers' reason>" -m "Co-authored-by: <name> <<contributor-id>@users.noreply.sanatanfacts.online>"
 ```
-For rejected items, commit only the log/contributors change with message `review(<target>): rejected (sub <id>)`.
+Rejected items never reach apply mode. Keep `(sub <id>)` in every commit message: merging marks the item applied.
 Then add the short commit sha to that changelog line if practical (optional).
 
-## Step 6b (apply mode): Record the reviewers' decision (it appears live in the entry's Discussion)
-```
-node scripts/queue.mjs decide <id> <accepted|partial|rejected> "<the reviewers' reason, written warmly; what evidence would change a rejection>"
-```
+## Step 6b (apply mode): Nothing to record
+The decision is already recorded on the desk. Do not run `scripts/queue.mjs decide`.
 
 ## Step 7: Verify and publish (both modes)
 ```
 npm run build
 ```
-If the build fails, fix your own edits (never the contributor's intent) until it passes, then `git push`.
+If the build fails, fix your own edits (never the contributor's intent) until it passes. In the GitHub workflow do not push: the workflow opens the pull request. Run locally, push only if asked.
 Finish with a short summary: applied / accepted / partial / rejected / skipped.

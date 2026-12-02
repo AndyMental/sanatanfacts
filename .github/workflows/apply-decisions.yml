@@ -1,0 +1,83 @@
+# Turns decided submissions (3 reviewer sign-offs, or the super admin's override) into a pull request
+# that changes the content. A person merges the pull request; nothing is published without that.
+#
+# Secrets (repository → Settings → Secrets and variables → Actions):
+#   APPLY_KEY          same value as the APPLY_KEY env var on Vercel
+#   ANTHROPIC_API_KEY  for the Claude Code action that edits the Markdown
+name: Apply review decisions
+on:
+  schedule:
+    - cron: '30 0 * * *'   # every day, 06:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/content/**', 'src/data/changelog.jsonl']
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+concurrency: { group: apply-decisions, cancel-in-progress: false }
+env:
+  SITE: https://sanatanfacts.online
+
+jobs:
+  # After an apply pull request is merged: mark its submissions as applied (commit messages carry "(sub <id>)").
+  mark-applied:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mark merged submissions as applied
+        env:
+          APPLY_KEY: ${{ secrets.APPLY_KEY }}
+          COMMITS: ${{ toJson(github.event.commits.*.message) }}
+        run: |
+          ids=$(echo "$COMMITS" | grep -oE '\(sub [A-Za-z0-9_-]{1,40}\)' | sed -E 's/\(sub (.*)\)/\1/' | sort -u | jq -R . | jq -sc .)
+          [ "$ids" = "[]" ] && { echo "nothing to mark"; exit 0; }
+          curl -sf -X POST "$SITE/api/apply" -H "x-apply-key: $APPLY_KEY" -H 'content-type: application/json' \
+            -d "{\"op\":\"mark\",\"state\":\"applied\",\"ids\":$ids}"
+
+  apply:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch decided submissions
+        id: q
+        env:
+          APPLY_KEY: ${{ secrets.APPLY_KEY }}
+        run: |
+          curl -sf "$SITE/api/apply" -H "x-apply-key: $APPLY_KEY" > queue.json
+          echo "n=$(jq '.items | length' queue.json)" >> "$GITHUB_OUTPUT"
+          echo "ids=$(jq -c '[.items[].id]' queue.json)" >> "$GITHUB_OUTPUT"
+      - if: steps.q.outputs.n != '0'
+        uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - if: steps.q.outputs.n != '0'
+        run: npm ci
+      - if: steps.q.outputs.n != '0'
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            Read agent/VALIDATOR.md and follow it in MODE: apply, with the decisions in queue.json
+            (each item is already decided by reviewers; apply exactly what was decided). Do not push.
+          claude_args: >-
+            --allowedTools "Read,Edit,Write,Glob,Grep,Bash(node scripts/*),Bash(npm run build),Bash(git add *),Bash(git commit *),Bash(git status*),Bash(git diff*),Bash(git log*)"
+      - if: steps.q.outputs.n != '0'
+        run: rm -f queue.json
+      - if: steps.q.outputs.n != '0'
+        id: pr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: apply/decisions-${{ github.run_id }}
+          title: 'content: apply review decisions (${{ steps.q.outputs.n }})'
+          body: |
+            Decided submissions from the review desk, applied to the content by the review agent.
+            Merge to publish. Submissions: ${{ steps.q.outputs.ids }}
+          delete-branch: true
+      - if: steps.pr.outputs.pull-request-url
+        env:
+          APPLY_KEY: ${{ secrets.APPLY_KEY }}
+        run: |
+          curl -sf -X POST "$SITE/api/apply" -H "x-apply-key: $APPLY_KEY" -H 'content-type: application/json' \
+            -d "{\"op\":\"mark\",\"state\":\"pr\",\"pr\":\"${{ steps.pr.outputs.pull-request-url }}\",\"ids\":${{ steps.q.outputs.ids }}}"

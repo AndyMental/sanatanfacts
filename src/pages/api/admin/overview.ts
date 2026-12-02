@@ -1,4 +1,4 @@
-/** Overview counts and a 12-week trend of submissions and decisions. Coordinators and admins. */
+/** Overview counts and a 12-week trend of submissions and decisions. Moderators and administrators. */
 import type { APIRoute } from 'astro';
 import { z } from 'zod';
 import { Cred, guard, json, allSubs, allDrives, lastWeeks, weekOf } from '../../../lib/admin';

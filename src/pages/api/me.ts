@@ -3,6 +3,7 @@ import type { APIRoute } from 'astro';
 import { whoFrom } from '../../lib/auth';
 import { rateLimited, storeReady } from '../../lib/store';
 import { myOverview } from '../../lib/nominations';
+import { claimInvite } from '../../lib/people';
 
 export const prerender = false;
 
@@ -13,5 +14,6 @@ export const POST: APIRoute = async ({ request }) => {
   const who = await whoFrom(request);
   if (!who) return json(401, { error: 'Your sign-in has expired. Please sign in again.' });
   if (await rateLimited(`me:${who.contributor}`, 120)) return json(429, { error: 'Too many requests. Please wait a few minutes.' });
+  await claimInvite(who).catch(() => {});
   return json(200, await myOverview(who));
 };

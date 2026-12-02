@@ -1,4 +1,4 @@
-/** Reports for coordinators and admins. Each block is a table the client can download as CSV. */
+/** Reports for moderators and administrators. Each block is a table the client can download as CSV. */
 import type { APIRoute } from 'astro';
 import { z } from 'zod';
 import { Cred, guard, json, allSubs, allDrives, allNominations, names, lastWeeks, weekOf } from '../../../lib/admin';

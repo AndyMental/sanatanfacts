@@ -1,6 +1,6 @@
 /**
  * Public list of validated volunteers for /members: display name, avatar, roles and the month they joined.
- * Roles come from the role:{r} sets (what an admin or coordinator granted), not from the profile copy.
+ * Roles come from the role:{r} sets (what an administrator granted), not from the profile copy.
  * Never returns contributor ids, emails, phone numbers, statements or nomination details. CDN-cached ~5 minutes.
  */
 import type { APIRoute } from 'astro';

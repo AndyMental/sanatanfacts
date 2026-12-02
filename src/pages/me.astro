@@ -4,7 +4,7 @@ import Icon from '../components/Icon.astro';
 import { ROLES, ROLE_INFO } from '../lib/roles';
 const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Malayalam', 'Marathi', 'Gujarati', 'Bengali', 'Odia', 'Punjabi'];
 ---
-<Base title="My profile" description="Your Sanatan Facts profile: your contributions, your roles, and nominating yourself as a reviewer, moderator, coordinator or marketeer.">
+<Base title="My profile" description="Your Sanatan Facts profile: your contributions, your roles, and nominating yourself as a reviewer, moderator or marketeer.">
   <div class="me narrow">
     <h1>My profile</h1>
 
@@ -30,12 +30,17 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
 
       <h2>My contributions</h2>
       <div data-me-contrib></div>
+
+      <p data-me-desk hidden><a class="btn primary" href="/admin">Open the Volunteer desk</a></p>
+
+      <h2>My data</h2>
+      <div data-me-data></div>
     </section>
 
     <section id="nominate" class="nominate" aria-labelledby="nom-h">
       <h2 id="nom-h">Nominate yourself</h2>
-      <p class="lede" style="margin-top:0">Help keep Sanatan Facts right. Choose how you'd like to help and tell us a little about yourself. A coordinator will read it and reply here, usually within a couple of weeks.</p>
-      <p class="notice">Reviews are not daily work. Coordinators run <b>bootcamps</b> and <b>review drives</b> on Zoom, where reviewers look at the queued submissions together and decide each one with its source.</p>
+      <p class="lede" style="margin-top:0">Help keep Sanatan Facts right. Choose how you'd like to help and tell us a little about yourself. An administrator will read it and reply here and by email, usually within a couple of weeks.</p>
+      <p class="notice">Reviewers can check submissions any time. Once a week a moderator runs a <b>review session</b> on Zoom where reviewers go through the queue together. An item is decided when <b>3 reviewers</b> agree.</p>
 
       <form data-nom-form novalidate>
         <fieldset class="roles-pick">
@@ -79,7 +84,7 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
           <textarea name="links" rows="3" maxlength="1600" placeholder="https://"></textarea>
         </label>
 
-        <label>6 · WhatsApp number for drive invitations <span class="hint">optional. Kept private: only coordinators see it, never shown on the site.</span>
+        <label>6 · WhatsApp number for review session invitations <span class="hint">optional. Kept private: only the super admin sees it, never shown on the site.</span>
           <input type="tel" name="phone" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="+91 98765 43210" />
         </label>
 
@@ -138,14 +143,14 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
   import { ROLE_INFO, type Role } from '../lib/roles';
 
   type Nom = { id: string; roles: Role[]; statement: string; submitted: string; status: 'pending' | 'approved' | 'rejected' | 'needs-info'; granted: Role[]; note: string | null; decidedAt: string | null };
-  type Post = { id: string; target: string; kind: string; text: string; submitted: string; status: string };
-  type Me = { profile: { name: string; avatar: string }; roles: Role[]; contributions: { submitted: number; accepted: number; partial: number; posts: Post[] }; nominations: Nom[] };
+  type Post = { id: string; target: string; kind: string; text: string; submitted: string; status: string; signoffs: number; applied: string | null };
+  type Me = { profile: { name: string; avatar: string }; roles: Role[]; staff: string[]; contributions: { submitted: number; accepted: number; partial: number; points: number; posts: Post[] }; nominations: Nom[]; deletionRequest: { at: string; status: string; note: string | null } | null };
 
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
   const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
   const label = (r: Role) => ROLE_INFO[r]?.label ?? r;
   const date = (iso: string) => new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
-  const STATUS: Record<Nom['status'], string> = { pending: 'Waiting for a coordinator', approved: 'Approved', 'needs-info': 'Needs a little more from you', rejected: 'Not this time' };
+  const STATUS: Record<Nom['status'], string> = { pending: 'Waiting for an administrator', approved: 'Approved', 'needs-info': 'Needs a little more from you', rejected: 'Not this time' };
   const status = $('[data-me-status]');
 
   // Preselect a role from ?role=reviewer (links from /help-needed and the home page).
@@ -169,15 +174,35 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
         <h3>${n.roles.map((r) => esc(label(r))).join(', ')}</h3>
         <p class="notice" style="margin:.1rem 0">Sent ${date(n.submitted)}${n.decidedAt ? ` · Updated ${date(n.decidedAt)}` : ''}</p>
         ${n.status === 'approved' && n.granted.length ? `<p>Roles granted: ${n.granted.map((r) => `<span class="role-badge">${esc(label(r))}</span>`).join(' ')}</p>` : ''}
-        ${n.note ? `<p class="nom-note"><b>Note from the coordinator:</b> ${esc(n.note)}</p>` : ''}
+        ${n.note ? `<p class="nom-note"><b>Note from the team:</b> ${esc(n.note)}</p>` : ''}
         ${n.status === 'needs-info' ? `<p>Please reply by sending a new nomination below with the details asked for.</p>` : ''}
       </article>`).join('');
 
     const k = me.contributions;
     $('[data-me-contrib]').innerHTML = `
-      <div class="contrib-stats"><div><b>${k.submitted}</b>sent</div><div><b>${k.accepted}</b>accepted</div>${k.partial ? `<div><b>${k.partial}</b>partly accepted</div>` : ''}</div>
-      ${k.posts.length ? `<ul class="my-posts">${k.posts.map((p) => `<li><a href="${p.target === 'new' ? '/contributors' : `/${esc(p.target)}#talk`}">${esc(p.target === 'new' ? 'New suggestion' : p.target.replace(/^(facts|dictionary)\//, ''))}</a> · <span class="notice">${esc(p.kind)} · ${date(p.submitted)} · ${esc(p.status)}</span><br>${esc(p.text.slice(0, 160))}${p.text.length > 160 ? '…' : ''}</li>`).join('')}</ul>`
+      <div class="contrib-stats"><div><b>${k.submitted}</b>sent</div><div><b>${k.accepted}</b>accepted</div>${k.partial ? `<div><b>${k.partial}</b>partly accepted</div>` : ''}<div><b>${k.points}</b>points</div></div>
+      ${k.posts.length ? `<ul class="my-posts">${k.posts.map((p) => `<li><a href="${p.target === 'new' ? '/contributors' : `/${esc(p.target)}#talk`}">${esc(p.target === 'new' ? 'New suggestion' : p.target.replace(/^(facts|dictionary)\//, ''))}</a> · <span class="notice">${esc(p.kind)} · ${date(p.submitted)} · ${p.status === 'pending' ? `waiting for review (${p.signoffs} of 3 reviewers)` : esc(p.status)}${p.applied === 'applied' ? ' · now in the entry' : p.applied === 'pr' ? ' · being added to the entry' : ''}</span><br>${esc(p.text.slice(0, 160))}${p.text.length > 160 ? '…' : ''}</li>`).join('')}</ul>`
         : `<p class="notice">No contributions yet. Open any <a href="/dictionary">dictionary entry</a> and tap ❌ or ✅ to start.</p>`}`;
+    $('[data-me-desk]').hidden = !(me.roles.length || me.staff?.length);
+    renderData(me.deletionRequest);
+  }
+
+  function renderData(d: Me['deletionRequest']) {
+    const box = $('[data-me-data]');
+    box.innerHTML = d && d.status === 'open'
+      ? `<p class="notice">You asked us to delete your data on ${date(d.at)}. We will do it soon and email you.</p><button type="button" class="linkbtn" data-del-cancel>Cancel my request</button>`
+      : `${d?.status === 'declined' ? `<p class="notice">We kept your data after your last request${d.note ? `: ${esc(d.note)}` : '.'}</p>` : ''}
+        <details><summary>Ask us to delete my data</summary>
+        <p>We will delete your account, your submissions, your nominations and your profile. Entries that were already improved with your help stay, without your name. This cannot be undone.</p>
+        <label>Reason (optional)<textarea data-del-reason maxlength="1000" rows="3" style="width:100%"></textarea></label>
+        <p><button type="button" class="btn" data-del-ask>Ask to delete my data</button></p></details>`;
+    box.querySelector('[data-del-ask]')?.addEventListener('click', async () => {
+      if (!confirm('Ask us to delete all your data from Sanatan Facts?')) return;
+      const r = await post('/api/delete-request', { reason: (box.querySelector('[data-del-reason]') as HTMLTextAreaElement).value });
+      if (!r.ok) { status.textContent = r.error ?? 'Could not send the request.'; return; }
+      renderData({ at: new Date().toISOString(), status: 'open', note: null });
+    });
+    box.querySelector('[data-del-cancel]')?.addEventListener('click', async () => { await post('/api/delete-request', { cancel: true }); renderData(null); });
   }
 
   async function load(c: Cred) {
@@ -214,7 +239,7 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
     btn.disabled = false;
     if (!r.ok) return say(r.error ?? 'Something went wrong. Please try again.');
     form.reset(); counter.textContent = '0 / 2000';
-    say(`🙏 Thank you, ${c.name.split(' ')[0]}! Your nomination is in. A coordinator will reply here on this page.`, true);
+    say(`🙏 Thank you, ${c.name.split(' ')[0]}! Your nomination is in. An administrator will reply here and by email.`, true);
     load(c); document.querySelector('[data-me-noms]')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 </script>

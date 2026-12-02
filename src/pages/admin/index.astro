@@ -1,6 +1,6 @@
 ---
 /**
- * /admin — dashboard for admins, coordinators and reviewers. A static shell: every read and write goes
+ * /admin — the Volunteer desk for admins, moderators, reviewers and marketeers. A static shell: every read and write goes
  * through /api/admin/* with the sign-in session cookie, where roles are checked server-side.
  */
 import '@fontsource/atkinson-hyperlegible-next/400.css';
@@ -11,7 +11,8 @@ import Icon from '../../components/Icon.astro';
 import { SITE } from '../../site.config';
 const views = [
   ['overview', 'Overview', 'info', 'manage'], ['submissions', 'Submissions', 'chat', 'any'], ['nominations', 'Nominations', 'verified', 'manage'],
-  ['people', 'People & roles', 'tradition', 'manage'], ['drives', 'Bootcamps & drives', 'scripture', 'any'], ['reports', 'Reports', 'academia', 'manage'],
+  ['people', 'People & roles', 'tradition', 'manage'], ['drives', 'Review sessions', 'scripture', 'any'], ['promote', 'Promote', 'megaphone', 'market'],
+  ['ideas', 'Ideas', 'lightbulb', 'market'], ['requests', 'Data requests', 'trash', 'purge'], ['reports', 'Reports', 'academia', 'manage'],
   ['audit', 'Audit log', 'reference', 'manage'],
 ] as const;
 ---
@@ -39,7 +40,7 @@ const views = [
   <main class="adm-main" id="main">
     <section data-gate class="adm-gate">
       <h1>Volunteer desk</h1>
-      <p class="muted">For admins, coordinators and reviewers of Sanatan Facts. Sign in with the Google account or email address you volunteered with.</p>
+      <p class="muted">For the volunteers and admins of Sanatan Facts: reviewers, moderators, marketeers and administrators. Sign in with the Google account or email address you volunteered with.</p>
       <div data-signin class="adm-signin"></div>
       <p data-gate-msg class="muted"></p>
     </section>
@@ -64,15 +65,16 @@ const views = [
         <label>Channel<select name="channel"><option value="">All</option><option>web</option><option>email</option><option>whatsapp</option></select></label>
         <label>Age<select name="age"><option value="">Any</option><option value="7">Under 7 days</option><option value="30">7–30 days</option><option value="31">Over 30 days</option></select></label>
         <label>Status<select name="status"><option value="">Any</option><option>pending</option><option>accepted</option><option>partial</option><option>rejected</option></select></label>
-        <label>Drive<select name="drive"><option value="">Any</option><option value="-">Not assigned</option></select></label>
+        <label>Session<select name="drive"><option value="">Any</option><option value="-">Not assigned</option></select></label>
         <label class="grow">Search<input name="q" placeholder="Text, contributor, id" /></label>
         <datalist id="dl-entries"></datalist>
       </form>
       <div class="bulk" data-bulk hidden>
         <b data-bulk-n></b>
-        <span data-manage-only class="bulk-g"><select data-bulk-drive aria-label="Drive"></select><button class="b" data-bulk-assign>Assign to drive</button></span>
-        <span class="bulk-g"><select data-bulk-status aria-label="Decision"><option value="accepted">Accept</option><option value="partial">Partly accept</option><option value="rejected">Not accepted</option></select>
-        <input data-bulk-note placeholder="Public note shown in the Discussion" aria-label="Public note" /><button class="b primary" data-bulk-decide>Decide selected</button></span>
+        <span data-manage-only class="bulk-g"><select data-bulk-drive aria-label="Review session"></select><button class="b" data-bulk-assign>Add to session</button></span>
+        <span class="bulk-g" data-signoff-only><select data-bulk-vote aria-label="Your sign-off"><option value="approve">Approve</option><option value="partial">Partly approve</option><option value="reject">Not accepted</option></select>
+        <input data-bulk-note placeholder="Your reason (shown publicly once decided)" aria-label="Reason" /><button class="b primary" data-bulk-signoff>Sign off selected</button></span>
+        <span class="bulk-g" data-manage-only><button class="b danger" data-bulk-hide>Hide selected</button></span>
       </div>
       <div class="table-wrap"><table class="t" data-sub-table></table></div>
       <p class="muted small" data-sub-count></p>
@@ -83,19 +85,40 @@ const views = [
         <div class="seg"><button class="b" data-nom-scope="open" aria-pressed="true">Open</button><button class="b" data-nom-scope="all" aria-pressed="false">All</button></div>
       </header>
       <p class="muted small" data-nom-hint></p>
+      <p><button class="b primary" data-invite>Invite someone by email</button></p>
       <div data-nom-list class="nom-list"></div>
     </section>
 
     <section data-view="people" hidden>
-      <header class="vh"><h1>People &amp; roles</h1><input class="search" data-people-q placeholder="Search name, language or id" aria-label="Search people" /><button class="b primary" data-add-padmin data-super-only hidden>Add platform admin</button></header>
+      <header class="vh"><h1>People &amp; roles</h1><input class="search" data-people-q placeholder="Search name, language or id" aria-label="Search people" /><button class="b primary" data-add-padmin data-super-only hidden>Add administrator or data steward</button></header>
       <div class="seg wrap" data-people-roles></div>
       <div class="table-wrap"><table class="t" data-people-table></table></div>
+      <div class="panel" data-blocked data-super-only hidden></div>
     </section>
 
     <section data-view="drives" hidden>
-      <header class="vh"><h1 data-drive-title>Bootcamps &amp; drives</h1><button class="b primary" data-new-drive data-manage-only>New drive</button></header>
+      <header class="vh"><h1 data-drive-title>Review sessions</h1><button class="b primary" data-new-drive data-manage-only>New session</button></header>
       <div class="table-wrap"><table class="t" data-drive-table></table></div>
       <div class="panel" data-agenda hidden></div>
+    </section>
+
+    <section data-view="promote" hidden>
+      <header class="vh"><h1>Promote</h1><button class="b primary" data-report-promo>Report a promotion</button><button class="b" data-add-kit hidden>Add to the kit</button></header>
+      <p class="muted small">Ready-to-use reels, images and messages. Share them, then report where you shared with a screenshot as proof.</p>
+      <div class="kit" data-kit></div>
+      <div class="panel"><h2 data-proofs-title>My promotions</h2><div class="table-wrap"><table class="t" data-proofs></table></div></div>
+    </section>
+
+    <section data-view="ideas" hidden>
+      <header class="vh"><h1 data-ideas-title>Ideas</h1><button class="b primary" data-new-idea>Share an idea</button></header>
+      <p class="muted small" data-ideas-hint>Ideas go to the administrators' queue. Add screenshots if they help.</p>
+      <div class="table-wrap"><table class="t" data-ideas></table></div>
+    </section>
+
+    <section data-view="requests" hidden>
+      <header class="vh"><h1>Data requests</h1></header>
+      <p class="muted small">People who asked for their data to be deleted. Purging removes their account, submissions, nominations, roles and profile. It cannot be undone.</p>
+      <div class="table-wrap"><table class="t" data-requests></table></div>
     </section>
 
     <section data-view="reports" hidden>

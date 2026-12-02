@@ -6,6 +6,7 @@
  */
 import type { APIRoute } from 'astro';
 import { Resend } from 'resend';
+import { isBlocked } from '../../lib/people';
 import { addSubmission, contributorId, parseFreeText, rateLimited, storeReady } from '../../lib/store';
 import { knownSlugs } from '../../lib/auth';
 
@@ -40,6 +41,7 @@ export const POST: APIRoute = async ({ request, url }) => {
     const sender = addr(from);
     const contributor = contributorId('e', sender);
     if (await rateLimited(contributor)) return new Response('rate limited');
+    if (await isBlocked(contributor)) return new Response('blocked');
     const body = `${event.data.subject ?? ''}\n${(mail as { text?: string }).text ?? ''}`.split(/\n-- \n|\nOn .+ wrote:\n/)[0];
     const p = parseFreeText(body, await knownSlugs(url.origin));
     if (p.text.length < 15) return new Response('too short');

@@ -29,6 +29,10 @@ export type Submission = {
   id: string; v: 1; channel: Channel; contributor: string; name: string; avatar: string;
   target: string; kind: Kind; text: string; links: string[]; fields: Record<string, string>;
   submitted: string; status: 'pending' | 'accepted' | 'partial' | 'rejected'; note?: string;
+  /** review workflow (desk only; never public): reviewer sign-offs, moderation, and applying to the content */
+  signoffs?: Record<string, { v: 'approve' | 'partial' | 'reject'; note: string; at: string; drive?: string }>;
+  hidden?: boolean; hiddenBy?: string; hiddenNote?: string;
+  applied?: { state: 'pr' | 'applied'; pr?: string; at: string };
 };
 
 /** Stable public id from a private identifier (Google sub, email, phone). Never reversible. */
@@ -61,9 +65,10 @@ export async function getSubs(ids: string[]): Promise<Submission[]> {
   return vals.filter(Boolean).map((v) => JSON.parse(v!));
 }
 
+/** The public Discussion of an entry: decided posts only. New posts stay hidden until reviewers decide them. */
 export async function talkFor(target: string, n = 50) {
-  const [ids] = await redis<string[]>(['LRANGE', `talk:${target}`, 0, n - 1]);
-  return getSubs(ids);
+  const [ids] = await redis<string[]>(['LRANGE', `talk:${target}`, 0, 199]);
+  return (await getSubs(ids)).filter((s) => s.status !== 'pending' && !s.hidden).slice(0, n);
 }
 
 /** Public view: never includes private identifiers. */

@@ -65,7 +65,7 @@ const views = [
         <label>Entry<input name="entry" list="dl-entries" placeholder="facts/… or dictionary/…" /></label>
         <label>Channel<select name="channel"><option value="">All</option><option>web</option><option>email</option><option>whatsapp</option></select></label>
         <label>Age<select name="age"><option value="">Any</option><option value="7">Under 7 days</option><option value="30">7–30 days</option><option value="31">Over 30 days</option></select></label>
-        <label>Status<select name="status"><option value="">Any</option><option value="turn">My turn (oldest first)</option><option value="mine">Mine to moderate</option><option value="escalated">Escalated</option><option value="dups">Possible duplicates</option><option value="appeal">Second look</option><option>pending</option><option>accepted</option><option>partial</option><option>rejected</option><option>duplicate</option><option>withdrawn</option><option value="hidden">hidden</option></select></label>
+        <label>Status<select name="status"><option value="">Any</option><option value="turn">My turn (oldest first)</option><option value="mine">Mine to moderate</option><option value="escalated">Escalated</option><option value="dups">Possible duplicates</option><option value="appeal">Second look</option><option value="spam">Likely spam (held)</option><option value="maybespam">Possible spam</option><option>pending</option><option>accepted</option><option>partial</option><option>rejected</option><option>duplicate</option><option>withdrawn</option><option value="hidden">hidden</option></select></label>
         <label>Session<select name="drive"><option value="">Any</option><option value="-">Not assigned</option></select></label>
         <label class="grow">Search<input name="q" placeholder="Text, contributor, id" /></label>
         <datalist id="dl-entries"></datalist>
@@ -75,9 +75,11 @@ const views = [
         <span data-manage-only class="bulk-g"><select data-bulk-drive aria-label="Review session"></select><button class="b" data-bulk-assign>Add to session</button></span>
         <span class="bulk-g" data-signoff-only><select data-bulk-vote aria-label="Your sign-off"><option value="approve">Approve</option><option value="partial">Partly approve</option><option value="reject">Not accepted</option></select>
         <input data-bulk-note placeholder="Your reason (shown publicly once decided)" aria-label="Reason" /><button class="b primary" data-bulk-signoff>Sign off selected</button></span>
-        <span class="bulk-g" data-manage-only><button class="b danger" data-bulk-hide>Hide selected</button></span>
+        <span class="bulk-g" data-manage-only><button class="b danger" data-bulk-hide>Hide selected</button><button class="b" data-bulk-spamcheck>Check for spam</button></span>
+        <span class="bulk-g" data-manage-only><button class="b danger" data-bulk-spam="confirm">Spam: confirm and block</button><button class="b" data-bulk-spam="release">Not spam</button></span>
       </div>
       <p class="muted small">First in, first out: items are numbered by arrival. Reviewers sign off the oldest ones first (● marks your turn); moderators can take any item in a review session. Duplicates need one confirmation, not three.</p>
+      <p class="notice" data-spam-note hidden></p>
       <div class="table-wrap"><table class="t" data-sub-table></table></div>
       <p class="muted small" data-sub-count></p>
     </section>

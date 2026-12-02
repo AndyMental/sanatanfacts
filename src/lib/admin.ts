@@ -4,6 +4,8 @@
  *
  * Extra keys owned here (in addition to the ones listed in ./roles):
  *   decided         ZSET  submission id → decided epoch ms (for reports)
+ *   spam:queue      ZSET  submission id → arrival epoch ms: items the automatic check held as likely spam
+ *   spam:senders    SET   contributor ids with confirmed spam (their next posts score higher)
  * Extra fields written onto a Submission JSON (publicSub never exposes them):
  *   decidedAt, decidedBy, drive, signoffs, hidden, hiddenBy, hiddenNote, applied
  */
@@ -12,7 +14,8 @@ import { z } from 'zod';
 import { whoFrom, type Who } from './auth';
 import { redis, storeReady, withStep, bump, type Submission } from './store';
 import { tell } from './flow';
-import { claimInvite } from './people';
+import { claimInvite, usersFor } from './people';
+import { checkSpam } from './spam';
 import { permissions, isAdminEmail, pointsFor, tally, SIGNOFFS_NEEDED, type AnyRole, type AuditEntry, type Drive, type Nomination, type Permissions, type Profile, type Role, type Signoff, type Vote } from './roles';
 
 export type AdminSub = Submission & { decidedAt?: string; decidedBy?: string; drive?: string };
@@ -231,6 +234,68 @@ export async function hideSubs(a: Access, ids: string[], hidden: boolean, note: 
   }
   if (cmds.length) await redis(...cmds);
   return subs.map((s) => s.id);
+}
+
+export async function spamIds(): Promise<string[]> {
+  const [ids] = await redis<string[]>(['ZRANGE', 'spam:queue', 0, -1]);
+  return ids ?? [];
+}
+
+/** Put a released item back into the first-in-first-out queue at its arrival time (not at the end). */
+async function requeueCmds(s: AdminSub): Promise<(string | number)[][]> {
+  const queue = await subsById(await pendingIds());
+  const after = queue.find((q) => q.submitted > s.submitted);
+  return [['LREM', 'queue:pending', 0, s.id], after ? ['LINSERT', 'queue:pending', 'BEFORE', after.id, s.id] : ['RPUSH', 'queue:pending', s.id]];
+}
+
+/**
+ * Likely spam, decided by a moderator, administrator or the super admin.
+ *  confirm: not accepted with the note "Spam", out of every queue, sender remembered in `spam:senders` and blocked
+ *           (never the super admin or anyone holding a role; no email to the sender).
+ *  release: not spam: unhidden and put back into the queue at its arrival time, in the Discussion as awaiting review.
+ */
+export async function judgeSpam(a: Access, ids: string[], action: 'confirm' | 'release', note: string) {
+  const subs = (await subsById(ids)).filter((s) => s.status === 'pending');
+  const cmds: (string | number)[][] = [];
+  const blocked: string[] = [];
+  const now = new Date().toISOString();
+  for (const s of subs) {
+    const spam = s.spam ? { ...s.spam, by: a.who.contributor, released: action === 'release' } : undefined;
+    if (action === 'confirm') {
+      const next = withStep({ ...s, spam, status: 'rejected' as const, note: 'Spam', hidden: true, hiddenBy: a.who.contributor, hiddenNote: `Spam: ${note}`, decidedAt: now, decidedBy: a.who.contributor }, a.who.contributor, 'spam-confirmed', note);
+      cmds.push(['SET', `sub:${s.id}`, JSON.stringify(next)], ['ZREM', 'spam:queue', s.id], ['LREM', 'queue:pending', 0, s.id], ['SADD', 'spam:senders', s.contributor], bump('spam'),
+        ...auditCmds(a, 'submission.spam-confirm', `sub:${s.id}`, note));
+      if (!blocked.includes(s.contributor)) {
+        const [roles] = await redis<number>(['SCARD', `roles:${s.contributor}`]);
+        const admin = (await usersFor(s.contributor).catch(() => [])).some((u) => isAdminEmail(u.email));
+        if (!roles && !admin) { blocked.push(s.contributor); cmds.push(['SADD', 'blocked', s.contributor], ...auditCmds(a, 'person.block', `person:${s.contributor}`, `spam: ${note}`)); }
+      }
+    } else {
+      const next = withStep({ ...s, spam, hidden: false, hiddenBy: undefined, hiddenNote: undefined }, a.who.contributor, 'spam-released', note);
+      cmds.push(['SET', `sub:${s.id}`, JSON.stringify(next)], ['ZREM', 'spam:queue', s.id], ...(await requeueCmds(s)),
+        ['LREM', `talk:${s.target}`, 0, s.id], ['LPUSH', `talk:${s.target}`, s.id], ['LREM', 'recent', 0, s.id], ['LPUSH', 'recent', s.id],
+        ...auditCmds(a, 'submission.spam-release', `sub:${s.id}`, note));
+    }
+  }
+  if (cmds.length) await redis(...cmds);
+  return { done: subs.map((s) => s.id), blocked };
+}
+
+/** Run the spam check again on items waiting for review (e.g. ones that arrived before the check existed). */
+export async function rescanSpam(a: Access, ids: string[]) {
+  const subs = (await subsById(ids)).filter((s) => s.status === 'pending' && !s.hidden);
+  const out: { id: string; level: string; score: number }[] = [];
+  for (const s of subs) {
+    const spam = await checkSpam(s);
+    const held = spam.level === 'spam';
+    const next = withStep({ ...s, spam, ...(held ? { hidden: true, hiddenBy: 'system', hiddenNote: 'Likely spam (automatic check)' } : {}) },
+      a.who.contributor, 'spam-check', `${spam.level} (${Math.round(spam.score * 100)}%)${spam.why.length ? `: ${spam.why.join('; ')}` : ''}`);
+    await redis(['SET', `sub:${s.id}`, JSON.stringify(next)],
+      ...(held ? [['LREM', 'queue:pending', 0, s.id], ['ZADD', 'spam:queue', Date.parse(s.submitted) || Date.now(), s.id], ['LREM', `talk:${s.target}`, 0, s.id], ['LREM', 'recent', 0, s.id]] : []),
+      ...auditCmds(a, 'submission.spam-check', `sub:${s.id}`, `${spam.level} ${Math.round(spam.score * 100)}%`));
+    out.push({ id: s.id, level: spam.level, score: spam.score });
+  }
+  return out;
 }
 
 /** Join a duplicate into an earlier submission (one reviewer or moderator confirmation is enough), or dismiss the match. */

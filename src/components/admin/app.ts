@@ -114,7 +114,7 @@ async function loadOverview() {
     card(o.pending, 'Pending submissions', '#submissions'), card(o.nominationsOpen, 'Open nominations', '#nominations'),
     card(o.upcomingDrives, 'Upcoming drives', '#drives'), card(o.decisionsThisMonth, 'Decisions this month', '#reports'),
     card(o.escalated, 'Escalated to super admin', '#submissions'), card(o.aged, `Waiting over a week (oldest ${o.oldestDays} days)`, '#submissions'),
-    card(o.possibleDuplicates, 'Possible duplicates', '#submissions'), card(o.appeals, 'Second looks', '#submissions'), card(o.reportsOpen, 'Reported posts', '#flags'),
+    card(o.possibleDuplicates, 'Possible duplicates', '#submissions'), card(o.appeals, 'Second looks', '#submissions'), card(o.spamHeld ?? 0, 'Held as likely spam', '#submissions'), card(o.reportsOpen, 'Reported posts', '#flags'),
     ...Object.entries(o.roles as Record<string, number>).map(([r, n]) => card(n, `${r[0].toUpperCase()}${r.slice(1)}s`, '#people')),
   ].join('') + (o.pods?.need ? `<p class="notice" style="grid-column:1/-1"><b>${o.pods.need} more moderator(s) needed.</b> The rule is 1 moderator for every 3 reviewers: ${o.pods.reviewers} reviewers, ${o.pods.moderators} moderators.</p>` : '')
     + (o.pods?.pods?.length ? `<details class="panel" style="grid-column:1/-1"><summary><b>Moderator pods</b> <span class="muted small">each moderator leads up to 3 reviewers (first in, first out)</span></summary><ul>${o.pods.pods.map((p: Any) => `<li><b>${esc(o.names?.[p.moderator] ?? p.moderator)}</b>: ${p.reviewers.length ? p.reviewers.map((r: string) => esc(o.names?.[r] ?? r)).join(', ') : '<span class="muted">no reviewers yet</span>'}</li>`).join('')}${o.pods.unpaired.length ? `<li class="muted">Without a moderator: ${o.pods.unpaired.map((r: string) => esc(o.names?.[r] ?? r)).join(', ')}</li>` : ''}</ul></details>` : '');
@@ -152,6 +152,8 @@ async function loadSubs() {
   renderSubs();
   if (me.canManage) api('overview').then(setBadges).catch(() => {});
 }
+const isHeld = (s: Any) => s.status === 'pending' && s.hidden && s.spam?.level === 'spam';
+const spamWhy = (s: Any) => `${Math.round((s.spam?.score ?? 0) * 100)}% · ${(s.spam?.why ?? []).join('; ') || 'no reasons'}`;
 function filteredSubs() {
   const f = Object.fromEntries(new FormData($<HTMLFormElement>('[data-sub-filters]'))) as Record<string, string>;
   const q = (f.q ?? '').toLowerCase().trim();
@@ -160,8 +162,10 @@ function filteredSubs() {
     if (f.basis && (s.fields?.basis ?? 'unstated') !== f.basis) return false;
     if (f.entry && !s.target.includes(f.entry.trim())) return false;
     if (f.channel && s.channel !== f.channel) return false;
+    const held = isHeld(s);
+    if (held && f.status !== 'spam' && f.status !== 'hidden') return false; // the "Likely spam" lane stays out of the normal views
     if (f.status) {
-      const ok = f.status === 'hidden' ? s.hidden : f.status === 'escalated' ? !!s.escalated : f.status === 'dups' ? s.status === 'pending' && s.dups?.length > 0
+      const ok = f.status === 'spam' ? held : f.status === 'maybespam' ? s.spam?.level === 'maybe' && !s.hidden : f.status === 'hidden' ? s.hidden : f.status === 'escalated' ? !!s.escalated : f.status === 'dups' ? s.status === 'pending' && s.dups?.length > 0
         : f.status === 'appeal' ? !!s.appeal && s.status === 'pending' : f.status === 'mine' ? s.moderator === me.contributor : f.status === 'turn' ? s.inTurn : s.status === f.status;
       if (!ok) return false;
     }
@@ -188,12 +192,17 @@ function renderSubs() {
       <td class="nowrap" title="${esc(s.submitted)}">${ageLabel(s.submitted)}${ageDays(s.submitted) >= 7 && s.status === 'pending' ? ' <span class="st rejected" title="Waiting more than a week">old</span>' : ''}</td><td>${esc(s.kind)}</td><td>${esc(BASIS[s.fields?.basis] ?? s.fields?.basis ?? '—')}</td>
       <td>${entryUrl(s.target) ? `<a href="${entryUrl(s.target)}" target="_blank" rel="noopener">${esc(s.target)}</a>` : esc(s.target)}</td><td>${esc(s.channel)}</td><td>${esc(s.name)}</td>
       <td class="ex">${esc(s.text.slice(0, 160))}${s.text.length > 160 ? '…' : ''}${s.note ? `<small>Note: ${esc(s.note)}</small>` : ''}</td>
-      <td>${s.hidden ? st('hidden') : st(s.status)}${s.escalated ? ' <span class="st partial">escalated</span>' : ''}${s.appeal && s.status === 'pending' ? ' <span class="st partial">2nd look</span>' : ''}${s.dups?.length && s.status === 'pending' ? ' <span class="st pending">similar?</span>' : ''}${s.files?.length ? ' 🖼' : ''}${s.applied ? `<br><small class="muted">${s.applied.state === 'applied' ? 'applied' : 'in pull request'}</small>` : ''}</td>
+      <td>${isHeld(s) ? `<span class="st rejected" title="${esc(spamWhy(s))}">likely spam</span>` : s.hidden ? st('hidden') : st(s.status)}${s.spam?.level === 'maybe' && !s.hidden && s.status === 'pending' ? ` <span class="st pending" title="${esc(spamWhy(s))}">spam?</span>` : ''}${s.escalated ? ' <span class="st partial">escalated</span>' : ''}${s.appeal && s.status === 'pending' ? ' <span class="st partial">2nd look</span>' : ''}${s.dups?.length && s.status === 'pending' ? ' <span class="st pending">similar?</span>' : ''}${s.files?.length ? ' 🖼' : ''}${s.applied ? `<br><small class="muted">${s.applied.state === 'applied' ? 'applied' : 'in pull request'}</small>` : ''}</td>
       <td class="nowrap" title="${s.signoffs.length} of ${S.needed} needed">${tallyLabel(s)}${s.mine ? `<br><small class="muted">you: ${esc(VOTE[s.mine])}</small>` : ''}</td>
       <td class="nowrap">▲${s.votes?.up ?? 0} ▼${s.votes?.down ?? 0}</td>
       <td>${s.drive ? esc(driveName(s.drive)) : '<span class="muted">—</span>'}</td><td><button class="b sm" data-open="${esc(s.id)}">${s.status === 'pending' && me.canSignOff && !s.mine && s.inTurn ? 'Review' : 'Open'}</button></td></tr>`).join('')
     || `<tr><td colspan="14" class="empty">Nothing matches these filters.</td></tr>`}</tbody>`;
   $('[data-sub-count]').textContent = `${rows.length} shown of ${S.items.length}`;
+  const held = S.items.filter(isHeld).length; const note = $('[data-spam-note]');
+  const fstat = $<HTMLFormElement>('[data-sub-filters]').elements.namedItem('status') as HTMLSelectElement;
+  note.hidden = !held || fstat.value === 'spam';
+  note.innerHTML = held ? `<b>${held} held as likely spam</b>, outside the queue (no reply was sent). <button class="b sm" data-show-spam>Review them</button>` : '';
+  $('[data-show-spam]', note)?.addEventListener('click', () => { fstat.value = 'spam'; renderSubs(); });
   const bulk = $('[data-bulk]'); bulk.hidden = S.sel.size === 0; $('[data-bulk-n]').textContent = `${S.sel.size} selected`;
 }
 function subDrawer(s: Any) {
@@ -213,7 +222,10 @@ function subDrawer(s: Any) {
       <button class="b sm" data-not-dup>Not a duplicate</button></div>` : ''}
     ${s.status === 'pending' && (me.canSignOff || me.canManage) && !s.dups?.length ? `<details class="panel"><summary>Mark as a duplicate of another item</summary><form data-dup-form><label>Earlier item id<input name="of" required pattern="[A-Za-z0-9_-]{1,40}"></label><label>Note<input name="note" required minlength="3" maxlength="500"></label><button class="b sm">Join</button></form></details>` : ''}
     ${s.decidedAt ? `<p class="muted small">Decided ${when(s.decidedAt)}${s.decidedBy ? ` by ${esc(S.deciders[s.decidedBy]?.name ?? s.decidedBy)}` : ''}</p>` : ''}
-    ${s.hidden ? `<p class="notice">Hidden${s.hiddenNote ? `: ${esc(s.hiddenNote)}` : ''}</p>` : ''}
+    ${s.spam && (s.spam.level !== 'ok' || s.spam.released) ? `<div class="panel"><b>Spam check: ${s.spam.released ? 'released as not spam' : s.spam.level === 'spam' ? 'likely spam' : 'possible spam'}</b> <span class="muted small">${esc(spamWhy(s))}</span>
+      ${s.spam.ai ? `<p class="muted small">AI: selling ${Math.round(s.spam.ai.selling * 100)}% · on topic ${Math.round(s.spam.ai.onTopic * 100)}% · abusive ${Math.round(s.spam.ai.abusive * 100)}% · no real content ${Math.round(s.spam.ai.meaningless * 100)}%</p>` : '<p class="muted small">Checked by the rules only.</p>'}
+      ${me.canManage && s.status === 'pending' && !s.spam.released ? `<div class="btns"><button class="b danger" data-spam="confirm">Spam: not accepted, block sender</button><button class="b" data-spam="release">Not spam: back into the queue</button></div>` : ''}</div>` : ''}
+    ${s.hidden && !isHeld(s) ? `<p class="notice">Hidden${s.hiddenNote ? `: ${esc(s.hiddenNote)}` : ''}</p>` : ''}
     <h3>Reviewer sign-offs <small class="muted">${s.signoffs.length} so far · ${S.needed} agreeing decide it</small></h3>
     ${s.signoffs.length ? `<ul class="signoffs">${s.signoffs.map((x: Any) => `<li><b>${esc(S.deciders[x.by]?.name ?? x.by)}</b>: ${esc(VOTE[x.v])} · <span class="muted">${esc(x.note)}</span></li>`).join('')}</ul>` : '<p class="muted small">No sign-offs yet.</p>'}
     ${s.status === 'pending' && !s.hidden && me.canSignOff && s.contributor === me.contributor ? '<p class="muted small">This is your own submission, so other reviewers sign it off.</p>' : ''}
@@ -248,6 +260,12 @@ function subDrawer(s: Any) {
     const hide = (e.currentTarget as HTMLElement).dataset.hide === '1'; const note = prompt(hide ? 'Why hide it? (logged)' : 'Why unhide it? (logged)'); if (!note || note.trim().length < 3) return;
     try { await api('submissions', { op: 'hide', ids: [s.id], hidden: hide, note }); await done(hide ? 'Hidden' : 'Unhidden'); } catch (err) { fail(err); }
   });
+  $$('[data-spam]', body).forEach((b) => b.addEventListener('click', async () => {
+    const action = b.dataset.spam as 'confirm' | 'release';
+    const note = action === 'confirm' ? 'Spam (confirmed by a moderator)' : 'Checked: not spam';
+    if (action === 'confirm' && !confirm(`Mark ${s.id} as spam? It is set to not accepted and the sender is blocked (unless they hold a role). No email is sent.`)) return;
+    try { const r = await api('submissions', { op: 'spam', ids: [s.id], action, note }); await done(action === 'confirm' ? `Spam confirmed${r.blocked.length ? ', sender blocked' : ''}` : 'Released into the queue'); } catch (err) { fail(err); }
+  }));
   $$('[data-dup-of]', body).forEach((b) => b.addEventListener('click', async () => {
     const note = prompt(`Join ${s.id} into ${b.dataset.dupOf}? Note (logged, shown to the contributor):`, 'Says the same as an earlier suggestion.'); if (!note || note.trim().length < 3) return;
     try { await api('submissions', { op: 'duplicate', id: s.id, of: b.dataset.dupOf, note }); await done('Joined as a duplicate'); } catch (err) { fail(err); }
@@ -298,6 +316,17 @@ function wireSubs() {
     if (note.length < 3) return toast('Write your reason', true);
     if (!confirm(`Sign off ${S.sel.size} submission(s) as "${VOTE[vote]}" with this reason?\n\n${note}`)) return;
     try { const r = await api('submissions', { op: 'signoff', ids: [...S.sel], vote, note }); toast(`${r.signed.length} signed off${r.decided.length ? `, ${r.decided.length} now decided` : ''}`); $<HTMLInputElement>('[data-bulk-note]').value = ''; await loadSubs(); } catch (e) { fail(e); }
+  });
+  $$('[data-bulk-spam]').forEach((b) => b.addEventListener('click', async () => {
+    const action = b.dataset.bulkSpam as 'confirm' | 'release';
+    const ids = [...S.sel].filter((i) => S.items.find((y) => y.id === i)?.status === 'pending');
+    if (!ids.length) return toast('Select items waiting for review', true);
+    if (!confirm(action === 'confirm' ? `Mark ${ids.length} item(s) as spam? They are set to not accepted and their senders blocked (except people with a role). No emails are sent.` : `Put ${ids.length} item(s) back into the review queue as not spam?`)) return;
+    try { const r = await api('submissions', { op: 'spam', ids, action, note: action === 'confirm' ? 'Spam (confirmed by a moderator)' : 'Checked: not spam' }); toast(action === 'confirm' ? `${r.done.length} marked as spam, ${r.blocked.length} sender(s) blocked` : `${r.done.length} released into the queue`); await loadSubs(); } catch (e) { fail(e); }
+  }));
+  $('[data-bulk-spamcheck]').addEventListener('click', async () => {
+    const ids = [...S.sel].slice(0, 50);
+    try { const r = await api('submissions', { op: 'spamcheck', ids }); const n = (l: string) => r.checked.filter((c: Any) => c.level === l).length; toast(`Checked ${r.checked.length}: ${n('spam')} held as likely spam, ${n('maybe')} possible, ${n('ok')} fine`); await loadSubs(); } catch (e) { fail(e); }
   });
   $('[data-bulk-hide]').addEventListener('click', async () => {
     const note = prompt(`Hide ${S.sel.size} submission(s)? Reason (logged):`); if (!note || note.trim().length < 3) return;

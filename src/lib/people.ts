@@ -71,7 +71,7 @@ export async function purgePeople(contributors: string[], scanSubs: () => Promis
   const cmds: (string | number)[][] = [];
   const subs = (await scanSubs()).filter((s) => ids.has(s.contributor));
   const files = subs.flatMap((s) => [...(s.files ?? []), ...(s.appeal?.files ?? [])].map((f) => f.path));
-  for (const s of subs) cmds.push(['DEL', `sub:${s.id}`, `votes:sub/${s.id}`, `tally:sub/${s.id}`, `dupsOf:${s.id}`, `reported:${s.id}`], ['LREM', 'queue:pending', 0, s.id], ['LREM', `talk:${s.target}`, 0, s.id], ['LREM', 'recent', 0, s.id], ['ZREM', 'decided', s.id], ['ZREM', 'apply:queue', s.id]);
+  for (const s of subs) cmds.push(['DEL', `sub:${s.id}`, `votes:sub/${s.id}`, `tally:sub/${s.id}`, `dupsOf:${s.id}`, `reported:${s.id}`], ['LREM', 'queue:pending', 0, s.id], ['LREM', `talk:${s.target}`, 0, s.id], ['LREM', 'recent', 0, s.id], ['ZREM', 'decided', s.id], ['ZREM', 'apply:queue', s.id], ['ZREM', 'spam:queue', s.id]);
   for (const f of files) cmds.push(['DEL', `filesub:${f}`]);
   // reports about their posts go with the posts
   const subIds = new Set(subs.map((s) => s.id));

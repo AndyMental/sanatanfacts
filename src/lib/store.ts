@@ -1,6 +1,6 @@
 /**
  * Tiny Upstash Redis (REST) client + the submission/vote model.
- * One free Redis holds: the review queue, per-entry talk threads, and votes.
+ * One free Redis holds: the review queue (decided at review drives), per-entry talk threads, and votes.
  * Env (injected by the Vercel Marketplace Upstash integration):
  *   KV_REST_API_URL / KV_REST_API_TOKEN  (or UPSTASH_REDIS_REST_URL / _TOKEN)
  */

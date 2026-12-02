@@ -16,7 +16,7 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
 ---
 <section class="card" id="contribute" data-contribute data-client-id={SITE.googleClientId} data-target={target}>
   <h3 style="margin-top:0">{heading}</h3>
-  <p class="notice">Anyone can help. Sign in with Google so we can thank and credit you. Our reviewer checks everything against the sources within a day. Prefer WhatsApp or <a href="mailto:submit@sanatanfacts.online">email</a>? That works too.</p>
+  <p class="notice">Anyone can help. Sign in with Google so we can thank and credit you. Volunteer reviewers check every suggestion against the sources at the next <a href="/help-needed#how-review-works">review drive</a>. Prefer WhatsApp or <a href="mailto:submit@sanatanfacts.online">email</a>? That works too.</p>
   <div data-signin>
     {SITE.googleClientId ? <div data-gbtn></div> : <p class="notice"><em>Google sign-in is not configured on this deployment yet.</em></p>}
   </div>
@@ -114,7 +114,7 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
         credential: c.token, target: box.dataset.target, kind: fd.get('kind'), text: fd.get('text'), links, fields, website: fd.get('website'),
       }) });
       const j = await r.json().catch(() => ({}));
-      if (r.ok) { form.reset(); status.innerHTML = `Thank you! Queued for review as <a href="${j.url}" target="_blank" rel="noopener">#${j.number}</a>. The daily review agent will credit you if it is accepted.`; }
+      if (r.ok) { form.reset(); status.innerHTML = `Thank you! Queued for review as <a href="${j.url}" target="_blank" rel="noopener">#${j.number}</a>. Reviewers will check it at the next review drive, and you will be credited if it is accepted.`; }
       else status.textContent = `Could not submit: ${j.error || r.status}`;
     };
   });

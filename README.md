@@ -11,8 +11,12 @@ Contributor ──► Google Sign-In ──► /api/submit (only serverless fn)
                                         ▼
                                GitHub Issue  (= review queue + talk page)
                                         │
-Maintainer's Mac, 06:00 daily ──► agent/daily.sh ──► `claude -p` VALIDATOR.md
-                                        │ research → edit src/content/*.md
+Maintainer's Mac ──► agent/daily.sh ──► `claude -p` VALIDATOR.md (MODE: agenda)
+                                        │ ranked drive agenda + source checks → docs/agendas/
+                                        ▼
+           Review drive on Zoom: volunteer reviewers + coordinator decide
+                                        │
+           agent/daily.sh apply <decisions> ──► edit src/content/*.md
                                         │ credit contributors.json, log changelog.jsonl
                                         │ commit "Co-authored-by: <contributor>" → push
                                         ▼
@@ -29,7 +33,7 @@ Maintainer's Mac, 06:00 daily ──► agent/daily.sh ──► `claude -p` VAL
 2. **Google OAuth client**: Google Cloud Console → APIs & Services → Credentials → *OAuth client ID → Web*. Authorised JavaScript origins: `https://sanatanfacts.online`, `http://localhost:4321`. No secret is needed (ID-token flow).
 3. **GitHub token**: fine-grained PAT scoped to *only* this repo, permission *Issues: Read & write*.
 4. **Vercel**: import the repo. Env vars: `PUBLIC_GOOGLE_CLIENT_ID`, `PUBLIC_GITHUB_REPO`, `GITHUB_TOKEN`. Add domain `sanatanfacts.online`.
-5. **Daily agent**: `cp agent/online.sanatanfacts.validator.plist ~/Library/LaunchAgents/ && launchctl load ~/Library/LaunchAgents/online.sanatanfacts.validator.plist`
+5. **Drive-agenda agent** (refreshes the agenda; people decide at drives, see `agent/VALIDATOR.md`): `cp agent/online.sanatanfacts.validator.plist ~/Library/LaunchAgents/ && launchctl load ~/Library/LaunchAgents/online.sanatanfacts.validator.plist`
 6. Fill `SPONSOR.contactUrl` / `linkedin` in `src/site.config.ts`.
 
 ## Dev

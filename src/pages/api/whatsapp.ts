@@ -50,7 +50,7 @@ export const POST: APIRoute = async ({ request, url }) => {
       const name = (v.contacts?.find((c) => c.wa_id === m.from)?.profile?.name ?? 'WhatsApp contributor').slice(0, 80);
       const p = parseFreeText(text, await knownSlugs(url.origin));
       const sub = await addSubmission({ channel: 'whatsapp', contributor, name, avatar: '', target: p.target, kind: p.kind, text: p.text, links: p.links, fields: p.fields });
-      await reply(m.from, `✅ Received your ${p.kind}${p.target !== 'new' ? ` on ${p.target.split('/')[1]}` : ''} (#${sub.id}). Our review agent checks it against the sources within a day. You'll be credited as "${name}" if accepted.\n\nFollow it: https://sanatanfacts.online/${p.target === 'new' ? 'contributors' : p.target}`);
+      await reply(m.from, `✅ Received your ${p.kind}${p.target !== 'new' ? ` on ${p.target.split('/')[1]}` : ''} (#${sub.id}). Volunteer reviewers will check it against the sources at the next review drive. You'll be credited as "${name}" if accepted.\n\nFollow it: https://sanatanfacts.online/${p.target === 'new' ? 'contributors' : p.target}`);
     }
   }
   return new Response('ok'); // always 200 quickly so Meta doesn't retry

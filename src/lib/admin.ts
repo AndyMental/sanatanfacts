@@ -188,7 +188,8 @@ export async function decideSubs(a: Access, ids: string[], status: Decision, not
 
 /** A reviewer's sign-off. Decides the submission when enough reviewers agree. */
 export async function signOff(a: Access, ids: string[], v: Vote, note: string, drive?: string) {
-  const subs = (await subsById(ids)).filter((s) => s.status === 'pending' && !s.hidden);
+  // reviewers never sign off their own submissions
+  const subs = (await subsById(ids)).filter((s) => s.status === 'pending' && !s.hidden && s.contributor !== a.who.contributor);
   const at = new Date().toISOString();
   const decided: { id: string; status: Decision }[] = [];
   for (const s of subs) {

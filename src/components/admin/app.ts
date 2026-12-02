@@ -193,7 +193,7 @@ function subDrawer(s: Any) {
     ${s.hidden ? `<p class="notice">Hidden${s.hiddenNote ? `: ${esc(s.hiddenNote)}` : ''}</p>` : ''}
     <h3>Reviewer sign-offs <small class="muted">${s.signoffs.length} so far · ${S.needed} agreeing decide it</small></h3>
     ${s.signoffs.length ? `<ul class="signoffs">${s.signoffs.map((x: Any) => `<li><b>${esc(S.deciders[x.by]?.name ?? x.by)}</b>: ${esc(VOTE[x.v])} · <span class="muted">${esc(x.note)}</span></li>`).join('')}</ul>` : '<p class="muted small">No sign-offs yet.</p>'}
-    ${s.status === 'pending' && !s.hidden && me.canSignOff ? `<form data-signoff>
+    ${s.status === 'pending' && !s.hidden && me.canSignOff && s.contributor === me.contributor ? '<p class="muted small">This is your own submission, so other reviewers sign it off.</p>' : ''}${s.status === 'pending' && !s.hidden && me.canSignOff && s.contributor !== me.contributor ? `<form data-signoff>
       <div class="radio">${Object.entries(VOTE).map(([v, l]) => `<label><input type="radio" name="vote" value="${v}" ${s.mine === v ? 'checked' : ''} required> ${l}</label>`).join('')}</div>
       <label>Your reason (shown publicly with the decision)<textarea name="note" required minlength="3" maxlength="1000" placeholder="e.g. Checked against Bhagavad Gita 2.47; the wording is corrected."></textarea></label>
       ${S.drives.length ? `<label>In review session (optional)<select name="drive"><option value="">—</option>${S.drives.map((d) => `<option value="${esc(d.id)}" ${s.drive === d.id ? 'selected' : ''}>${esc(d.title)} · ${day(d.start)}</option>`).join('')}</select></label>` : ''}

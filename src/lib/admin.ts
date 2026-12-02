@@ -1,0 +1,226 @@
+/**
+ * Admin / coordinator / reviewer helpers for /admin and /api/admin/*.
+ * Server-only. Builds on the shared contract in ./roles and the Redis model in ./store.
+ *
+ * Extra keys owned here (in addition to the ones listed in ./roles):
+ *   decided         ZSET  submission id → decided epoch ms (for reports)
+ * Extra fields written onto a Submission JSON (publicSub never exposes them):
+ *   decidedAt, decidedBy, drive (the drive it was assigned to / decided in)
+ */
+import { randomUUID } from 'node:crypto';
+import { z } from 'zod';
+import { verifyGoogle, type Who } from './auth';
+import { redis, storeReady, type Submission } from './store';
+import { ROLES, isAdminEmail, type AuditEntry, type Drive, type Nomination, type Profile, type Role } from './roles';
+
+export type AdminSub = Submission & { decidedAt?: string; decidedBy?: string; drive?: string };
+export type Access = {
+  who: Who; isAdmin: boolean; roles: Role[];
+  isCoordinator: boolean; isReviewer: boolean;
+  /** admin or coordinator: may run drives, decide any submission, validate nominations */
+  canManage: boolean;
+};
+
+export const json = (status: number, data: unknown) =>
+  Response.json(data, { status, headers: { 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
+
+/**
+ * Identify the caller. Production: a Google ID token only.
+ * Local development only (astro dev, never in a build): `ADMIN_DEV_LOGIN=1` also accepts
+ * `dev:{email}|{contributor}|{name}` so routes can be exercised without a browser sign-in.
+ */
+async function identify(credential: string): Promise<Who | null> {
+  if (import.meta.env.DEV && process.env.ADMIN_DEV_LOGIN === '1' && credential.startsWith('dev:')) {
+    const [email, contributor, name] = credential.slice(4).split('|');
+    if (email && /^[a-z]_[0-9a-z]{4,16}$/.test(contributor ?? '')) return { email: email.toLowerCase(), contributor, name: name || 'Dev', avatar: '' };
+    return null;
+  }
+  return verifyGoogle(credential);
+}
+
+export const Cred = z.string().min(10).max(4096);
+
+/** Resolve who is calling and what they may do. Returns null for strangers. */
+export async function access(credential: string): Promise<Access | null> {
+  const who = await identify(credential);
+  if (!who) return null;
+  const isAdmin = isAdminEmail(who.email);
+  const [roles] = await redis<string[]>(['SMEMBERS', `roles:${who.contributor}`]);
+  const r = (roles ?? []).filter((x): x is Role => (ROLES as readonly string[]).includes(x));
+  const isCoordinator = r.includes('coordinator');
+  const isReviewer = r.includes('reviewer');
+  if (!isAdmin && !isCoordinator && !isReviewer) return null;
+  // keep a display name for staff (admins have no profile) so tables show names, not ids
+  await redis(['HSETNX', `user:${who.contributor}`, 'name', who.name], ['HSETNX', `user:${who.contributor}`, 'avatar', who.avatar]);
+  return { who, isAdmin, roles: r, isCoordinator, isReviewer, canManage: isAdmin || isCoordinator };
+}
+
+/** Common route preamble: parse with Zod, check store and caller. */
+export async function guard<T extends z.ZodTypeAny>(request: Request, schema: T, need: 'any' | 'manage' | 'admin' = 'any') {
+  if (!storeReady()) return { error: json(503, { error: 'Store not configured' }) } as const;
+  const raw = await request.json().catch(() => null);
+  const parsed = schema.safeParse(raw);
+  if (!parsed.success) return { error: json(400, { error: 'Invalid request', issues: parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`) }) } as const;
+  const cred = (raw as { credential?: unknown }).credential;
+  const a = typeof cred === 'string' ? await access(cred).catch(() => undefined) : null;
+  if (a === undefined) return { error: json(503, { error: 'The store is not reachable right now. Please try again.' }) } as const;
+  if (!a) return { error: json(403, { error: 'Not authorised. Sign in with an admin, coordinator or reviewer account.' }) } as const;
+  if (need === 'manage' && !a.canManage) return { error: json(403, { error: 'Coordinators and admins only.' }) } as const;
+  if (need === 'admin' && !a.isAdmin) return { error: json(403, { error: 'Admins only.' }) } as const;
+  return { a, body: parsed.data as z.infer<T> } as const;
+}
+
+/* ---------------- audit ---------------- */
+export const auditCmds = (a: Access, action: string, subject: string, note?: string): (string | number)[][] => {
+  const e: AuditEntry = { ts: new Date().toISOString(), actor: a.who.contributor, action, subject, ...(note ? { note: note.slice(0, 500) } : {}) };
+  return [['LPUSH', 'audit', JSON.stringify(e)], ['LTRIM', 'audit', 0, 4999]];
+};
+export async function readAudit(n = 5000): Promise<AuditEntry[]> {
+  const [rows] = await redis<string[]>(['LRANGE', 'audit', 0, n - 1]);
+  return (rows ?? []).map((r) => { try { return JSON.parse(r) as AuditEntry; } catch { return null; } }).filter((x): x is AuditEntry => !!x);
+}
+
+/* ---------------- generic reads ---------------- */
+const chunks = <T>(a: T[], n: number) => Array.from({ length: Math.ceil(a.length / n) }, (_, i) => a.slice(i * n, i * n + n));
+
+export async function mgetJson<T>(keys: string[]): Promise<(T | null)[]> {
+  const out: (T | null)[] = [];
+  for (const c of chunks(keys, 200)) {
+    const [vals] = await redis<(string | null)[]>(['MGET', ...c]);
+    for (const v of vals) { try { out.push(v ? (JSON.parse(v) as T) : null); } catch { out.push(null); } }
+  }
+  return out;
+}
+
+/** Every key matching a pattern (SCAN; fine for this project's size). */
+export async function scanKeys(match: string, cap = 50_000): Promise<string[]> {
+  const keys: string[] = []; let cursor = '0';
+  do {
+    const [res] = await redis<[string, string[]]>(['SCAN', cursor, 'MATCH', match, 'COUNT', 1000]);
+    cursor = String(res[0]); keys.push(...res[1]);
+  } while (cursor !== '0' && keys.length < cap);
+  return [...new Set(keys)];
+}
+
+export async function allSubs(): Promise<AdminSub[]> {
+  const keys = (await scanKeys('sub:*')).filter((k) => /^sub:[A-Za-z0-9_-]{1,40}$/.test(k));
+  return (await mgetJson<AdminSub>(keys)).filter((s): s is AdminSub => !!s && typeof s.id === 'string');
+}
+export async function subsById(ids: string[]): Promise<AdminSub[]> {
+  if (!ids.length) return [];
+  return (await mgetJson<AdminSub>(ids.map((i) => `sub:${i}`))).filter((s): s is AdminSub => !!s);
+}
+export async function pendingIds(): Promise<string[]> {
+  const [ids] = await redis<string[]>(['LRANGE', 'queue:pending', 0, -1]);
+  return [...new Set(ids ?? [])];
+}
+
+export async function allDrives(): Promise<Drive[]> {
+  const [ids] = await redis<string[]>(['ZRANGE', 'events', 0, -1]);
+  return (await mgetJson<Drive>((ids ?? []).map((i) => `event:${i}`))).filter((d): d is Drive => !!d);
+}
+export async function getDrive(id: string) { return (await mgetJson<Drive>([`event:${id}`]))[0]; }
+
+export async function allNominations(): Promise<Nomination[]> {
+  const [ids] = await redis<string[]>(['ZRANGE', 'noms:all', 0, -1]);
+  return (await mgetJson<Nomination>((ids ?? []).map((i) => `nom:${i}`))).filter((n): n is Nomination => !!n);
+}
+
+/** Display names for contributor ids: profile first, then the submission user hash. */
+export async function names(ids: string[]): Promise<Record<string, { name: string; avatar: string }>> {
+  const u = [...new Set(ids.filter(Boolean))];
+  if (!u.length) return {};
+  const profiles = await mgetJson<Profile>(u.map((c) => `profile:${c}`));
+  const hashes = await redis<string[]>(...u.map((c) => ['HMGET', `user:${c}`, 'name', 'avatar']));
+  return Object.fromEntries(u.map((c, i) => [c, {
+    name: profiles[i]?.name ?? hashes[i]?.[0] ?? c, avatar: profiles[i]?.avatar ?? hashes[i]?.[1] ?? '',
+  }]));
+}
+
+/** Drives this caller may see: all for managers; invited/coordinated ones for reviewers. */
+export async function visibleDrives(a: Access): Promise<Drive[]> {
+  const ds = await allDrives();
+  return a.canManage ? ds : ds.filter((d) => d.reviewers.includes(a.who.contributor) || d.coordinator === a.who.contributor);
+}
+
+const SUB_ID = /^[A-Za-z0-9_-]{1,40}$/;
+export const isEntrySlug = (t: string) => /^(facts|dictionary)\/[a-z0-9-]{1,80}$/.test(t);
+
+/** Submission ids a reviewer may see/decide: targets of their drives, plus pending items on targeted entries. */
+export async function reviewerSubIds(drives: Drive[]): Promise<Map<string, string>> {
+  const out = new Map<string, string>(); // sub id → drive id
+  const entries: [string, string][] = [];
+  for (const d of drives) for (const t of d.targets) {
+    if (isEntrySlug(t)) entries.push([t, d.id]); else if (SUB_ID.test(t)) out.set(t, d.id);
+  }
+  if (entries.length) {
+    const lists = await redis<string[]>(...entries.map(([t]) => ['LRANGE', `talk:${t}`, 0, 199]));
+    entries.forEach(([, did], i) => (lists[i] ?? []).forEach((id) => { if (!out.has(id)) out.set(id, did); }));
+  }
+  return out;
+}
+
+/* ---------------- writes ---------------- */
+export const DECISIONS = ['accepted', 'partial', 'rejected'] as const;
+export type Decision = (typeof DECISIONS)[number];
+
+/** Decide submissions: updates status + public note (shown in the entry's Discussion), dequeues, audits. */
+export async function decideSubs(a: Access, ids: string[], status: Decision, note: string, drive?: string) {
+  const subs = await subsById(ids);
+  const now = new Date();
+  const cmds: (string | number)[][] = [];
+  for (const s of subs) {
+    const next: AdminSub = { ...s, status, note, decidedAt: now.toISOString(), decidedBy: a.who.contributor, ...(drive ? { drive } : {}) };
+    cmds.push(['SET', `sub:${s.id}`, JSON.stringify(next)], ['LREM', 'queue:pending', 0, s.id], ['ZADD', 'decided', now.getTime(), s.id]);
+    if (s.status !== status) cmds.push(['HINCRBY', `user:${s.contributor}`, status, 1]);
+    cmds.push(...auditCmds(a, `submission.${status}`, `sub:${s.id}`, note));
+  }
+  if (cmds.length) await redis(...cmds);
+  return subs.map((s) => s.id);
+}
+
+/** Assign submissions to a drive (adds them to its targets and tags each submission). */
+export async function assignSubs(a: Access, ids: string[], driveId: string) {
+  const d = await getDrive(driveId);
+  if (!d) return null;
+  const subs = await subsById(ids);
+  const targets = [...new Set([...d.targets, ...subs.map((s) => s.id)])].slice(0, 500);
+  const cmds: (string | number)[][] = [['SET', `event:${d.id}`, JSON.stringify({ ...d, targets })]];
+  for (const s of subs) cmds.push(['SET', `sub:${s.id}`, JSON.stringify({ ...s, drive: d.id })]);
+  cmds.push(...auditCmds(a, 'drive.assign', `event:${d.id}`, `${subs.length} submission(s): ${subs.map((s) => s.id).join(', ')}`.slice(0, 500)));
+  await redis(...cmds);
+  return subs.map((s) => s.id);
+}
+
+export const newId = () => randomUUID().slice(0, 8);
+
+/** Grant roles to a contributor (sets, profile). */
+export async function grantCmds(contributor: string, roles: Role[], fallback: { name: string; avatar: string; languages?: string[] }) {
+  const [p] = await mgetJson<Profile>([`profile:${contributor}`]);
+  const prof: Profile = p ?? { contributor, name: fallback.name, avatar: fallback.avatar, roles: [], joined: new Date().toISOString() };
+  prof.roles = [...new Set([...(prof.roles ?? []), ...roles])];
+  if (!prof.languages?.length && fallback.languages?.length) prof.languages = fallback.languages;
+  const cmds: (string | number)[][] = [['SET', `profile:${contributor}`, JSON.stringify(prof)]];
+  if (roles.length) cmds.push(['SADD', `roles:${contributor}`, ...roles]);
+  for (const r of roles) cmds.push(['SADD', `role:${r}`, contributor]);
+  return cmds;
+}
+export async function revokeCmds(contributor: string, role: Role) {
+  const [p] = await mgetJson<Profile>([`profile:${contributor}`]);
+  const cmds: (string | number)[][] = [['SREM', `roles:${contributor}`, role], ['SREM', `role:${role}`, contributor]];
+  if (p) cmds.push(['SET', `profile:${contributor}`, JSON.stringify({ ...p, roles: (p.roles ?? []).filter((r) => r !== role) })]);
+  return cmds;
+}
+
+/* ---------------- time helpers for reports ---------------- */
+/** Monday (UTC) of the ISO week containing t, as YYYY-MM-DD. */
+export const weekOf = (t: string | number | Date) => {
+  const d = new Date(t); const day = (d.getUTCDay() + 6) % 7;
+  d.setUTCHours(0, 0, 0, 0); d.setUTCDate(d.getUTCDate() - day);
+  return d.toISOString().slice(0, 10);
+};
+export const lastWeeks = (n: number) => {
+  const out: string[] = []; const start = new Date(weekOf(Date.now()));
+  for (let i = n - 1; i >= 0; i--) { const d = new Date(start); d.setUTCDate(d.getUTCDate() - 7 * i); out.push(d.toISOString().slice(0, 10)); }
+  return out;
+};

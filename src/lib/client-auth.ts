@@ -6,7 +6,7 @@ export type Cred = { name: string; picture?: string; contributor?: string };
 
 /** A small hint in localStorage so the header can show "signed in" without asking the server on every page. Never holds the email. */
 export const HINT = 'sf_user';
-export type Hint = { name: string; picture?: string; desk?: boolean };
+export type Hint = { name: string; picture?: string; desk?: boolean; role?: { key: string; label: string; all: string[]; does: string; color: string }; demo?: boolean };
 export function setHint(h: Hint | null) {
   try { if (h) localStorage.setItem(HINT, JSON.stringify({ ...(getHint() ?? {}), ...h })); else localStorage.removeItem(HINT); } catch { /* private mode */ }
   document.dispatchEvent(new CustomEvent('sf:auth', { detail: h }));

@@ -2,6 +2,7 @@
  * Redis helpers for self-nominations and the "My profile" view.
  * Keys follow the contract in ./roles. Private fields (email, phone) never leave this module in public views.
  */
+import { isDemoEmail } from './demo';
 import { randomUUID } from 'node:crypto';
 import { redis, getSubs, publicSub } from './store';
 import { ROLES, isAdminEmail, type AuditEntry, type Nomination, type Profile, type Role } from './roles';
@@ -90,7 +91,7 @@ export async function myOverview(who: Who) {
   const dr = delreq ? (JSON.parse(delreq as string) as { at: string; status: string; note?: string }) : null;
   return {
     profile: { contributor: who.contributor, name: who.name, avatar: who.avatar, joined: prof?.joined ?? null, languages: prof?.languages ?? [] },
-    roles: held, staff, superAdmin: isAdminEmail(who.email),
+    roles: held, staff, superAdmin: isAdminEmail(who.email), demo: isDemoEmail(who.email),
     contributions: { submitted: Number(u.submitted ?? 0), accepted: Number(u.accepted ?? 0), partial: Number(u.partial ?? 0), points: Number(u.points ?? 0), votes: Number(u.votes ?? 0), posts },
     deletionRequest: dr ? { at: dr.at, status: dr.status, note: dr.note ?? null } : null,
     nominations: noms.map(ownNomination),

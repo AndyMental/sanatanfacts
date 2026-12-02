@@ -91,6 +91,7 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
     </span>
   </div>
 </div></header>
+<div class="rolebar" data-rolebar hidden><div class="wrap"><span class="rb-dot" aria-hidden="true"></span><span>Signed in as <b data-rb-name></b> · <b data-rb-role></b></span><span class="rb-does" data-rb-does></span><span class="rb-demo" data-rb-demo hidden>Demo account</span></div></div>
 <main id="main"><div class="wrap"><slot /></div></main>
 <footer class="site">
   <div class="wrap">
@@ -158,6 +159,13 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
   @media (max-width:700px){.reader .me-link{min-width:40px;min-height:40px;border-radius:9px}header.site .brand{white-space:nowrap}header.site .reader{gap:.25rem}}
   @media (max-width:400px){header.site .reader button,header.site .reader .me-link{min-width:36px;padding:0 .2rem}header.site .brand{font-size:1rem;gap:.35rem}header.site .brand img{width:26px;height:26px}}
   @media (max-width:359px){header.site .brand-name{display:none}}
+  .rolebar{background:var(--rb,#5f5a52);color:#fff;font-size:.95rem}
+  .rolebar[hidden]{display:none}
+  .rolebar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .8rem;padding-top:.35rem;padding-bottom:.35rem}
+  .rolebar .rb-dot{width:.6rem;height:.6rem;border-radius:50%;background:#fff;opacity:.85}
+  .rolebar .rb-does{opacity:.85}
+  .rolebar .rb-demo{margin-left:auto;background:#fff;color:var(--rb,#5f5a52);border-radius:999px;padding:.05rem .6rem;font-weight:700;font-size:.85rem}
+  @media (max-width:640px){.rolebar .rb-does{display:none}}
 </style>
 <script is:inline>
 (function(){var d=document.documentElement,S=['','l','xl'];
@@ -167,26 +175,38 @@ var tb=document.querySelector('[data-theme-toggle]');if(tb){tb.setAttribute('ari
 </script>
 <script>
   import { currentUser, getHint, setHint, signOut, type Hint } from '../lib/client-auth';
+  import { roleBadge } from '../lib/role-badge';
+  const bar = document.querySelector<HTMLElement>('[data-rolebar]')!;
+  function paintBar(h: Hint | null) {
+    bar.hidden = !h?.role; if (!h?.role) return;
+    bar.style.setProperty('--rb', h.role.color);
+    bar.querySelector('[data-rb-name]')!.textContent = h.name;
+    bar.querySelector('[data-rb-role]')!.textContent = h.role.all.join(' · ');
+    bar.querySelector('[data-rb-does]')!.textContent = h.role.does;
+    bar.querySelector<HTMLElement>('[data-rb-demo]')!.hidden = !h.demo;
+  }
   const out = document.querySelector<HTMLElement>('[data-acct-out]')!; const inn = document.querySelector<HTMLElement>('[data-acct-in]')!;
   const menu = document.querySelector<HTMLElement>('[data-acct-menu]')!; const tog = document.querySelector<HTMLButtonElement>('[data-acct-toggle]')!;
   function paint(h: Hint | null) {
-    out.hidden = !!h; inn.hidden = !h; if (!h) { menu.hidden = true; return; }
+    out.hidden = !!h; inn.hidden = !h; if (!h) { menu.hidden = true; paintBar(null); return; }
     const img = document.querySelector<HTMLImageElement>('[data-acct-img]')!;
     if (h.picture) { img.src = h.picture; img.hidden = false; } else img.hidden = true;
     document.querySelector('[data-acct-initial]')!.textContent = h.picture ? '' : (h.name || '?').trim().charAt(0).toUpperCase();
     document.querySelector('[data-acct-name]')!.textContent = h.name;
     document.querySelector<HTMLElement>('[data-acct-desk]')!.hidden = !h.desk;
     document.querySelector<HTMLElement>('[data-acct-desk-top]')!.hidden = !h.desk;
+    paintBar(h);
   }
-  // Team members (any role, or the super admin) get a Volunteer desk link in the header; checked once per browser session.
+  // Team members (any role, or the super admin) get a Volunteer desk link in the header, and everyone signed in gets the
+  // role banner; checked once per browser session (and again after each sign-in).
   async function checkDesk() {
     try { if (sessionStorage.getItem('sf_desk_checked')) return; } catch { /* private mode */ }
     const r = await fetch('/api/me', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: '{}' }).catch(() => null);
     if (!r?.ok) return;
-    const me = await r.json().catch(() => null) as { roles?: string[]; staff?: string[]; superAdmin?: boolean } | null;
+    const me = await r.json().catch(() => null) as { roles?: string[]; staff?: string[]; superAdmin?: boolean; demo?: boolean } | null;
     if (!me) return;
     try { sessionStorage.setItem('sf_desk_checked', '1'); } catch { /* private mode */ }
-    setHint({ ...(getHint() ?? { name: '' }), desk: !!(me.superAdmin || me.roles?.length || me.staff?.length) });
+    setHint({ ...(getHint() ?? { name: '' }), desk: !!(me.superAdmin || me.roles?.length || me.staff?.length), role: roleBadge(me), demo: !!me.demo });
   }
   // Signed-out visitors never call the server: only a saved hint triggers a check that the session is still valid.
   paint(getHint());

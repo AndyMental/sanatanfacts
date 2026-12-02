@@ -13,7 +13,7 @@ const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.spli
   <p class="qc-q">{compact ? 'Is this correction right?' : 'Is this correct?'}</p>
   <div class="qc-btns">
     <button type="button" class="qc-b yes" data-act="yes" data-up aria-pressed="false"><Icon name="check" size={compact ? 18 : 22} class="ic-yes" /> Yes{!compact && ", it's correct"} <b></b></button>
-    <button type="button" class="qc-b no" data-act="no" data-down aria-pressed="false"><Icon name="x" size={compact ? 18 : 22} class="ic-no" /> {compact ? 'No' : "Something's wrong"} <b></b></button>
+    <button type="button" class="qc-b no" data-act="no" data-down aria-pressed="false"><Icon name="cross" size={compact ? 18 : 22} class="ic-no" /> {compact ? 'No' : "Something's wrong"} <b></b></button>
     {!compact && <button type="button" class="qc-b more" data-act="more"><Icon name="plus" size={22} class="ic-more" /> I know more</button>}
   </div>
   <div class="qc-sheet" hidden>

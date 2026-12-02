@@ -38,6 +38,7 @@ export const POST: APIRoute = async ({ request }) => {
   if (!ownFiles(b.files, 'subs', who.contributor)) return json(400, { error: 'Please attach the pictures again.' });
   const moderator = await nextModerator().catch(() => undefined);
   const sub = await addSubmission({ channel: 'web', contributor: who.contributor, name: who.name, avatar: who.avatar, target: b.target, kind: b.kind, text: b.text, links: b.links, fields: b.fields, files: b.files, ...(moderator ? { moderator } : {}) });
+  if (sub.spam?.level === 'spam') return json(201, { id: sub.id, url: '/me#posts', possibleDuplicates: 0 }); // held for a moderator; no email
   const dups = await checkDuplicates(sub).catch(() => []);
   await tell.received(sub).catch(() => {});
   return json(201, { id: sub.id, url: '/me#posts', possibleDuplicates: dups.length });

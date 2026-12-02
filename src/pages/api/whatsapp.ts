@@ -52,6 +52,7 @@ export const POST: APIRoute = async ({ request, url }) => {
       const p = parseFreeText(text, await knownSlugs(url.origin));
       const moderator = await nextModerator().catch(() => undefined);
     const sub = await addSubmission({ ...(moderator ? { moderator } : {}), channel: 'whatsapp', contributor, name, avatar: '', target: p.target, kind: p.kind, text: p.text, links: p.links, fields: p.fields });
+    if (sub.spam?.level === 'spam') continue; // no reply to likely spam
     await checkDuplicates(sub).catch(() => {});
       await reply(m.from, `✅ Received your ${p.kind}${p.target !== 'new' ? ` on ${p.target.split('/')[1]}` : ''} (#${sub.id}). Volunteer reviewers will check it against the sources at the next review drive. You'll be credited as "${name}" if accepted.\n\nFollow it: https://sanatanfacts.online/${p.target === 'new' ? 'contributors' : p.target}`);
     }

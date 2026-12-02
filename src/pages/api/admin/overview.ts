@@ -35,7 +35,8 @@ export const POST: APIRoute = async ({ request }) => {
     upcomingDrives: upcoming.length, nextDrives: upcoming.slice(0, 5).map((d) => ({ id: d.id, title: d.title, start: d.start, kind: d.kind, targets: d.targets.length })),
     trend,
     escalated: waiting.filter((s) => s.escalated).length, aged: waiting.filter((s) => now - Date.parse(s.submitted) > AGE_ALERT_DAYS * 86_400_000).length,
-    possibleDuplicates: waiting.filter((s) => s.dups?.length).length, appeals: waiting.filter((s) => s.appeal).length, reportsOpen,
+    possibleDuplicates: waiting.filter((s) => s.dups?.length).length,
+    spamHeld: subs.filter((s) => s.status === 'pending' && s.hidden && s.spam?.level === 'spam').length, possibleSpam: waiting.filter((s) => s.spam?.level === 'maybe').length, appeals: waiting.filter((s) => s.appeal).length, reportsOpen,
     oldestDays: waiting.length ? Math.floor((now - Math.min(...waiting.map((s) => Date.parse(s.submitted)))) / 86_400_000) : 0,
     pods, names: Object.fromEntries(Object.entries(await names([...pods.pods.flatMap((p) => [p.moderator, ...p.reviewers]), ...pods.unpaired])).map(([k, v]) => [k, v.name])),
   });

@@ -48,6 +48,7 @@ export const POST: APIRoute = async ({ request, url }) => {
     if (p.text.length < 15) return new Response('too short');
     const moderator = await nextModerator().catch(() => undefined);
     const sub = await addSubmission({ ...(moderator ? { moderator } : {}), channel: 'email', contributor, name: displayName(from), avatar: '', target: p.target, kind: p.kind, text: p.text, links: p.links, fields: p.fields });
+    if (sub.spam?.level === 'spam') return new Response('held as likely spam'); // no auto-reply to likely spam
     await checkDuplicates(sub).catch(() => {});
     await resend.emails.send({
       from: 'Sanatan Facts <submit@sanatanfacts.online>', to: [sender], subject: `Received: your ${p.kind} (#${sub.id})`,

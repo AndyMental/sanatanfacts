@@ -5,6 +5,7 @@
  *   KV_REST_API_URL / KV_REST_API_TOKEN  (or UPSTASH_REDIS_REST_URL / _TOKEN)
  */
 import { createHash, randomUUID } from 'node:crypto';
+import { checkSpam, type SpamVerdict } from './spam';
 
 const URL_ = () => process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
 const TOKEN = () => process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
@@ -57,6 +58,8 @@ export type Submission = {
   signoffs?: Record<string, { v: 'approve' | 'partial' | 'reject'; note: string; at: string; drive?: string }>;
   hidden?: boolean; hiddenBy?: string; hiddenNote?: string;
   applied?: { state: 'pr' | 'applied'; pr?: string; at: string };
+  /** automatic spam check on arrival (desk only); level 'spam' items wait in `spam:queue`, outside the review queue */
+  spam?: SpamVerdict;
 };
 
 /** Stable public id from a private identifier (Google sub, email, phone). Never reversible. */
@@ -72,16 +75,23 @@ export async function rateLimited(contributor: string, limit = 15, windowSec = 3
 
 export async function addSubmission(s: Omit<Submission, 'id' | 'v' | 'submitted' | 'status'>) {
   const base: Submission = { ...s, id: randomUUID().slice(0, 8), v: 1, submitted: new Date().toISOString(), status: 'pending' };
-  const sub = withStep(base, s.contributor, 'submitted', `by ${s.channel}`);
+  const spam = await checkSpam(s);
+  const isSpam = spam.level === 'spam';
+  let sub = withStep(base, s.contributor, 'submitted', `by ${s.channel}`);
+  sub = withStep({ ...sub, spam, ...(isSpam ? { hidden: true, hiddenBy: 'system', hiddenNote: 'Likely spam (automatic check)' } : {}) },
+    'system', 'spam-check', `${spam.level} (${Math.round(spam.score * 100)}%)${spam.why.length ? `: ${spam.why.join('; ')}` : ''}`);
   await redis(
     ['SET', `sub:${sub.id}`, JSON.stringify(sub)],
-    ['RPUSH', 'queue:pending', sub.id],
+    // likely spam waits in its own lane: out of the first-in-first-out queue, the Discussion and the recent list
+    isSpam ? ['ZADD', 'spam:queue', Date.now(), sub.id] : ['RPUSH', 'queue:pending', sub.id],
     ['LPUSH', `subs:by:${sub.contributor}`, sub.id],
     ...(sub.files ?? []).map((f) => ['SET', `filesub:${f.path}`, sub.id] as Cmd),
-    ['HINCRBY', `stats:${weekKey()}`, 'submitted', 1],
-    ['LPUSH', 'audit', JSON.stringify({ ts: sub.submitted, actor: sub.contributor, action: 'submission.new', subject: `sub:${sub.id}`, note: `${sub.kind} on ${sub.target} (${sub.channel})` })],
-    ['LPUSH', `talk:${sub.target}`, sub.id], ['LTRIM', `talk:${sub.target}`, 0, 199],
-    ['LPUSH', 'recent', sub.id], ['LTRIM', 'recent', 0, 199],
+    ['HINCRBY', `stats:${weekKey()}`, isSpam ? 'spamHeld' : 'submitted', 1],
+    ['LPUSH', 'audit', JSON.stringify({ ts: sub.submitted, actor: sub.contributor, action: isSpam ? 'submission.spam-held' : 'submission.new', subject: `sub:${sub.id}`, note: `${sub.kind} on ${sub.target} (${sub.channel}); spam ${spam.level} ${Math.round(spam.score * 100)}%` })],
+    ...(isSpam ? [] : [
+      ['LPUSH', `talk:${sub.target}`, sub.id], ['LTRIM', `talk:${sub.target}`, 0, 199],
+      ['LPUSH', 'recent', sub.id], ['LTRIM', 'recent', 0, 199],
+    ] as Cmd[]),
     ['HSET', `user:${sub.contributor}`, 'name', sub.name, 'avatar', sub.avatar],
     ['HINCRBY', `user:${sub.contributor}`, 'submitted', 1],
   );

@@ -5,13 +5,15 @@
  *  op=decide   super admin only: override, decide without 3 sign-offs
  *  op=assign   moderators/admins: put submissions on a review session's agenda
  *  op=hide     moderators/admins: hide (spam, abuse) or unhide
+ *  op=spam     moderators/admins: likely spam: confirm (not accepted, sender blocked) or release (back into the queue)
+ *  op=spamcheck moderators/admins: run the spam check again on waiting items
  *  op=duplicate reviewers, moderators, admins: join an item into an earlier one (`of`), or dismiss the match (`of: null`).
  *               One confirmation is enough (no 3 sign-offs).
  * First in, first out: outside a review session a reviewer may only sign off the oldest open items (TURN_WINDOW).
  */
 import type { APIRoute } from 'astro';
 import { z } from 'zod';
-import { Cred, guard, json, subsById, pendingIds, allSubs, visibleDrives, decideSubs, signOff, hideSubs, assignSubs, markDuplicate, DECISIONS, names, type AdminSub } from '../../../lib/admin';
+import { Cred, guard, json, subsById, pendingIds, allSubs, visibleDrives, decideSubs, signOff, hideSubs, assignSubs, markDuplicate, judgeSpam, rescanSpam, spamIds, DECISIONS, names, type AdminSub } from '../../../lib/admin';
 import { inTurn, tellPerson, TURN_WINDOW } from '../../../lib/flow';
 import { tallies } from '../../../lib/store';
 import { SIGNOFFS_NEEDED } from '../../../lib/roles';
@@ -26,6 +28,8 @@ const Body = z.discriminatedUnion('op', [
   z.object({ credential: Cred, op: z.literal('assign'), ids: z.array(Id).min(1).max(200), drive: Id }),
   z.object({ credential: Cred, op: z.literal('hide'), ids: z.array(Id).min(1).max(200), hidden: z.boolean(), note: Note }),
   z.object({ credential: Cred, op: z.literal('duplicate'), id: Id, of: Id.nullable(), note: Note }),
+  z.object({ credential: Cred, op: z.literal('spam'), ids: z.array(Id).min(1).max(200), action: z.enum(['confirm', 'release']), note: Note }),
+  z.object({ credential: Cred, op: z.literal('spamcheck'), ids: z.array(Id).min(1).max(50) }),
 ]);
 const view = (s: AdminSub, me: string) => ({
   id: s.id, channel: s.channel, contributor: s.contributor, name: s.name, avatar: s.avatar, target: s.target, kind: s.kind,
@@ -37,6 +41,7 @@ const view = (s: AdminSub, me: string) => ({
   appeal: s.appeal ? { ...s.appeal, files: s.appeal.files.map((f) => ({ ...f, url: `/api/file?p=${encodeURIComponent(f.path)}` })) } : null,
   pastReviewers: s.pastReviewers ?? [], dups: s.dups ?? [], duplicateOf: s.duplicateOf ?? null,
   escalated: s.escalated ?? null, moderator: s.moderator ?? null, history: s.history ?? [],
+  spam: s.spam ? { level: s.spam.level, score: s.spam.score, why: s.spam.why, ai: s.spam.ai, released: !!s.spam.released } : null,
 });
 
 /** Tell contributors (when we know their email) that their submission was decided. */
@@ -63,6 +68,8 @@ export const POST: APIRoute = async ({ request }) => {
     let subs: AdminSub[];
     if (a.canManage && body.scope === 'all') subs = await allSubs();
     else subs = (await subsById(await pendingIds())).filter((s) => !s.hidden);
+    // managers also see the "Likely spam" lane (held items wait outside the queue)
+    if (a.canManage && body.scope !== 'all') subs = [...subs, ...(await subsById(await spamIds())).filter((s) => s.status === 'pending')];
     const queue = (await subsById(await pendingIds())).filter((s) => !s.hidden); // FIFO order (oldest first)
     const turn = inTurn(queue, a.who.contributor);
     const order = new Map(queue.map((s, i) => [s.id, i]));
@@ -83,6 +90,10 @@ export const POST: APIRoute = async ({ request }) => {
   if (body.op === 'hide') {
     if (!a.canManage) return json(403, { error: 'Moderators and administrators only.' });
     return json(200, { done: await hideSubs(a, body.ids, body.hidden, body.note) });
+  }
+  if (body.op === 'spam' || body.op === 'spamcheck') {
+    if (!a.canManage) return json(403, { error: 'Moderators and administrators only.' });
+    return json(200, body.op === 'spam' ? await judgeSpam(a, body.ids, body.action, body.note) : { checked: await rescanSpam(a, body.ids) });
   }
   if (body.op === 'duplicate') {
     if (!a.canSignOff && !a.canManage) return json(403, { error: 'Reviewers, moderators and administrators only.' });

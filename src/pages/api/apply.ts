@@ -1,9 +1,11 @@
 /**
- * The bridge between the review desk and the content in git, used by .github/workflows/apply-decisions.yml.
- * Header `x-apply-key: $APPLY_KEY` required (404 otherwise).
- *  GET                      decided submissions waiting to be applied (accepted / partial, not yet in a pull request)
- *  POST {op:'mark', ids, state:'pr', pr}   they are in a pull request now
- *  POST {op:'mark', ids, state:'applied'}  that pull request was merged; leaves the queue
+ * The bridge between the review desk and the content in git.
+ *  GET (public, no key)     decided submissions waiting to be applied (accepted / partial, not yet in a pull request).
+ *                           Read by the nightly Claude scheduled task; returns only public fields (publicSub whitelist,
+ *                           reviewer display names), the same things the entry's Discussion already shows.
+ *  POST (header x-apply-key: $APPLY_KEY, used by .github/workflows/apply-decisions.yml)
+ *    {op:'mark', ids, state:'pr', pr}   they are in a pull request now
+ *    {op:'mark', ids, state:'applied'}  that pull request was merged; leaves the queue
  */
 import type { APIRoute } from 'astro';
 import { createHash, timingSafeEqual } from 'node:crypto';
@@ -20,10 +22,10 @@ const ok = (request: Request) => {
 };
 const json = (status: number, data: unknown) => Response.json(data, { status, headers: { 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
 
-export const GET: APIRoute = async ({ request }) => {
-  if (!ok(request) || !storeReady()) return new Response('Not found', { status: 404 });
+export const GET: APIRoute = async () => {
+  if (!storeReady()) return new Response('Not found', { status: 404 });
   const [ids] = await redis<string[]>(['ZRANGE', 'apply:queue', 0, 99]);
-  const subs = (await subsById(ids ?? [])).filter((s) => s.status === 'accepted' || s.status === 'partial').filter((s) => !s.applied);
+  const subs = (await subsById(ids ?? [])).filter((s) => (s.status === 'accepted' || s.status === 'partial') && !s.hidden && !s.applied);
   const who = await names(subs.flatMap((s) => Object.keys(s.signoffs ?? {})));
   return json(200, { items: subs.map((s: AdminSub) => ({
     ...publicSub(s), decidedAt: s.decidedAt ?? null,
@@ -31,7 +33,7 @@ export const GET: APIRoute = async ({ request }) => {
   })) });
 };
 
-const Body = z.object({ op: z.literal('mark'), ids: z.array(z.string().regex(/^[A-Za-z0-9_-]{1,40}$/)).min(1).max(200), state: z.enum(['pr', 'applied']), pr: z.string().url().max(300).optional() });
+const Body = z.object({ op: z.literal('mark'), ids: z.array(z.string().regex(/^[A-Za-z0-9_-]{1,40}$/)).min(1).max(200), state: z.enum(['pr', 'applied']), pr: z.string().url().max(300).regex(/^https:\/\/github\.com\//).optional() });
 export const POST: APIRoute = async ({ request }) => {
   if (!ok(request) || !storeReady()) return new Response('Not found', { status: 404 });
   const b = Body.safeParse(await request.json().catch(() => null));

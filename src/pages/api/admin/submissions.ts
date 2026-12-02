@@ -5,13 +5,17 @@
  *  op=decide   super admin only: override, decide without 3 sign-offs
  *  op=assign   moderators/admins: put submissions on a review session's agenda
  *  op=hide     moderators/admins: hide (spam, abuse) or unhide
+ *  op=duplicate reviewers, moderators, admins: join an item into an earlier one (`of`), or dismiss the match (`of: null`).
+ *               One confirmation is enough (no 3 sign-offs).
+ * First in, first out: outside a review session a reviewer may only sign off the oldest open items (TURN_WINDOW).
  */
 import type { APIRoute } from 'astro';
 import { z } from 'zod';
-import { Cred, guard, json, subsById, pendingIds, allSubs, visibleDrives, decideSubs, signOff, hideSubs, assignSubs, DECISIONS, names, type AdminSub } from '../../../lib/admin';
+import { Cred, guard, json, subsById, pendingIds, allSubs, visibleDrives, decideSubs, signOff, hideSubs, assignSubs, markDuplicate, DECISIONS, names, type AdminSub } from '../../../lib/admin';
+import { inTurn, tellPerson, TURN_WINDOW } from '../../../lib/flow';
+import { tallies } from '../../../lib/store';
 import { SIGNOFFS_NEEDED } from '../../../lib/roles';
-import { notify, siteUrl } from '../../../lib/mail';
-import { emailFor } from '../../../lib/people';
+import { siteUrl } from '../../../lib/mail';
 export const prerender = false;
 const Id = z.string().regex(/^[A-Za-z0-9_-]{1,40}$/);
 const Note = z.string().trim().min(3).max(1000);
@@ -21,6 +25,7 @@ const Body = z.discriminatedUnion('op', [
   z.object({ credential: Cred, op: z.literal('decide'), ids: z.array(Id).min(1).max(200), status: z.enum(DECISIONS), note: Note, drive: Id.optional() }),
   z.object({ credential: Cred, op: z.literal('assign'), ids: z.array(Id).min(1).max(200), drive: Id }),
   z.object({ credential: Cred, op: z.literal('hide'), ids: z.array(Id).min(1).max(200), hidden: z.boolean(), note: Note }),
+  z.object({ credential: Cred, op: z.literal('duplicate'), id: Id, of: Id.nullable(), note: Note }),
 ]);
 const view = (s: AdminSub, me: string) => ({
   id: s.id, channel: s.channel, contributor: s.contributor, name: s.name, avatar: s.avatar, target: s.target, kind: s.kind,
@@ -28,6 +33,10 @@ const view = (s: AdminSub, me: string) => ({
   decidedAt: s.decidedAt ?? null, decidedBy: s.decidedBy ?? null, drive: s.drive ?? null,
   hidden: !!s.hidden, hiddenNote: s.hiddenNote ?? null, applied: s.applied ?? null,
   signoffs: Object.entries(s.signoffs ?? {}).map(([by, x]) => ({ by, ...x })), mine: s.signoffs?.[me]?.v ?? null,
+  files: (s.files ?? []).map((f) => ({ ...f, url: `/api/file?p=${encodeURIComponent(f.path)}` })),
+  appeal: s.appeal ? { ...s.appeal, files: s.appeal.files.map((f) => ({ ...f, url: `/api/file?p=${encodeURIComponent(f.path)}` })) } : null,
+  pastReviewers: s.pastReviewers ?? [], dups: s.dups ?? [], duplicateOf: s.duplicateOf ?? null,
+  escalated: s.escalated ?? null, moderator: s.moderator ?? null, history: s.history ?? [],
 });
 
 /** Tell contributors (when we know their email) that their submission was decided. */
@@ -35,9 +44,11 @@ async function tellContributors(ids: string[]) {
   for (const s of await subsById(ids)) {
     const label = s.status === 'accepted' ? 'accepted' : s.status === 'partial' ? 'partly accepted' : 'not accepted';
     const link = /^(facts|dictionary)\//.test(s.target) ? `${siteUrl()}/${s.target}#talk` : `${siteUrl()}/me`;
-    await notify(await emailFor(s.contributor), `Your Sanatan Facts submission was ${label}`, [
+    await tellPerson(s.contributor, `Your Sanatan Facts submission was ${label}`, [
       `Thank you for your ${s.kind} on ${s.target}. Our reviewers looked at it and it was ${label}.`,
-      `Their note: ${s.note ?? ''}`, ['See it on the site', link],
+      `Their note: ${s.note ?? ''}`,
+      ...(s.status === 'rejected' && !s.appeal ? ['If you have proof they missed, you can ask for a second look once, from My profile, with the proof attached.'] : []),
+      ['See it on the site', link],
     ]);
   }
 }
@@ -52,10 +63,15 @@ export const POST: APIRoute = async ({ request }) => {
     let subs: AdminSub[];
     if (a.canManage && body.scope === 'all') subs = await allSubs();
     else subs = (await subsById(await pendingIds())).filter((s) => !s.hidden);
-    subs.sort((x, y) => x.submitted.localeCompare(y.submitted));
-    const who = await names(subs.flatMap((s) => [s.decidedBy ?? '', ...Object.keys(s.signoffs ?? {})]).filter(Boolean));
+    const queue = (await subsById(await pendingIds())).filter((s) => !s.hidden); // FIFO order (oldest first)
+    const turn = inTurn(queue, a.who.contributor);
+    const order = new Map(queue.map((s, i) => [s.id, i]));
+    subs.sort((x, y) => (order.get(x.id) ?? 1e9) - (order.get(y.id) ?? 1e9) || x.submitted.localeCompare(y.submitted));
+    const votes = subs.length ? await tallies(subs.map((s) => `sub/${s.id}`)) : {};
+    const who = await names(subs.flatMap((s) => [s.decidedBy ?? '', s.moderator ?? '', ...Object.keys(s.signoffs ?? {}), ...(s.history ?? []).map((h) => h.by)]).filter((c) => c && c !== 'system'));
     return json(200, {
-      items: subs.map((s) => view(s, a.who.contributor)), deciders: who, needed: SIGNOFFS_NEEDED,
+      items: subs.map((s) => ({ ...view(s, a.who.contributor), inTurn: turn.has(s.id), place: order.has(s.id) ? order.get(s.id)! + 1 : null, votes: votes[`sub/${s.id}`] ?? { up: 0, down: 0 } })),
+      deciders: who, needed: SIGNOFFS_NEEDED, turnWindow: TURN_WINDOW, me: a.who.contributor,
       drives: drives.map((d) => ({ id: d.id, title: d.title, start: d.start, status: d.status })),
     });
   }
@@ -68,9 +84,19 @@ export const POST: APIRoute = async ({ request }) => {
     if (!a.canManage) return json(403, { error: 'Moderators and administrators only.' });
     return json(200, { done: await hideSubs(a, body.ids, body.hidden, body.note) });
   }
+  if (body.op === 'duplicate') {
+    if (!a.canSignOff && !a.canManage) return json(403, { error: 'Reviewers, moderators and administrators only.' });
+    const r = await markDuplicate(a, body.id, body.of, body.note);
+    return 'error' in r ? json(400, r) : json(200, r);
+  }
   if (body.drive && !drives.some((d) => d.id === body.drive)) return json(404, { error: 'Session not found' });
   if (body.op === 'signoff') {
     if (!a.canSignOff) return json(403, { error: 'Only reviewers sign off submissions.' });
+    if (!body.drive) {
+      const turn = inTurn((await subsById(await pendingIds())).filter((s) => !s.hidden), a.who.contributor);
+      const out = body.ids.filter((i) => !turn.has(i));
+      if (out.length) return json(409, { error: `First in, first out: please review the ${TURN_WINDOW} oldest items first (or in a review session). Not in turn: ${out.join(', ')}` });
+    }
     const r = await signOff(a, body.ids, body.vote, body.note, body.drive);
     if (r.decided.length) await tellContributors(r.decided.map((d) => d.id));
     return json(200, r);

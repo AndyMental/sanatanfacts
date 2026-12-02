@@ -7,6 +7,7 @@
 import type { APIRoute } from 'astro';
 import { Resend } from 'resend';
 import { isBlocked } from '../../lib/people';
+import { nextModerator, checkDuplicates } from '../../lib/flow';
 import { addSubmission, contributorId, parseFreeText, rateLimited, storeReady } from '../../lib/store';
 import { knownSlugs } from '../../lib/auth';
 
@@ -45,7 +46,9 @@ export const POST: APIRoute = async ({ request, url }) => {
     const body = `${event.data.subject ?? ''}\n${(mail as { text?: string }).text ?? ''}`.split(/\n-- \n|\nOn .+ wrote:\n/)[0];
     const p = parseFreeText(body, await knownSlugs(url.origin));
     if (p.text.length < 15) return new Response('too short');
-    const sub = await addSubmission({ channel: 'email', contributor, name: displayName(from), avatar: '', target: p.target, kind: p.kind, text: p.text, links: p.links, fields: p.fields });
+    const moderator = await nextModerator().catch(() => undefined);
+    const sub = await addSubmission({ ...(moderator ? { moderator } : {}), channel: 'email', contributor, name: displayName(from), avatar: '', target: p.target, kind: p.kind, text: p.text, links: p.links, fields: p.fields });
+    await checkDuplicates(sub).catch(() => {});
     await resend.emails.send({
       from: 'Sanatan Facts <submit@sanatanfacts.online>', to: [sender], subject: `Received: your ${p.kind} (#${sub.id})`,
       text: `Thank you! Your ${p.kind} on ${p.target === 'new' ? 'a new topic' : p.target} is queued for review (#${sub.id}).\n\nVolunteer reviewers will check it against primary sources at the next review drive. If it is accepted you'll be credited by name on https://sanatanfacts.online/contributors\n\nTip: tag your message with #correction #source #confirm #new or #seen, plus the entry name, e.g. "#correction #krishna …".\n\n— Sanatan Facts`,

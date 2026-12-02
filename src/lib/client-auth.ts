@@ -2,20 +2,34 @@
 // session in an httpOnly cookie, so API calls need no token: same-origin fetches carry it.
 // Sign-in opens a small Google window (Better Auth popup flow) so half-filled forms survive;
 // if the browser blocks the popup we fall back to a normal redirect back to this page.
-export type Cred = { name: string; picture?: string };
+export type Cred = { name: string; picture?: string; contributor?: string };
+
+/** A small hint in localStorage so the header can show "signed in" without asking the server on every page. Never holds the email. */
+export const HINT = 'sf_user';
+export type Hint = { name: string; picture?: string; desk?: boolean };
+export function setHint(h: Hint | null) {
+  try { if (h) localStorage.setItem(HINT, JSON.stringify({ ...(getHint() ?? {}), ...h })); else localStorage.removeItem(HINT); } catch { /* private mode */ }
+  document.dispatchEvent(new CustomEvent('sf:auth', { detail: h }));
+}
+export function getHint(): Hint | null { try { const r = localStorage.getItem(HINT); return r ? (JSON.parse(r) as Hint) : null; } catch { return null; } }
 
 let session: Promise<Cred | null> | null = null;
-/** The signed-in person (name + picture only), or null. Cached per page load. */
+/** The signed-in person (name, picture, own contributor id), or null. Cached per page load. */
 export function currentUser(): Promise<Cred | null> {
   return (session ??= fetch('/api/auth/get-session', { credentials: 'same-origin', headers: { accept: 'application/json' } })
     .then((r) => (r.ok ? r.json() : null))
-    .then((j) => (j?.user ? { name: j.user.name as string, picture: (j.user.image as string) || undefined } : null))
+    .then((j) => {
+      const c = j?.user ? { name: j.user.name as string, picture: (j.user.image as string) || undefined, contributor: (j.user.contributor as string) || undefined } : null;
+      if (c) { if (!getHint() || getHint()!.name !== c.name) setHint({ name: c.name, picture: c.picture }); } else if (getHint()) setHint(null);
+      return c;
+    })
     .catch(() => null));
 }
 
-export async function signOut() {
+export async function signOut(to?: string) {
   await fetch('/api/auth/sign-out', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: '{}' }).catch(() => {});
-  location.reload();
+  setHint(null);
+  if (to) location.href = to; else location.reload();
 }
 
 const GOOGLE_G = '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';

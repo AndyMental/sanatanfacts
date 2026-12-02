@@ -91,7 +91,7 @@ export async function myOverview(who: Who) {
   return {
     profile: { contributor: who.contributor, name: who.name, avatar: who.avatar, joined: prof?.joined ?? null, languages: prof?.languages ?? [] },
     roles: held, staff,
-    contributions: { submitted: Number(u.submitted ?? 0), accepted: Number(u.accepted ?? 0), partial: Number(u.partial ?? 0), points: Number(u.points ?? 0), posts },
+    contributions: { submitted: Number(u.submitted ?? 0), accepted: Number(u.accepted ?? 0), partial: Number(u.partial ?? 0), points: Number(u.points ?? 0), votes: Number(u.votes ?? 0), posts },
     deletionRequest: dr ? { at: dr.at, status: dr.status, note: dr.note ?? null } : null,
     nominations: noms.map(ownNomination),
   };

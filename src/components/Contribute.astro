@@ -16,7 +16,7 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
 ---
 <section class="card" id="contribute" data-contribute data-client-id={SITE.googleClientId} data-target={target}>
   <h3 style="margin-top:0">{heading}</h3>
-  <p class="notice">Anyone can help. Sign in with Google or your email address so we can thank and credit you. Volunteer reviewers check every suggestion against the sources at the next <a href="/help-needed#how-review-works">review drive</a>. Prefer WhatsApp or <a href="mailto:submit@sanatanfacts.online">email</a>? That works too.</p>
+  <p class="notice">Anyone can help. Sign in with Google or your email address so we can thank and credit you. Three volunteer reviewers check every suggestion against the sources, oldest first (<a href="/help-needed#how-review-works">how review works</a>). Prefer WhatsApp or <a href="mailto:submit@sanatanfacts.online">email</a>? That works too.</p>
   <div data-signin>
     {SITE.googleClientId ? <div data-gbtn></div> : <p class="notice"><em>Sign-in is not configured on this deployment yet.</em></p>}
   </div>
@@ -53,6 +53,10 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
     <label>Any links? (optional: YouTube, a website, a post; one per line)
       <textarea name="links" rows="3" style="min-height:4rem" placeholder="https://…"></textarea>
     </label>
+    <label>Pictures (optional: a photo of the page or verse, a screenshot; up to 6, 10 MB each)
+      <input type="file" name="pictures" multiple accept="image/jpeg,image/png,image/webp,image/gif" />
+    </label>
+    <div class="thumbs" data-preview style="display:flex;flex-wrap:wrap;gap:.4rem"></div>
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
     <p class="qc-fine">You'll be credited by your Google name. What you write is shared openly (CC BY-SA) so everyone benefits.</p>
     <div style="display:flex;gap:.5rem"><button class="btn primary" type="submit" style="min-height:44px;font-size:1rem">Send</button><button class="btn" type="button" data-signout>Sign out</button></div>
@@ -61,6 +65,7 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
 </section>
 <script>
   import { currentUser, requireSignIn, signOut, type Cred } from '../lib/client-auth';
+  import { uploadMine } from '../lib/client-upload';
 
   document.querySelectorAll<HTMLElement>('[data-contribute]').forEach(async (box) => {
     const form = box.querySelector<HTMLFormElement>('[data-form]')!;
@@ -88,8 +93,10 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
     const toggle = () => { sight.hidden = kindSel.value !== 'sighting'; if (struct) struct.hidden = kindSel.value !== 'new-term'; };
     kindSel.onchange = toggle; toggle();
     box.querySelector<HTMLButtonElement>('[data-signout]')!.onclick = () => signOut();
+    const pics = form.querySelector<HTMLInputElement>('input[name=pictures]')!; const prev = form.querySelector<HTMLElement>('[data-preview]')!;
+    pics.onchange = () => { prev.innerHTML = [...(pics.files ?? [])].map((f) => `<img src="${URL.createObjectURL(f)}" alt="" style="width:80px;height:80px;object-fit:cover;border-radius:8px">`).join(''); };
     form.onsubmit = async (e) => {
-      e.preventDefault(); if (!(await currentUser())) { location.reload(); return; }
+      e.preventDefault(); const me = await currentUser(); if (!me) { location.reload(); return; }
       const fd = new FormData(form);
       const links = String(fd.get('links') || '').split(/\s+/).filter(Boolean).slice(0, 5);
       const fields: Record<string, string> = {};
@@ -97,12 +104,21 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
       if (kindSel.value !== 'sighting') { delete fields.platform; delete fields.url; delete fields.claim; }
       if (fields.basis === 'primary' && !fields.reference && links.length === 0 && kindSel.value !== 'endorse' && kindSel.value !== 'sighting') { status.textContent = 'Please name the book, chapter or verse (or add a link). If it comes from your teacher or your own knowledge, choose that option.'; return; }
       if (kindSel.value !== 'new-term') for (const k of ['term', 'devanagari', 'category', 'short', 'verse', 'misconception']) delete fields[k];
+      let files: Awaited<ReturnType<typeof uploadMine>> = [];
+      try {
+        const chosen = [...(pics.files ?? [])];
+        if (chosen.length) { status.textContent = 'Uploading pictures…'; files = await uploadMine(chosen, 'subs', me.contributor ?? ''); }
+      } catch (err) { status.textContent = (err as Error).message || 'Could not upload the pictures.'; return; }
       status.textContent = 'Submitting…';
       const r = await fetch('/api/submit', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
-        target: box.dataset.target, kind: fd.get('kind'), text: fd.get('text'), links, fields, website: fd.get('website'),
+        target: box.dataset.target, kind: fd.get('kind'), text: fd.get('text'), links, fields, files, website: fd.get('website'),
       }) });
       const j = await r.json().catch(() => ({}));
-      if (r.ok) { form.reset(); status.innerHTML = `Thank you! Queued for review as <a href="${j.url}" target="_blank" rel="noopener">#${j.number}</a>. Reviewers will check it at the next review drive, and you will be credited if it is accepted.`; }
+      if (r.ok) {
+        form.reset(); prev.innerHTML = '';
+        status.innerHTML = `Thank you! Your suggestion #${j.id} is in the review queue (first in, first out). 3 volunteer reviewers will check it, and you are credited if it is accepted.${j.possibleDuplicates ? ' It looks similar to an earlier suggestion; the reviewers will check that too.' : ''} You can follow it, change it or withdraw it in <a href="/me#posts">My submissions</a>.`;
+        document.dispatchEvent(new CustomEvent('sf:submitted'));
+      }
       else status.textContent = `Could not submit: ${j.error || r.status}`;
     };
   });

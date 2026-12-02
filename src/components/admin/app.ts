@@ -64,11 +64,11 @@ function showGate(msg = '') {
 
 const VIEWS: Record<string, () => Promise<void>> = {
   overview: loadOverview, submissions: loadSubs, nominations: loadNoms, people: loadPeople, drives: loadDrives,
-  promote: loadPromote, ideas: loadIdeas, requests: loadRequests, reports: loadReports, audit: loadAudit,
+  promote: loadPromote, ideas: loadIdeas, requests: loadRequests, reports: loadReports, audit: loadAudit, flags: loadFlags,
 };
 const allowedView = (v: string) => ({
   overview: me.canManage, submissions: me.canReview, nominations: me.canNominate, people: me.canManage || me.canNominate,
-  drives: me.canReview, promote: me.canMarket, ideas: me.canMarket, requests: me.canPurge, reports: me.canManage, audit: me.canManage,
+  drives: me.canReview, promote: me.canMarket, ideas: me.canMarket, requests: me.canPurge, reports: me.canManage, audit: me.canManage, flags: me.canManage,
 } as Record<string, boolean>)[v] ?? false;
 const firstView = () => Object.keys(VIEWS).find(allowedView) ?? 'submissions';
 function route() {
@@ -83,7 +83,7 @@ async function boot() {
   try { me = await api<Me>('me'); } catch (e) {
     $('[data-gate]').hidden = false;
     $('[data-gate-msg]').innerHTML = `${esc((e as Error).message)} <button class="b sm" data-signout>Sign out</button>`;
-    $('[data-signin]').innerHTML = ''; $('[data-signout]')?.addEventListener('click', signOut); return;
+    $('[data-signin]').innerHTML = ''; $('[data-signout]')?.addEventListener('click', () => signOut()); return;
   }
   $('[data-gate]').hidden = true;
   const nav = $('[data-nav]'); nav.hidden = false;
@@ -95,13 +95,14 @@ async function boot() {
   $$('[data-super-only]').forEach((x) => (x.hidden = !me.isAdmin));
   const m = $('[data-me]'); m.hidden = false;
   m.innerHTML = `<div class="who">${me.avatar ? `<img src="${esc(me.avatar)}" alt="" referrerpolicy="no-referrer">` : ''}<span><b>${esc(me.name)}</b><br><span class="role muted">${role}</span></span></div><button class="b sm" data-signout>Sign out</button>`;
-  $('[data-signout]', m).addEventListener('click', signOut);
+  $('[data-signout]', m).addEventListener('click', () => signOut());
   window.addEventListener('hashchange', route);
   route();
   if (me.canManage) api('overview').then(setBadges).catch(() => {});
 }
 function setBadges(o: Any) {
   $('[data-badge=submissions]').textContent = o.pending ? String(o.pending) : '';
+  const fb = document.querySelector('[data-badge=flags]'); if (fb) fb.textContent = o.reportsOpen ? String(o.reportsOpen) : '';
   $('[data-badge=nominations]').textContent = o.nominationsOpen ? String(o.nominationsOpen) : '';
 }
 
@@ -112,8 +113,11 @@ async function loadOverview() {
   $('[data-ov-cards]').innerHTML = [
     card(o.pending, 'Pending submissions', '#submissions'), card(o.nominationsOpen, 'Open nominations', '#nominations'),
     card(o.upcomingDrives, 'Upcoming drives', '#drives'), card(o.decisionsThisMonth, 'Decisions this month', '#reports'),
+    card(o.escalated, 'Escalated to super admin', '#submissions'), card(o.aged, `Waiting over a week (oldest ${o.oldestDays} days)`, '#submissions'),
+    card(o.possibleDuplicates, 'Possible duplicates', '#submissions'), card(o.appeals, 'Second looks', '#submissions'), card(o.reportsOpen, 'Reported posts', '#flags'),
     ...Object.entries(o.roles as Record<string, number>).map(([r, n]) => card(n, `${r[0].toUpperCase()}${r.slice(1)}s`, '#people')),
-  ].join('');
+  ].join('') + (o.pods?.need ? `<p class="notice" style="grid-column:1/-1"><b>${o.pods.need} more moderator(s) needed.</b> The rule is 1 moderator for every 3 reviewers: ${o.pods.reviewers} reviewers, ${o.pods.moderators} moderators.</p>` : '')
+    + (o.pods?.pods?.length ? `<details class="panel" style="grid-column:1/-1"><summary><b>Moderator pods</b> <span class="muted small">each moderator leads up to 3 reviewers (first in, first out)</span></summary><ul>${o.pods.pods.map((p: Any) => `<li><b>${esc(o.names?.[p.moderator] ?? p.moderator)}</b>: ${p.reviewers.length ? p.reviewers.map((r: string) => esc(o.names?.[r] ?? r)).join(', ') : '<span class="muted">no reviewers yet</span>'}</li>`).join('')}${o.pods.unpaired.length ? `<li class="muted">Without a moderator: ${o.pods.unpaired.map((r: string) => esc(o.names?.[r] ?? r)).join(', ')}</li>` : ''}</ul></details>` : '');
   const tr = o.trend as { week: string; submissions: number; decisions: number }[];
   $('[data-ov-trend]').innerHTML = groupedBars(tr.map((t) => t.week), [
     { label: 'Submissions', color: 'var(--s1)', values: tr.map((t) => t.submissions) },
@@ -127,13 +131,13 @@ async function loadOverview() {
 $('[data-refresh]')?.addEventListener('click', () => loadOverview().catch(fail));
 
 /* ---------------- submissions ---------------- */
-const S = { items: [] as Any[], drives: [] as Any[], scope: 'pending', sel: new Set<string>(), sort: 'submitted', dir: 1, deciders: {} as Any, needed: 3 };
+const S = { items: [] as Any[], drives: [] as Any[], scope: 'pending', sel: new Set<string>(), sort: 'place', dir: 1, deciders: {} as Any, needed: 3, turnWindow: 10 };
 const tallyLabel = (s: Any) => { const c = (v: string) => s.signoffs.filter((x: Any) => x.v === v).length; return `${c('approve')}✓ ${c('partial')}½ ${c('reject')}✕`; };
 const VOTE: Record<string, string> = { approve: 'Approve', partial: 'Partly approve', reject: 'Not accepted' };
 async function loadSubs() {
   $('[data-sub-title]').textContent = 'Review queue';
   const r = await api('submissions', { op: 'list', scope: me.canManage ? S.scope : 'pending' });
-  S.items = r.items; S.drives = r.drives; S.deciders = r.deciders; S.needed = r.needed ?? 3; S.sel.clear();
+  S.items = r.items; S.drives = r.drives; S.deciders = r.deciders; S.needed = r.needed ?? 3; S.turnWindow = r.turnWindow ?? 10; S.sel.clear();
   const f = $<HTMLFormElement>('[data-sub-filters]');
   const fill = (name: string, vals: string[], label = (v: string) => v) => {
     const sel = f.elements.namedItem(name) as HTMLSelectElement; const cur = sel.value;
@@ -156,29 +160,39 @@ function filteredSubs() {
     if (f.basis && (s.fields?.basis ?? 'unstated') !== f.basis) return false;
     if (f.entry && !s.target.includes(f.entry.trim())) return false;
     if (f.channel && s.channel !== f.channel) return false;
-    if (f.status && (f.status === 'hidden' ? !s.hidden : s.status !== f.status)) return false;
+    if (f.status) {
+      const ok = f.status === 'hidden' ? s.hidden : f.status === 'escalated' ? !!s.escalated : f.status === 'dups' ? s.status === 'pending' && s.dups?.length > 0
+        : f.status === 'appeal' ? !!s.appeal && s.status === 'pending' : f.status === 'mine' ? s.moderator === me.contributor : f.status === 'turn' ? s.inTurn : s.status === f.status;
+      if (!ok) return false;
+    }
     if (f.drive === '-' && s.drive) return false;
     if (f.drive && f.drive !== '-' && s.drive !== f.drive) return false;
     const a = ageDays(s.submitted);
     if (f.age === '7' && a >= 7) return false; if (f.age === '30' && (a < 7 || a > 30)) return false; if (f.age === '31' && a <= 30) return false;
     if (q && !`${s.id} ${s.text} ${s.name} ${s.contributor} ${s.target} ${s.fields?.reference ?? ''}`.toLowerCase().includes(q)) return false;
     return true;
-  }).sort((x, y) => String(x[S.sort] ?? '').localeCompare(String(y[S.sort] ?? '')) * S.dir);
+  }).sort((x, y) => {
+    const a = x[S.sort], b = y[S.sort];
+    if (typeof a === 'number' || typeof b === 'number') return ((a ?? 1e9) - (b ?? 1e9)) * S.dir;
+    return String(a ?? '').localeCompare(String(b ?? '')) * S.dir;
+  });
 }
 function renderSubs() {
   const rows = filteredSubs();
   const driveName = (id: string) => S.drives.find((d) => d.id === id)?.title ?? id;
   const th = (k: string, l: string) => `<th data-sort="${k}">${l}${S.sort === k ? (S.dir > 0 ? ' ↑' : ' ↓') : ''}</th>`;
   const allSel = rows.length > 0 && rows.every((s) => S.sel.has(s.id));
-  $('[data-sub-table]').innerHTML = `<thead><tr><th><input type="checkbox" data-sel-all ${allSel ? 'checked' : ''} aria-label="Select all shown"></th>${th('submitted', 'Age')}${th('kind', 'Kind')}<th>Basis</th>${th('target', 'Entry')}${th('channel', 'Via')}${th('name', 'From')}<th>Text</th>${th('status', 'Status')}<th>Sign-offs</th>${th('drive', 'Session')}<th></th></tr></thead><tbody>${
+  $('[data-sub-table]').innerHTML = `<thead><tr><th><input type="checkbox" data-sel-all ${allSel ? 'checked' : ''} aria-label="Select all shown"></th>${th('place', '#')}${th('submitted', 'Age')}${th('kind', 'Kind')}<th>Basis</th>${th('target', 'Entry')}${th('channel', 'Via')}${th('name', 'From')}<th>Text</th>${th('status', 'Status')}<th>Sign-offs</th><th title="Community votes">Votes</th>${th('drive', 'Session')}<th></th></tr></thead><tbody>${
     rows.map((s) => `<tr class="${S.sel.has(s.id) ? 'sel' : ''}"><td><input type="checkbox" data-sel="${esc(s.id)}" ${S.sel.has(s.id) ? 'checked' : ''} aria-label="Select ${esc(s.id)}"></td>
-      <td class="nowrap" title="${esc(s.submitted)}">${ageLabel(s.submitted)}</td><td>${esc(s.kind)}</td><td>${esc(BASIS[s.fields?.basis] ?? s.fields?.basis ?? '—')}</td>
+      <td class="nowrap">${s.place ?? '—'}${s.inTurn ? ' <span class="turn" title="Your turn: one of the oldest items you can review">●</span>' : ''}</td>
+      <td class="nowrap" title="${esc(s.submitted)}">${ageLabel(s.submitted)}${ageDays(s.submitted) >= 7 && s.status === 'pending' ? ' <span class="st rejected" title="Waiting more than a week">old</span>' : ''}</td><td>${esc(s.kind)}</td><td>${esc(BASIS[s.fields?.basis] ?? s.fields?.basis ?? '—')}</td>
       <td>${entryUrl(s.target) ? `<a href="${entryUrl(s.target)}" target="_blank" rel="noopener">${esc(s.target)}</a>` : esc(s.target)}</td><td>${esc(s.channel)}</td><td>${esc(s.name)}</td>
       <td class="ex">${esc(s.text.slice(0, 160))}${s.text.length > 160 ? '…' : ''}${s.note ? `<small>Note: ${esc(s.note)}</small>` : ''}</td>
-      <td>${s.hidden ? st('hidden') : st(s.status)}${s.applied ? `<br><small class="muted">${s.applied.state === 'applied' ? 'applied' : 'in pull request'}</small>` : ''}</td>
+      <td>${s.hidden ? st('hidden') : st(s.status)}${s.escalated ? ' <span class="st partial">escalated</span>' : ''}${s.appeal && s.status === 'pending' ? ' <span class="st partial">2nd look</span>' : ''}${s.dups?.length && s.status === 'pending' ? ' <span class="st pending">similar?</span>' : ''}${s.files?.length ? ' 🖼' : ''}${s.applied ? `<br><small class="muted">${s.applied.state === 'applied' ? 'applied' : 'in pull request'}</small>` : ''}</td>
       <td class="nowrap" title="${s.signoffs.length} of ${S.needed} needed">${tallyLabel(s)}${s.mine ? `<br><small class="muted">you: ${esc(VOTE[s.mine])}</small>` : ''}</td>
-      <td>${s.drive ? esc(driveName(s.drive)) : '<span class="muted">—</span>'}</td><td><button class="b sm" data-open="${esc(s.id)}">${s.status === 'pending' && me.canSignOff && !s.mine ? 'Review' : 'Open'}</button></td></tr>`).join('')
-    || `<tr><td colspan="12" class="empty">Nothing matches these filters.</td></tr>`}</tbody>`;
+      <td class="nowrap">▲${s.votes?.up ?? 0} ▼${s.votes?.down ?? 0}</td>
+      <td>${s.drive ? esc(driveName(s.drive)) : '<span class="muted">—</span>'}</td><td><button class="b sm" data-open="${esc(s.id)}">${s.status === 'pending' && me.canSignOff && !s.mine && s.inTurn ? 'Review' : 'Open'}</button></td></tr>`).join('')
+    || `<tr><td colspan="14" class="empty">Nothing matches these filters.</td></tr>`}</tbody>`;
   $('[data-sub-count]').textContent = `${rows.length} shown of ${S.items.length}`;
   const bulk = $('[data-bulk]'); bulk.hidden = S.sel.size === 0; $('[data-bulk-n]').textContent = `${S.sel.size} selected`;
 }
@@ -189,11 +203,23 @@ function subDrawer(s: Any) {
     <div class="full">${esc(s.text)}</div>
     ${Object.keys(f).length ? `<dl class="muted small">${Object.entries(f).map(([k, v]) => `<div><b>${esc(k)}:</b> ${esc(k === 'basis' ? BASIS[v as string] ?? v : v)}</div>`).join('')}</dl>` : ''}
     ${(s.links ?? []).length ? `<p>${s.links.map((l: string, i: number) => `<a href="${esc(l)}" target="_blank" rel="noopener nofollow">Link ${i + 1}</a>`).join(' · ')}</p>` : ''}
+    ${fileList(s.files)}
+    <p class="muted small">Queue place: ${s.place ?? '—'} · Community votes ▲${s.votes?.up ?? 0} ▼${s.votes?.down ?? 0}${s.moderator ? ` · Moderator: ${esc(S.deciders[s.moderator]?.name ?? s.moderator)}` : ''}</p>
+    ${s.escalated ? `<p class="notice"><b>Escalated to the super admin</b> (${when(s.escalated.at)}): ${esc(s.escalated.reason)}</p>` : ''}
+    ${s.appeal ? `<div class="panel"><b>Second look asked</b> ${when(s.appeal.at)}<div class="full">${esc(s.appeal.text)}</div>${fileList(s.appeal.files)}<p class="muted small">Reviewers who decided the first round do not sign off this one.</p></div>` : ''}
+    ${s.duplicateOf ? `<p class="notice">Joined as a duplicate of <a href="#submissions" data-goto="${esc(s.duplicateOf)}">${esc(s.duplicateOf)}</a>.</p>` : ''}
+    ${s.status === 'pending' && s.dups?.length && (me.canSignOff || me.canManage) ? `<div class="panel"><b>Possible duplicates</b> <span class="muted small">one confirmation from a reviewer or moderator is enough</span>
+      <ul>${s.dups.map((d: Any) => { const o = S.items.find((x) => x.id === d.id); return `<li><b>${esc(d.id)}</b> · ${Math.round(d.score * 100)}% · ${esc(d.why.join(', '))}${o ? `<br><small class="muted">${esc(o.text.slice(0, 200))}</small>` : ''}<br><button class="b sm" data-dup-of="${esc(d.id)}">Join into ${esc(d.id)}</button></li>`; }).join('')}</ul>
+      <button class="b sm" data-not-dup>Not a duplicate</button></div>` : ''}
+    ${s.status === 'pending' && (me.canSignOff || me.canManage) && !s.dups?.length ? `<details class="panel"><summary>Mark as a duplicate of another item</summary><form data-dup-form><label>Earlier item id<input name="of" required pattern="[A-Za-z0-9_-]{1,40}"></label><label>Note<input name="note" required minlength="3" maxlength="500"></label><button class="b sm">Join</button></form></details>` : ''}
     ${s.decidedAt ? `<p class="muted small">Decided ${when(s.decidedAt)}${s.decidedBy ? ` by ${esc(S.deciders[s.decidedBy]?.name ?? s.decidedBy)}` : ''}</p>` : ''}
     ${s.hidden ? `<p class="notice">Hidden${s.hiddenNote ? `: ${esc(s.hiddenNote)}` : ''}</p>` : ''}
     <h3>Reviewer sign-offs <small class="muted">${s.signoffs.length} so far · ${S.needed} agreeing decide it</small></h3>
     ${s.signoffs.length ? `<ul class="signoffs">${s.signoffs.map((x: Any) => `<li><b>${esc(S.deciders[x.by]?.name ?? x.by)}</b>: ${esc(VOTE[x.v])} · <span class="muted">${esc(x.note)}</span></li>`).join('')}</ul>` : '<p class="muted small">No sign-offs yet.</p>'}
-    ${s.status === 'pending' && !s.hidden && me.canSignOff && s.contributor === me.contributor ? '<p class="muted small">This is your own submission, so other reviewers sign it off.</p>' : ''}${s.status === 'pending' && !s.hidden && me.canSignOff && s.contributor !== me.contributor ? `<form data-signoff>
+    ${s.status === 'pending' && !s.hidden && me.canSignOff && s.contributor === me.contributor ? '<p class="muted small">This is your own submission, so other reviewers sign it off.</p>' : ''}
+    ${s.status === 'pending' && !s.hidden && me.canSignOff && (s.pastReviewers ?? []).includes(me.contributor) ? '<p class="muted small">You decided the first round, so other reviewers take the second look.</p>' : ''}
+    ${s.status === 'pending' && !s.hidden && me.canSignOff && s.contributor !== me.contributor && !s.inTurn && !s.mine ? `<p class="notice">First in, first out: this is not in your turn yet. Review the ${S.turnWindow} oldest items first, or sign it off inside a review session.</p>` : ''}
+    ${s.status === 'pending' && !s.hidden && me.canSignOff && s.contributor !== me.contributor && !(s.pastReviewers ?? []).includes(me.contributor) ? `<form data-signoff>
       <div class="radio">${Object.entries(VOTE).map(([v, l]) => `<label><input type="radio" name="vote" value="${v}" ${s.mine === v ? 'checked' : ''} required> ${l}</label>`).join('')}</div>
       <label>Your reason (shown publicly with the decision)<textarea name="note" required minlength="3" maxlength="1000" placeholder="e.g. Checked against Bhagavad Gita 2.47; the wording is corrected."></textarea></label>
       ${S.drives.length ? `<label>In review session (optional)<select name="drive"><option value="">—</option>${S.drives.map((d) => `<option value="${esc(d.id)}" ${s.drive === d.id ? 'selected' : ''}>${esc(d.title)} · ${day(d.start)}</option>`).join('')}</select></label>` : ''}
@@ -206,7 +232,9 @@ function subDrawer(s: Any) {
       ${me.canManage ? `<button class="b ${s.hidden ? '' : 'danger'}" data-hide="${s.hidden ? '0' : '1'}">${s.hidden ? 'Unhide' : 'Hide (spam or abuse)'}</button>` : ''}
       ${me.canBlock ? `<button class="b danger" data-block>Block this person</button>` : ''}
       ${me.canPurge ? `<button class="b danger" data-purge>Purge this person</button>` : ''}
-    </div>`);
+    </div>
+    <details class="panel"><summary><b>History</b> <span class="muted small">${(s.history ?? []).length} steps</span></summary>
+      <ol class="hist small">${(s.history ?? []).map((h: Any) => `<li><span class="muted">${when(h.at)}</span> · <b>${esc(h.by === 'system' ? 'system' : S.deciders[h.by]?.name ?? (h.by === s.contributor ? s.name : h.by))}</b> · ${esc(h.action)}${h.note ? ` · ${esc(h.note)}` : ''}</li>`).join('')}</ol></details>`);
   const done = async (msg: string) => { toast(msg); closeDrawer(); await afterDecide(); };
   $('[data-signoff]', body)?.addEventListener('submit', async (e) => {
     e.preventDefault(); const fd = Object.fromEntries(new FormData(e.target as HTMLFormElement)) as Record<string, string>;
@@ -220,6 +248,18 @@ function subDrawer(s: Any) {
     const hide = (e.currentTarget as HTMLElement).dataset.hide === '1'; const note = prompt(hide ? 'Why hide it? (logged)' : 'Why unhide it? (logged)'); if (!note || note.trim().length < 3) return;
     try { await api('submissions', { op: 'hide', ids: [s.id], hidden: hide, note }); await done(hide ? 'Hidden' : 'Unhidden'); } catch (err) { fail(err); }
   });
+  $$('[data-dup-of]', body).forEach((b) => b.addEventListener('click', async () => {
+    const note = prompt(`Join ${s.id} into ${b.dataset.dupOf}? Note (logged, shown to the contributor):`, 'Says the same as an earlier suggestion.'); if (!note || note.trim().length < 3) return;
+    try { await api('submissions', { op: 'duplicate', id: s.id, of: b.dataset.dupOf, note }); await done('Joined as a duplicate'); } catch (err) { fail(err); }
+  }));
+  $('[data-not-dup]', body)?.addEventListener('click', async () => {
+    try { await api('submissions', { op: 'duplicate', id: s.id, of: null, note: 'Checked: not a duplicate' }); await done('Marked as not a duplicate'); } catch (err) { fail(err); }
+  });
+  $('[data-dup-form]', body)?.addEventListener('submit', async (e) => {
+    e.preventDefault(); const fd = Object.fromEntries(new FormData(e.target as HTMLFormElement)) as Record<string, string>;
+    try { await api('submissions', { op: 'duplicate', id: s.id, of: fd.of.trim(), note: fd.note }); await done('Joined as a duplicate'); } catch (err) { fail(err); }
+  });
+  $('[data-goto]', body)?.addEventListener('click', () => { const o = S.items.find((x) => x.id === $('[data-goto]', body).dataset.goto); if (o) subDrawer(o); });
   $('[data-block]', body)?.addEventListener('click', () => personAction('block', s.contributor, s.name).catch(fail));
   $('[data-purge]', body)?.addEventListener('click', () => personAction('purge', s.contributor, s.name).catch(fail));
 }
@@ -523,7 +563,7 @@ async function uploadFiles(input: HTMLInputElement | null, area: 'ideas' | 'proo
   }
   return out;
 }
-const fileUrl = (f: FileRef, dl = false) => `/api/admin/file?p=${encodeURIComponent(f.path)}${dl ? '&dl=1' : ''}`;
+const fileUrl = (f: FileRef & { url?: string }, dl = false) => f.url ?? `/api/admin/file?p=${encodeURIComponent(f.path)}${dl ? '&dl=1' : ''}`;
 const fileList = (fs: FileRef[] = []) => fs.map((f) => f.type.startsWith('image/')
   ? `<a href="${fileUrl(f)}" target="_blank" rel="noopener"><img class="thumb" src="${fileUrl(f)}" alt="${esc(f.name)}" loading="lazy"></a>`
   : `<a class="b sm" href="${fileUrl(f, true)}">${esc(f.name)}</a>`).join(' ');
@@ -617,7 +657,30 @@ function wireRequests() {
   });
 }
 
+/* ---------------- reports from the public (flags) ---------------- */
+const FL = { scope: 'open', items: [] as Any[] };
+const REASON: Record<string, string> = { spam: 'Spam', abuse: 'Abusive', disrespectful: 'Disrespectful', 'personal-info': 'Private details', 'wrong-picture': 'Wrong picture', other: 'Other' };
+async function loadFlags() {
+  const r = await api('flags', { op: 'list', scope: FL.scope }); FL.items = r.items;
+  $('[data-badge=flags]').textContent = FL.scope === 'open' && FL.items.length ? String(FL.items.length) : '';
+  $('[data-flags]').innerHTML = FL.items.length ? FL.items.map((x) => `<article class="panel"><p><b>${esc(REASON[x.reason] ?? x.reason)}</b> · reported by ${esc(x.byName)} · ${when(x.at)}${x.status !== 'open' ? ` · ${st(x.status === 'hidden' ? 'rejected' : 'accepted')} ${esc(x.status)}: ${esc(x.note ?? '')}` : ''}</p>
+      ${x.text ? `<p class="muted">${esc(x.text)}</p>` : ''}
+      ${x.post ? `<div class="full"><b>${esc(x.post.name)}</b> (${esc(x.post.kind)}, ${esc(x.post.status)}${x.post.hidden ? ', hidden' : ''}): ${esc(x.post.text.slice(0, 600))}</div>${fileList(x.post.files)}` : '<p class="muted">The post was removed.</p>'}
+      ${x.status === 'open' ? `<div class="btns"><button class="b" data-flag="${esc(x.id)}" data-act="dismiss">Keep the post</button><button class="b danger" data-flag="${esc(x.id)}" data-act="hide">Hide the post</button>${x.post && me.canBlock ? `<button class="b danger" data-flag-block="${esc(x.post.contributor)}" data-name="${esc(x.post.name)}">Block the author</button>` : ''}</div>` : ''}</article>`).join('')
+    : '<p class="empty">No reports. 🙏</p>';
+}
+function wireFlags() {
+  $$('[data-flag-scope]').forEach((b) => b.addEventListener('click', () => { FL.scope = b.dataset.flagScope!; $$('[data-flag-scope]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); loadFlags().catch(fail); }));
+  $('[data-flags]').addEventListener('click', async (e) => {
+    const t = (e.target as HTMLElement);
+    const bl = t.closest<HTMLElement>('[data-flag-block]'); if (bl) { personAction('block', bl.dataset.flagBlock!, bl.dataset.name ?? '').then(() => loadFlags()).catch(fail); return; }
+    const b = t.closest<HTMLElement>('[data-flag]'); if (!b) return;
+    const note = prompt(b.dataset.act === 'hide' ? 'Why hide it? (logged, shown to the author)' : 'Why keep it? (logged)'); if (!note || note.trim().length < 3) return;
+    try { await api('flags', { op: 'resolve', ids: [b.dataset.flag], action: b.dataset.act, note }); toast('Done'); await loadFlags(); } catch (err) { fail(err); }
+  });
+}
+
 export function start() {
-  wireSubs(); wireNoms(); wirePeople(); wireDrives(); wirePromote(); wireIdeas(); wireRequests(); wireReports(); wireAudit();
+  wireSubs(); wireNoms(); wirePeople(); wireDrives(); wirePromote(); wireIdeas(); wireRequests(); wireReports(); wireAudit(); wireFlags();
   currentUser().then((c) => (c ? boot() : showGate()));
 }

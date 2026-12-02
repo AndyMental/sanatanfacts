@@ -3,7 +3,7 @@ import fs from 'node:fs'; import path from 'node:path';
 const ROOT = fs.existsSync('.vercel/output/static') ? '.vercel/output/static' : 'dist';
 const cfg = fs.existsSync('.vercel/output/config.json') ? JSON.parse(fs.readFileSync('.vercel/output/config.json', 'utf8')) : { routes: [] };
 const redirects = new Set((cfg.routes ?? []).filter((r) => r.status >= 300 && r.status < 400).map((r) => r.src.replace(/^\^|\$$/g, '')));
-const dynamic = ['/api/submit', '/api/vote', '/api/talk', '/api/inbound', '/api/whatsapp', '/api/nominate', '/api/me', '/api/auth', '/api/apply', '/api/delete-request', '/contributors'];
+const dynamic = ['/api/submit', '/api/vote', '/api/talk', '/api/inbound', '/api/whatsapp', '/api/nominate', '/api/me', '/api/auth', '/api/apply', '/api/delete-request', '/contributors', '/updates', '/api/my', '/api/file', '/api/upload', '/api/report', '/api/newsletter', '/api/cron'];
 const pending = [];
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
 const exists = (p) => { const clean = decodeURI(p.split('#')[0].split('?')[0]).replace(/\/$/, '') || '/';

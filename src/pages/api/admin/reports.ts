@@ -17,7 +17,7 @@ export const POST: APIRoute = async ({ request }) => {
   // 1. by status and kind per week
   const weeks = lastWeeks(body.weeks); const wi = new Map(weeks.map((w, i) => [w, i]));
   const weekly = weeks.map((w) => ({ week: w, total: 0, ...Object.fromEntries(STATUSES.map((s) => [s, 0])), ...Object.fromEntries(KINDS.map((k) => [k, 0])) })) as Record<string, number | string>[];
-  for (const s of subs) { const i = wi.get(weekOf(s.submitted)); if (i === undefined) continue; const r = weekly[i] as Record<string, number>; r.total++; r[s.status]++; r[s.kind] = (r[s.kind] ?? 0) + 1; }
+  for (const s of subs) { const i = wi.get(weekOf(s.submitted)); if (i === undefined) continue; const r = weekly[i] as Record<string, number>; r.total++; r[s.status] = (r[s.status] ?? 0) + 1; r[s.kind] = (r[s.kind] ?? 0) + 1; }
 
   // 2. basis mix
   const basis = new Map<string, { total: number; accepted: number }>();
@@ -29,7 +29,7 @@ export const POST: APIRoute = async ({ request }) => {
 
   // 4. top contributors
   const people = new Map<string, { name: string; total: number; accepted: number; partial: number; rejected: number; pending: number }>();
-  for (const s of subs) { const x = people.get(s.contributor) ?? { name: s.name, total: 0, accepted: 0, partial: 0, rejected: 0, pending: 0 }; x.total++; x[s.status]++; people.set(s.contributor, x); }
+  for (const s of subs) { const x = people.get(s.contributor) ?? { name: s.name, total: 0, accepted: 0, partial: 0, rejected: 0, pending: 0 }; x.total++; if (s.status in x) (x as Record<string, number | string>)[s.status] = (x as Record<string, number>)[s.status] + 1; people.set(s.contributor, x); }
 
   // 5. nomination funnel
   const funnel = { submitted: noms.length, pending: 0, 'needs-info': 0, approved: 0, rejected: 0 } as Record<string, number>;

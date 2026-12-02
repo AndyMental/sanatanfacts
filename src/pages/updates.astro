@@ -1,0 +1,30 @@
+---
+/** Weekly updates: the newsletter issues, readable on the site too. */
+import Base from '../layouts/Base.astro';
+import { redis, storeReady } from '../lib/store';
+import type { Issue } from '../lib/newsletter';
+export const prerender = false;
+let issues: Issue[] = [];
+if (storeReady()) {
+  try {
+    const [weeks] = await redis<string[]>(['ZREVRANGE', 'news:issues', 0, 11]);
+    if (weeks?.length) { const [vals] = await redis<(string | null)[]>(['MGET', ...weeks.map((w) => `news:issue:${w}`)]); issues = vals.filter(Boolean).map((v) => JSON.parse(v!) as Issue); }
+  } catch { /* show empty */ }
+}
+Astro.response.headers.set('cache-control', 'public, s-maxage=3600, stale-while-revalidate=86400');
+const name = (t: string) => t.replace(/^(facts|dictionary)\//, '');
+---
+<Base title="Weekly updates" description="What the Sanatan Facts community checked and approved each week, and how the community is growing.">
+  <div class="narrow">
+    <h1>Weekly updates</h1>
+    <p class="lede">Every Monday we share what the community checked and approved, and how many people joined. Subscribe at the bottom of any page.</p>
+    {issues.length === 0 && <p class="notice">The first weekly update is coming soon.</p>}
+    {issues.map((i) => (
+      <section class="card" style="margin:1rem 0">
+        <h2 style="margin-top:0">Week of {i.week}</h2>
+        <p>{i.stats.submitted ?? 0} new suggestions · {i.stats.decided ?? 0} decided · {i.stats.votes ?? 0} votes · {i.stats.signups ?? 0} people joined · {i.stats.new_reviewer ?? 0} new reviewers · {i.stats.new_moderator ?? 0} new moderators</p>
+        {i.approved.length ? <ul>{i.approved.map((a) => <li><a href={`/${a.target}`}>{name(a.target)}</a>: {a.kind} by {a.name}{a.status === 'partial' ? ' (partly)' : ''}. {a.note.slice(0, 200)}</li>)}</ul> : <p class="notice">Nothing approved that week.</p>}
+      </section>
+    ))}
+  </div>
+</Base>

@@ -71,8 +71,23 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
   <div class="reader" role="group" aria-label="Reading settings">
     <button type="button" data-size="-" aria-label="Smaller text" title="Smaller text">A−</button>
     <button type="button" data-size="+" aria-label="Larger text" title="Larger text" style="font-size:1.2rem">A+</button>
-    <a class="me-link" href="/me" aria-label="My profile" title="My profile" aria-current={here.startsWith('/me') ? 'page' : undefined}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></a>
     <button type="button" data-theme-toggle aria-pressed="false" aria-label="Dark mode" title="Switch light / dark">◐</button>
+  </div>
+  <div class="acct" data-acct>
+    <span data-acct-out>
+      <a class="acct-btn" href="/me#signin" aria-current={here.startsWith('/me') ? 'page' : undefined}>Sign in</a>
+      <a class="acct-btn primary acct-join" href="/me?join=1#signin">Join</a>
+    </span>
+    <span data-acct-in hidden>
+      <button type="button" class="acct-me" data-acct-toggle aria-haspopup="menu" aria-expanded="false"><img data-acct-img alt="" width="32" height="32" referrerpolicy="no-referrer" hidden /><span class="acct-initial" data-acct-initial aria-hidden="true"></span><span class="sr-only">My account</span></button>
+      <span class="acct-menu" role="menu" data-acct-menu hidden>
+        <b class="acct-name" data-acct-name></b>
+        <a role="menuitem" href="/me">My profile</a>
+        <a role="menuitem" href="/me#posts">My submissions</a>
+        <a role="menuitem" href="/admin" data-acct-desk hidden>Volunteer desk</a>
+        <button type="button" role="menuitem" data-acct-signout>Sign out</button>
+      </span>
+    </span>
   </div>
 </div></header>
 <main id="main"><div class="wrap"><slot /></div></main>
@@ -88,7 +103,7 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
       <nav class="f-cols" aria-label="Footer">
         <div><h4>Explore</h4><ul>
           <li><a href="/dictionary">Dictionary</a></li><li><a href="/clarifications">Clarifications</a></li>
-          <li><a href="/facts">Explainers</a></li><li><a href="/contributors">Contributors</a></li><li><a href="/changelog">Every change</a></li>
+          <li><a href="/facts">Explainers</a></li><li><a href="/contributors">Contributors</a></li><li><a href="/updates">Weekly updates</a></li><li><a href="/changelog">Every change</a></li>
         </ul></div>
         <div><h4>Learn</h4><ul>
           <li><a href="/purpose">Our purpose</a></li><li><a href="/how-it-works">How it works</a></li><li><a href="/guide">Step-by-step guide</a></li>
@@ -104,6 +119,11 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
         </ul></div>
       </nav>
     </div>
+    <form class="f-news" data-news>
+      <label for="news-email"><b>Weekly update by email</b>: what the community checked and approved each week.</label>
+      <span class="f-news-row"><input id="news-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" /><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="btn primary">Subscribe</button></span>
+      <span class="notice" data-news-msg role="status" aria-live="polite"></span>
+    </form>
     <div class="f-sponsor">
       <b>Self-funded.</b> Sponsored by <a href="/author">{SPONSOR.name}</a>, {SPONSOR.line1.charAt(0).toLowerCase() + SPONSOR.line1.slice(1)} <a href={SPONSOR.site} rel="noopener">anandpadia.in</a> · <a href={SPONSOR.blog} rel="noopener">andymental.com</a> · <a href="/sponsor">Help fund this →</a>
     </div>
@@ -114,6 +134,23 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
   </div>
 </footer>
 <style is:global>
+  header.site .wrap{flex-wrap:wrap}
+  .acct{display:flex;align-items:center;gap:.4rem;position:relative}
+  .acct-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);text-decoration:none;font-weight:700;font-size:.98rem}
+  .acct-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .acct-me{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);padding:0;cursor:pointer;overflow:hidden}
+  .acct-me img{width:100%;height:100%;object-fit:cover}
+  .acct-initial{font-weight:700;font-size:1.1rem;color:var(--accent)}
+  .acct-menu{position:absolute;right:0;top:52px;z-index:50;display:grid;min-width:14rem;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.14);padding:.4rem}
+  .acct-menu[hidden]{display:none}
+  .acct-menu a,.acct-menu button{display:flex;align-items:center;min-height:44px;padding:0 .8rem;border:0;background:none;color:var(--fg);font:inherit;font-size:1rem;text-align:left;text-decoration:none;border-radius:8px;cursor:pointer}
+  .acct-menu a:hover,.acct-menu button:hover{background:color-mix(in srgb,var(--accent) 10%,var(--card))}
+  .acct-name{padding:.4rem .8rem;border-bottom:1px solid var(--line);margin-bottom:.2rem;font-size:.95rem}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .f-news{display:grid;gap:.4rem;margin:1rem 0;max-width:40rem}
+  .f-news-row{display:flex;gap:.5rem;flex-wrap:wrap}.f-news-row input[type=email]{flex:1 1 14rem;min-height:44px;padding:.4rem .7rem;font:inherit;border:1px solid var(--line);border-radius:8px}
+  .f-news .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  @media (max-width:520px){.acct-join{display:none}.acct-btn{padding:0 .7rem}}
   .reader .me-link{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border:2px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;text-decoration:none}
   .reader .me-link[aria-current]{border-color:var(--accent);color:var(--accent)}
   @media (max-width:700px){.reader .me-link{min-width:40px;min-height:40px;border-radius:9px}header.site .brand{white-space:nowrap}header.site .reader{gap:.25rem}}
@@ -125,6 +162,34 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
 function setSize(i){i=Math.max(0,Math.min(2,i));if(S[i])d.dataset.size=S[i];else delete d.dataset.size;try{localStorage.setItem('sf_size',S[i])}catch(e){}}
 document.querySelectorAll('[data-size]').forEach(function(b){b.onclick=function(){var i=S.indexOf(d.dataset.size||'');setSize(b.dataset.size==='+'?i+1:i-1)}});
 var tb=document.querySelector('[data-theme-toggle]');if(tb){tb.setAttribute('aria-pressed',String(d.dataset.theme==='dark'));tb.onclick=function(){var dark=d.dataset.theme!=='dark';if(dark)d.dataset.theme='dark';else delete d.dataset.theme;tb.setAttribute('aria-pressed',String(dark));try{localStorage.setItem('sf_theme',dark?'dark':'light')}catch(e){}}}})();
+</script>
+<script>
+  import { currentUser, getHint, signOut, type Hint } from '../lib/client-auth';
+  const out = document.querySelector<HTMLElement>('[data-acct-out]')!; const inn = document.querySelector<HTMLElement>('[data-acct-in]')!;
+  const menu = document.querySelector<HTMLElement>('[data-acct-menu]')!; const tog = document.querySelector<HTMLButtonElement>('[data-acct-toggle]')!;
+  function paint(h: Hint | null) {
+    out.hidden = !!h; inn.hidden = !h; if (!h) { menu.hidden = true; return; }
+    const img = document.querySelector<HTMLImageElement>('[data-acct-img]')!;
+    if (h.picture) { img.src = h.picture; img.hidden = false; } else img.hidden = true;
+    document.querySelector('[data-acct-initial]')!.textContent = h.picture ? '' : (h.name || '?').trim().charAt(0).toUpperCase();
+    document.querySelector('[data-acct-name]')!.textContent = h.name;
+    document.querySelector<HTMLElement>('[data-acct-desk]')!.hidden = !h.desk;
+  }
+  // Signed-out visitors never call the server: only a saved hint triggers a check that the session is still valid.
+  paint(getHint());
+  if (getHint()) currentUser().then(() => paint(getHint()));
+  document.addEventListener('sf:auth', (e) => paint((e as CustomEvent<Hint | null>).detail ? getHint() : null));
+  tog.addEventListener('click', () => { menu.hidden = !menu.hidden; tog.setAttribute('aria-expanded', String(!menu.hidden)); });
+  document.addEventListener('click', (e) => { if (!menu.hidden && !(e.target as Element).closest('[data-acct-in]')) { menu.hidden = true; tog.setAttribute('aria-expanded', 'false'); } });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { menu.hidden = true; tog.focus(); } });
+  document.querySelector('[data-acct-signout]')!.addEventListener('click', () => signOut('/'));
+  const nf = document.querySelector<HTMLFormElement>('[data-news]');
+  nf?.addEventListener('submit', async (e) => {
+    e.preventDefault(); const msg = nf.querySelector('[data-news-msg]')!; const fd = new FormData(nf);
+    msg.textContent = 'Sending…';
+    const r = await fetch('/api/newsletter', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: fd.get('email'), website: fd.get('website') }) }).then((x) => x.json()).catch(() => ({ error: 'Could not reach us. Please try again.' }));
+    msg.textContent = r.error ?? r.message ?? 'Please check your email.'; if (!r.error) nf.reset();
+  });
 </script>
 </body>
 </html>

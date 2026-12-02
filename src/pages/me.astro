@@ -8,8 +8,10 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
   <div class="me narrow">
     <h1>My profile</h1>
 
-    <section class="me-signin card" data-me-signin>
-      <p style="margin-top:0"><b>Sign in</b> with Google or your email address to see your contributions, the roles you hold and the progress of your nominations.</p>
+    <section class="me-signin card" id="signin" data-me-signin>
+      <h2 style="margin-top:0" data-signin-title>Sign in</h2>
+      <p style="margin-top:0" data-signin-lede>Sign in with Google or your email address to see and manage your submissions, the roles you hold and the progress of your nominations.</p>
+      <p class="notice" data-join-note hidden>New here? Joining is free and takes a minute: continue with Google, or type your email and we send you a 6-digit code (no password). Once you join you can vote on suggestions, send corrections with pictures, and nominate yourself as a reviewer, moderator or marketeer.</p>
       <div data-signin data-me-btn></div>
       <p class="notice">We only use your name and photo publicly. Your email stays private.</p>
     </section>
@@ -28,8 +30,13 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
       <h2>My nominations</h2>
       <div data-me-noms><p class="notice">You haven't nominated yourself yet. <a href="#nominate">Nominate yourself below</a>.</p></div>
 
-      <h2>My contributions</h2>
+      <h2 id="posts">My submissions</h2>
       <div data-me-contrib></div>
+      <div class="post-filters" role="group" aria-label="Show" data-post-filters></div>
+      <div data-me-posts><p class="notice">Loading your submissions…</p></div>
+
+      <h2 id="email">Emails and updates</h2>
+      <div class="card" data-me-prefs></div>
 
       <p data-me-desk hidden><a class="btn primary" href="/admin">Open the Volunteer desk</a></p>
 
@@ -113,6 +120,15 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
   .nom-status.s-needs-info{background:#e6eefc;color:#1f3f7a}.nom-status.s-rejected{background:#f6e3e1;color:#7a221a}
   :root[data-theme=dark] .nom-status{background:var(--card)!important;color:var(--fg)!important}
   .nom-note{border-left:4px solid var(--gold);padding:.3rem 0 .3rem .8rem;margin:.5rem 0}
+  .post-filters{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}
+  .chip-btn{min-height:44px;padding:0 .9rem;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font:inherit;font-weight:600;cursor:pointer}
+  .chip-btn[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--card))}
+  .post{margin:.7rem 0}.post-top{margin:0 0 .3rem;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}.post-text{margin:.4rem 0}
+  .prog{margin:.2rem 0;font-size:.98rem}.post-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}.post-actions .btn{min-height:44px}
+  .post-form{display:grid;gap:.6rem;margin-top:.6rem;border-top:1px solid var(--line);padding-top:.6rem}.post-form textarea{width:100%}
+  .thumbs{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0}.thumbs img{width:96px;height:96px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+  .revs,.hist{margin:.3rem 0;padding-left:1.3rem;font-size:.95rem}.keep{flex-direction:row;gap:.4rem;font-weight:400}
+  .prefs{border:0;padding:0;margin:0 0 .6rem;display:grid;gap:.3rem}.prefs label,.prefs-news{display:flex;flex-direction:row;gap:.5rem;align-items:center;font-weight:400;min-height:40px}
   .contrib-stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin:.4rem 0}.contrib-stats b{font-size:1.4rem;display:block}
   .my-posts{list-style:none;padding:0}.my-posts li{padding:.5rem 0;border-bottom:1px solid var(--line)}
   .nominate{margin-top:2rem;scroll-margin-top:5rem}
@@ -139,12 +155,17 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
 </style>
 
 <script>
-  import { currentUser, requireSignIn, signOut, post, type Cred } from '../lib/client-auth';
+  import { currentUser, requireSignIn, signOut, post, setHint, type Cred } from '../lib/client-auth';
+  import { uploadMine, type Uploaded } from '../lib/client-upload';
   import { ROLE_INFO, type Role } from '../lib/roles';
 
   type Nom = { id: string; roles: Role[]; statement: string; submitted: string; status: 'pending' | 'approved' | 'rejected' | 'needs-info'; granted: Role[]; note: string | null; decidedAt: string | null };
   type Post = { id: string; target: string; kind: string; text: string; submitted: string; status: string; signoffs: number; applied: string | null };
-  type Me = { profile: { name: string; avatar: string }; roles: Role[]; staff: string[]; contributions: { submitted: number; accepted: number; partial: number; points: number; posts: Post[] }; nominations: Nom[]; deletionRequest: { at: string; status: string; note: string | null } | null };
+  type F = { name: string; type: string; path: string; url: string };
+  type MyPost = { id: string; target: string; kind: string; channel: string; text: string; links: string[]; submitted: string; status: string; note: string | null; hidden: boolean; hiddenNote: string | null;
+    files: F[]; duplicateOf: string | null; applied: string | null; place: number | null; queueLength: number; signoffs: { v: string; note: string; at: string }[];
+    appeal: { at: string; text: string; files: F[] } | null; canEdit: boolean; canAppeal: boolean; votes: { up: number; down: number }; history: { at: string; action: string; note: string | null; by: string }[] };
+  type Me = { profile: { name: string; avatar: string; contributor: string }; roles: Role[]; staff: string[]; contributions: { submitted: number; accepted: number; partial: number; points: number; posts: Post[] }; nominations: Nom[]; deletionRequest: { at: string; status: string; note: string | null } | null };
 
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
   const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
@@ -178,13 +199,144 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
         ${n.status === 'needs-info' ? `<p>Please reply by sending a new nomination below with the details asked for.</p>` : ''}
       </article>`).join('');
 
-    const k = me.contributions;
-    $('[data-me-contrib]').innerHTML = `
-      <div class="contrib-stats"><div><b>${k.submitted}</b>sent</div><div><b>${k.accepted}</b>accepted</div>${k.partial ? `<div><b>${k.partial}</b>partly accepted</div>` : ''}<div><b>${k.points}</b>points</div></div>
-      ${k.posts.length ? `<ul class="my-posts">${k.posts.map((p) => `<li><a href="${p.target === 'new' ? '/contributors' : `/${esc(p.target)}#talk`}">${esc(p.target === 'new' ? 'New suggestion' : p.target.replace(/^(facts|dictionary)\//, ''))}</a> · <span class="notice">${esc(p.kind)} · ${date(p.submitted)} · ${p.status === 'pending' ? `waiting for review (${p.signoffs} of 3 reviewers)` : esc(p.status)}${p.applied === 'applied' ? ' · now in the entry' : p.applied === 'pr' ? ' · being added to the entry' : ''}</span><br>${esc(p.text.slice(0, 160))}${p.text.length > 160 ? '…' : ''}</li>`).join('')}</ul>`
-        : `<p class="notice">No contributions yet. Open any <a href="/dictionary">dictionary entry</a> and tap ❌ or ✅ to start.</p>`}`;
-    $('[data-me-desk]').hidden = !(me.roles.length || me.staff?.length);
+      const k = me.contributions;
+    $('[data-me-contrib]').innerHTML = `<div class="contrib-stats"><div><b>${k.submitted}</b>sent</div><div><b>${k.accepted}</b>accepted</div>${k.partial ? `<div><b>${k.partial}</b>partly accepted</div>` : ''}<div><b>${k.points}</b>points</div><div><b>${(k as unknown as { votes?: number }).votes ?? 0}</b>votes cast</div></div>`;
+    const desk = !!(me.roles.length || me.staff?.length);
+    $('[data-me-desk]').hidden = !desk;
+    setHint({ name: me.profile.name || c.name, picture: me.profile.avatar || c.picture, desk });
+    MY.contributor = me.profile.contributor;
     renderData(me.deletionRequest);
+    loadPosts();
+  }
+
+  /* ---------- my submissions ---------- */
+  const MY = { contributor: '', items: [] as MyPost[], filter: 'all', needed: 3 };
+  const STATUS_LABEL: Record<string, string> = { pending: 'Waiting for review', accepted: 'Accepted', partial: 'Partly accepted', rejected: 'Not accepted', withdrawn: 'Withdrawn', duplicate: 'Joined with an earlier suggestion' };
+  const VOTE_LABEL: Record<string, string> = { approve: 'approve', partial: 'partly approve', reject: 'not accepted' };
+  const ACTION_LABEL: Record<string, string> = { submitted: 'Sent', edited: 'You changed it', withdrawn: 'You withdrew it', appeal: 'You asked for a second look', 'possible-duplicate': 'Looks similar to another suggestion',
+    'not-duplicate': 'Checked: not a duplicate', duplicate: 'Joined with an earlier suggestion', 'duplicate-joined': 'A similar suggestion was joined into this one', hidden: 'Hidden by a moderator', unhidden: 'Shown again',
+    'added-to-session': 'Added to a review session', 'moderator-assigned': 'A moderator was assigned', escalated: 'Handed to the super admin to decide',
+    'signoff.approve': 'A reviewer approved', 'signoff.partial': 'A reviewer partly approved', 'signoff.reject': 'A reviewer did not accept',
+    'decided.accepted': 'Decided: accepted', 'decided.partial': 'Decided: partly accepted', 'decided.rejected': 'Decided: not accepted' };
+  const FILTERS: [string, string, (p: MyPost) => boolean][] = [
+    ['all', 'All', () => true], ['pending', 'Waiting', (p) => p.status === 'pending'], ['done', 'Accepted', (p) => p.status === 'accepted' || p.status === 'partial'],
+    ['rejected', 'Not accepted', (p) => p.status === 'rejected'], ['other', 'Withdrawn or joined', (p) => p.status === 'withdrawn' || p.status === 'duplicate'],
+  ];
+  const where = (t: string) => (t === 'new' ? 'New suggestion' : t.replace(/^(facts|dictionary)\//, ''));
+  const thumbs = (fs: F[]) => fs.length ? `<div class="thumbs">${fs.map((f) => f.type.startsWith('image/') ? `<a href="${esc(f.url)}" target="_blank" rel="noopener"><img src="${esc(f.url)}" alt="${esc(f.name)}" loading="lazy"></a>` : `<a href="${esc(f.url)}" target="_blank" rel="noopener">📄 ${esc(f.name)}</a>`).join('')}</div>` : '';
+
+  async function loadPosts() {
+    const r = await post('/api/my', { op: 'list' });
+    if (!r.ok) { $('[data-me-posts]').innerHTML = `<p class="notice">${esc(r.error ?? 'Could not load your submissions.')}</p>`; return; }
+    MY.items = r.items as MyPost[]; MY.needed = Number(r.needed ?? 3);
+    renderPrefs(r.prefs as { mail: string; news: boolean });
+    renderPosts();
+  }
+  function renderPosts() {
+    $('[data-post-filters]').innerHTML = FILTERS.map(([k, l, f]) => `<button type="button" class="chip-btn" aria-pressed="${MY.filter === k}" data-f="${k}">${l} (${MY.items.filter(f).length})</button>`).join('');
+    const f = FILTERS.find((x) => x[0] === MY.filter)![2];
+    const list = MY.items.filter(f);
+    $('[data-me-posts]').innerHTML = !MY.items.length ? `<p class="notice">No submissions yet. Open any <a href="/dictionary">dictionary entry</a> and tap ❌ or ✅ to start.</p>`
+      : !list.length ? '<p class="notice">Nothing here.</p>' : list.map(postCard).join('');
+  }
+  function postCard(p: MyPost) {
+    const link = p.target === 'new' ? '' : `/${esc(p.target)}#talk`;
+    const progress = p.status === 'pending' ? `<p class="prog"><b>${p.signoffs.length} of ${MY.needed}</b> reviews done${p.place ? ` · number ${p.place} of ${p.queueLength} in the queue (first in, first out)` : ''}${p.appeal ? ' · second look' : ''}</p>` : '';
+    const reviews = p.signoffs.length ? `<ol class="revs">${p.signoffs.map((x) => `<li>${esc(VOTE_LABEL[x.v] ?? x.v)}${x.note ? `: ${esc(x.note)}` : ''} <span class="notice">${date(x.at)}</span></li>`).join('')}</ol>` : '';
+    return `<article class="card post s-${esc(p.status)}" data-post="${esc(p.id)}">
+      <p class="post-top"><span class="nom-status s-${p.status === 'accepted' || p.status === 'partial' ? 'approved' : p.status === 'rejected' ? 'rejected' : p.status === 'pending' ? 'pending' : 'needs-info'}">${esc(STATUS_LABEL[p.status] ?? p.status)}</span>
+        ${p.hidden ? '<span class="nom-status s-rejected">Hidden</span>' : ''} <span class="notice">#${esc(p.id)} · ${esc(p.kind)} · ${date(p.submitted)} · ${link ? `<a href="${link}">${esc(where(p.target))}</a>` : esc(where(p.target))}</span></p>
+      ${progress}
+      <p class="post-text">${esc(p.text).replace(/\n/g, '<br>')}</p>
+      ${p.links.length ? `<p class="notice">${p.links.map((l, i) => `<a href="${esc(l)}" rel="nofollow noopener" target="_blank">link ${i + 1}</a>`).join(' · ')}</p>` : ''}
+      ${thumbs(p.files)}
+      ${p.status === 'pending' ? `<p class="notice">Votes from the community: ▲ ${p.votes.up} ▼ ${p.votes.down}</p>` : ''}
+      ${p.note ? `<p class="nom-note"><b>Reviewers' note:</b> ${esc(p.note)}</p>` : ''}
+      ${p.hidden && p.hiddenNote ? `<p class="nom-note"><b>Moderator:</b> ${esc(p.hiddenNote)}</p>` : ''}
+      ${p.duplicateOf ? `<p class="notice">Joined with suggestion #${esc(p.duplicateOf)}. If it is accepted, you are credited too.</p>` : ''}
+      ${p.applied === 'applied' ? '<p class="notice">✅ Now part of the entry.</p>' : p.applied === 'pr' ? '<p class="notice">Being added to the entry.</p>' : ''}
+      ${p.appeal ? `<p class="nom-note"><b>Your request for a second look</b> (${date(p.appeal.at)}): ${esc(p.appeal.text)}</p>${thumbs(p.appeal.files)}` : ''}
+      ${reviews ? `<details><summary>Reviews so far</summary>${reviews}</details>` : ''}
+      <details><summary>Full history</summary><ol class="hist">${p.history.map((h) => `<li><span class="notice">${new Date(h.at).toLocaleString()}</span> · ${esc(ACTION_LABEL[h.action] ?? h.action)}${h.note ? `: ${esc(h.note)}` : ''}</li>`).join('')}</ol></details>
+      <div class="post-actions">
+        ${p.canEdit ? `<button type="button" class="btn" data-act="edit">Change it</button><button type="button" class="btn" data-act="withdraw">Withdraw</button>` : ''}
+        ${p.canAppeal ? `<button type="button" class="btn" data-act="appeal">Ask for a second look</button>` : ''}
+      </div>
+      <div data-post-form></div>
+    </article>`;
+  }
+  const FILE_FIELD = (label: string, accept: string, required = false) => `<label>${label}<input type="file" name="files" multiple accept="${accept}" ${required ? 'required' : ''}></label><div class="thumbs" data-preview></div>`;
+  function wirePreview(form: HTMLElement) {
+    const input = form.querySelector<HTMLInputElement>('input[type=file]'); const prev = form.querySelector<HTMLElement>('[data-preview]');
+    input?.addEventListener('change', () => { if (prev) prev.innerHTML = [...(input.files ?? [])].map((f) => f.type.startsWith('image/') ? `<img src="${URL.createObjectURL(f)}" alt="">` : `📄 ${esc(f.name)}`).join(''); });
+  }
+  $('[data-post-filters]').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-f]'); if (b) { MY.filter = b.dataset.f!; renderPosts(); } });
+  $('[data-me-posts]').addEventListener('click', async (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLElement>('[data-act]'); if (!btn) return;
+    const card = btn.closest<HTMLElement>('[data-post]')!; const p = MY.items.find((x) => x.id === card.dataset.post)!; const box = card.querySelector<HTMLElement>('[data-post-form]')!;
+    const act = btn.dataset.act;
+    if (act === 'withdraw') {
+      if (!confirm('Withdraw this suggestion? Reviewers will no longer see it. You cannot undo this.')) return;
+      const r = await post('/api/my', { op: 'withdraw', id: p.id, reason: '' });
+      status.textContent = r.ok ? 'Withdrawn.' : r.error ?? 'Could not withdraw.'; if (r.ok) loadPosts(); return;
+    }
+    if (act === 'edit') {
+      box.innerHTML = `<form class="post-form" data-edit>
+        ${p.signoffs.length ? `<p class="notice">${p.signoffs.length} reviewer(s) already looked at this. Changing it clears their reviews (they stay in the history) and it is reviewed again.</p>` : ''}
+        <label>Your words<textarea name="text" rows="6" minlength="10" maxlength="5000" required>${esc(p.text)}</textarea></label>
+        <label>Links (one per line)<textarea name="links" rows="2">${esc(p.links.join('\n'))}</textarea></label>
+        ${p.files.length ? `<fieldset><legend>Pictures attached</legend>${p.files.map((f, i) => `<label class="keep"><input type="checkbox" name="keep" value="${i}" checked> Keep ${esc(f.name)}</label>`).join('')}</fieldset>` : ''}
+        ${FILE_FIELD('Add pictures (optional, up to 6, 10 MB each)', 'image/jpeg,image/png,image/webp,image/gif')}
+        <p><button class="btn primary">Save changes</button> <button type="button" class="btn" data-cancel>Cancel</button></p></form>`;
+    }
+    if (act === 'appeal') {
+      box.innerHTML = `<form class="post-form" data-appeal>
+        <p>You can ask for a second look <b>once</b>. New reviewers (not the ones who decided before) will look again. Please attach <b>proof</b>: a photo or PDF of the page, verse or source that shows you are right.</p>
+        <label>What did the reviewers miss?<textarea name="text" rows="5" minlength="20" maxlength="3000" required></textarea></label>
+        ${FILE_FIELD('Proof (required: photos or a PDF, up to 6, 10 MB each)', 'image/jpeg,image/png,image/webp,image/gif,application/pdf', true)}
+        <p><button class="btn primary">Send my request</button> <button type="button" class="btn" data-cancel>Cancel</button></p></form>`;
+    }
+    const form = box.querySelector<HTMLFormElement>('form'); if (!form) return;
+    wirePreview(form);
+    form.querySelector('[data-cancel]')?.addEventListener('click', () => { box.innerHTML = ''; });
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault(); const fd = new FormData(form); const sb = form.querySelector<HTMLButtonElement>('button.primary')!; sb.disabled = true;
+      try {
+        const chosen = [...(form.querySelector<HTMLInputElement>('input[type=file]')?.files ?? [])];
+        status.textContent = chosen.length ? 'Uploading…' : 'Saving…';
+        let up: Uploaded[] = [];
+        if (act === 'edit') {
+          const keep = new Set(fd.getAll('keep').map(String));
+          const kept = p.files.filter((_, i) => keep.has(String(i))).map((f) => ({ path: f.path, name: f.name, type: f.type, size: 0 }));
+          up = await uploadMine(chosen, 'subs', MY.contributor);
+          const r = await post('/api/my', { op: 'edit', id: p.id, text: String(fd.get('text') ?? ''), links: String(fd.get('links') ?? '').split(/\s+/).filter(Boolean).slice(0, 5), files: [...kept, ...up].slice(0, 6) });
+          if (!r.ok) throw new Error(r.error ?? 'Could not save.');
+          status.textContent = r.clearedSignoffs ? 'Saved. It will be reviewed again.' : 'Saved.';
+        } else {
+          if (!chosen.length) throw new Error('Please attach proof.');
+          up = await uploadMine(chosen, 'appeals', MY.contributor);
+          const r = await post('/api/my', { op: 'appeal', id: p.id, text: String(fd.get('text') ?? ''), files: up });
+          if (!r.ok) throw new Error(r.error ?? 'Could not send.');
+          status.textContent = 'Sent. It is back in the review queue.';
+        }
+        loadPosts();
+      } catch (err) { status.textContent = (err as Error).message; sb.disabled = false; }
+    });
+  });
+
+  function renderPrefs(pr: { mail: string; news: boolean }) {
+    const box = $('[data-me-prefs]');
+    box.innerHTML = `<fieldset class="prefs"><legend><b>Emails about my submissions, reviews and nominations</b></legend>
+      <label><input type="radio" name="mail" value="each" ${pr.mail === 'each' ? 'checked' : ''}> Each time something happens</label>
+      <label><input type="radio" name="mail" value="weekly" ${pr.mail === 'weekly' ? 'checked' : ''}> One email a week with everything</label>
+      <label><input type="radio" name="mail" value="none" ${pr.mail === 'none' ? 'checked' : ''}> No emails</label></fieldset>
+      <label class="prefs-news"><input type="checkbox" name="news" ${pr.news ? 'checked' : ''}> Send me the weekly update: what the community approved and how it is growing</label>
+      <p class="notice" data-prefs-msg role="status"></p>`;
+    box.querySelectorAll('input').forEach((i) => i.addEventListener('change', async () => {
+      const mail = (box.querySelector('input[name=mail]:checked') as HTMLInputElement)?.value; const news = (box.querySelector('input[name=news]') as HTMLInputElement).checked;
+      const r = await post('/api/my', { op: 'prefs', mail, news });
+      box.querySelector('[data-prefs-msg]')!.textContent = r.ok ? 'Saved.' : r.error ?? 'Could not save.';
+    }));
   }
 
   function renderData(d: Me['deletionRequest']) {
@@ -212,7 +364,11 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
     status.textContent = ''; renderMe(r as unknown as Me, c);
   }
 
-  $('[data-me-signout]').addEventListener('click', signOut);
+  if (new URLSearchParams(location.search).has('join')) {
+    $('[data-signin-title]').textContent = 'Join Sanatan Facts'; $('[data-join-note]').hidden = false;
+    $('[data-signin-lede]').textContent = 'Create your free account with Google or your email address.';
+  }
+  $('[data-me-signout]').addEventListener('click', () => signOut('/'));
   currentUser().then((now) => (now ? load(now) : requireSignIn($('[data-me-btn]')).then(load))).catch(() => {});
 
   // ----- nomination form -----

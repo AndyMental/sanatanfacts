@@ -3,7 +3,7 @@
  * Server-only. Emails live in Postgres (Better Auth) and, for nominees, in email:{c}; never in public data.
  */
 import { createHash } from 'node:crypto';
-import { redis, contributorId } from './store';
+import { redis, contributorId, bump } from './store';
 import { db } from './better-auth';
 import type { Who } from './auth';
 import type { Invite, Role } from './roles';
@@ -24,7 +24,7 @@ export async function claimInvite(who: Who) {
   await redis(
     ['DEL', k], ['SET', `profile:${who.contributor}`, JSON.stringify(prof)],
     ...(roles.length ? [['SADD', `roles:${who.contributor}`, ...roles]] : []),
-    ...roles.map((r: Role) => ['SADD', `role:${r}`, who.contributor]),
+    ...roles.map((r: Role) => ['SADD', `role:${r}`, who.contributor]), ...roles.map((r: Role) => bump(`new_${r}`)),
     ['LPUSH', 'audit', JSON.stringify({ ts: new Date().toISOString(), actor: who.contributor, action: 'invite.claimed', subject: `roles:${roles.join(',')}`, note: `invited by ${inv.by}` })],
   );
   return roles;

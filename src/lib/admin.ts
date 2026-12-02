@@ -10,9 +10,10 @@
 import { randomUUID } from 'node:crypto';
 import { z } from 'zod';
 import { whoFrom, type Who } from './auth';
-import { redis, storeReady, type Submission } from './store';
+import { redis, storeReady, withStep, bump, type Submission } from './store';
+import { tell } from './flow';
 import { claimInvite } from './people';
-import { permissions, isAdminEmail, pointsFor, tally, type AnyRole, type AuditEntry, type Drive, type Nomination, type Permissions, type Profile, type Role, type Signoff, type Vote } from './roles';
+import { permissions, isAdminEmail, pointsFor, tally, SIGNOFFS_NEEDED, type AnyRole, type AuditEntry, type Drive, type Nomination, type Permissions, type Profile, type Role, type Signoff, type Vote } from './roles';
 
 export type AdminSub = Submission & { decidedAt?: string; decidedBy?: string; drive?: string };
 export type Access = { who: Who } & Omit<Permissions, 'canSeePrivate'> & { canSeePrivate: boolean };
@@ -73,9 +74,9 @@ export async function guard<T extends z.ZodTypeAny>(request: Request, schema: T,
 /* ---------------- audit ---------------- */
 export const auditCmds = (a: Access, action: string, subject: string, note?: string): (string | number)[][] => {
   const e: AuditEntry = { ts: new Date().toISOString(), actor: a.who.contributor, action, subject, ...(note ? { note: note.slice(0, 500) } : {}) };
-  return [['LPUSH', 'audit', JSON.stringify(e)], ['LTRIM', 'audit', 0, 4999]];
+  return [['LPUSH', 'audit', JSON.stringify(e)], ['LTRIM', 'audit', 0, 19999]];
 };
-export async function readAudit(n = 5000): Promise<AuditEntry[]> {
+export async function readAudit(n = 20000): Promise<AuditEntry[]> {
   const [rows] = await redis<string[]>(['LRANGE', 'audit', 0, n - 1]);
   return (rows ?? []).map((r) => { try { return JSON.parse(r) as AuditEntry; } catch { return null; } }).filter((x): x is AuditEntry => !!x);
 }
@@ -171,8 +172,17 @@ export async function decideSubs(a: Access, ids: string[], status: Decision, not
   const now = new Date();
   const cmds: (string | number)[][] = [];
   for (const s of subs) {
-    const next: AdminSub = { ...s, status, note, decidedAt: now.toISOString(), decidedBy: a.who.contributor, ...(drive ? { drive } : {}) };
-    cmds.push(['SET', `sub:${s.id}`, JSON.stringify(next)], ['LREM', 'queue:pending', 0, s.id], ['ZADD', 'decided', now.getTime(), s.id]);
+    const next: AdminSub = withStep({ ...s, status, note, decidedAt: now.toISOString(), decidedBy: a.who.contributor, escalated: undefined, ...(drive ? { drive } : {}) },
+      a.who.contributor, `decided.${status}`, `${how === 'override' ? 'super admin override' : `${SIGNOFFS_NEEDED} reviewer sign-offs`}: ${note}`);
+    cmds.push(['SET', `sub:${s.id}`, JSON.stringify(next)], ['LREM', 'queue:pending', 0, s.id], ['ZADD', 'decided', now.getTime(), s.id], bump('decided'), bump(status));
+    // people whose duplicate suggestions were joined into this one share the credit (endorse-level points)
+    if (status !== 'rejected' && s.status === 'pending') {
+      const [dupIds] = await redis<string[]>(['SMEMBERS', `dupsOf:${s.id}`]);
+      for (const d of await subsById(dupIds ?? [])) {
+        const dp = pointsFor('endorse', 'accepted');
+        cmds.push(['HINCRBY', `user:${d.contributor}`, 'points', dp], ['ZINCRBY', 'leaderboard', dp, d.contributor]);
+      }
+    }
     if (s.status !== status) {
       cmds.push(['HINCRBY', `user:${s.contributor}`, status, 1]);
       if (s.status !== 'pending') cmds.push(['HINCRBY', `user:${s.contributor}`, s.status, -1]);
@@ -189,13 +199,15 @@ export async function decideSubs(a: Access, ids: string[], status: Decision, not
 /** A reviewer's sign-off. Decides the submission when enough reviewers agree. */
 export async function signOff(a: Access, ids: string[], v: Vote, note: string, drive?: string) {
   // reviewers never sign off their own submissions
-  const subs = (await subsById(ids)).filter((s) => s.status === 'pending' && !s.hidden && s.contributor !== a.who.contributor);
+  const subs = (await subsById(ids)).filter((s) => s.status === 'pending' && !s.hidden && s.contributor !== a.who.contributor && !(s.pastReviewers ?? []).includes(a.who.contributor));
   const at = new Date().toISOString();
   const decided: { id: string; status: Decision }[] = [];
   for (const s of subs) {
     const signoffs: Record<string, Signoff> = { ...(s.signoffs ?? {}), [a.who.contributor]: { v, note, at, ...(drive ? { drive } : {}) } };
-    await redis(['SET', `sub:${s.id}`, JSON.stringify({ ...s, signoffs })], ...auditCmds(a, `signoff.${v}`, `sub:${s.id}`, note));
+    const next = withStep({ ...s, signoffs }, a.who.contributor, `signoff.${v}`, note);
+    await redis(['SET', `sub:${s.id}`, JSON.stringify(next)], bump('signoffs'), ...auditCmds(a, `signoff.${v}`, `sub:${s.id}`, note));
     const out = tally(signoffs);
+    if (!out) await tell.signoff(s, Object.keys(signoffs).length).catch(() => {});
     if (out) {
       const want = out === 'rejected' ? 'reject' : out === 'partial' ? ['approve', 'partial'] : 'approve';
       const notes = Object.values(signoffs).filter((x) => (Array.isArray(want) ? want.includes(x.v) : x.v === want)).map((x) => x.note).filter(Boolean);
@@ -211,13 +223,32 @@ export async function hideSubs(a: Access, ids: string[], hidden: boolean, note: 
   const subs = await subsById(ids);
   const cmds: (string | number)[][] = [];
   for (const s of subs) {
-    cmds.push(['SET', `sub:${s.id}`, JSON.stringify({ ...s, hidden, hiddenBy: a.who.contributor, hiddenNote: note })]);
+    cmds.push(['SET', `sub:${s.id}`, JSON.stringify(withStep({ ...s, hidden, hiddenBy: a.who.contributor, hiddenNote: note }, a.who.contributor, hidden ? 'hidden' : 'unhidden', note))]);
+    if (hidden && !s.hidden) await tell.hidden(s, note).catch(() => {});
     if (hidden) cmds.push(['LREM', 'queue:pending', 0, s.id]);
     else if (s.status === 'pending') cmds.push(['LREM', 'queue:pending', 0, s.id], ['RPUSH', 'queue:pending', s.id]);
     cmds.push(...auditCmds(a, hidden ? 'submission.hide' : 'submission.unhide', `sub:${s.id}`, note));
   }
   if (cmds.length) await redis(...cmds);
   return subs.map((s) => s.id);
+}
+
+/** Join a duplicate into an earlier submission (one reviewer or moderator confirmation is enough), or dismiss the match. */
+export async function markDuplicate(a: Access, id: string, of: string | null, note: string) {
+  const [s, o] = await subsById(of ? [id, of] : [id]).then((r) => [r.find((x) => x.id === id), of ? r.find((x) => x.id === of) : undefined]);
+  if (!s) return { error: 'Submission not found' };
+  if (!of) {
+    await redis(['SET', `sub:${s.id}`, JSON.stringify(withStep({ ...s, dups: [] }, a.who.contributor, 'not-duplicate', note))], ...auditCmds(a, 'submission.not-duplicate', `sub:${s.id}`, note));
+    return { done: s.id };
+  }
+  if (!o || o.id === s.id) return { error: 'The earlier submission was not found' };
+  if (s.status !== 'pending') return { error: 'Only items waiting for review can be joined.' };
+  const next = withStep({ ...s, status: 'duplicate' as const, duplicateOf: o.id, note, decidedAt: new Date().toISOString(), decidedBy: a.who.contributor }, a.who.contributor, 'duplicate', `of ${o.id}: ${note}`);
+  await redis(['SET', `sub:${s.id}`, JSON.stringify(next)], ['LREM', 'queue:pending', 0, s.id], ['SADD', `dupsOf:${o.id}`, s.id],
+    ['SET', `sub:${o.id}`, JSON.stringify(withStep(o, a.who.contributor, 'duplicate-joined', `${s.id} joined into this`))], bump('duplicates'),
+    ...auditCmds(a, 'submission.duplicate', `sub:${s.id}`, `of ${o.id}: ${note}`));
+  await tell.duplicate(s, o.id, note).catch(() => {});
+  return { done: s.id };
 }
 
 /** Assign submissions to a drive (adds them to its targets and tags each submission). */
@@ -227,7 +258,7 @@ export async function assignSubs(a: Access, ids: string[], driveId: string) {
   const subs = await subsById(ids);
   const targets = [...new Set([...d.targets, ...subs.map((s) => s.id)])].slice(0, 500);
   const cmds: (string | number)[][] = [['SET', `event:${d.id}`, JSON.stringify({ ...d, targets })]];
-  for (const s of subs) cmds.push(['SET', `sub:${s.id}`, JSON.stringify({ ...s, drive: d.id })]);
+  for (const s of subs) cmds.push(['SET', `sub:${s.id}`, JSON.stringify(withStep({ ...s, drive: d.id }, a.who.contributor, 'added-to-session', d.title))]);
   cmds.push(...auditCmds(a, 'drive.assign', `event:${d.id}`, `${subs.length} submission(s): ${subs.map((s) => s.id).join(', ')}`.slice(0, 500)));
   await redis(...cmds);
   return subs.map((s) => s.id);
@@ -243,7 +274,7 @@ export async function grantCmds(contributor: string, roles: Role[], fallback: { 
   if (!prof.languages?.length && fallback.languages?.length) prof.languages = fallback.languages;
   const cmds: (string | number)[][] = [['SET', `profile:${contributor}`, JSON.stringify(prof)]];
   if (roles.length) cmds.push(['SADD', `roles:${contributor}`, ...roles]);
-  for (const r of roles) cmds.push(['SADD', `role:${r}`, contributor]);
+  for (const r of roles) cmds.push(['SADD', `role:${r}`, contributor], bump(`new_${r}`));
   return cmds;
 }
 export async function revokeCmds(contributor: string, role: AnyRole) {

@@ -12,6 +12,7 @@ import { SITE } from '../../site.config';
 const views = [
   ['overview', 'Overview', 'info', 'manage'], ['submissions', 'Submissions', 'chat', 'any'], ['nominations', 'Nominations', 'verified', 'manage'],
   ['people', 'People & roles', 'tradition', 'manage'], ['drives', 'Review sessions', 'scripture', 'any'], ['promote', 'Promote', 'megaphone', 'market'],
+  ['flags', 'Reported posts', 'info', 'manage'],
   ['ideas', 'Ideas', 'lightbulb', 'market'], ['requests', 'Data requests', 'trash', 'purge'], ['reports', 'Reports', 'academia', 'manage'],
   ['audit', 'Audit log', 'reference', 'manage'],
 ] as const;
@@ -64,7 +65,7 @@ const views = [
         <label>Entry<input name="entry" list="dl-entries" placeholder="facts/… or dictionary/…" /></label>
         <label>Channel<select name="channel"><option value="">All</option><option>web</option><option>email</option><option>whatsapp</option></select></label>
         <label>Age<select name="age"><option value="">Any</option><option value="7">Under 7 days</option><option value="30">7–30 days</option><option value="31">Over 30 days</option></select></label>
-        <label>Status<select name="status"><option value="">Any</option><option>pending</option><option>accepted</option><option>partial</option><option>rejected</option></select></label>
+        <label>Status<select name="status"><option value="">Any</option><option value="turn">My turn (oldest first)</option><option value="mine">Mine to moderate</option><option value="escalated">Escalated</option><option value="dups">Possible duplicates</option><option value="appeal">Second look</option><option>pending</option><option>accepted</option><option>partial</option><option>rejected</option><option>duplicate</option><option>withdrawn</option><option value="hidden">hidden</option></select></label>
         <label>Session<select name="drive"><option value="">Any</option><option value="-">Not assigned</option></select></label>
         <label class="grow">Search<input name="q" placeholder="Text, contributor, id" /></label>
         <datalist id="dl-entries"></datalist>
@@ -76,8 +77,16 @@ const views = [
         <input data-bulk-note placeholder="Your reason (shown publicly once decided)" aria-label="Reason" /><button class="b primary" data-bulk-signoff>Sign off selected</button></span>
         <span class="bulk-g" data-manage-only><button class="b danger" data-bulk-hide>Hide selected</button></span>
       </div>
+      <p class="muted small">First in, first out: items are numbered by arrival. Reviewers sign off the oldest ones first (● marks your turn); moderators can take any item in a review session. Duplicates need one confirmation, not three.</p>
       <div class="table-wrap"><table class="t" data-sub-table></table></div>
       <p class="muted small" data-sub-count></p>
+    </section>
+
+    <section data-view="flags" hidden>
+      <header class="vh"><h1>Reported posts</h1>
+        <div class="seg"><button class="b" data-flag-scope="open" aria-pressed="true">Open</button><button class="b" data-flag-scope="all" aria-pressed="false">Done</button></div></header>
+      <p class="muted small">Signed-in people report posts and pictures here. Three reports hide a post until a moderator decides. Every action is logged and the reporter is told the outcome.</p>
+      <div data-flags></div>
     </section>
 
     <section data-view="nominations" hidden>

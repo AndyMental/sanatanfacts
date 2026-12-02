@@ -21,6 +21,15 @@ export async function redis<T = unknown>(...cmds: Cmd[]): Promise<T[]> {
   return out.map((x) => { if (x.error) throw new Error(x.error); return x.result as T; });
 }
 
+export type SubStatus = 'pending' | 'accepted' | 'partial' | 'rejected' | 'withdrawn' | 'duplicate';
+export type FileRef = { path: string; name: string; type: string; size: number };
+export type DupHit = { id: string; score: number; why: string[] };
+export type HistoryStep = { at: string; by: string; action: string; note?: string };
+
+/** Append a step to an item's history (kept to the last 100 steps). */
+export const withStep = <T extends { history?: HistoryStep[] }>(s: T, by: string, action: string, note?: string): T =>
+  ({ ...s, history: [...(s.history ?? []), { at: new Date().toISOString(), by, action, ...(note ? { note: note.slice(0, 500) } : {}) }].slice(-100) });
+
 export const KINDS = ['correction', 'insight', 'source', 'endorse', 'new-fact', 'new-term', 'sighting'] as const;
 export type Kind = (typeof KINDS)[number];
 export type Channel = 'web' | 'email' | 'whatsapp';
@@ -28,7 +37,22 @@ export type Channel = 'web' | 'email' | 'whatsapp';
 export type Submission = {
   id: string; v: 1; channel: Channel; contributor: string; name: string; avatar: string;
   target: string; kind: Kind; text: string; links: string[]; fields: Record<string, string>;
-  submitted: string; status: 'pending' | 'accepted' | 'partial' | 'rejected'; note?: string;
+  submitted: string; status: SubStatus; note?: string;
+  /** images / proof attached by the contributor (private Blob store, served by /api/file) */
+  files?: FileRef[];
+  /** moderator who watches this item (assigned first-in-first-out when it arrives) */
+  moderator?: string;
+  /** possible duplicates found by the duplicate check, and the item this one was merged into */
+  dups?: DupHit[]; dupChecked?: boolean; duplicateOf?: string;
+  /** a second look asked for after "not accepted": once per post, with proof attached */
+  appeal?: { at: string; text: string; files: FileRef[]; round: number };
+  /** reviewers who decided an earlier round (they do not sign off the appeal round) */
+  pastReviewers?: string[];
+  /** stuck items handed to the super admin */
+  escalated?: { at: string; reason: string };
+  agedAlerted?: boolean;
+  /** every step this item went through, oldest first (traceability) */
+  history?: HistoryStep[];
   /** review workflow (desk only; never public): reviewer sign-offs, moderation, and applying to the content */
   signoffs?: Record<string, { v: 'approve' | 'partial' | 'reject'; note: string; at: string; drive?: string }>;
   hidden?: boolean; hiddenBy?: string; hiddenNote?: string;
@@ -47,10 +71,15 @@ export async function rateLimited(contributor: string, limit = 15, windowSec = 3
 }
 
 export async function addSubmission(s: Omit<Submission, 'id' | 'v' | 'submitted' | 'status'>) {
-  const sub: Submission = { ...s, id: randomUUID().slice(0, 8), v: 1, submitted: new Date().toISOString(), status: 'pending' };
+  const base: Submission = { ...s, id: randomUUID().slice(0, 8), v: 1, submitted: new Date().toISOString(), status: 'pending' };
+  const sub = withStep(base, s.contributor, 'submitted', `by ${s.channel}`);
   await redis(
     ['SET', `sub:${sub.id}`, JSON.stringify(sub)],
     ['RPUSH', 'queue:pending', sub.id],
+    ['LPUSH', `subs:by:${sub.contributor}`, sub.id],
+    ...(sub.files ?? []).map((f) => ['SET', `filesub:${f.path}`, sub.id] as Cmd),
+    ['HINCRBY', `stats:${weekKey()}`, 'submitted', 1],
+    ['LPUSH', 'audit', JSON.stringify({ ts: sub.submitted, actor: sub.contributor, action: 'submission.new', subject: `sub:${sub.id}`, note: `${sub.kind} on ${sub.target} (${sub.channel})` })],
     ['LPUSH', `talk:${sub.target}`, sub.id], ['LTRIM', `talk:${sub.target}`, 0, 199],
     ['LPUSH', 'recent', sub.id], ['LTRIM', 'recent', 0, 199],
     ['HSET', `user:${sub.contributor}`, 'name', sub.name, 'avatar', sub.avatar],
@@ -65,16 +94,30 @@ export async function getSubs(ids: string[]): Promise<Submission[]> {
   return vals.filter(Boolean).map((v) => JSON.parse(v!));
 }
 
+/** Monday (UTC) of this week, YYYY-MM-DD: the key for weekly traction counters `stats:{week}`. */
+export const weekKey = (t: number | string | Date = Date.now()) => {
+  const d = new Date(t); const day = (d.getUTCDay() + 6) % 7;
+  d.setUTCHours(0, 0, 0, 0); d.setUTCDate(d.getUTCDate() - day);
+  return d.toISOString().slice(0, 10);
+};
+export const bump = (field: string, by = 1): Cmd => ['HINCRBY', `stats:${weekKey()}`, field, by];
+
 /** The public Discussion of an entry: decided posts only. New posts stay hidden until reviewers decide them. */
 export async function talkFor(target: string, n = 50) {
   const [ids] = await redis<string[]>(['LRANGE', `talk:${target}`, 0, 199]);
-  return (await getSubs(ids)).filter((s) => s.status !== 'pending' && !s.hidden).slice(0, n);
+  return (await getSubs(ids)).filter((s) => ['accepted', 'partial', 'rejected'].includes(s.status) && !s.hidden).slice(0, n);
+}
+/** Posts still waiting for review on an entry: shown to signed-in people only, labelled "awaiting review", for voting. */
+export async function pendingFor(target: string, n = 50) {
+  const [ids] = await redis<string[]>(['LRANGE', `talk:${target}`, 0, 199]);
+  return (await getSubs(ids)).filter((s) => s.status === 'pending' && !s.hidden).slice(0, n);
 }
 
 /** Public view: never includes private identifiers. */
 export const publicSub = (s: Submission) => ({
   id: s.id, channel: s.channel, contributor: s.contributor, name: s.name, avatar: s.avatar, target: s.target,
   kind: s.kind, text: s.text, links: s.links, fields: s.fields, submitted: s.submitted, status: s.status, note: s.note ?? null,
+  files: (s.files ?? []).map((f) => ({ name: f.name, type: f.type, url: `/api/file?p=${encodeURIComponent(f.path)}` })),
 });
 
 /* ---------- votes: one per contributor per item; dir = 1 (up) or -1 (down) ---------- */
@@ -87,6 +130,9 @@ export async function vote(item: string, contributor: string, dir: 1 | -1 | 0) {
   if (p === -1) cmds.push(['HINCRBY', `tally:${item}`, 'down', -1]);
   if (dir === 1) cmds.push(['HINCRBY', `tally:${item}`, 'up', 1]);
   if (dir === -1) cmds.push(['HINCRBY', `tally:${item}`, 'down', 1]);
+  if (!p && dir) cmds.push(['HINCRBY', `user:${contributor}`, 'votes', 1], bump('votes'));
+  if (p && !dir) cmds.push(['HINCRBY', `user:${contributor}`, 'votes', -1]);
+  cmds.push(['LPUSH', 'audit:votes', JSON.stringify({ ts: new Date().toISOString(), actor: contributor, action: 'vote', subject: item, note: String(dir) })], ['LTRIM', 'audit:votes', 0, 19999]);
   await redis(...cmds);
   return tallies([item]).then((t) => t[item]);
 }

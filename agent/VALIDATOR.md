@@ -84,7 +84,7 @@ git add docs/agendas && git commit -m "review(agenda): drive agenda <date> (<n> 
 Finish with a short summary for the coordinator: items by group, and which languages are needed.
 
 ## Step 3b (apply mode): Read the decisions
-Read the decisions file (`queue.json` in the GitHub workflow: `items[]` with id, target, kind, text, links, fields,
+Read the decisions file (`queue.json`, saved by the nightly scheduled task from `https://sanatanfacts.online/api/apply`: `items[]` with id, target, kind, text, links, fields,
 status = accepted | partial, note = the reviewers' combined reason, reviewers = who signed off). Each was decided on the
 review desk by 3 reviewer sign-offs or the super admin. Apply only those. If a decision cannot be applied cleanly (the entry changed since, or the edit breaks the schema), skip it
 and list it in your summary for the coordinator.
@@ -117,5 +117,5 @@ The decision is already recorded on the desk. Do not run `scripts/queue.mjs deci
 ```
 npm run build
 ```
-If the build fails, fix your own edits (never the contributor's intent) until it passes. In the GitHub workflow do not push: the workflow opens the pull request. Run locally, push only if asked.
+If the build fails, fix your own edits (never the contributor's intent) until it passes. As the nightly scheduled task: push a branch named `apply/<YYYY-MM-DD>` and open a pull request whose body lists every applied submission as `(sub <id>)`; never push to main. Run locally, push only if asked.
 Finish with a short summary: applied / accepted / partial / rejected / skipped.

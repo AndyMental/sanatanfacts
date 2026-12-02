@@ -24,7 +24,7 @@ const Body = z.discriminatedUnion('op', [
   z.object({ credential: Cred, op: z.literal('idea.add'), text: z.string().trim().min(10).max(4000), files: z.array(File).max(10).default([]) }),
   z.object({ credential: Cred, op: z.literal('idea.status'), id: Id, status: z.enum(['new', 'planned', 'done', 'declined']), note: z.string().trim().max(1000).default('') }),
   z.object({ credential: Cred, op: z.literal('proof.list') }),
-  z.object({ credential: Cred, op: z.literal('proof.add'), where: z.string().trim().min(2).max(80), url: z.string().url().max(500).optional().or(z.literal('')), text: z.string().trim().max(2000).default(''), kit: Id.optional(), files: z.array(File).min(1, 'Please attach a screenshot as proof.').max(10) }),
+  z.object({ credential: Cred, op: z.literal('proof.add'), where: z.string().trim().min(2).max(80), url: z.string().url().max(500).regex(/^https?:\/\//i).optional().or(z.literal('')), text: z.string().trim().max(2000).default(''), kit: Id.optional(), files: z.array(File).min(1, 'Please attach a screenshot as proof.').max(10) }),
 ]);
 
 async function list<T>(zset: string, key: string) {

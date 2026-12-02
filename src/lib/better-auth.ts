@@ -16,7 +16,7 @@ import { betterAuth } from 'better-auth';
 import { oauthPopup, emailOTP } from 'better-auth/plugins';
 import { Resend } from 'resend';
 import { Pool } from 'pg';
-import { contributorId, redis, storeReady } from './store';
+import { contributorId, redis, storeReady, weekKey } from './store';
 import type { Who } from './auth';
 
 const env = (k: string): string | undefined => process.env[k] ?? (import.meta.env as Record<string, string | undefined> | undefined)?.[k];
@@ -92,8 +92,23 @@ export const auth = betterAuth({
           const c = u?.contributor || (u?.email ? emailContributor(u.email) : '');
           if (!c) return;
           const [b] = await redis<number>(['SISMEMBER', 'blocked', c]);
-          if (b === 1) return false;
+          if (b === 1) {
+            await redis(['LPUSH', 'audit', JSON.stringify({ ts: new Date().toISOString(), actor: c, action: 'signin.blocked', subject: `person:${c}` })]).catch(() => {});
+            return false;
+          }
         },
+        // every sign-in is recorded (pseudonymous id only, never the email)
+        after: async (session) => {
+          if (!storeReady()) return;
+          const r = await db().query<{ contributor: string | null }>('SELECT "contributor" FROM "user" WHERE "id" = $1', [session.userId]).catch(() => null);
+          const c = r?.rows[0]?.contributor ?? `user:${session.userId.slice(0, 8)}`;
+          await redis(['LPUSH', 'audit', JSON.stringify({ ts: new Date().toISOString(), actor: c, action: 'signin', subject: `person:${c}` })], ['LTRIM', 'audit', 0, 19999]).catch(() => {});
+        },
+      },
+    },
+    user: {
+      create: {
+        after: async () => { if (storeReady()) await redis(['HINCRBY', `stats:${weekKey()}`, 'signups', 1]).catch(() => {}); },
       },
     },
     account: {

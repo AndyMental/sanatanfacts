@@ -40,6 +40,8 @@ form.contribute{display:grid;gap:.7rem}
 label{font-size:1rem;color:var(--fg);display:grid;gap:.35rem;font-weight:600}
 input,select,textarea{font:inherit;font-size:1.05rem;font-weight:400;min-height:48px;padding:.65rem .85rem;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);width:100%}
 textarea{min-height:7rem;resize:vertical}
+/* checkboxes and radios never take the text-box look (full width, 48px tall) */
+input[type=checkbox],input[type=radio]{width:1.35rem;height:1.35rem;min-height:0;padding:0;margin:0;flex:0 0 auto;border-radius:4px;accent-color:var(--accent)}
 .hp{position:absolute;left:-9999px}
 .notice{font-size:.98rem;color:var(--muted)}
 .timeline{list-style:none;padding:0;margin:0}.timeline li{border-left:2px solid var(--line);padding:.2rem 0 .9rem 1rem;position:relative}

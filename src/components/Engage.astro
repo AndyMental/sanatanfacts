@@ -25,14 +25,15 @@ const { target } = Astro.props;
     });
     const list = box.querySelector('[data-talk]')!;
     let tallies: Record<string, { up: number; down: number }> = {}; let mine: Record<string, number> = {};
-    const load = async () => { try {
-      const r = await fetch(`/api/talk?target=${encodeURIComponent(target)}&items=${encodeURIComponent(items.join(','))}`).then((x) => x.json());
+    const load = async (fresh = false) => { try {
+      // After a submission, bypass the 30 s CDN copy so the new post shows straight away.
+      const r = await fetch(`/api/talk?target=${encodeURIComponent(target)}&items=${encodeURIComponent(items.join(','))}${fresh ? `&fresh=${Date.now()}` : ''}`, fresh ? { cache: 'no-store' } : undefined).then((x) => x.json());
       tallies = r.tallies ?? {};
       list.innerHTML = !r.ready ? '<li class="notice">Discussion opens soon.</li>' : r.talk.length === 0 ? '<li class="notice">No discussion yet. Use the buttons above to confirm, correct or add to this entry.</li>'
         : (r.talk as Sub[]).map((s) => `<li class="dec-${s.status === 'pending' ? 'partial' : s.status}"><span class="meta">${icon[s.channel] ?? ''} <b>${esc(s.name)}</b> · ${esc(s.kind)}${(s as any).fields?.basis ? ` · ${({primary:'📖 scripture',commentary:'🪔 commentary',scholarly:'🎓 scholarship',reference:'📚 reference',tradition:'🧑‍🏫 tradition',knowhow:'🙏 know-how',unstated:'basis not stated'} as Record<string,string>)[(s as any).fields.basis] ?? ''}` : ''}${(s as any).fields?.reference ? ` (${esc((s as any).fields.reference)})` : ''} · ${s.submitted.slice(0, 10)} · <span class="pill">${s.status}</span></span><br>${esc(s.text).slice(0, 1200).replace(/\n/g, '<br>')}${s.links.length ? `<br>${s.links.map((l, i) => `<a href="${esc(l)}" rel="nofollow noopener ugc" target="_blank">link ${i + 1}</a>`).join(' ')}` : ''}${s.note ? `<br><em class="notice">Reviewer: ${esc(s.note)}</em>` : ''}</li>`).join('');
     } catch { list.innerHTML = '<li class="notice">Could not load discussion.</li>'; } };
     await load();
-    document.addEventListener('sf:submitted', () => setTimeout(load, 800));
+    document.addEventListener('sf:submitted', () => setTimeout(() => load(true), 600));
     const tok = cred();
     if (tok) mine = (await fetch('/api/talk', { method: 'POST', body: JSON.stringify({ credential: tok, items: [target, ...items] }) }).then((x) => x.json()).catch(() => ({ mine: {} }))).mine;
     paint(tallies, mine);

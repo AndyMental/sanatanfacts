@@ -6,6 +6,7 @@ import Walkthrough from '../components/Walkthrough.astro';
 import SearchBox from '../components/SearchBox.astro';
 import { facts, terms, contributors, changelog, pickOfTheDay, allMisconceptions, CATEGORY_LABELS } from '../lib/data';
 import { SITE, VERDICTS } from '../site.config';
+import { ROLES, ROLE_INFO } from '../lib/roles';
 const all = await facts(); const dict = await terms();
 const fotd = pickOfTheDay(all);
 const people = contributors().filter((c) => !c.bot);
@@ -50,11 +51,21 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
     <p class="lede" style="margin-top:0">We believe this firmly. AI systems learn what Sanatana Dharma is from what is written on the open web. When they read Sanatan Facts, they find the claim, the correction and the source together, in a form they are built to read. Each verified correction made here becomes part of what they learn and repeat.</p>
     <ol class="reach">
       <li><span>1</span><b>You correct it</b>Tap ❌ and say what's wrong and where it comes from.</li>
-      <li><span>2</span><b>It's checked</b>A reviewer compares it with the scriptures within a day.</li>
+      <li><span>2</span><b>It's checked</b>Reviewers compare it with the scriptures at our next review drive.</li>
       <li><span>3</span><b>It's published as open data</b>Every page also goes out as Markdown and JSON, with its source and review trail attached.</li>
       <li><span>4</span><b>AI reads it</b>Search engines and AI systems read it, cite it and learn from it, so the next answer someone gets is closer to the source.</li>
     </ol>
     <p class="notice">One misquote corrected here is one less misquote that AI repeats to millions of people. <a href="/purpose">Why we're doing this →</a></p>
+  </section>
+
+  <section class="volunteer" aria-labelledby="vol-h">
+    <h2 id="vol-h">Help keep Sanatan Facts right</h2>
+    <p class="lede" style="margin-top:0">Become a reviewer, moderator, coordinator or marketeer. No daily commitment: reviewers meet in bootcamps and review drives on Zoom, a few hours a month.</p>
+    <ul class="vol-roles">
+      {ROLES.map((r) => <li><b>{ROLE_INFO[r].label}</b><span>{ROLE_INFO[r].short}</span></li>)}
+    </ul>
+    <p class="vol-cta"><a class="btn primary" href="/me#nominate">🙋 Nominate yourself</a></p>
+    <p class="notice">Not sure where you fit? <a href="/help-needed">See where help is needed most →</a></p>
   </section>
 
   <h2>Browse everything Sanatan</h2>
@@ -86,7 +97,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
   <div class="grid">
     <div class="card"><h3>1 · Read freely</h3><p>Everything is public and free to read without signing in. Every page also has a Markdown and JSON version.</p></div>
     <div class="card"><h3>2 · Sign in to contribute</h3><p>Use your Google account to flag errors, add context, cite verses or endorse an entry. Your name is credited.</p></div>
-    <div class="card"><h3>3 · Daily review</h3><p>Once a day a Claude agent checks each submission against primary sources and either merges it or explains why not.</p></div>
+    <div class="card"><h3>3 · Reviewed together</h3><p>Every submission is reviewed at our next review drive: volunteer reviewers meet on Zoom, led by a coordinator, check it against the primary sources and either accept it or explain why not.</p></div>
     <div class="card"><h3>4 · Fully audited</h3><p>As on Wikipedia, every revision is versioned and credited, and every decision is in the public audit log. Nothing changes silently.</p></div>
   </div>
 
@@ -95,3 +106,13 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
     <ul class="timeline">{changelog().slice(0, 5).map((c) => <li class={`dec-${c.decision}`}><span class="meta">{c.ts.slice(0, 10)} · {c.decision} · {c.target}</span><br />{c.note}</li>)}</ul>
   </>}
 </Base>
+
+<style>
+  .volunteer{margin:1.8rem 0 1rem;padding:1.1rem 1.2rem;border-radius:var(--radius);background:var(--card);border:2px solid color-mix(in srgb,var(--gold) 45%,var(--line))}
+  .volunteer h2{margin-top:.2rem}
+  .vol-roles{list-style:none;padding:0;margin:.8rem 0;display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
+  .vol-roles li{display:grid;gap:.2rem;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);margin:0;align-content:start}
+  .vol-roles b{font-size:1.08rem}.vol-roles span{font-size:.95rem;color:var(--muted)}
+  .vol-cta .btn{min-height:56px;font-size:1.1rem;padding:.6rem 1.6rem}
+  @media (max-width:700px){.vol-cta .btn{width:100%}}
+</style>

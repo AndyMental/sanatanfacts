@@ -7,7 +7,7 @@ interface Props { title: string; description?: string; path?: string; markdownAl
 const { title, description = SITE.tagline, markdownAlt, jsonAlt, jsonld, type = 'website', keywords } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const fullTitle = title === SITE.name ? `${SITE.name} — crowd-verified facts on Sanatana Dharma` : `${title} · ${SITE.name}`;
-const nav = [['/dictionary','Dictionary'],['/clarifications','Clarifications'],['/purpose','Our purpose'],['/how-it-works','How it works'],['/contribute','Help us']];
+const nav = [['/dictionary','Dictionary'],['/clarifications','Clarifications'],['/purpose','Our purpose'],['/how-it-works','How it works'],['/help-needed','Help needed']];
 const here = Astro.url.pathname;
 ---
 <!doctype html>
@@ -64,13 +64,14 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap">
-  <a class="brand" href="/" aria-label="Sanatan Facts home"><img src="/favicon.svg" alt="" width="30" height="30" /> Sanatan Facts</a>
+  <a class="brand" href="/" aria-label="Sanatan Facts home"><img src="/favicon.svg" alt="" width="30" height="30" /> <span class="brand-name">Sanatan Facts</span></a>
   <nav class="main" aria-label="Main">
     {nav.map(([href, label]) => <a href={href} aria-current={here.startsWith(href) ? 'page' : undefined}>{label}</a>)}
   </nav>
   <div class="reader" role="group" aria-label="Reading settings">
     <button type="button" data-size="-" aria-label="Smaller text" title="Smaller text">A−</button>
     <button type="button" data-size="+" aria-label="Larger text" title="Larger text" style="font-size:1.2rem">A+</button>
+    <a class="me-link" href="/me" aria-label="My profile" title="My profile" aria-current={here.startsWith('/me') ? 'page' : undefined}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></a>
     <button type="button" data-theme-toggle aria-pressed="false" aria-label="Dark mode" title="Switch light / dark">◐</button>
   </div>
 </div></header>
@@ -94,7 +95,7 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
           <li><a href="/sources">Trusted sources</a></li><li><a href="/digital-nalanda">Digital Nalanda</a></li>
         </ul></div>
         <div><h4>Help</h4><ul>
-          <li><a href="/contribute">Contribute</a></li><li><a href="/dictionary/new">Create an entry</a></li>
+          <li><a href="/contribute">Contribute</a></li><li><a href="/help-needed">Help needed</a></li><li><a href="/me">My profile</a></li><li><a href="/dictionary/new">Create an entry</a></li>
           <li><a href="mailto:submit@sanatanfacts.online">Email a correction</a></li><li><a href="/sponsor">Fund this work</a></li><li><a href="/author">Founder</a></li>
         </ul></div>
         <div><h4>For AI</h4><ul>
@@ -112,6 +113,13 @@ try{var d=document.documentElement,t=localStorage.getItem('sf_theme'),z=localSto
     </div>
   </div>
 </footer>
+<style is:global>
+  .reader .me-link{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border:2px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;text-decoration:none}
+  .reader .me-link[aria-current]{border-color:var(--accent);color:var(--accent)}
+  @media (max-width:700px){.reader .me-link{min-width:40px;min-height:40px;border-radius:9px}header.site .brand{white-space:nowrap}header.site .reader{gap:.25rem}}
+  @media (max-width:400px){header.site .reader button,header.site .reader .me-link{min-width:36px;padding:0 .2rem}header.site .brand{font-size:1rem;gap:.35rem}header.site .brand img{width:26px;height:26px}}
+  @media (max-width:359px){header.site .brand-name{display:none}}
+</style>
 <script is:inline>
 (function(){var d=document.documentElement,S=['','l','xl'];
 function setSize(i){i=Math.max(0,Math.min(2,i));if(S[i])d.dataset.size=S[i];else delete d.dataset.size;try{localStorage.setItem('sf_size',S[i])}catch(e){}}

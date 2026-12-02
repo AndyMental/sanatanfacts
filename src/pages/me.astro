@@ -1,0 +1,222 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { ROLES, ROLE_INFO } from '../lib/roles';
+const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Malayalam', 'Marathi', 'Gujarati', 'Bengali', 'Odia', 'Punjabi'];
+---
+<Base title="My profile" description="Your Sanatan Facts profile: your contributions, your roles, and nominating yourself as a reviewer, moderator, coordinator or marketeer.">
+  <div class="me narrow">
+    <h1>My profile</h1>
+
+    <section class="me-signin card" data-me-signin>
+      <p style="margin-top:0"><b>Sign in with Google</b> to see your contributions, the roles you hold and the progress of your nominations.</p>
+      <div data-signin data-me-btn></div>
+      <p class="notice">We only use your name and photo publicly. Your email stays private.</p>
+    </section>
+
+    <section class="me-head" data-me-head hidden>
+      <img data-me-avatar alt="" width="72" height="72" referrerpolicy="no-referrer" />
+      <div>
+        <p class="me-name" data-me-name></p>
+        <p class="me-roles" data-me-roles></p>
+        <button type="button" class="linkbtn" data-me-signout>Sign out</button>
+      </div>
+    </section>
+    <p class="notice" data-me-status role="status" aria-live="polite"></p>
+
+    <section data-me-body hidden>
+      <h2>My nominations</h2>
+      <div data-me-noms><p class="notice">You haven't nominated yourself yet. <a href="#nominate">Nominate yourself below</a>.</p></div>
+
+      <h2>My contributions</h2>
+      <div data-me-contrib></div>
+    </section>
+
+    <section id="nominate" class="nominate" aria-labelledby="nom-h">
+      <h2 id="nom-h">Nominate yourself</h2>
+      <p class="lede" style="margin-top:0">Help keep Sanatan Facts right. Choose how you'd like to help and tell us a little about yourself. A coordinator will read it and reply here, usually within a couple of weeks.</p>
+      <p class="notice">Reviews are not daily work. Coordinators run <b>bootcamps</b> and <b>review drives</b> on Zoom, where reviewers look at the queued submissions together and decide each one with its source.</p>
+
+      <form data-nom-form novalidate>
+        <fieldset class="roles-pick">
+          <legend>1 · How would you like to help? <span class="hint">Choose one or more</span></legend>
+          {ROLES.map((r) => (
+            <label class="role-opt">
+              <input type="checkbox" name="roles" value={r} />
+              <span class="role-body">
+                <b>{ROLE_INFO[r].label}</b>
+                <span>{ROLE_INFO[r].short}</span>
+                <details>
+                  <summary>What it involves</summary>
+                  <ul>{ROLE_INFO[r].does.map((d) => <li>{d}</li>)}</ul>
+                  <p class="hint" style="margin:.3rem 0 0">Good to have:</p>
+                  <ul>{ROLE_INFO[r].needs.map((d) => <li>{d}</li>)}</ul>
+                </details>
+              </span>
+            </label>
+          ))}
+        </fieldset>
+
+        <label>2 · Why you? Your background
+          <span class="hint">For example: what you have studied, which texts you know well, teachers or traditions you learned from, or how you share knowledge today.</span>
+          <textarea name="statement" maxlength="2000" rows="6" required data-count></textarea>
+          <span class="hint" data-counter>0 / 2000</span>
+        </label>
+
+        <fieldset class="langs">
+          <legend>3 · Languages you read well</legend>
+          <div class="chips">{LANGS.map((l) => <label class="chip"><input type="checkbox" name="lang" value={l} /> {l}</label>)}</div>
+          <label class="sub">Other languages <span class="hint">separate with commas</span>
+            <input type="text" name="langOther" maxlength="200" autocomplete="off" />
+          </label>
+        </fieldset>
+
+        <label>4 · When are you usually free? <span class="hint">optional</span>
+          <input type="text" name="availability" maxlength="200" placeholder="e.g. weekend evenings, IST" />
+        </label>
+
+        <label>5 · Links about you or your work <span class="hint">optional, one per line, up to 5</span>
+          <textarea name="links" rows="3" maxlength="1600" placeholder="https://"></textarea>
+        </label>
+
+        <label>6 · WhatsApp number for drive invitations <span class="hint">optional. Kept private: only coordinators see it, never shown on the site.</span>
+          <input type="tel" name="phone" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="+91 98765 43210" />
+        </label>
+
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
+
+        <div data-nom-signin hidden><p class="notice">Please sign in with Google to send your nomination. Your answers above are kept.</p><div data-signin></div></div>
+        <button type="submit" class="btn primary big">Send my nomination</button>
+        <p class="nom-msg" data-nom-msg role="status" aria-live="polite"></p>
+      </form>
+      <p class="notice">Want to see where help is needed most? <a href="/help-needed">See help needed →</a></p>
+    </section>
+  </div>
+</Base>
+
+<style is:global>
+  .me .me-signin{margin:1rem 0}
+  .me-head{display:flex;gap:1rem;align-items:center;margin:.6rem 0 .2rem}
+  .me-head img{width:72px;height:72px;border-radius:50%;border:2px solid var(--line);object-fit:cover;background:var(--card)}
+  .me-name{font-size:1.35rem;font-weight:700;margin:0}
+  .me-roles{margin:.2rem 0;display:flex;flex-wrap:wrap;gap:.35rem}
+  .role-badge{display:inline-block;padding:.2rem .65rem;border-radius:999px;font-size:.9rem;font-weight:700;background:color-mix(in srgb,var(--accent) 12%,var(--card));color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line))}
+  .linkbtn{background:none;border:0;padding:.4rem 0;min-height:44px;color:var(--accent);font:inherit;font-size:.95rem;text-decoration:underline;cursor:pointer}
+  .nom-card{margin:.6rem 0}.nom-card h3{margin:.1rem 0 .3rem}
+  .nom-status{display:inline-block;padding:.15rem .6rem;border-radius:999px;font-weight:700;font-size:.9rem;border:1px solid var(--line)}
+  .nom-status.s-pending{background:#fff4d6;color:#6b4a00}.nom-status.s-approved{background:#e3f4e1;color:#1d5a1a}
+  .nom-status.s-needs-info{background:#e6eefc;color:#1f3f7a}.nom-status.s-rejected{background:#f6e3e1;color:#7a221a}
+  :root[data-theme=dark] .nom-status{background:var(--card)!important;color:var(--fg)!important}
+  .nom-note{border-left:4px solid var(--gold);padding:.3rem 0 .3rem .8rem;margin:.5rem 0}
+  .contrib-stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin:.4rem 0}.contrib-stats b{font-size:1.4rem;display:block}
+  .my-posts{list-style:none;padding:0}.my-posts li{padding:.5rem 0;border-bottom:1px solid var(--line)}
+  .nominate{margin-top:2rem;scroll-margin-top:5rem}
+  .nominate form{display:grid;gap:1.3rem;margin-top:1rem}
+  .nominate fieldset{border:0;padding:0;margin:0;display:grid;gap:.6rem}
+  .nominate legend{font-weight:700;font-size:1.05rem;margin-bottom:.5rem;padding:0}
+  .nominate .hint{font-weight:400;font-size:.92rem;color:var(--muted)}
+  .role-opt{display:flex;flex-direction:row;gap:.8rem;align-items:flex-start;padding:.9rem 1rem;border:2px solid var(--line);border-radius:var(--radius);background:var(--card);cursor:pointer;font-weight:400}
+  .role-opt:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 6%,var(--card))}
+  .role-opt input{width:28px;height:28px;min-height:0;flex:0 0 28px;margin:.1rem 0 0;accent-color:var(--accent)}
+  .role-body{display:grid;gap:.15rem}.role-body b{font-size:1.1rem}
+  .role-body details summary{cursor:pointer;color:var(--accent);min-height:36px;display:flex;align-items:center}
+  .role-body ul{margin:.2rem 0;font-size:.95rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{display:inline-flex;flex-direction:row;align-items:center;gap:.45rem;padding:.4rem .85rem;min-height:48px;border:2px solid var(--line);border-radius:999px;background:var(--card);font-weight:500;cursor:pointer}
+  .chip:has(input:checked){border-color:var(--accent)}
+  .chip input{width:22px;height:22px;min-height:0;margin:0;accent-color:var(--accent)}
+  .langs .sub{margin-top:.4rem}
+  .btn.big{min-height:56px;font-size:1.1rem;padding:.6rem 1.6rem;justify-self:start}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .nom-msg{font-weight:600;min-height:1.5em}.nom-msg.ok{color:#1d5a1a}.nom-msg.err{color:#9b1c10}
+  :root[data-theme=dark] .nom-msg.ok{color:#9fe09a}:root[data-theme=dark] .nom-msg.err{color:#ffb3a8}
+  @media (max-width:700px){.btn.big{justify-self:stretch;width:100%}.role-opt{padding:.8rem .8rem}}
+</style>
+
+<script>
+  import { currentUser, requireSignIn, signOut, post, type Cred } from '../lib/client-auth';
+  import { ROLE_INFO, type Role } from '../lib/roles';
+
+  type Nom = { id: string; roles: Role[]; statement: string; submitted: string; status: 'pending' | 'approved' | 'rejected' | 'needs-info'; granted: Role[]; note: string | null; decidedAt: string | null };
+  type Post = { id: string; target: string; kind: string; text: string; submitted: string; status: string };
+  type Me = { profile: { name: string; avatar: string }; roles: Role[]; contributions: { submitted: number; accepted: number; partial: number; posts: Post[] }; nominations: Nom[] };
+
+  const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const label = (r: Role) => ROLE_INFO[r]?.label ?? r;
+  const date = (iso: string) => new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
+  const STATUS: Record<Nom['status'], string> = { pending: 'Waiting for a coordinator', approved: 'Approved', 'needs-info': 'Needs a little more from you', rejected: 'Not this time' };
+  const status = $('[data-me-status]');
+
+  // Preselect a role from ?role=reviewer (links from /help-needed and the home page).
+  const want = new URLSearchParams(location.search).get('role');
+  if (want) document.querySelectorAll<HTMLInputElement>('input[name=roles]').forEach((i) => { if (i.value === want) i.checked = true; });
+
+  const ta = $<HTMLTextAreaElement>('[data-count]'); const counter = $('[data-counter]');
+  ta.addEventListener('input', () => { counter.textContent = `${ta.value.length} / 2000`; });
+
+  function renderMe(me: Me, c: Cred) {
+    $('[data-me-signin]').hidden = true; $('[data-me-head]').hidden = false; $('[data-me-body]').hidden = false;
+    const img = $<HTMLImageElement>('[data-me-avatar]'); const src = me.profile.avatar || c.picture || '';
+    if (src) img.src = src; else img.hidden = true;
+    $('[data-me-name]').textContent = me.profile.name || c.name;
+    $('[data-me-roles]').innerHTML = me.roles.length ? me.roles.map((r) => `<span class="role-badge">${esc(label(r))}</span>`).join('') : '<span class="notice">Contributor</span>';
+
+    const noms = me.nominations;
+    if (noms.length) $('[data-me-noms]').innerHTML = noms.map((n) => `
+      <article class="card nom-card">
+        <p style="margin:0"><span class="nom-status s-${n.status}">${STATUS[n.status] ?? esc(n.status)}</span></p>
+        <h3>${n.roles.map((r) => esc(label(r))).join(', ')}</h3>
+        <p class="notice" style="margin:.1rem 0">Sent ${date(n.submitted)}${n.decidedAt ? ` · Updated ${date(n.decidedAt)}` : ''}</p>
+        ${n.status === 'approved' && n.granted.length ? `<p>Roles granted: ${n.granted.map((r) => `<span class="role-badge">${esc(label(r))}</span>`).join(' ')}</p>` : ''}
+        ${n.note ? `<p class="nom-note"><b>Note from the coordinator:</b> ${esc(n.note)}</p>` : ''}
+        ${n.status === 'needs-info' ? `<p>Please reply by sending a new nomination below with the details asked for.</p>` : ''}
+      </article>`).join('');
+
+    const k = me.contributions;
+    $('[data-me-contrib]').innerHTML = `
+      <div class="contrib-stats"><div><b>${k.submitted}</b>sent</div><div><b>${k.accepted}</b>accepted</div>${k.partial ? `<div><b>${k.partial}</b>partly accepted</div>` : ''}</div>
+      ${k.posts.length ? `<ul class="my-posts">${k.posts.map((p) => `<li><a href="${p.target === 'new' ? '/contributors' : `/${esc(p.target)}#talk`}">${esc(p.target === 'new' ? 'New suggestion' : p.target.replace(/^(facts|dictionary)\//, ''))}</a> · <span class="notice">${esc(p.kind)} · ${date(p.submitted)} · ${esc(p.status)}</span><br>${esc(p.text.slice(0, 160))}${p.text.length > 160 ? '…' : ''}</li>`).join('')}</ul>`
+        : `<p class="notice">No contributions yet. Open any <a href="/dictionary">dictionary entry</a> and tap ❌ or ✅ to start.</p>`}`;
+  }
+
+  async function load(c: Cred) {
+    status.textContent = 'Loading your profile…';
+    const r = await post('/api/me', { credential: c.token });
+    if (!r.ok) { status.textContent = r.error ?? 'Could not load your profile. Please try again.'; return; }
+    status.textContent = ''; renderMe(r as unknown as Me, c);
+  }
+
+  $('[data-me-signout]').addEventListener('click', signOut);
+  const now = currentUser();
+  if (now) load(now);
+  else requireSignIn($('[data-me-btn]')).then(load).catch(() => {});
+
+  // ----- nomination form -----
+  const form = $<HTMLFormElement>('[data-nom-form]'); const msg = $('[data-nom-msg]');
+  const say = (t: string, ok = false) => { msg.textContent = t; msg.className = `nom-msg ${ok ? 'ok' : 'err'}`; };
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const roles = fd.getAll('roles') as string[];
+    const statement = String(fd.get('statement') ?? '').trim();
+    if (!roles.length) return say('Please choose at least one way to help (step 1).');
+    if (statement.length < 20) return say('Please write a few lines about yourself (step 2).');
+    const links = String(fd.get('links') ?? '').split(/\s+/).map((s) => s.trim()).filter(Boolean).slice(0, 5)
+      .map((u) => (/^https?:\/\//i.test(u) ? u : `https://${u}`));
+    const languages = [...new Set([...(fd.getAll('lang') as string[]), ...String(fd.get('langOther') ?? '').split(',').map((s) => s.trim()).filter(Boolean)])].slice(0, 12);
+    let c = currentUser();
+    if (!c) {
+      const box = $('[data-nom-signin]'); box.hidden = false; say('');
+      c = await requireSignIn(box.querySelector<HTMLElement>('[data-signin]')!).catch(() => null);
+      if (!c) return; box.hidden = true;
+    }
+    const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!; btn.disabled = true; say('Sending…', true);
+    const r = await post('/api/nominate', { credential: c.token, roles, statement, languages, links, availability: String(fd.get('availability') ?? ''), phone: String(fd.get('phone') ?? ''), website: String(fd.get('website') ?? '') });
+    btn.disabled = false;
+    if (!r.ok) return say(r.error ?? 'Something went wrong. Please try again.');
+    form.reset(); counter.textContent = '0 / 2000';
+    say(`🙏 Thank you, ${c.name.split(' ')[0]}! Your nomination is in. A coordinator will reply here on this page.`, true);
+    load(c); document.querySelector('[data-me-noms]')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+</script>

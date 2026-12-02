@@ -1,0 +1,121 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { ROLES, ROLE_INFO, type Role } from '../lib/roles';
+import { contributors } from '../lib/data';
+import { SITE } from '../site.config';
+
+const icon: Record<Role, string> = { reviewer: 'scripture', moderator: 'verified', coordinator: 'tradition', marketeer: 'chat' };
+const plural: Record<Role, string> = { reviewer: 'Reviewers', moderator: 'Moderators', coordinator: 'Coordinators', marketeer: 'Marketeers' };
+// Order on the page: the people who run drives first, then those who decide, keep discussion fair, and spread the word.
+const order: Role[] = ['coordinator', 'reviewer', 'moderator', 'marketeer'];
+const people = contributors().filter((c) => !c.bot).sort((a, b) => b.accepted - a.accepted || a.joined.localeCompare(b.joined));
+
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'AboutPage', url: `${SITE.url}/members`, name: 'Members of Sanatan Facts',
+  about: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+};
+---
+<Base title="Members" description="The people who make Sanatan Facts: coordinators, reviewers, moderators, marketeers and everyone whose corrections have been accepted." jsonld={jsonld}>
+  <div class="narrow mem">
+    <h1>Members</h1>
+    <p class="lede">Sanatan Facts belongs to the people who build it. Here is everyone who has taken on a role, and everyone whose suggestions have been accepted. No one person owns this work.</p>
+
+    <section class="summary live" aria-labelledby="who">
+      <h2 id="who">Our community today</h2>
+      <div class="stats" id="mem-stats" aria-live="polite">
+        {order.map((r) => <div><b data-role={r}>…</b><span>{plural[r].toLowerCase()}</span></div>)}
+        <div><b>{people.length}</b><span>people with accepted suggestions</span></div>
+      </div>
+    </section>
+
+    <h2>Volunteers</h2>
+    <p>Volunteers nominate themselves, and a coordinator or admin confirms the role. Only display names and roles are shown here.</p>
+    <p class="notice" id="mem-status">Loading the list of volunteers…</p>
+    {order.map((r) => (
+      <section class="group" id={r} data-group={r} hidden>
+        <h3><Icon name={icon[r]} size={24} /> {plural[r]} <span class="n"></span></h3>
+        <p class="what">{ROLE_INFO[r].short}</p>
+        <ul class="people"></ul>
+        <p class="empty" hidden>No one holds this role yet. <a href={`/help-needed#${r}`}>You could be the first.</a></p>
+      </section>
+    ))}
+
+    <h2 id="contributors">Contributors</h2>
+    <p>Everyone whose correction, source or new entry has been accepted after review. Each change is also credited on the entry itself and in the <a href="/changelog">public record of changes</a>.</p>
+    {people.length === 0
+      ? <div class="card"><p>No suggestions have been accepted yet. <a href="/contribute">Make the first one.</a></p></div>
+      : <ul class="people">
+          {people.map((c) => (
+            <li>
+              {c.avatar ? <img src={c.avatar} alt="" loading="lazy" referrerpolicy="no-referrer" width="44" height="44" /> : <span class="ini" aria-hidden="true">{c.name.slice(0, 1)}</span>}
+              <div><b>{c.name}</b><span>{c.accepted} accepted · since {c.joined.slice(0, 7)}</span></div>
+            </li>
+          ))}
+        </ul>}
+    <p><a href="/contributors">See points and ranks on the contributors page</a></p>
+
+    <h2>Join them</h2>
+    <p>Anyone can help, whether you have five minutes or a few hours a month.</p>
+    <p><a class="btn primary" href="/help-needed">See where help is needed</a> <a class="btn" href="/contribute">Suggest a correction</a></p>
+  </div>
+</Base>
+
+<style>
+  .mem .live h2 { margin-top: 0 }
+  .mem .live .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)) }
+  .group { margin-top: 1.4rem }
+  .group h3 { display: flex; align-items: center; gap: .5rem; font-size: 1.3rem; margin-bottom: .2rem }
+  .group h3 :global(.ic) { color: var(--accent) }
+  .group h3 .n { color: var(--muted); font-weight: normal; font-size: 1.05rem }
+  .group .what { color: var(--muted); margin-top: 0 }
+  .people { list-style: none; padding: 0; margin: .6rem 0 0; display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)) }
+  .people :global(li) { display: flex; align-items: center; gap: .75rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .7rem .9rem }
+  .people :global(img), .people :global(.ini) { width: 44px; height: 44px; border-radius: 50%; flex: none; object-fit: cover }
+  .people :global(.ini) { display: grid; place-items: center; background: var(--line); color: var(--fg); font-weight: bold; font-size: 1.2rem }
+  .people :global(b) { display: block; font-size: 1.1rem; overflow-wrap: anywhere }
+  .people :global(span:not(.ini)) { display: block; color: var(--muted); font-size: .95rem }
+</style>
+
+<script>
+  type Member = { name: string; avatar: string; roles: string[]; joined: string | null };
+  const status = document.getElementById('mem-status')!;
+  const month = (ym: string | null) => {
+    if (!ym) return '';
+    const d = new Date(`${ym}-15T12:00:00`);
+    return Number.isNaN(d.getTime()) ? '' : `since ${d.toLocaleDateString('en-IN', { month: 'short', year: 'numeric' })}`;
+  };
+  const card = (m: Member) => {
+    const li = document.createElement('li');
+    if (m.avatar) {
+      const img = document.createElement('img');
+      Object.assign(img, { src: m.avatar, alt: '', loading: 'lazy', referrerPolicy: 'no-referrer', width: 44, height: 44 });
+      li.append(img);
+    } else {
+      const s = document.createElement('span');
+      s.className = 'ini'; s.setAttribute('aria-hidden', 'true'); s.textContent = m.name.slice(0, 1);
+      li.append(s);
+    }
+    const d = document.createElement('div');
+    const b = document.createElement('b'); b.textContent = m.name;
+    const s = document.createElement('span'); s.textContent = month(m.joined);
+    d.append(b, s); li.append(d);
+    return li;
+  };
+  fetch('/api/members').then((r) => (r.ok ? r.json() : Promise.reject())).then(({ members }: { members: Member[] }) => {
+    for (const g of document.querySelectorAll<HTMLElement>('[data-group]')) {
+      const role = g.dataset.group!;
+      const list = members.filter((m) => m.roles.includes(role));
+      g.querySelector('.people')!.replaceChildren(...list.map(card));
+      g.querySelector<HTMLElement>('.n')!.textContent = `(${list.length})`;
+      g.querySelector<HTMLElement>('.empty')!.hidden = list.length > 0;
+      const stat = document.querySelector(`#mem-stats [data-role="${role}"]`);
+      if (stat) stat.textContent = String(list.length);
+      g.hidden = false;
+    }
+    status.hidden = true;
+  }).catch(() => {
+    for (const el of document.querySelectorAll('#mem-stats [data-role]')) el.textContent = '–';
+    status.textContent = 'The list of volunteers is not available just now. Please try again later.';
+  });
+</script>

@@ -38,6 +38,8 @@ ${T.map((t) => `- [${t.data.term}${t.data.devanagari ? ` (${t.data.devanagari})`
 
 - [Editorial policy](${SITE.url}/about)
 - [How to contribute](${SITE.url}/contribute)
+- [Volunteer roles and where help is needed](${SITE.url}/help-needed)
+- [Members: volunteers and contributors](${SITE.url}/members)
 `;
   return new Response(body, { headers: { 'content-type': 'text/markdown; charset=utf-8' } });
 };

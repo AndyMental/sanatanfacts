@@ -33,6 +33,6 @@ export const POST: APIRoute = async ({ request }) => {
   const who = await verifyGoogle(b.credential);
   if (!who) return json(401, { error: 'Google sign-in expired or invalid. Please sign in again.' });
   if (await rateLimited(who.contributor)) return json(429, { error: 'Too many submissions this hour. Please try again later.' });
-  const sub = await addSubmission({ channel: 'web', ...who, target: b.target, kind: b.kind, text: b.text, links: b.links, fields: b.fields });
+  const sub = await addSubmission({ channel: 'web', contributor: who.contributor, name: who.name, avatar: who.avatar, target: b.target, kind: b.kind, text: b.text, links: b.links, fields: b.fields });
   return json(201, { id: sub.id, url: b.target === 'new' ? '/contributors' : `/${b.target}#talk` });
 };

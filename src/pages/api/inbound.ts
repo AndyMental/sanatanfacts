@@ -1,6 +1,7 @@
 /**
  * Resend inbound webhook.
  *  - submit@ / correct@ / facts@sanatanfacts.online → becomes a credited submission (anyone, no account)
+ *  - demo-*@sanatanfacts.online (walkthrough people) → kept in the demo inbox (src/lib/demo.ts), not forwarded
  *  - any other @sanatanfacts.online address        → forwarded to the maintainer (FORWARD_TO)
  * Env: RESEND_API_KEY, RESEND_WEBHOOK_SECRET, FORWARD_TO
  */
@@ -10,6 +11,7 @@ import { isBlocked } from '../../lib/people';
 import { nextModerator, checkDuplicates } from '../../lib/flow';
 import { addSubmission, contributorId, parseFreeText, rateLimited, storeReady } from '../../lib/store';
 import { knownSlugs } from '../../lib/auth';
+import { isDemoEmail, storeDemoMail } from '../../lib/demo';
 
 export const prerender = false;
 const SUBMIT = /^(submit|correct|corrections|facts|report)@sanatanfacts\.online$/i;
@@ -33,6 +35,16 @@ export const POST: APIRoute = async ({ request, url }) => {
   if (event.type !== 'email.received' || !event.data.email_id) return new Response('ignored');
   const to = (event.data.to ?? []).map(addr);
   if (!to.some((a) => a.endsWith('@sanatanfacts.online'))) return new Response('other domain'); // webhook is account-wide
+
+  // --- demo people: keep their mail for the walkthrough scripts, never forward it ---
+  const demo = to.filter(isDemoEmail);
+  if (demo.length && storeReady()) {
+    const { data: mail, error } = await resend.emails.receiving.get(event.data.email_id);
+    if (error || !mail) return new Response('fetch failed', { status: 500 });
+    const m = mail as { text?: string; html?: string };
+    for (const a of demo) await storeDemoMail(a, { at: new Date().toISOString(), from: event.data.from ?? '', subject: event.data.subject ?? '', text: m.text ?? '', html: m.html });
+    return new Response('demo stored');
+  }
 
   // --- submission by email ---
   if (to.some((a) => SUBMIT.test(a)) && storeReady()) {

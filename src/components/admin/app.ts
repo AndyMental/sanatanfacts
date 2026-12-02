@@ -1,9 +1,10 @@
 // Client for /admin. Every call goes to /api/admin/* with the session cookie; the server checks roles.
+import { roleBadge } from '../../lib/role-badge';
 import { currentUser, requireSignIn, signOut } from '../../lib/client-auth';
 import { groupedBars, stackedBars, hbars } from './charts';
 
 type Any = Record<string, any>;
-type Me = { contributor: string; name: string; avatar: string; roles: string[];
+type Me = { contributor: string; name: string; avatar: string; roles: string[]; demo?: boolean;
   isAdmin: boolean; isPlatformAdmin: boolean; isSteward: boolean; isModerator: boolean; isReviewer: boolean; isMarketeer: boolean;
   canManage: boolean; canReview: boolean; canSignOff: boolean; canOverride: boolean; canNominate: boolean; canMarket: boolean;
   canRunMarketing: boolean; canPurge: boolean; canBlock: boolean; canAppoint: boolean; canSeePrivate: boolean };
@@ -92,6 +93,9 @@ async function boot() {
   $$('[data-manage-only]').forEach((x) => (x.hidden = !me.canManage));
   $$('[data-signoff-only]').forEach((x) => (x.hidden = !me.canSignOff));
   const role = me.isAdmin ? 'Super admin' : [me.isPlatformAdmin && 'Administrator', me.isSteward && 'Data steward', me.isModerator && 'Moderator', me.isReviewer && 'Reviewer', me.isMarketeer && 'Marketeer'].filter(Boolean).join(' · ');
+  const badge = roleBadge({ superAdmin: me.isAdmin, roles: [me.isModerator && 'moderator', me.isReviewer && 'reviewer', me.isMarketeer && 'marketeer'].filter(Boolean) as string[], staff: [me.isPlatformAdmin && 'platform-admin', me.isSteward && 'data-steward'].filter(Boolean) as string[] });
+  const rb = $('[data-rolebar]'); rb.hidden = false; rb.style.setProperty('--rb', badge.color);
+  rb.innerHTML = `<span class="rb-dot" aria-hidden="true"></span><span>Signed in as <b>${esc(me.name)}</b> · <b>${esc(badge.all.join(' · '))}</b></span><span class="rb-does">${esc(badge.does)}</span>${me.demo ? '<span class="rb-demo">Demo account</span>' : ''}`;
   $$('[data-super-only]').forEach((x) => (x.hidden = !me.isAdmin));
   const m = $('[data-me]'); m.hidden = false;
   m.innerHTML = `<div class="who">${me.avatar ? `<img src="${esc(me.avatar)}" alt="" referrerpolicy="no-referrer">` : ''}<span><b>${esc(me.name)}</b><br><span class="role muted">${role}</span></span></div><button class="b sm" data-signout>Sign out</button>`;

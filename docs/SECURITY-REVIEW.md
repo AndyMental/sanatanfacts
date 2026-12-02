@@ -10,20 +10,21 @@ Legend: ✅ in place · 🔧 fixed in this review · ⚠️ open (owner action o
 - ✅ Reviewers cannot sign off their own posts, or the second look of a post they already decided. Only the super admin overrides. Block is super admin only; purge is the super admin or a data steward; the super admin can be neither blocked nor purged.
 - ✅ Uploads are scoped to the uploader's own folder (`subs/{c}/…`, `appeals/{c}/…`); kit files to administrators only.
 - 🔧 `/api/file` serves a picture only to those allowed to see its post: everyone once decided, signed-in people while waiting, and only the owner and review team when hidden, withdrawn or joined.
+- 🔧 Purge removes everything a person left: posts, uploaded pictures and proof files, votes and reports on their posts, their submission list, email preferences, queued digests, moderator pod entry and newsletter subscription. Verified end to end on 2026-12-02 with six test accounts (only rate-limit counters, which expire, and the pseudonymous audit trail remain).
 - ✅ Blocked people: sign-in refused (`session.create.before`), existing sessions ended, and every API that uses `whoFrom()` treats them as signed out. Email from blocked senders is dropped.
 
 ## A02 Cryptographic failures
 - ✅ HTTPS only; 🔧 HSTS added (`vercel.json`). Session cookies are httpOnly, Secure, SameSite=Lax (Better Auth defaults).
 - ✅ Email one-time codes are stored hashed and expire in 10 minutes, with 5 attempts and 3 sends per minute.
 - ✅ Contributor ids are one-way hashes. Email addresses live only in Postgres (`user`) and `email:{c}` (super admin only). Newsletter addresses are keyed by hash; unsubscribe links are HMAC-signed.
-- ⚠️ **Rotate `GOOGLE_CLIENT_SECRET`.** It was shared during setup.
+- ✅ `GOOGLE_CLIENT_SECRET` rotated on 2026-12-02 (it had been shared during setup).
 
 ## A03 Injection
 - ✅ Postgres queries are parameterised. Redis goes over the REST pipeline as JSON arrays, so there is no command-string building.
 - ✅ All input is validated with Zod (types, lengths, regexes, enums).
 - 🔧 Links people add must be `http(s)://`. `z.string().url()` alone accepted `javascript:` links, which would have run code when a reviewer clicked them.
 - ✅ Every client-side render escapes user text (`esc()`); email HTML is escaped as well.
-- ⚠️ Prompt injection. Submission text reaches the nightly apply agent. `agent/VALIDATOR.md` treats it as untrusted, and the agent only edits `src/content` and `src/data` through a pull request that a person merges. **Recommended:** remove the claude.ai connectors (Gmail, Drive, Notion, …) from the scheduled task. It needs none, and a malicious post must not be able to reach them.
+- ⚠️ Prompt injection. Submission text reaches the nightly apply agent. `agent/VALIDATOR.md` treats it as untrusted, and the agent only edits `src/content` and `src/data` through a pull request that a person merges. **Accepted risk (owner decision, 2026-12-02):** the scheduled task keeps the account's claude.ai connectors (Gmail, Drive, Notion, …). It needs none of them; check its runs from time to time.
 
 ## A04 Insecure design
 - ✅ Nothing is published without people. Three reviewer sign-offs (or the super admin) decide an item, and a person merges the content pull request.
@@ -43,7 +44,7 @@ Legend: ✅ in place · 🔧 fixed in this review · ⚠️ open (owner action o
 
 ## A06 Vulnerable and outdated components
 - `npm audit` (production): our own `zod` is 4.6.7, which is fixed. The remaining "high" findings sit in tooling that `@vercel/blob` and `@astrojs/vercel` pull in: `@vercel/cli-config`, `@vercel/oidc`, `path-to-regexp`, `tar`, and a nested `zod`. The fixes npm offers are downgrades. ⚠️ Re-check when those packages release fixes.
-- ⚠️ The Vercel CLI on this machine is old (54.x); upgrade with `npm i -g vercel@latest`.
+- ✅ Vercel CLI upgraded to 68.2.0 (2026-12-02).
 
 ## A07 Identification and authentication failures
 - ✅ Better Auth sessions last 30 days and roll daily. Sign-in is Google or an emailed code, with no passwords stored.
@@ -72,8 +73,11 @@ Legend: ✅ in place · 🔧 fixed in this review · ⚠️ open (owner action o
 ## Cross-site request forgery
 - 🔧 `src/middleware.ts` refuses any state-changing `/api/*` request whose `Origin` is another site. Better Auth checks its own routes against `trustedOrigins`. Server-to-server callers (webhooks, cron, apply bot, one-click unsubscribe) carry their own signatures or keys.
 
+## End-to-end test (2026-12-02, production)
+Six test accounts (submitter, voter, three reviewers, moderator) went through every flow: submit with picture, edit, withdraw,
+duplicate detection, votes, reports and auto-hide at three reports, FIFO sign-offs to accepted and not accepted, moderator report
+handling and duplicate join, appeal with proof, role limits, ownership checks, picture visibility, and purge. All passed; the purge
+gaps found were fixed.
+
 ## Owner actions
-1. Rotate `GOOGLE_CLIENT_SECRET` in Google Cloud, then update Vercel.
-2. Remove the connectors from the nightly scheduled task (claude.ai → Code → Routines → *Sanatan Facts: apply review decisions*).
-3. Upgrade the Vercel CLI.
-4. Later: a page Content-Security-Policy with nonces.
+1. Later: a page Content-Security-Policy with nonces.

@@ -9,7 +9,7 @@
  */
 import { randomUUID } from 'node:crypto';
 import { z } from 'zod';
-import { verifyGoogle, type Who } from './auth';
+import { whoFrom, type Who } from './auth';
 import { redis, storeReady, type Submission } from './store';
 import { ROLES, isAdminEmail, type AuditEntry, type Drive, type Nomination, type Profile, type Role } from './roles';
 
@@ -25,24 +25,25 @@ export const json = (status: number, data: unknown) =>
   Response.json(data, { status, headers: { 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
 
 /**
- * Identify the caller. Production: a Google ID token only.
- * Local development only (astro dev, never in a build): `ADMIN_DEV_LOGIN=1` also accepts
- * `dev:{email}|{contributor}|{name}` so routes can be exercised without a browser sign-in.
+ * Identify the caller from the Better Auth session cookie.
+ * Local development only (astro dev, never in a build): `ADMIN_DEV_LOGIN=1` also accepts a body
+ * field `credential: "dev:{email}|{contributor}|{name}"` so routes can be exercised without a browser sign-in.
  */
-async function identify(credential: string): Promise<Who | null> {
-  if (import.meta.env.DEV && process.env.ADMIN_DEV_LOGIN === '1' && credential.startsWith('dev:')) {
+async function identify(request: Request, credential?: unknown): Promise<Who | null> {
+  if (import.meta.env.DEV && process.env.ADMIN_DEV_LOGIN === '1' && typeof credential === 'string' && credential.startsWith('dev:')) {
     const [email, contributor, name] = credential.slice(4).split('|');
     if (email && /^[a-z]_[0-9a-z]{4,16}$/.test(contributor ?? '')) return { email: email.toLowerCase(), contributor, name: name || 'Dev', avatar: '' };
     return null;
   }
-  return verifyGoogle(credential);
+  return whoFrom(request);
 }
 
-export const Cred = z.string().min(10).max(4096);
+/** Optional: only the local dev login uses it. Real callers are identified by their session cookie. */
+export const Cred = z.string().max(4096).optional();
 
 /** Resolve who is calling and what they may do. Returns null for strangers. */
-export async function access(credential: string): Promise<Access | null> {
-  const who = await identify(credential);
+export async function access(request: Request, credential?: unknown): Promise<Access | null> {
+  const who = await identify(request, credential);
   if (!who) return null;
   const isAdmin = isAdminEmail(who.email);
   const [roles] = await redis<string[]>(['SMEMBERS', `roles:${who.contributor}`]);
@@ -62,7 +63,7 @@ export async function guard<T extends z.ZodTypeAny>(request: Request, schema: T,
   const parsed = schema.safeParse(raw);
   if (!parsed.success) return { error: json(400, { error: 'Invalid request', issues: parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`) }) } as const;
   const cred = (raw as { credential?: unknown }).credential;
-  const a = typeof cred === 'string' ? await access(cred).catch(() => undefined) : null;
+  const a = await access(request, cred).catch(() => undefined);
   if (a === undefined) return { error: json(503, { error: 'The store is not reachable right now. Please try again.' }) } as const;
   if (!a) return { error: json(403, { error: 'Not authorised. Sign in with an admin, coordinator or reviewer account.' }) } as const;
   if (need === 'manage' && !a.canManage) return { error: json(403, { error: 'Coordinators and admins only.' }) } as const;

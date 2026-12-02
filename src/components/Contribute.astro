@@ -60,12 +60,7 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
   </form>
 </section>
 <script>
-  type Cred = { token: string; name: string; picture?: string; exp: number };
-  const KEY = 'sf_cred';
-  const decode = (t: string) => JSON.parse(decodeURIComponent(escape(atob(t.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')))));
-  const load = (): Cred | null => { try { const c = JSON.parse(sessionStorage.getItem(KEY) || 'null'); return c && c.exp * 1000 > Date.now() + 60_000 ? c : null; } catch { return null; } };
-  let gsi: Promise<void> | null = null;
-  const loadGsi = () => (gsi ??= new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.async = true; s.onload = () => res(); s.onerror = rej; document.head.appendChild(s); }));
+  import { currentUser, requireSignIn, signOut, type Cred } from '../lib/client-auth';
 
   document.querySelectorAll<HTMLElement>('[data-contribute]').forEach(async (box) => {
     const form = box.querySelector<HTMLFormElement>('[data-form]')!;
@@ -76,22 +71,15 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
       box.querySelector('[data-who]')!.innerHTML = `${c.picture ? `<img src="${c.picture}" alt="" width="24" height="24" style="border-radius:50%" referrerpolicy="no-referrer">` : ''} Signed in as <b></b>`;
       box.querySelector('[data-who] b')!.textContent = c.name;
     };
-    const existing = load(); if (existing) show(existing);
-    const clientId = box.dataset.clientId;
-    if (!clientId) return;
-    // Lazy-load Google script only when the box scrolls into view (keeps pages light).
-    new IntersectionObserver(async (entries, obs) => {
-      if (!entries.some((e) => e.isIntersecting)) return; obs.disconnect();
-      if (load()) return;
-      await loadGsi();
-      // @ts-ignore
-      const g = window.google.accounts.id;
-      g.initialize({ client_id: clientId, callback: (r: { credential: string }) => {
-        const p = decode(r.credential); const c = { token: r.credential, name: p.name, picture: p.picture, exp: p.exp };
-        sessionStorage.setItem(KEY, JSON.stringify(c)); location.reload();
-      } });
-      g.renderButton(box.querySelector('[data-gbtn]'), { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill' });
-    }).observe(box);
+    if (box.dataset.clientId) {
+      // Show the sign-in button only when the box scrolls into view (keeps pages light).
+      new IntersectionObserver(async (entries, obs) => {
+        if (!entries.some((e) => e.isIntersecting)) return; obs.disconnect();
+        const gbtn = box.querySelector<HTMLElement>('[data-gbtn]');
+        const c = (await currentUser()) ?? (gbtn ? await requireSignIn(gbtn).catch(() => null) : null);
+        if (c) show(c);
+      }).observe(box);
+    }
 
     const kindSel = form.querySelector<HTMLSelectElement>('select[name=kind]')!;
     const sight = form.querySelector<HTMLElement>('[data-sighting]')!;
@@ -99,9 +87,9 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
     const want = new URLSearchParams(location.search).get('kind'); if (want && [...kindSel.options].some((o) => o.value === want)) kindSel.value = want;
     const toggle = () => { sight.hidden = kindSel.value !== 'sighting'; if (struct) struct.hidden = kindSel.value !== 'new-term'; };
     kindSel.onchange = toggle; toggle();
-    box.querySelector<HTMLButtonElement>('[data-signout]')!.onclick = () => { sessionStorage.removeItem(KEY); location.reload(); };
+    box.querySelector<HTMLButtonElement>('[data-signout]')!.onclick = () => signOut();
     form.onsubmit = async (e) => {
-      e.preventDefault(); const c = load(); if (!c) { sessionStorage.removeItem(KEY); location.reload(); return; }
+      e.preventDefault(); if (!(await currentUser())) { location.reload(); return; }
       const fd = new FormData(form);
       const links = String(fd.get('links') || '').split(/\s+/).filter(Boolean).slice(0, 5);
       const fields: Record<string, string> = {};
@@ -110,8 +98,8 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
       if (fields.basis === 'primary' && !fields.reference && links.length === 0 && kindSel.value !== 'endorse' && kindSel.value !== 'sighting') { status.textContent = 'Please name the book, chapter or verse (or add a link). If it comes from your teacher or your own knowledge, choose that option.'; return; }
       if (kindSel.value !== 'new-term') for (const k of ['term', 'devanagari', 'category', 'short', 'verse', 'misconception']) delete fields[k];
       status.textContent = 'Submitting…';
-      const r = await fetch('/api/submit', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
-        credential: c.token, target: box.dataset.target, kind: fd.get('kind'), text: fd.get('text'), links, fields, website: fd.get('website'),
+      const r = await fetch('/api/submit', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
+        target: box.dataset.target, kind: fd.get('kind'), text: fd.get('text'), links, fields, website: fd.get('website'),
       }) });
       const j = await r.json().catch(() => ({}));
       if (r.ok) { form.reset(); status.innerHTML = `Thank you! Queued for review as <a href="${j.url}" target="_blank" rel="noopener">#${j.number}</a>. Reviewers will check it at the next review drive, and you will be credited if it is accepted.`; }

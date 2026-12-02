@@ -1,13 +1,12 @@
 /** Web submissions (Google sign-in). Stored in Redis; no GitHub account needed by anyone. */
 import type { APIRoute } from 'astro';
 import { z } from 'zod';
-import { verifyGoogle } from '../../lib/auth';
+import { whoFrom } from '../../lib/auth';
 import { addSubmission, rateLimited, storeReady, KINDS } from '../../lib/store';
 
 export const prerender = false;
 
 const Body = z.object({
-  credential: z.string().min(100).max(4096),
   target: z.string().regex(/^(new|(facts|dictionary)\/[a-z0-9-]{1,80})$/),
   kind: z.enum(KINDS),
   text: z.string().trim().max(5000),
@@ -30,8 +29,8 @@ export const POST: APIRoute = async ({ request }) => {
     if (!['primary', 'commentary', 'scholarly', 'reference', 'tradition', 'knowhow'].includes(basis)) b.fields.basis = 'knowhow';
     if (basis === 'primary' && !b.fields.reference && b.links.length === 0) return json(400, { error: 'Please name the book, chapter or verse (or paste a link). If it comes from a teacher or your own knowledge, choose that option.' });
   }
-  const who = await verifyGoogle(b.credential);
-  if (!who) return json(401, { error: 'Google sign-in expired or invalid. Please sign in again.' });
+  const who = await whoFrom(request);
+  if (!who) return json(401, { error: 'Your sign-in has expired. Please sign in again.' });
   if (await rateLimited(who.contributor)) return json(429, { error: 'Too many submissions this hour. Please try again later.' });
   const sub = await addSubmission({ channel: 'web', contributor: who.contributor, name: who.name, avatar: who.avatar, target: b.target, kind: b.kind, text: b.text, links: b.links, fields: b.fields });
   return json(201, { id: sub.id, url: b.target === 'new' ? '/contributors' : `/${b.target}#talk` });

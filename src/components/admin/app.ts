@@ -1,4 +1,4 @@
-// Client for /admin. Every call goes to /api/admin/* with the Google credential; the server checks roles.
+// Client for /admin. Every call goes to /api/admin/* with the session cookie; the server checks roles.
 import { currentUser, requireSignIn, signOut } from '../../lib/client-auth';
 import { groupedBars, stackedBars, hbars } from './charts';
 
@@ -18,15 +18,14 @@ const entryUrl = (t: string) => (/^(facts|dictionary)\//.test(t) ? `/${t}#talk` 
 const PALETTE = ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)', '#ee7fac', '#008a17', '#6a4ce2', '#ec4647'];
 const STATUS_C: Record<string, string> = { pending: 'var(--pend)', accepted: 'var(--ok)', partial: 'var(--warn)', rejected: 'var(--bad)' };
 
-let cred = '';
 let me: Me;
 
 /* ---------------- plumbing ---------------- */
 async function api<T = Any>(path: string, body: Any = {}): Promise<T> {
-  const r = await fetch(`/api/admin/${path}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ credential: cred, ...body }) });
+  const r = await fetch(`/api/admin/${path}`, { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
   const j = await r.json().catch(() => ({}));
   if (!r.ok) {
-    if (r.status === 403 && !currentUser()) { showGate('Your sign-in expired. Please sign in again.'); }
+    if (r.status === 403 && !(await fetch('/api/auth/get-session').then((x) => x.json()).catch(() => null))?.user) { showGate('Your sign-in expired. Please sign in again.'); }
     throw new Error(j.error ? `${j.error}${j.issues ? `: ${j.issues.join('; ')}` : ''}` : `Request failed (${r.status})`);
   }
   return j as T;
@@ -57,7 +56,7 @@ const closeDrawer = () => drawer().close();
 function showGate(msg = '') {
   $('[data-gate]').hidden = false; $('[data-gate-msg]').textContent = msg;
   $$('[data-view]').forEach((v) => (v.hidden = true)); $('[data-nav]').hidden = true; $('[data-me]').hidden = true;
-  requireSignIn($('[data-signin]')).then((c) => { cred = c.token; boot(); }).catch(() => {});
+  requireSignIn($('[data-signin]')).then(() => boot()).catch(() => {});
 }
 
 const VIEWS: Record<string, () => Promise<void>> = {
@@ -434,6 +433,5 @@ function wireAudit() {
 /* ---------------- start ---------------- */
 export function start() {
   wireSubs(); wireNoms(); wirePeople(); wireDrives(); wireReports(); wireAudit();
-  const c = currentUser();
-  if (c) { cred = c.token; boot(); } else showGate();
+  currentUser().then((c) => (c ? boot() : showGate()));
 }

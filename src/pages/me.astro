@@ -182,15 +182,13 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
 
   async function load(c: Cred) {
     status.textContent = 'Loading your profile…';
-    const r = await post('/api/me', { credential: c.token });
+    const r = await post('/api/me', {});
     if (!r.ok) { status.textContent = r.error ?? 'Could not load your profile. Please try again.'; return; }
     status.textContent = ''; renderMe(r as unknown as Me, c);
   }
 
   $('[data-me-signout]').addEventListener('click', signOut);
-  const now = currentUser();
-  if (now) load(now);
-  else requireSignIn($('[data-me-btn]')).then(load).catch(() => {});
+  currentUser().then((now) => (now ? load(now) : requireSignIn($('[data-me-btn]')).then(load))).catch(() => {});
 
   // ----- nomination form -----
   const form = $<HTMLFormElement>('[data-nom-form]'); const msg = $('[data-nom-msg]');
@@ -205,14 +203,14 @@ const LANGS = ['Sanskrit', 'Hindi', 'English', 'Tamil', 'Telugu', 'Kannada', 'Ma
     const links = String(fd.get('links') ?? '').split(/\s+/).map((s) => s.trim()).filter(Boolean).slice(0, 5)
       .map((u) => (/^https?:\/\//i.test(u) ? u : `https://${u}`));
     const languages = [...new Set([...(fd.getAll('lang') as string[]), ...String(fd.get('langOther') ?? '').split(',').map((s) => s.trim()).filter(Boolean)])].slice(0, 12);
-    let c = currentUser();
+    let c = await currentUser();
     if (!c) {
       const box = $('[data-nom-signin]'); box.hidden = false; say('');
       c = await requireSignIn(box.querySelector<HTMLElement>('[data-signin]')!).catch(() => null);
       if (!c) return; box.hidden = true;
     }
     const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!; btn.disabled = true; say('Sending…', true);
-    const r = await post('/api/nominate', { credential: c.token, roles, statement, languages, links, availability: String(fd.get('availability') ?? ''), phone: String(fd.get('phone') ?? ''), website: String(fd.get('website') ?? '') });
+    const r = await post('/api/nominate', { roles, statement, languages, links, availability: String(fd.get('availability') ?? ''), phone: String(fd.get('phone') ?? ''), website: String(fd.get('website') ?? '') });
     btn.disabled = false;
     if (!r.ok) return say(r.error ?? 'Something went wrong. Please try again.');
     form.reset(); counter.textContent = '0 / 2000';

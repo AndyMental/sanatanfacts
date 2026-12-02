@@ -55,7 +55,7 @@ const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.spli
 
     async function signedIn(title: string) {
       sheet.hidden = false; box.querySelector('[data-sheet-title]')!.textContent = title;
-      if (!currentUser()) box.querySelector<HTMLElement>('[data-sheet-title]')!.textContent = `${title} Sign in once with Google so we can credit you:`;
+      if (!(await currentUser())) box.querySelector<HTMLElement>('[data-sheet-title]')!.textContent = `${title} Sign in once with Google so we can credit you:`;
       return requireSignIn(signin);
     }
 
@@ -66,9 +66,9 @@ const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.spli
         if (btn.getAttribute('aria-pressed') === 'true') return;
         const c = await signedIn('Thanks for checking!');
         sheet.hidden = true;
-        const v = await post('/api/vote', { credential: c.token, item, dir: 1 });
+        const v = await post('/api/vote', { item, dir: 1 });
         if (!v.ok) return say(v.error ?? 'Could not record that. Please try again.');
-        if (item === target) await post('/api/submit', { credential: c.token, target, kind: 'endorse', text: '', links: [] });
+        if (item === target) await post('/api/submit', { target, kind: 'endorse', text: '', links: [] });
         bump('[data-up]'); say(`🙏 Thank you, ${c.name.split(' ')[0]}. Your confirmation is counted.`);
         return;
       }
@@ -89,7 +89,7 @@ const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.spli
     form.querySelector('[data-cancel]')!.addEventListener('click', () => { sheet.hidden = true; form.hidden = true; });
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const c = currentUser(); if (!c) return;
+      const c = await currentUser(); if (!c) return;
       const fd = new FormData(form); const text = String(fd.get('text') || '').trim(); const link = String(fd.get('link') || '').trim();
       const basis = String(fd.get('basis') || 'primary'); const reference = String(fd.get('reference') || '').trim();
       const refInput = form.querySelector<HTMLInputElement>('[data-ref]')!;
@@ -98,10 +98,10 @@ const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.spli
       const seen = mode === 'no' && fd.get('seen') === 'on' && link;
       const kind = seen ? 'sighting' : mode === 'no' ? 'correction' : link ? 'source' : 'insight';
       const btn = form.querySelector<HTMLButtonElement>('[type=submit]')!; btn.disabled = true; btn.textContent = 'Sending…';
-      const r = await post('/api/submit', { credential: c.token, target, kind, text, links: link ? [link] : [], fields: { basis, ...(reference ? { reference } : {}), ...(seen ? { url: link, claim: text.slice(0, 400) } : {}) } });
+      const r = await post('/api/submit', { target, kind, text, links: link ? [link] : [], fields: { basis, ...(reference ? { reference } : {}), ...(seen ? { url: link, claim: text.slice(0, 400) } : {}) } });
       btn.disabled = false; btn.textContent = 'Send';
       if (!r.ok) return say(r.error ?? 'Could not send. Please try again.');
-      if (mode === 'no') await post('/api/vote', { credential: c.token, item, dir: -1 }).then((v) => v.ok && bump('[data-down]'));
+      if (mode === 'no') await post('/api/vote', { item, dir: -1 }).then((v) => v.ok && bump('[data-down]'));
       form.reset(); form.hidden = true; sheet.hidden = true;
       say(`🙏 Thank you, ${c.name.split(' ')[0]}! It's now in the discussion below; reviewers will check it against the sources at the next review drive.`);
       document.dispatchEvent(new CustomEvent('sf:submitted'));

@@ -1,0 +1,14 @@
+{
+  "name": "sanatanfacts-walkthrough",
+  "private": true,
+  "type": "module",
+  "description": "Records the end-to-end walkthrough video of Sanatan Facts with demo people. Not part of the site build.",
+  "scripts": {
+    "prepare-demo": "node prepare.mjs",
+    "record": "node record.mjs",
+    "cleanup": "node cleanup.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

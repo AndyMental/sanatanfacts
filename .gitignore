@@ -9,3 +9,7 @@ agent/logs
 .DS_Store
 docs/work/
 .env*
+
+# walkthrough outputs and saved sessions
+walkthrough/.state
+walkthrough/out

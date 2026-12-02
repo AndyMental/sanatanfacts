@@ -8,8 +8,10 @@ User-agent: *
 Allow: /
 Disallow: /api/submit
 Disallow: /api/inbound
+Disallow: /admin
+Disallow: /api/admin
 
-${bots.map((b) => `User-agent: ${b}\nAllow: /`).join('\n\n')}
+${bots.map((b) => `User-agent: ${b}\nAllow: /\nDisallow: /admin\nDisallow: /api/admin`).join('\n\n')}
 
 Sitemap: ${SITE.url}/sitemap.xml
 `, { headers: { 'content-type': 'text/plain; charset=utf-8' } });

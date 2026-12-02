@@ -87,9 +87,15 @@ async function scene(n, name, who, fn) {
   }
 }
 
-async function go(page, url) { await page.goto(BASE + url, { waitUntil: 'networkidle' }); await page.mouse.move(640, 360); await sleep(500); }
+async function go(page, url) {
+  for (let i = 0; ; i++) { // the network here drops now and then: retry a page that does not load
+    try { await page.goto(BASE + url, { waitUntil: 'load', timeout: 30000 }); break; } catch (e) { if (i >= 2) throw e; await sleep(3000); }
+  }
+  await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
+  await page.mouse.move(640, 360); await sleep(500);
+}
 async function point(page, loc) {
-  await loc.scrollIntoViewIfNeeded(); await sleep(250);
+  await loc.evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' })).catch(() => loc.scrollIntoViewIfNeeded()); await sleep(300);
   const b = await loc.boundingBox(); if (!b) return;
   await page.mouse.move(b.x + Math.min(b.width / 2, 60), b.y + b.height / 2, { steps: 18 }); await sleep(250);
 }
@@ -185,7 +191,9 @@ const SCENES = {
     const f = page.locator('[data-signoff]');
     await click(page, f.locator('input[value=approve]'));
     await type(page, f.locator('textarea[name=note]'), 'Checked: Śaṅkara\'s bhāṣya on 2.47 says this. Good supporting source.', 18);
+    const signed = page.waitForResponse((r) => r.url().includes('/api/admin/submissions') && r.request().method() === 'POST' && r.request().postData()?.includes('"signoff"'), { timeout: 15000 });
     await click(page, f.locator('button.primary'));
+    const res = await signed; if (!res.ok()) throw new Error(`sign-off failed: ${res.status()}`);
     await sleep(1500);
     await say('Two more reviewers do the same. When three agree, the item is decided.');
   }),
@@ -266,7 +274,11 @@ browser = await chromium.launch();
 const pick = process.argv.slice(2).map(Number).filter(Boolean);
 for (const n of Object.keys(SCENES).map(Number)) {
   if (pick.length && !pick.includes(n)) continue;
-  console.log('scene', n); await SCENES[n]();
+  console.log('scene', n);
+  for (let i = 0; ; i++) { // one retry: the network here drops now and then
+    const before = lines.length;
+    try { await SCENES[n](); break; } catch (e) { lines.splice(before); if (i) throw e; console.log('retrying scene', n, String(e.message).split('\n')[0]); }
+  }
 }
 await browser.close();
 
@@ -278,8 +290,13 @@ for (const f of files) { offsets[Number(f.slice(0, 2))] = offset; offset += dur(
 fs.writeFileSync(path.join(OUT, 'list.txt'), files.map((f) => `file '${f}'`).join('\n'));
 execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(OUT, 'list.txt'), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-r', '30', '-crf', '20', path.join(OUT, 'walkthrough.mp4')]);
 const ts = (s) => { const ms = Math.round(s * 1000); const h = Math.floor(ms / 3600000), m = Math.floor(ms / 60000) % 60, sec = Math.floor(ms / 1000) % 60; return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')},${String(ms % 1000).padStart(3, '0')}`; };
-if (!pick.length) {
-  const all = lines.map((l) => ({ ...l, at: offsets[l.scene] + l.t, len: Math.max(1.8, l.text.split(/\s+/).length / WPS) }));
+const saved = path.join(OUT, 'lines.json');
+const ran = new Set(lines.map((l) => l.scene));
+const kept = fs.existsSync(saved) ? JSON.parse(fs.readFileSync(saved, 'utf8')).filter((l) => !ran.has(l.scene)) : [];
+const merged = [...kept, ...lines].sort((a, b) => a.scene - b.scene || a.t - b.t);
+fs.writeFileSync(saved, JSON.stringify(merged));
+{
+  const all = merged.filter((l) => l.scene in offsets).map((l) => ({ ...l, at: offsets[l.scene] + l.t, len: Math.max(1.8, l.text.split(/\s+/).length / WPS) }));
   fs.writeFileSync(path.join(OUT, 'narration.srt'), all.map((l, i) => `${i + 1}\n${ts(l.at)} --> ${ts(l.at + l.len)}\n${l.text}\n`).join('\n'));
   fs.writeFileSync(path.join(OUT, 'NARRATION.md'), `# Walkthrough narration\n\nTotal ${Math.round(offset)} s. Each line starts at the time shown; record it at a calm pace (about ${WPS} words a second).\n\n` + all.map((l) => `- **${ts(l.at).slice(3, 8)}** (scene ${l.scene}) ${l.text}`).join('\n') + '\n');
 }

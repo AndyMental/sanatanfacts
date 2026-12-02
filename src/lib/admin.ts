@@ -11,14 +11,21 @@ import { randomUUID } from 'node:crypto';
 import { z } from 'zod';
 import { whoFrom, type Who } from './auth';
 import { redis, storeReady, type Submission } from './store';
-import { ROLES, isAdminEmail, type AuditEntry, type Drive, type Nomination, type Profile, type Role } from './roles';
+import { permissions, isAdminEmail, type AnyRole, type AuditEntry, type Drive, type Nomination, type Profile, type Role } from './roles';
 
 export type AdminSub = Submission & { decidedAt?: string; decidedBy?: string; drive?: string };
 export type Access = {
-  who: Who; isAdmin: boolean; roles: Role[];
+  who: Who;
+  /** super admin (ADMIN_EMAILS) */
+  isAdmin: boolean;
+  /** staff role granted by the super admin: manager powers + may grant coordinator */
+  isPlatformAdmin: boolean;
+  roles: Role[];
   isCoordinator: boolean; isReviewer: boolean;
   /** admin or coordinator: may run drives, decide any submission, validate nominations */
   canManage: boolean;
+  /** may grant the coordinator role (super admin or platform admin) */
+  canGrantCoordinator: boolean;
 };
 
 export const json = (status: number, data: unknown) =>
@@ -45,15 +52,13 @@ export const Cred = z.string().max(4096).optional();
 export async function access(request: Request, credential?: unknown): Promise<Access | null> {
   const who = await identify(request, credential);
   if (!who) return null;
-  const isAdmin = isAdminEmail(who.email);
-  const [roles] = await redis<string[]>(['SMEMBERS', `roles:${who.contributor}`]);
-  const r = (roles ?? []).filter((x): x is Role => (ROLES as readonly string[]).includes(x));
-  const isCoordinator = r.includes('coordinator');
-  const isReviewer = r.includes('reviewer');
-  if (!isAdmin && !isCoordinator && !isReviewer) return null;
+  const [held] = await redis<string[]>(['SMEMBERS', `roles:${who.contributor}`]);
+  const p = permissions(isAdminEmail(who.email), held ?? []);
+  if (!p) return null;
   // keep a display name for staff (admins have no profile) so tables show names, not ids
   await redis(['HSETNX', `user:${who.contributor}`, 'name', who.name], ['HSETNX', `user:${who.contributor}`, 'avatar', who.avatar]);
-  return { who, isAdmin, roles: r, isCoordinator, isReviewer, canManage: isAdmin || isCoordinator };
+  const { canSeePrivate: _private, ...rest } = p;
+  return { who, ...rest };
 }
 
 /** Common route preamble: parse with Zod, check store and caller. */
@@ -206,7 +211,7 @@ export async function grantCmds(contributor: string, roles: Role[], fallback: { 
   for (const r of roles) cmds.push(['SADD', `role:${r}`, contributor]);
   return cmds;
 }
-export async function revokeCmds(contributor: string, role: Role) {
+export async function revokeCmds(contributor: string, role: AnyRole) {
   const [p] = await mgetJson<Profile>([`profile:${contributor}`]);
   const cmds: (string | number)[][] = [['SREM', `roles:${contributor}`, role], ['SREM', `role:${role}`, contributor]];
   if (p) cmds.push(['SET', `profile:${contributor}`, JSON.stringify({ ...p, roles: (p.roles ?? []).filter((r) => r !== role) })]);

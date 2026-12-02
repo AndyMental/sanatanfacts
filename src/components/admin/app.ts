@@ -3,7 +3,7 @@ import { currentUser, requireSignIn, signOut } from '../../lib/client-auth';
 import { groupedBars, stackedBars, hbars } from './charts';
 
 type Any = Record<string, any>;
-type Me = { contributor: string; name: string; avatar: string; isAdmin: boolean; isCoordinator: boolean; isReviewer: boolean; canManage: boolean; roles: string[] };
+type Me = { contributor: string; name: string; avatar: string; isAdmin: boolean; isPlatformAdmin: boolean; canGrantCoordinator: boolean; isCoordinator: boolean; isReviewer: boolean; canManage: boolean; roles: string[] };
 
 const $ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => r.querySelector(s) as T;
 const $$ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => [...r.querySelectorAll(s)] as T[];
@@ -82,7 +82,8 @@ async function boot() {
   $$('[data-view-link]', nav).forEach((a) => (a.hidden = !allowedView(a.dataset.viewLink!)));
   if (!me.canManage) { $('[data-view-link="drives"] span:not(.ic)').textContent = 'My drives'; $('[data-view-link="submissions"] span:not(.ic)').textContent = 'My queue'; }
   $$('[data-manage-only]').forEach((x) => (x.hidden = !me.canManage));
-  const role = me.isAdmin ? 'Admin' : me.isCoordinator ? 'Coordinator' : 'Reviewer';
+  const role = me.isAdmin ? 'Super admin' : me.isPlatformAdmin ? 'Platform admin' : me.isCoordinator ? 'Coordinator' : 'Reviewer';
+  $$('[data-super-only]').forEach((x) => (x.hidden = !me.isAdmin));
   const m = $('[data-me]'); m.hidden = false;
   m.innerHTML = `<div class="who">${me.avatar ? `<img src="${esc(me.avatar)}" alt="" referrerpolicy="no-referrer">` : ''}<span><b>${esc(me.name)}</b><br><span class="role muted">${role}</span></span></div><button class="b sm" data-signout>Sign out</button>`;
   $('[data-signout]', m).addEventListener('click', signOut);
@@ -218,10 +219,11 @@ function wireSubs() {
 }
 
 /* ---------------- nominations ---------------- */
-const N = { scope: 'open', items: [] as Any[], isAdmin: false };
+const N = { scope: 'open', items: [] as Any[], isAdmin: false, canCoord: false };
 async function loadNoms() {
-  const r = await api('nominations', { op: 'list', status: N.scope }); N.items = r.items; N.isAdmin = r.isAdmin;
-  $('[data-nom-hint]').textContent = N.isAdmin ? 'Private email and phone are shown to admins only. Never paste them into public notes.' : 'Coordinators can grant reviewer, moderator and marketeer. Admins grant coordinator.';
+  const r = await api('nominations', { op: 'list', status: N.scope }); N.items = r.items; N.isAdmin = r.isAdmin; N.canCoord = !!r.canGrantCoordinator;
+  $('[data-nom-hint]').textContent = N.isAdmin ? 'Private email and phone are shown to the super admin only. Never paste them into public notes.'
+    : N.canCoord ? 'As a platform admin you can grant any volunteer role, including coordinator.' : 'Coordinators can grant reviewer, moderator and marketeer. Platform admins grant coordinator.';
   const ROLES = ['reviewer', 'moderator', 'coordinator', 'marketeer'];
   $('[data-nom-list]').innerHTML = N.items.map((n) => `<article class="nom" data-nom="${esc(n.id)}">
     <div><header>${n.avatar ? `<img src="${esc(n.avatar)}" alt="" referrerpolicy="no-referrer">` : ''}<div><b>${esc(n.name)}</b> ${st(n.status)}<br><small class="muted">${esc(n.contributor)} · nominated ${day(n.submitted)}</small></div></header>
@@ -230,9 +232,9 @@ async function loadNoms() {
       <dl><dt>Languages</dt><dd>${esc((n.languages ?? []).join(', ') || '—')}</dd><dt>Availability</dt><dd>${esc(n.availability || '—')}</dd>
       <dt>Links</dt><dd>${(n.links ?? []).map((l: string) => `<a href="${esc(l)}" target="_blank" rel="noopener nofollow">${esc(l)}</a>`).join('<br>') || '—'}</dd>
       ${n.granted?.length ? `<dt>Granted</dt><dd>${esc(n.granted.join(', '))}</dd>` : ''}${n.note ? `<dt>Note sent</dt><dd>${esc(n.note)}</dd>` : ''}</dl>
-      ${N.isAdmin ? `<div class="priv"><b>Private (admins only)</b><br>Email: ${n.email ? `<a href="mailto:${esc(n.email)}">${esc(n.email)}</a>` : '—'} · Phone: ${esc(n.phone ?? '—')}</div>` : ''}</div>
+      ${N.isAdmin ? `<div class="priv"><b>Private (super admin only)</b><br>Email: ${n.email ? `<a href="mailto:${esc(n.email)}">${esc(n.email)}</a>` : '—'} · Phone: ${esc(n.phone ?? '—')}</div>` : ''}</div>
     <form class="act"><b>Decide</b>
-      <div class="roles">${ROLES.map((r) => `<label><input type="checkbox" name="granted" value="${r}" ${n.roles.includes(r) && (N.isAdmin || r !== 'coordinator') ? 'checked' : ''} ${!N.isAdmin && r === 'coordinator' ? 'disabled' : ''}> ${r}</label>`).join('')}</div>
+      <div class="roles">${ROLES.map((r) => `<label><input type="checkbox" name="granted" value="${r}" ${n.roles.includes(r) && (N.canCoord || r !== 'coordinator') ? 'checked' : ''} ${!N.canCoord && r === 'coordinator' ? 'disabled' : ''}> ${r}</label>`).join('')}</div>
       <label>Note to the nominee<textarea name="note" maxlength="1000" placeholder="Welcome! Your first bootcamp is…  /  Could you add a link to…">${''}</textarea></label>
       <div class="btns"><button class="b primary" value="approve">Approve</button><button class="b" value="needs-info">Needs info</button><button class="b danger" value="reject">Reject</button></div>
     </form></article>`).join('') || '<p class="muted panel">No nominations here.</p>';
@@ -250,21 +252,30 @@ function wireNoms() {
 }
 
 /* ---------------- people ---------------- */
+const roleLabel = (r: string) => (r === 'platform-admin' ? 'Platform admin' : r[0].toUpperCase() + r.slice(1));
 const P = { people: [] as Any[], isAdmin: false, role: '' };
 async function peopleList() { const r = await api('people', { op: 'list' }); P.people = r.people; P.isAdmin = r.isAdmin; return P.people; }
 async function loadPeople() { await peopleList(); renderPeople(); }
 function renderPeople() {
-  const counts = ['reviewer', 'moderator', 'coordinator', 'marketeer'].map((r) => [r, P.people.filter((p) => p.roles.includes(r)).length] as const);
-  $('[data-people-roles]').innerHTML = `<button class="b" data-prole="" aria-pressed="${!P.role}">Everyone (${P.people.length})</button>` + counts.map(([r, n]) => `<button class="b" data-prole="${r}" aria-pressed="${P.role === r}">${r[0].toUpperCase() + r.slice(1)}s (${n})</button>`).join('');
+  const counts = ['platform-admin', 'coordinator', 'reviewer', 'moderator', 'marketeer'].map((r) => [r, P.people.filter((p) => p.roles.includes(r)).length] as const);
+  $('[data-people-roles]').innerHTML = `<button class="b" data-prole="" aria-pressed="${!P.role}">Everyone (${P.people.length})</button>` + counts.map(([r, n]) => `<button class="b" data-prole="${r}" aria-pressed="${P.role === r}">${roleLabel(r)}s (${n})</button>`).join('');
   const q = $<HTMLInputElement>('[data-people-q]').value.toLowerCase().trim();
   const rows = P.people.filter((p) => (!P.role || p.roles.includes(P.role)) && (!q || `${p.name} ${p.contributor} ${(p.languages ?? []).join(' ')}`.toLowerCase().includes(q)));
   $('[data-people-table]').innerHTML = `<thead><tr><th>Name</th><th>Roles</th><th>Languages</th><th>Joined</th><th class="num">Submissions</th><th class="num">Accepted</th></tr></thead><tbody>${
     rows.map((p) => `<tr><td><b>${esc(p.name)}</b><br><small class="muted">${esc(p.contributor)}</small></td>
-      <td>${p.roles.map((r: string) => `<span class="chip">${esc(r)}${P.isAdmin ? ` <button class="b sm danger" style="min-height:0;padding:0 .3em" data-revoke="${esc(p.contributor)}" data-role="${esc(r)}" aria-label="Revoke ${esc(r)} from ${esc(p.name)}" title="Revoke">✕</button>` : ''}</span>`).join('')}</td>
+      <td>${p.roles.map((r: string) => `<span class="chip">${esc(roleLabel(r))}${P.isAdmin ? ` <button class="b sm danger" style="min-height:0;padding:0 .3em" data-revoke="${esc(p.contributor)}" data-role="${esc(r)}" aria-label="Revoke ${esc(r)} from ${esc(p.name)}" title="Revoke">✕</button>` : ''}</span>`).join('')}</td>
       <td>${esc((p.languages ?? []).join(', '))}</td><td class="nowrap">${day(p.joined)}</td><td class="num">${p.submitted}</td><td class="num">${p.accepted}</td></tr>`).join('')
     || '<tr><td colspan="6" class="empty">No one yet.</td></tr>'}</tbody>`;
 }
 function wirePeople() {
+  $('[data-add-padmin]').addEventListener('click', () => {
+    const body = openDrawer(`<h2>Add a platform admin</h2><p class="muted">Platform admins can do everything a coordinator can and can also grant the coordinator role. They cannot see private email or phone numbers, and only you can add or remove them. The person must have signed in to Sanatan Facts once.</p>
+      <form data-padmin-form><label>Their Google sign-in email<input name="email" type="email" required autocomplete="off" /></label><label>Reason (logged, without the email)<textarea name="note" required minlength="3" maxlength="500"></textarea></label><div><button class="b primary">Make platform admin</button></div></form>`);
+    $('[data-padmin-form]', body).addEventListener('submit', async (ev) => {
+      ev.preventDefault(); const fd = new FormData(ev.target as HTMLFormElement);
+      try { const r = await api('people', { op: 'grant-platform-admin', email: String(fd.get('email')), note: String(fd.get('note')) }); toast(`${r.name} is now a platform admin`); closeDrawer(); await loadPeople(); } catch (err) { fail(err); }
+    });
+  });
   $('[data-people-q]').addEventListener('input', renderPeople);
   $('[data-people-roles]').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-prole]'); if (b) { P.role = b.dataset.prole!; renderPeople(); } });
   $('[data-people-table]').addEventListener('click', (e) => {

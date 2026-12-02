@@ -16,9 +16,9 @@ const platforms = ['reddit', 'youtube', 'instagram', 'x', 'facebook', 'whatsapp'
 ---
 <section class="card" id="contribute" data-contribute data-client-id={SITE.googleClientId} data-target={target}>
   <h3 style="margin-top:0">{heading}</h3>
-  <p class="notice">Anyone can help. Sign in with Google so we can thank and credit you. Volunteer reviewers check every suggestion against the sources at the next <a href="/help-needed#how-review-works">review drive</a>. Prefer WhatsApp or <a href="mailto:submit@sanatanfacts.online">email</a>? That works too.</p>
+  <p class="notice">Anyone can help. Sign in with Google or your email address so we can thank and credit you. Volunteer reviewers check every suggestion against the sources at the next <a href="/help-needed#how-review-works">review drive</a>. Prefer WhatsApp or <a href="mailto:submit@sanatanfacts.online">email</a>? That works too.</p>
   <div data-signin>
-    {SITE.googleClientId ? <div data-gbtn></div> : <p class="notice"><em>Google sign-in is not configured on this deployment yet.</em></p>}
+    {SITE.googleClientId ? <div data-gbtn></div> : <p class="notice"><em>Sign-in is not configured on this deployment yet.</em></p>}
   </div>
   <form class="contribute" data-form hidden>
     <div class="meta" data-who></div>

@@ -39,7 +39,7 @@ const views = [
   <main class="adm-main" id="main">
     <section data-gate class="adm-gate">
       <h1>Volunteer desk</h1>
-      <p class="muted">For admins, coordinators and reviewers of Sanatan Facts. Sign in with the Google account you volunteered with.</p>
+      <p class="muted">For admins, coordinators and reviewers of Sanatan Facts. Sign in with the Google account or email address you volunteered with.</p>
       <div data-signin class="adm-signin"></div>
       <p data-gate-msg class="muted"></p>
     </section>
@@ -87,7 +87,7 @@ const views = [
     </section>
 
     <section data-view="people" hidden>
-      <header class="vh"><h1>People &amp; roles</h1><input class="search" data-people-q placeholder="Search name, language or id" aria-label="Search people" /></header>
+      <header class="vh"><h1>People &amp; roles</h1><input class="search" data-people-q placeholder="Search name, language or id" aria-label="Search people" /><button class="b primary" data-add-padmin data-super-only hidden>Add platform admin</button></header>
       <div class="seg wrap" data-people-roles></div>
       <div class="table-wrap"><table class="t" data-people-table></table></div>
     </section>

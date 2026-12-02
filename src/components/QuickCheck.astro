@@ -55,7 +55,7 @@ const wa = `https://wa.me/?text=${encodeURIComponent(`#correction #${target.spli
 
     async function signedIn(title: string) {
       sheet.hidden = false; box.querySelector('[data-sheet-title]')!.textContent = title;
-      if (!(await currentUser())) box.querySelector<HTMLElement>('[data-sheet-title]')!.textContent = `${title} Sign in once with Google so we can credit you:`;
+      if (!(await currentUser())) box.querySelector<HTMLElement>('[data-sheet-title]')!.textContent = `${title} Sign in once (Google or email) so we can credit you:`;
       return requireSignIn(signin);
     }
 

@@ -2,7 +2,7 @@
  * Nominations queue.
  *  op=list    managers. Private email + phone are included for admins only.
  *  op=decide  approve (with granted roles) / needs-info / reject, each with a note shown to the nominee.
- *             Coordinators may grant reviewer, moderator, marketeer — not coordinator.
+ *             Coordinators may grant reviewer, moderator, marketeer. Platform admins and the super admin may also grant coordinator.
  */
 import type { APIRoute } from 'astro';
 import { z } from 'zod';
@@ -27,7 +27,7 @@ export const POST: APIRoute = async ({ request }) => {
     let emails: (string | null)[] = [];
     if (a.isAdmin && noms.length) [emails] = await redis<(string | null)[]>(['MGET', ...noms.map((n) => `email:${n.contributor}`)]);
     return json(200, {
-      isAdmin: a.isAdmin,
+      isAdmin: a.isAdmin, canGrantCoordinator: a.canGrantCoordinator,
       items: noms.map((n, i) => {
         const { phone, ...pub } = n;
         return a.isAdmin ? { ...pub, phone: phone ?? null, email: emails[i] ?? null } : pub;
@@ -43,7 +43,7 @@ export const POST: APIRoute = async ({ request }) => {
   let granted: typeof body.granted = [];
   if (body.action === 'approve') {
     granted = body.granted.length ? body.granted : n.roles;
-    if (!a.isAdmin && granted.includes('coordinator')) return json(403, { error: 'Only admins can grant the coordinator role.' });
+    if (!a.canGrantCoordinator && granted.includes('coordinator')) return json(403, { error: 'Only platform admins and the super admin can grant the coordinator role.' });
     if (!granted.length) return json(400, { error: 'Choose at least one role to grant.' });
     cmds.push(...(await grantCmds(n.contributor, granted, { name: n.name, avatar: n.avatar, languages: n.languages })));
     cmds.push(['ZREM', 'noms:pending', n.id]);

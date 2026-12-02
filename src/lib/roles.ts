@@ -4,7 +4,10 @@
  *
  * Model
  * - Anyone signed in with Google can NOMINATE themselves for one or more roles.
- * - Admins (ADMIN_EMAILS env, comma-separated, checked server-side) and existing coordinators VALIDATE nominations.
+ * - Super admin: emails in ADMIN_EMAILS (env, comma-separated, checked server-side). Everything, incl. private contact details.
+ * - Platform admin: staff role (PLATFORM_ADMIN), never nominated. Granted/revoked by the super admin only.
+ *   Can do everything a coordinator can, and also grant the coordinator role. Does not see private email/phone.
+ * - Coordinators VALIDATE nominations for reviewer, moderator and marketeer.
  * - Reviews are NOT daily: they happen in bootcamps and discussion drives (Zoom calls) run by coordinators,
  *   where reviewers decide queued submissions together. Decisions are still recorded per submission.
  *
@@ -15,14 +18,40 @@
  *   noms:by:{contributor}    SET   nomination ids for that person
  *   profile:{contributor}    JSON  Profile (public fields only; email kept separately below)
  *   email:{contributor}      STRING private email (admin-only reads)
- *   roles:{contributor}      SET   granted Role values
- *   role:{role}              SET   contributor ids holding that role
+ *   roles:{contributor}      SET   granted Role values (plus PLATFORM_ADMIN for staff)
+ *   role:{role}              SET   contributor ids holding that role (also role:platform-admin)
  *   event:{id}               JSON  Drive (bootcamp / discussion drive)
  *   events                   ZSET  id → start epoch ms
  *   audit                    LIST  JSON AuditEntry, newest first (LPUSH, LTRIM 0 4999)
  */
 export const ROLES = ['reviewer', 'moderator', 'coordinator', 'marketeer'] as const;
 export type Role = (typeof ROLES)[number];
+
+/** Staff role: not a volunteer role, never on nomination forms or public pages. */
+export const PLATFORM_ADMIN = 'platform-admin' as const;
+export type StaffRole = typeof PLATFORM_ADMIN;
+export type AnyRole = Role | StaffRole;
+
+/**
+ * Permission rules for the volunteer desk (pure; unit-tested in roles.test.ts).
+ * Returns null when the person may not open the desk at all.
+ */
+export function permissions(isSuperAdmin: boolean, held: readonly string[]) {
+  const roles = held.filter((x): x is Role => (ROLES as readonly string[]).includes(x));
+  const isPlatformAdmin = held.includes(PLATFORM_ADMIN);
+  const isCoordinator = roles.includes('coordinator');
+  const isReviewer = roles.includes('reviewer');
+  if (!isSuperAdmin && !isPlatformAdmin && !isCoordinator && !isReviewer) return null;
+  return {
+    roles, isAdmin: isSuperAdmin, isPlatformAdmin, isCoordinator, isReviewer,
+    /** run drives, decide any submission, validate nominations */
+    canManage: isSuperAdmin || isPlatformAdmin || isCoordinator,
+    /** grant the coordinator role when approving a nomination */
+    canGrantCoordinator: isSuperAdmin || isPlatformAdmin,
+    /** see nominees' private email and phone; appoint/revoke platform admins; revoke roles */
+    canSeePrivate: isSuperAdmin,
+  };
+}
 
 export const ROLE_INFO: Record<Role, { label: string; short: string; does: string[]; needs: string[] }> = {
   reviewer: {

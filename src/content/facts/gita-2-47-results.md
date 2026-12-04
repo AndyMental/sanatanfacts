@@ -13,12 +13,15 @@ sources:
   - title: "Bhagavad Gītā"
     ref: "3.8, 3.19 (perform action; do not abandon it)"
     kind: primary
+  - title: "Śaṅkarācārya, Bhagavad Gītā Bhāṣya"
+    ref: "on 2.47"
+    kind: commentary
 wikipedia: "https://en.wikipedia.org/wiki/Karma_yoga"
 status: draft
 confidence: 0.9
 created: 2026-11-30
-updated: 2026-11-30
-contributors: [seed-agent]
+updated: 2026-12-04
+contributors: [seed-agent, e_b1917e7c6a39]
 ---
 
 ## The full verse
@@ -34,6 +37,10 @@ contributors: [seed-agent]
 ## What gets lost
 
 The popular version keeps only line 2. Line 4 matters just as much: the verse warns *against* doing nothing. Verse 2.48 defines yoga as **samatva**, evenness of mind in success and failure.
+
+## What the commentary says
+
+Śaṅkarācārya's commentary on this verse, as shared by a contributor, explains it as: do your work, but do not crave its fruit. It does not say that one should expect nothing at all. The teaching is about the attitude of the doer, not about giving up care for the work.
 
 ## Bottom line
 

@@ -1,6 +1,7 @@
 // Shared helpers for the walkthrough scripts. Secrets come from files outside the repo:
 //   SF_ENV        path to a `vercel env pull` file (KV_REST_API_URL / KV_REST_API_TOKEN for direct invites)
-//   SF_DEMO_KEY   path to a file holding DEMO_INBOX_KEY (reads the demo inbox)
+//   SF_DEMO_KEY   optional: path to a file holding DEMO_INBOX_KEY (reads the demo inbox over the API; without it,
+//                 the demo mailbox is read from Redis directly)
 // Nothing secret is ever printed.
 import fs from 'node:fs';
 import crypto from 'node:crypto';
@@ -46,6 +47,10 @@ export async function invite(k) {
 }
 
 export async function inbox(k) {
+  if (!process.env.SF_DEMO_KEY) { // no inbox key: read the demo mailbox straight from Redis (same data the API serves)
+    const [rows] = await redis(['LRANGE', `demo:mail:demo-${k}`, 0, 49]);
+    return { mail: (rows ?? []).map((r) => JSON.parse(r)) };
+  }
   const r = await fetch(`${BASE}/api/demo/inbox`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-demo-key': demoKey() }, body: JSON.stringify({ who: `demo-${k}` }) });
   if (!r.ok) throw new Error(`inbox ${r.status}`);
   return JSON.parse(await r.text(), (key, v) => v);

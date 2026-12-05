@@ -1,16 +1,27 @@
 ---
-/** The narrated 2½-minute walkthrough of the site, with captions on by default. */
-interface Props { heading?: string; note?: string }
-const { heading = 'Watch the 2½-minute tour', note = 'Narrated, with large captions in the video. It shows how to look something up, check it, and send a correction.' } = Astro.props;
+/** A narrated video of the site. The short 2½-minute tour (captions inside the video), or with `full` the
+ *  complete 9-minute walkthrough: one contribution from start to finish, with each volunteer role. */
+interface Props { heading?: string; note?: string; full?: boolean }
+const { full = false } = Astro.props;
+const v = full
+  ? { id: 'walkthrough', name: 'walkthrough-full', label: 'English',
+      heading: 'Watch the full walkthrough (9 minutes)',
+      note: 'Narrated, with captions (CC). Follow one contribution from start to finish: Asha joins, sends a source, reviewers check it, and she becomes a reviewer herself. It also shows the moderator and administrator desks.' }
+  : { id: 'tour', name: 'walkthrough-v2', label: 'English (captions are also shown in the video)',
+      heading: 'Watch the 2½-minute tour',
+      note: 'Narrated, with large captions in the video. It shows how to look something up, check it, and send a correction.' };
+const heading = Astro.props.heading ?? v.heading;
+const note = Astro.props.note ?? v.note;
 ---
-<section class="vid" id="tour" aria-label={heading}>
+<section class="vid" id={v.id} aria-label={heading}>
   <h2>{heading}</h2>
   <p class="notice">{note}</p>
-  <video controls playsinline preload="none" poster="/media/walkthrough-v2-poster.jpg" width="1280" height="720">
-    <source src="/media/walkthrough-v2.mp4" type="video/mp4" />
-    <track kind="captions" src="/media/walkthrough-v2-en.vtt" srclang="en" label="English (captions are also shown in the video)" />
-    Your browser can't play this video. <a href="/media/walkthrough-v2.mp4">Download it</a>.
+  <video controls playsinline preload="none" poster={`/media/${v.name}-poster.jpg`} width="1280" height="720">
+    <source src={`/media/${v.name}.mp4`} type="video/mp4" />
+    <track kind="captions" src={`/media/${v.name}-en.vtt`} srclang="en" label={v.label} default={full} />
+    Your browser can't play this video. <a href={`/media/${v.name}.mp4`}>Download it</a>.
   </video>
+  <slot />
 </section>
 <style>
   .vid { margin: 1.4rem 0; }
